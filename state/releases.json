@@ -97,7 +97,7 @@
     "benjaminjonard/koillection": "1.8.6",
     "beryju/gravity": "v0.34.0",
     "bewcloud/bewcloud": "v4.24.0",
-    "bifrost0x/webssh": "v3.3.0",
+    "bifrost0x/webssh": "v3.3.1",
     "bigbluebutton/bigbluebutton": "v4.0.4",
     "bigcapitalhq/bigcapital": "v0.25.49",
     "binwiederhier/ntfy": "v2.38.3",
@@ -182,7 +182,7 @@
     "coffeetron832/giraffile": "version2.6.0",
     "colanode/colanode": "v0.4.7",
     "composecraft/composecraft": "v1.1.3",
-    "connorgallopo/tracearr": "v3.2.1",
+    "connorgallopo/tracearr": "v3.3.0",
     "continuwuity/continuwuity": "v26.9.4",
     "conversejs/converse.js": "v14.0.1",
     "cooklang/cookcli": "v0.41.1",
@@ -540,7 +540,7 @@
     "libretranslate/libretranslate": "v1.10.0",
     "librum-reader/librum": "v.0.12.2",
     "lidarr/lidarr": "v3.1.6.5079",
-    "liketrek/trek": "v5.2.1",
+    "liketrek/trek": "v5.2.2",
     "lin-snow/ech0": "v6.0.0",
     "lingarr-translate/lingarr": "1.5.0",
     "linkstackorg/linkstack": "v4.8.8",
@@ -672,7 +672,7 @@
     "nezhahq/nezha": "v2.8.2",
     "nezreka/soulsync": "3.7.0",
     "nicolargo/glances": "v4.5.9",
-    "nicotsx/zerobyte": "v0.44.2",
+    "nicotsx/zerobyte": "v0.45.0",
     "nilsteampassnet/teampass": "3.2.4.6",
     "nimtable/nimtable": "v0.1.0",
     "nirui/sshwifty": "0.4.13-beta-release-prebuild",
@@ -1031,7 +1031,7 @@
     "wgdashboard/wgdashboard": "v4.3.4",
     "wger-project/wger": "2.7",
     "will-be-done/will-be-done": "v0.15.0",
-    "windmill-labs/windmill": "v1.887.0",
+    "windmill-labs/windmill": "v1.889.1",
     "windshiftapp/core": "v0.9.6",
     "wiredoor/wiredoor": "v1.8.1",
     "wizarrrr/wizarr": "v2026.10.1",
@@ -1054,7 +1054,7 @@
     "yuukanoo/seelf": "v2.4.2",
     "zane-ops/zane-ops": "v1.15.2",
     "zavy86/wikidocs": "2.0.6",
-    "zennotes/zennotes": "v2.93.0",
+    "zennotes/zennotes": "v2.94.0",
     "zensical/zensical": "v0.1.4",
     "zhfahim/anchor": "v0.18.1",
     "zibbp/ganymede": "v5.0.3",
@@ -1067,8 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "drytrix/timetracker",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -10185,7 +10184,8 @@
         "369232312",
         "368363816",
         "364287680",
-        "358517806"
+        "358517806",
+        "461712735"
       ]
     },
     "bigbluebutton/bigbluebutton": {
@@ -22086,7 +22086,8 @@
         "269677481",
         "269356864",
         "269321098",
-        "269300322"
+        "269300322",
+        "461732682"
       ]
     },
     "contao/contao": {
@@ -64112,7 +64113,8 @@
         "299619599",
         "299189929",
         "299147618",
-        "298926462"
+        "298926462",
+        "461147163"
       ]
     },
     "limesurvey/limesurvey": {
@@ -80384,7 +80386,8 @@
         "260831521",
         "260057137",
         "255443056",
-        "252495928"
+        "252495928",
+        "461766361"
       ]
     },
     "nilsteampassnet/teampass": {
@@ -124537,7 +124540,10 @@
         "66877115",
         "66509069",
         "66470090",
-        "460789819"
+        "460789819",
+        "461687825",
+        "461785756",
+        "461805667"
       ]
     },
     "windshiftapp/core": {
@@ -126463,7 +126469,8 @@
         "310775359",
         "310714429",
         "310603640",
-        "310592246"
+        "310592246",
+        "461755089"
       ]
     },
     "zensical/zensical": {
