@@ -23,7 +23,7 @@
     "ad-on-is/rachoon": "v1.3.9",
     "ad3m3r5/scratch-map": "1.2.4",
     "adinhodovic/compass": "0.14.0",
-    "adminsyspro/proxcenter-ui": "v1.5.0",
+    "adminsyspro/proxcenter-ui": "v1.5.1",
     "adnanh/webhook": "2.8.3",
     "advplyr/audiobookshelf": "v2.38.0",
     "afairgiant/medikeep": "v0.75.0",
@@ -233,7 +233,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.11.28-8778.g2b431b5",
+    "diygod/rsshub": "v2026.11.29-8782.g44e1bd9",
     "diyhue/diyhue": "2022.8",
     "dkorecko/ticky": "v1.15.3",
     "dockpeek/dockpeek": "v1.7.3",
@@ -457,7 +457,7 @@
     "jellydeck/moocup": "1.0.50",
     "jellyfin/jellyfin": "v12.4",
     "jesec/flood": "v4.16.4",
-    "jez500/pricebuddy": "v1.0.58",
+    "jez500/pricebuddy": "v1.0.59",
     "jgraph/drawio": "v32.7.7",
     "jhuckaby/cronicle": "v0.9.149",
     "jitsi/jitsi-meet": "stable/jitsi-meet_11509",
@@ -653,7 +653,7 @@
     "nandyalu/trailarr": "v0.14.2",
     "nanocoai/nanoclaw": "v2026.11.0",
     "navidrome/navidrome": "v0.64.2",
-    "neodb-social/neodb": "0.20.5",
+    "neodb-social/neodb": "0.21.0",
     "nesaku/biblioreads": "v4.6.0",
     "netalertx/netalertx": "v26.10.28",
     "netbirdio/netbird": "v0.84.0",
@@ -672,7 +672,7 @@
     "nezhahq/nezha": "v2.8.2",
     "nezreka/soulsync": "3.7.0",
     "nicolargo/glances": "v4.5.9",
-    "nicotsx/zerobyte": "v0.45.0",
+    "nicotsx/zerobyte": "v0.45.1",
     "nilsteampassnet/teampass": "3.2.4.6",
     "nimtable/nimtable": "v0.1.0",
     "nirui/sshwifty": "0.4.13-beta-release-prebuild",
@@ -778,7 +778,7 @@
     "portabase/portabase": "1.37.0",
     "portainer/portainer": "2.45.4",
     "postalserver/postal": "3.5.0",
-    "posthog/posthog": "agent-skills-v0.5996.0",
+    "posthog/posthog": "agent-skills-v0.6010.0",
     "pouzor/homelable": "v3.8.0",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
@@ -922,7 +922,7 @@
     "suitux/tagr": "v1.19.0",
     "sunshinestream/sunshine": "v2026.914.233613",
     "supabase/supabase": "v1.26.08",
-    "super-productivity/super-productivity": "v20.1.0",
+    "super-productivity/super-productivity": "v20.2.0",
     "surveyjs/survey-library": "v3.2.8",
     "svenstaro/miniserve": "v0.35.0",
     "swetrix/swetrix": "mcp-server@0.1.0",
@@ -948,7 +948,7 @@
     "teelur/budget-board": "v3.9.2",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "v26.11.3",
-    "terry90/soulbeet": "v1.0.0-alpha-2",
+    "terry90/soulbeet": "v1.0.0-alpha-3",
     "teslamate-org/teslamate": "v4.5.0",
     "tess1o/geopulse": "v2.4.0",
     "th0th/poeticmetric": "v2.0.0-beta.8",
@@ -1054,7 +1054,7 @@
     "yuukanoo/seelf": "v2.4.2",
     "zane-ops/zane-ops": "v1.15.2",
     "zavy86/wikidocs": "2.0.6",
-    "zennotes/zennotes": "v2.94.0",
+    "zennotes/zennotes": "v2.95.0",
     "zensical/zensical": "v0.1.4",
     "zhfahim/anchor": "v0.18.1",
     "zibbp/ganymede": "v5.0.3",
@@ -1067,7 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "intri-in/manage-my-damn-life-nextjs",
+    "next": "zoneminder/zoneminder",
     "pending": true
   },
   "tracking": {
@@ -2945,7 +2945,8 @@
         "304996974",
         "303314159",
         "297003692",
-        "291822005"
+        "291822005",
+        "461871473"
       ]
     },
     "adnanh/webhook": {
@@ -27534,7 +27535,11 @@
         "461339906",
         "461354376",
         "461501462",
-        "461709654"
+        "461709654",
+        "461874226",
+        "461927189",
+        "461951392",
+        "461961662"
       ]
     },
     "diyhue/diyhue": {
@@ -56051,7 +56056,8 @@
         "208874700",
         "207994563",
         "207980788",
-        "461314839"
+        "461314839",
+        "461930326"
       ]
     },
     "jgraph/drawio": {
@@ -77376,7 +77382,8 @@
         "133231721",
         "133231425",
         "459855098",
-        "461009607"
+        "461009607",
+        "461797622"
       ]
     },
     "nesaku/biblioreads": {
@@ -80405,7 +80412,8 @@
         "260057137",
         "255443056",
         "252495928",
-        "461766361"
+        "461766361",
+        "461929228"
       ]
     },
     "nilsteampassnet/teampass": {
@@ -97294,7 +97302,21 @@
         "461729982",
         "461740120",
         "461775909",
-        "461782484"
+        "461782484",
+        "461825923",
+        "461839530",
+        "461844339",
+        "461846800",
+        "461856463",
+        "461878103",
+        "461880753",
+        "461883070",
+        "461892493",
+        "461895510",
+        "461910176",
+        "461913541",
+        "461941825",
+        "461969141"
       ]
     },
     "pouzor/homelable": {
@@ -110249,7 +110271,8 @@
         "8608893",
         "8608648",
         "8601383",
-        "8442611"
+        "8442611",
+        "461788336"
       ]
     },
     "surveyjs/survey-library": {
@@ -112380,7 +112403,8 @@
         "302104618",
         "301579038",
         "460484123",
-        "461095272"
+        "461095272",
+        "461872062"
       ]
     },
     "teslamate-org/teslamate": {
@@ -126490,7 +126514,8 @@
         "310714429",
         "310603640",
         "310592246",
-        "461755089"
+        "461755089",
+        "461964376"
       ]
     },
     "zensical/zensical": {
