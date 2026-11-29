@@ -119,7 +119,7 @@
     "bretzel-app/crumbs": "v0.38.0",
     "brufdev/many-notes": "v0.18.1",
     "bscott/subtrackr": "v0.7.1",
-    "bubka/2fauth": "v9.0.3",
+    "bubka/2fauth": "v9.1.0",
     "budgetbee/budgetbee": "v0.17",
     "budibase/budibase": "v4.1.0",
     "bugsink/bugsink": "2.7.1",
@@ -166,7 +166,7 @@
     "civilblur/youlag": "v4.6.0",
     "cleanuparr/cleanuparr": "v2.11.3",
     "clemcer/loggifly": "v2.2.0",
-    "clickhouse/clickhouse": "v26.3.75.5-lts",
+    "clickhouse/clickhouse": "v26.9.42.15-stable",
     "clidey/whodb": "0.139.0",
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.3",
     "cloudflare/cloudflared": "2026.11.2",
@@ -255,7 +255,7 @@
     "dovecot/core": "2.4.5",
     "drakkan/sftpgo": "v2.7.6",
     "drawdb-io/drawdb": "v1.9.0",
-    "dreeveapp/dreeve": "v5.9.2",
+    "dreeveapp/dreeve": "v5.9.3",
     "dribdat/dribdat": "v0.9.5",
     "drivebase/drivebase": "v4.0.0",
     "drop-oss/drop": "v0.4.0-rc-6",
@@ -283,7 +283,7 @@
     "ergochat/ergo": "v2.19.1",
     "ericerkz/kept": "v1.9.8",
     "error311/filerise": "v3.48.0",
-    "erugooss/erugo": "v0.3.0",
+    "erugooss/erugo": "v0.3.1",
     "esphome/esphome": "2026.11.1",
     "espocrm/espocrm": "10.1.4",
     "ether/etherpad": "v3.3.22",
@@ -307,7 +307,7 @@
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v2.0.0",
     "flohoss/gocron": "v0.14.3",
-    "fluxerapp/fluxer": "fluxer-release@2026.1129.141611",
+    "fluxerapp/fluxer": "fluxer-release@2026.1129.225227",
     "foldergram/foldergram": "v1.4.1",
     "forceu/gokapi": "v2.2.4",
     "formbricks/formbricks": "6.1.8",
@@ -407,7 +407,7 @@
     "hhftechnology/dock-dploy": "v0.2.0",
     "hieventsdev/hi.events": "v2.2.0",
     "higangssh/homebutler": "v1.10.0",
-    "holyarrs/holyarrs": "1.3.7",
+    "holyarrs/holyarrs": "1.3.10",
     "homarr-labs/homarr": "v2.15.0",
     "home-assistant/core": "2026.11.3",
     "homer-dashboard/homer": "v26.11.4",
@@ -415,7 +415,7 @@
     "hoshinosuzumi/chronoframe": "v1.3.1",
     "httpjamesm/anonymousoverflow": "v1.14.1",
     "hudikhq/hoodik": "v2.6.2",
-    "huginn/huginn": "v2026.11.27",
+    "huginn/huginn": "v2026.11.30",
     "humhub/humhub": "v1.19.5",
     "hwgilbert16/scholarsome": "v1.2.0",
     "hydroshieldmkii/guardian": "v2.2.2",
@@ -588,7 +588,7 @@
     "makeplane/plane": "v1.5.1",
     "manualdousuario/marreta": "3.0.5",
     "manyfold3d/manyfold": "v0.154.4",
-    "marcantondahmen/automad": "2.0.0-beta.73",
+    "marcantondahmen/automad": "2.0.0-beta.74",
     "marcpope/borgbackupserver": "v2.102.1",
     "markbeep/audiobookrequest": "v2.0.3",
     "markusthiel/lumio": "v0.98.1",
@@ -699,7 +699,7 @@
     "octelium/octelium": "v0.52.0",
     "octoprint/octoprint": "2.0.2",
     "oetiker/smokeping": "v2.9.0",
-    "offen/docker-volume-backup": "v2.50.2",
+    "offen/docker-volume-backup": "v2.51.0",
     "olalie/tapmap": "v1.14.7",
     "olivetin/olivetin": "3000.22.0",
     "olivierlambert/calrs": "v2.0.0",
@@ -1067,7 +1067,8 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "pending": false
+    "next": "usekaneo/kaneo",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -12321,7 +12322,8 @@
         "32381081",
         "31545166",
         "24790581",
-        "24456107"
+        "24456107",
+        "462574410"
       ]
     },
     "budgetbee/budgetbee": {
@@ -19920,7 +19922,9 @@
         "461619384",
         "461721156",
         "462349696",
-        "462394844"
+        "462394844",
+        "462438639",
+        "462491050"
       ]
     },
     "clidey/whodb": {
@@ -29285,7 +29289,8 @@
         "190943997",
         "190942074",
         "190918889",
-        "190836747"
+        "190836747",
+        "462604071"
       ]
     },
     "dribdat/dribdat": {
@@ -31422,7 +31427,8 @@
         "199268712",
         "197603100",
         "461110092",
-        "461899523"
+        "461899523",
+        "462745315"
       ]
     },
     "esphome/esphome": {
@@ -37029,7 +37035,14 @@
         "462075308",
         "462098176",
         "462398975",
-        "462429113"
+        "462429113",
+        "462459238",
+        "462485212",
+        "462584997",
+        "462595557",
+        "462622706",
+        "462726131",
+        "462748775"
       ]
     },
     "foldergram/foldergram": {
@@ -50142,7 +50155,10 @@
         "460007064",
         "460275845",
         "460394517",
-        "462376209"
+        "462376209",
+        "462502090",
+        "462506766",
+        "462690394"
       ]
     },
     "homarr-labs/homarr": {
@@ -51366,7 +51382,8 @@
         "384393577",
         "377872179",
         "74682205",
-        "459845053"
+        "459845053",
+        "462620563"
       ]
     },
     "humhub/humhub": {
@@ -68474,7 +68491,8 @@
         "47482215",
         "47479551",
         "45121386",
-        "43231430"
+        "43231430",
+        "462523976"
       ]
     },
     "marcpope/borgbackupserver": {
@@ -82979,7 +82997,8 @@
         "48109950",
         "48100168",
         "45998206",
-        "45926211"
+        "45926211",
+        "462638793"
       ]
     },
     "olalie/tapmap": {
