@@ -1067,8 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "yunohost/yunohost",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
