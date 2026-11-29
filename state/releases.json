@@ -97,7 +97,7 @@
     "benjaminjonard/koillection": "1.8.6",
     "beryju/gravity": "v0.34.0",
     "bewcloud/bewcloud": "v4.24.0",
-    "bifrost0x/webssh": "v3.3.1",
+    "bifrost0x/webssh": "v3.4.2",
     "bigbluebutton/bigbluebutton": "v4.0.4",
     "bigcapitalhq/bigcapital": "v0.25.50",
     "binwiederhier/ntfy": "v2.38.3",
@@ -275,7 +275,7 @@
     "electerious/ackee": "v3.7.1",
     "element-hq/synapse": "v1.166.0",
     "ellite/scrob": "v2.40.0",
-    "ellite/wallos": "v5.11.3",
+    "ellite/wallos": "v5.13.0",
     "emoncms/emoncms": "12.2.1",
     "enchant97/note-mark": "v1.1.2",
     "endurain-project/endurain": "v0.21.2",
@@ -353,7 +353,7 @@
     "getmaxun/maxun": "v0.1.1",
     "getsentry/sentry": "api@3.5.0",
     "getumbrel/umbrel": "2.0.1",
-    "getwud/wud": "9.9.0",
+    "getwud/wud": "9.10.0",
     "ghjj123/brainrotguard": "v1.33.0",
     "ghostfolio/ghostfolio": "3.101.0",
     "ghostwriters/dockstarter": "v1.20260831.1",
@@ -640,7 +640,7 @@
     "mozzo1000/booklogr": "v1.12.0",
     "mr-karan/logchef": "v2.8.3",
     "mrjackwills/oxker": "v0.13.4",
-    "msgbyte/tianji": "v1.34.9",
+    "msgbyte/tianji": "v1.34.11",
     "mudler/localai": "v5.1.0",
     "muety/anchr": "3.5.2",
     "muety/wakapi": "2.18.2",
@@ -672,7 +672,7 @@
     "nezhahq/nezha": "v2.8.3",
     "nezreka/soulsync": "3.7.0",
     "nicolargo/glances": "v4.5.9",
-    "nicotsx/zerobyte": "v0.45.1",
+    "nicotsx/zerobyte": "v0.46.0",
     "nilsteampassnet/teampass": "3.2.4.6",
     "nimtable/nimtable": "v0.1.0",
     "nirui/sshwifty": "0.4.13-beta-release-prebuild",
@@ -919,7 +919,7 @@
     "stumpapp/stump": "v0.1.14",
     "successible/cleanslate": "v4.32.0",
     "suitenumerique/docs": "v6.1.1",
-    "suitux/tagr": "v1.19.0",
+    "suitux/tagr": "v1.19.1",
     "sunshinestream/sunshine": "v2026.914.233613",
     "supabase/supabase": "v1.26.08",
     "super-productivity/super-productivity": "v20.2.0",
@@ -982,21 +982,21 @@
     "tombursch/kitchenowl": "v0.8.1",
     "tooljet/tooljet": "v3.21.99-lts",
     "towfiqi/serpbear": "v3.1.2",
-    "traccar/traccar": "v6.17.0",
+    "traccar/traccar": "v6.18.0",
     "traceapps/nutritrace": "v1.4.0",
     "tracewayapp/traceway": "cli/v2.0.20",
     "traefik/traefik": "v3.8.0",
     "traggo/server": "v0.8.3",
     "transmute-app/transmute": "v2.1.1",
-    "triliumnext/trilium": "v0.107.0",
+    "triliumnext/trilium": "v0.108.0",
     "tryghost/ghost": "v6.79.0",
     "ttlequals0/minuspod": "v2.102.23",
-    "tubearchivist/tubearchivist": "v0.6.0",
+    "tubearchivist/tubearchivist": "v0.6.1",
     "twentyhq/twenty": "twenty/v2.65.0",
     "twin/gatus": "v5.38.0",
     "tymeslot/tymeslot": "v1.51.0",
     "typemill/typemill": "v2.28.3",
-    "typetype-video/typetype": "v1.20.0",
+    "typetype-video/typetype": "v1.21.0",
     "tzahi12345/youtubedl-material": "v4.3.2",
     "ulsklyc/yuvomi": "v2.96.0",
     "umami-software/umami": "v3.5.0",
@@ -1031,7 +1031,7 @@
     "wgdashboard/wgdashboard": "v4.3.4",
     "wger-project/wger": "2.7",
     "will-be-done/will-be-done": "v0.15.0",
-    "windmill-labs/windmill": "v1.889.1",
+    "windmill-labs/windmill": "v1.890.0",
     "windshiftapp/core": "v0.9.6",
     "wiredoor/wiredoor": "v1.8.1",
     "wizarrrr/wizarr": "v2026.10.1",
@@ -1067,8 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "standardnotes/app",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -10188,7 +10187,10 @@
         "368363816",
         "364287680",
         "358517806",
-        "461712735"
+        "461712735",
+        "462354862",
+        "462487257",
+        "462516232"
       ]
     },
     "bigbluebutton/bigbluebutton": {
@@ -30598,7 +30600,9 @@
         "142549513",
         "142500728",
         "142498225",
-        "142237569"
+        "142237569",
+        "462281633",
+        "462318635"
       ]
     },
     "emoncms/emoncms": {
@@ -42873,7 +42877,8 @@
         "28839961",
         "26797942",
         "23383421",
-        "22541135"
+        "22541135",
+        "462504751"
       ]
     },
     "ghjj123/brainrotguard": {
@@ -75733,7 +75738,9 @@
         "127333761",
         "460754862",
         "461114494",
-        "462149448"
+        "462149448",
+        "462413683",
+        "462444697"
       ]
     },
     "mudler/localai": {
@@ -80448,7 +80455,8 @@
         "255443056",
         "252495928",
         "461766361",
-        "461929228"
+        "461929228",
+        "462524933"
       ]
     },
     "nilsteampassnet/teampass": {
@@ -109970,7 +109978,8 @@
         "296842073",
         "296634329",
         "294844909",
-        "294826151"
+        "294826151",
+        "462529782"
       ]
     },
     "sunshinestream/sunshine": {
@@ -115467,7 +115476,8 @@
         "2125738",
         "1646557",
         "1467787",
-        "1179641"
+        "1179641",
+        "462473069"
       ]
     },
     "traceapps/nutritrace": {
@@ -116330,7 +116340,8 @@
         "9035785",
         "9035075",
         "9027977",
-        "9024205"
+        "9024205",
+        "462214543"
       ]
     },
     "tryghost/ghost": {
@@ -117395,7 +117406,8 @@
         "50264812",
         "50038693",
         "49723342",
-        "49611758"
+        "49611758",
+        "462419373"
       ]
     },
     "tvheadend/tvheadend": {
@@ -117948,7 +117960,8 @@
         "354268451",
         "354119759",
         "354110211",
-        "354105714"
+        "354105714",
+        "462285115"
       ]
     },
     "typo3/typo3": {
@@ -124674,7 +124687,8 @@
         "460789819",
         "461687825",
         "461785756",
-        "461805667"
+        "461805667",
+        "462460593"
       ]
     },
     "windshiftapp/core": {
