@@ -171,7 +171,7 @@
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.3",
     "cloudflare/cloudflared": "2026.11.2",
     "cloudpanel-io/cloudpanel-ce": "v2.5.4",
-    "clusterzx/paperless-ai": "v4.8.0",
+    "clusterzx/paperless-ai": "v4.8.1",
     "cmintey/wishlist": "v0.69.0",
     "coder/code-server": "v4.146.0",
     "coder/coder": "v2.37.15",
@@ -233,7 +233,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.11.29-8786.gdd9a93e",
+    "diygod/rsshub": "v2026.11.29-8789.gec227fa",
     "diyhue/diyhue": "2022.8",
     "dkorecko/ticky": "v1.15.3",
     "dockpeek/dockpeek": "v1.7.3",
@@ -334,7 +334,7 @@
     "freika/dawarich": "1.24.0",
     "freshrss/freshrss": "1.31.0",
     "friendica/friendica": "2026.05-1",
-    "fscorrupt/posterizarr": "4.0.3",
+    "fscorrupt/posterizarr": "4.0.5",
     "fuzzygrim/yamtrack": "v0.26.3",
     "gabehf/koito": "v0.3.2",
     "galaksiotech/kontoj": "v2.0",
@@ -454,7 +454,7 @@
     "jaredharper1/sortarr": "v0.9.0",
     "javedh-dev/tracktor": "2.1.0",
     "jeffcaldwellca/mkcertweb": "v5.0.1",
-    "jellydeck/moocup": "1.0.50",
+    "jellydeck/moocup": "1.0.53",
     "jellyfin/jellyfin": "v12.4",
     "jesec/flood": "v4.16.4",
     "jez500/pricebuddy": "v1.0.59",
@@ -669,7 +669,7 @@
     "nextcloud/spreed": "v25.0.8",
     "nextcloud/tables": "v2.5.0",
     "nextcloud/tasks": "v0.18.1",
-    "nezhahq/nezha": "v2.8.2",
+    "nezhahq/nezha": "v2.8.3",
     "nezreka/soulsync": "3.7.0",
     "nicolargo/glances": "v4.5.9",
     "nicotsx/zerobyte": "v0.45.1",
@@ -734,7 +734,7 @@
     "owncloud/ocis": "v8.2.4",
     "owntracks/frontend": "v2.15.3",
     "owntracks/recorder": "1.0.7",
-    "oxynote/oxynote": "v0.11.0",
+    "oxynote/oxynote": "v0.12.1",
     "p0lloc/perfice": "v0.0.19",
     "panonim/dynacat": "3.0.4",
     "pansalut/koffan": "v2.17.0",
@@ -755,7 +755,7 @@
     "perses/perses": "v0.55.1",
     "perstarkse/minne": "v1.0.5",
     "petio-team/petio": "v0.5.5",
-    "pglombardo/passwordpusher": "v2.18.2",
+    "pglombardo/passwordpusher": "v2.19.1",
     "pgsty/silo": "RELEASE.2026-11-12T00-00-00Z",
     "phalcode/gamevault-app": "1.17.5.0",
     "photoprism/photoprism": "261029-963b58c50",
@@ -775,10 +775,10 @@
     "pocket-id/pocket-id": "v2.19.3",
     "polius/filesync": "v.5.1.0",
     "pommee/goaway": "v0.63.17",
-    "portabase/portabase": "1.37.0",
+    "portabase/portabase": "1.37.1",
     "portainer/portainer": "2.45.4",
     "postalserver/postal": "3.5.0",
-    "posthog/posthog": "agent-skills-v0.6025.0",
+    "posthog/posthog": "agent-skills-v0.6045.0",
     "pouzor/homelable": "v3.8.0",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
@@ -844,7 +844,7 @@
     "sablierapp/sablier": "v1.22.0",
     "sabre-io/baikal": "0.13.0",
     "sabre-io/dav": "4.7.1",
-    "safebucket/safebucket": "v0.8.1",
+    "safebucket/safebucket": "v0.9.0",
     "saihgupr/homeassistanttimemachine": "v2.5.0",
     "samr1/fittrackee": "v1.3.8",
     "samtv12345/podfetch": "v5.3.2",
@@ -1067,7 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "listenarrs/listenarr",
+    "next": "standardnotes/app",
     "pending": true
   },
   "tracking": {
@@ -20366,7 +20366,8 @@
         "189703439",
         "189663839",
         "460470051",
-        "461117221"
+        "461117221",
+        "462355163"
       ]
     },
     "cmintey/wishlist": {
@@ -27550,7 +27551,10 @@
         "461977026",
         "462090621",
         "462123017",
-        "462123745"
+        "462123745",
+        "462198576",
+        "462309385",
+        "462385535"
       ]
     },
     "diyhue/diyhue": {
@@ -40966,7 +40970,9 @@
         "164943274",
         "164599604",
         "163402593",
-        "460266554"
+        "460266554",
+        "462173663",
+        "462495882"
       ]
     },
     "fuzzygrim/yamtrack": {
@@ -55891,7 +55897,8 @@
         "264993679",
         "254005977",
         "241205420",
-        "240781330"
+        "240781330",
+        "462206112"
       ]
     },
     "jellyfin/jellyfin": {
@@ -80170,7 +80177,8 @@
         "131761676",
         "460738704",
         "461432252",
-        "461602623"
+        "461602623",
+        "462483064"
       ]
     },
     "nezreka/soulsync": {
@@ -86452,7 +86460,9 @@
         "388053066",
         "387710921",
         "387325931",
-        "379651151"
+        "379651151",
+        "462422627",
+        "462450744"
       ]
     },
     "p0lloc/perfice": {
@@ -88703,7 +88713,9 @@
         "452466733",
         "460922954",
         "461541297",
-        "461774165"
+        "461774165",
+        "462456163",
+        "462333868"
       ]
     },
     "pgsty/silo": {
@@ -90551,7 +90563,8 @@
         "250566486",
         "238332761",
         "235708510",
-        "201606655"
+        "201606655",
+        "462458062"
       ]
     },
     "portainer/portainer": {
@@ -97361,7 +97374,27 @@
         "462126761",
         "462134531",
         "462137495",
-        "462160718"
+        "462160718",
+        "462227843",
+        "462256973",
+        "462279593",
+        "462284415",
+        "462342386",
+        "462353156",
+        "462376130",
+        "462380513",
+        "462391198",
+        "462412245",
+        "462418973",
+        "462428178",
+        "462447214",
+        "462459598",
+        "462463861",
+        "462473328",
+        "462476911",
+        "462480147",
+        "462495639",
+        "462505384"
       ]
     },
     "pouzor/homelable": {
@@ -102977,7 +103010,8 @@
         "285852233",
         "284037832",
         "281789906",
-        "272893738"
+        "272893738",
+        "462367272"
       ]
     },
     "saihgupr/homeassistanttimemachine": {
