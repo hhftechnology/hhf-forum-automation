@@ -225,7 +225,7 @@
     "denho/faved": "v2.10.1",
     "dgtlmoon/changedetection.io": "0.70.4",
     "dh1011/subscription-manager": "3.2.12",
-    "dialmasterorg/youtarr": "v1.96.0",
+    "dialmasterorg/youtarr": "v1.97.0",
     "diced/zipline": "v4.8.4",
     "dictionarry-hub/profilarr": "v2.3.1",
     "diogovalentte/homarr-iframes": "v1.27.0",
@@ -233,7 +233,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.11.29-8782.g44e1bd9",
+    "diygod/rsshub": "v2026.11.29-8786.gdd9a93e",
     "diyhue/diyhue": "2022.8",
     "dkorecko/ticky": "v1.15.3",
     "dockpeek/dockpeek": "v1.7.3",
@@ -640,7 +640,7 @@
     "mozzo1000/booklogr": "v1.12.0",
     "mr-karan/logchef": "v2.8.3",
     "mrjackwills/oxker": "v0.13.4",
-    "msgbyte/tianji": "v1.34.8",
+    "msgbyte/tianji": "v1.34.9",
     "mudler/localai": "v5.1.0",
     "muety/anchr": "3.5.2",
     "muety/wakapi": "2.18.2",
@@ -704,14 +704,14 @@
     "olivetin/olivetin": "3000.22.0",
     "olivierlambert/calrs": "v2.0.0",
     "ombi-app/ombi": "v4.53.10",
-    "oneuptime/oneuptime": "17.3.0",
+    "oneuptime/oneuptime": "18.0.0",
     "onllm-dev/onwatch": "v2.14.17",
     "open-noodle/gallery": "v5.11.1",
     "open-uem/openuem-console": "v0.12.0",
     "open-wanderer/wanderer": "v0.21.2",
     "open-webui/open-webui": "v0.13.5",
     "openbao/openbao": "v2.7.3",
-    "openclaw/openclaw": "v2026.11.10",
+    "openclaw/openclaw": "v2026.11.12",
     "opencloud-eu/opencloud": "v9.2.0",
     "opencut-app/opencut": "v0.3.0",
     "openemr/openemr": "v8_5_0",
@@ -778,7 +778,7 @@
     "portabase/portabase": "1.37.0",
     "portainer/portainer": "2.45.4",
     "postalserver/postal": "3.5.0",
-    "posthog/posthog": "agent-skills-v0.6010.0",
+    "posthog/posthog": "agent-skills-v0.6025.0",
     "pouzor/homelable": "v3.8.0",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
@@ -915,7 +915,7 @@
     "stirling-tools/stirling-pdf": "v3.5.0",
     "stoatchat/stoatchat": "v0.16.5",
     "storybookjs/storybook": "v10.6.9",
-    "stuffanthings/qbit_manage": "v4.15.0",
+    "stuffanthings/qbit_manage": "v5.0.0",
     "stumpapp/stump": "v0.1.14",
     "successible/cleanslate": "v4.32.0",
     "suitenumerique/docs": "v6.1.1",
@@ -961,7 +961,7 @@
     "theduffman85/crowdsec-web-ui": "2026.11.13",
     "thelounge/thelounge": "v4.5.2",
     "thenickoftime/handbrake-web": "v0.8.1",
-    "theonedev/onedev": "v17.2.4",
+    "theonedev/onedev": "v17.2.6",
     "thespaghettidetective/obico-server": "2026.11.27",
     "thewicklowwolf/lidify": "v0.2.11",
     "thewicklowwolf/radarec": "v0.2.8",
@@ -1067,7 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "rzru/nightingale",
+    "next": "yunohost/yunohost",
     "pending": true
   },
   "tracking": {
@@ -26460,7 +26460,8 @@
         "247098264",
         "246642232",
         "245399046",
-        "245321692"
+        "245321692",
+        "462124882"
       ]
     },
     "diced/zipline": {
@@ -27540,7 +27541,11 @@
         "461874226",
         "461927189",
         "461951392",
-        "461961662"
+        "461961662",
+        "461977026",
+        "462090621",
+        "462123017",
+        "462123745"
       ]
     },
     "diyhue/diyhue": {
@@ -75704,7 +75709,8 @@
         "127398761",
         "127333761",
         "460754862",
-        "461114494"
+        "461114494",
+        "462149448"
       ]
     },
     "mudler/localai": {
@@ -84578,7 +84584,8 @@
         "101783950",
         "101680292",
         "58785983",
-        "58785944"
+        "58785944",
+        "462128416"
       ]
     },
     "onllm-dev/onwatch": {
@@ -85244,7 +85251,9 @@
         "265319344",
         "265182805",
         "265132845",
-        "265131910"
+        "265131910",
+        "461272325",
+        "462084849"
       ]
     },
     "opencloud-eu/opencloud": {
@@ -97321,7 +97330,22 @@
         "461910176",
         "461913541",
         "461941825",
-        "461969141"
+        "461969141",
+        "461990720",
+        "462021254",
+        "462029141",
+        "462032809",
+        "462041114",
+        "462057892",
+        "462075727",
+        "462088797",
+        "462104103",
+        "462110217",
+        "462120890",
+        "462126761",
+        "462134531",
+        "462137495",
+        "462160718"
       ]
     },
     "pouzor/homelable": {
@@ -109581,7 +109605,8 @@
         "54092826",
         "53031043",
         "50495121",
-        "50398803"
+        "50398803",
+        "461937658"
       ]
     },
     "stumpapp/stump": {
@@ -113623,7 +113648,9 @@
         "23906033",
         "23701867",
         "23571220",
-        "23309951"
+        "23309951",
+        "461971249",
+        "462140610"
       ]
     },
     "thespaghettidetective/obico-server": {
