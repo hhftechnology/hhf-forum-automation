@@ -55,7 +55,7 @@
     "anonaddy/anonaddy": "v1.7.4",
     "anoniemerd/prunemate": "V2.0.0",
     "ansible/ansible": "v2.22.0",
-    "anthonygress/lab-dash": "v1.3.8",
+    "anthonygress/lab-dash": "v2.0.0",
     "anycable/anycable": "v1.6.22",
     "apache/answer": "v2.0.3",
     "apache/superset": "superset-helm-chart-0.22.8",
@@ -164,9 +164,9 @@
     "cisco-talos/clamav": "clamav-1.5.5",
     "civilblur/mazanoke": "v1.1.7",
     "civilblur/youlag": "v4.6.0",
-    "cleanuparr/cleanuparr": "v2.11.2",
+    "cleanuparr/cleanuparr": "v2.11.3",
     "clemcer/loggifly": "v2.2.0",
-    "clickhouse/clickhouse": "v26.8.50.9-lts",
+    "clickhouse/clickhouse": "v26.3.75.5-lts",
     "clidey/whodb": "0.139.0",
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.3",
     "cloudflare/cloudflared": "2026.11.2",
@@ -204,7 +204,7 @@
     "cyfershepard/jellystat": "1.1.12",
     "cypht-org/cypht": "v2.15.0",
     "dacid99/eonvelope": "0.8.1",
-    "dagucloud/dagu": "helm-dagu-2.0.10",
+    "dagucloud/dagu": "v2.28.0",
     "damian-krychowski/plikshare": "v1.2.3",
     "damongolding/immich-kiosk": "v0.48.0",
     "dani-garcia/vaultwarden": "1.37.5",
@@ -307,7 +307,7 @@
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v2.0.0",
     "flohoss/gocron": "v0.14.3",
-    "fluxerapp/fluxer": "fluxer-docs@2026.1129.43238",
+    "fluxerapp/fluxer": "fluxer-release@2026.1129.141611",
     "foldergram/foldergram": "v1.4.1",
     "forceu/gokapi": "v2.2.4",
     "formbricks/formbricks": "6.1.8",
@@ -361,7 +361,7 @@
     "gimanh/taskview-community": "v1.58.2",
     "gitroomhq/postiz-app": "v2.26.0",
     "giuseppe99barchetta/suggestarr": "v3.5.0",
-    "gladysassistant/gladys": "v5.3.5",
+    "gladysassistant/gladys": "v5.3.6",
     "glanceapp/glance": "v0.8.8",
     "glauth/glauth": "GLAuth-v2.5.5",
     "glenndehaan/unifi-voucher-site": "8.14.0",
@@ -407,7 +407,7 @@
     "hhftechnology/dock-dploy": "v0.2.0",
     "hieventsdev/hi.events": "v2.2.0",
     "higangssh/homebutler": "v1.10.0",
-    "holyarrs/holyarrs": "1.3.6",
+    "holyarrs/holyarrs": "1.3.7",
     "homarr-labs/homarr": "v2.15.0",
     "home-assistant/core": "2026.11.3",
     "homer-dashboard/homer": "v26.11.4",
@@ -445,7 +445,7 @@
     "itskovacs/wingfit": "5.3.1",
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.43.0",
-    "jackett/jackett": "v0.25.56",
+    "jackett/jackett": "v0.25.57",
     "jakubito/spotify-release-list": "v3.10.0",
     "jamcalli/pulsarr": "v1.1.2",
     "jamesread/faridoon": "2.5.1",
@@ -481,7 +481,7 @@
     "kanidm/kanidm": "v1.12.2",
     "karakeep-app/karakeep": "v0.35.0",
     "karam-ajaj/atlas": "3.3.4",
-    "karanhudia/borg-ui": "v2.4.10",
+    "karanhudia/borg-ui": "v2.4.11",
     "karatektus/pl_mail": "v0.4.5",
     "kareadita/kavita": "v0.9.1.4",
     "karimz1/imgcompress": "release_1.0.0",
@@ -497,14 +497,14 @@
     "kimai/kimai": "2.74.0",
     "kimdre/doco-cd": "v0.138.0",
     "kinto/kinto": "26.6.0",
-    "kite-org/kite": "v0.18.0",
+    "kite-org/kite": "v0.19.0",
     "kittendevv/invio": "v2.6.0",
     "klausmeyer/docker-registry-browser": "v1.10.4",
     "knadh/listmonk": "v7.0.0-beta.3",
     "koala73/worldmonitor": "v2.11.8",
     "kobii-git/rackpad": "v1.9.0",
     "kodestar/audiosilo-server": "v2.6.0",
-    "koel/koel": "v9.15.0",
+    "koel/koel": "v10.0.0",
     "koenkk/zigbee2mqtt": "2.14.3",
     "kolapsis/ackify": "v1.3.12",
     "kolapsis/maintenant": "v1.13.1",
@@ -519,7 +519,7 @@
     "ksjaay/lunalytics": "0.10.23",
     "kubero-dev/kubero": "v3.1.1",
     "kubetail-org/kubetail": "cli/v0.18.1",
-    "kuvasz-uptime/kuvasz": "4.8.1",
+    "kuvasz-uptime/kuvasz": "4.9.0",
     "kyonew/dvinyl": "v4.0.1",
     "l4rm4nd/vouchervault": "v1.32.0",
     "lamarios/spendspentspent": "2.15.1",
@@ -535,7 +535,7 @@
     "lessify/localess": "v4.1.0",
     "letsrevel/revel-backend": "v3.3.0",
     "libredb/libredb-studio": "1.3.0",
-    "librephotos/librephotos": "1.6.0",
+    "librephotos/librephotos": "1.7.0",
     "librespeed/speedtest": "v6.3.1",
     "libretranslate/libretranslate": "v1.10.0",
     "librum-reader/librum": "v.0.12.2",
@@ -812,7 +812,7 @@
     "reaparr/reaparr": "v0.40.0",
     "receipt-wrangler/receipt-wrangler": "v7.3.0",
     "recyclarr/recyclarr": "v9.0.0",
-    "redimp/otterwiki": "v2.27.0",
+    "redimp/otterwiki": "v2.28.0",
     "redlib-org/redlib": "v0.40.0",
     "relaticle/relaticle": "v3.14.0",
     "release-argus/argus": "0.40.2",
@@ -950,7 +950,7 @@
     "termix-ssh/termix": "v26.11.3",
     "terry90/soulbeet": "v1.0.0-alpha-3",
     "teslamate-org/teslamate": "v4.5.0",
-    "tess1o/geopulse": "v2.4.0",
+    "tess1o/geopulse": "v2.5.0",
     "th0th/poeticmetric": "v2.0.0-beta.8",
     "the-djmaze/snappymail": "v3.1.4",
     "theaxelander/openbudgeteer": "1.11.3",
@@ -977,7 +977,7 @@
     "tirrenotechnologies/tirreno": "v0.10.1",
     "tobiasmarschner/ferrishare": "v1.1.3",
     "tobychui/zoraxy": "v3.3.5",
-    "toddsundsted/ktistec": "v3.16.1",
+    "toddsundsted/ktistec": "v3.16.2",
     "toeverything/affine": "v0.27.4",
     "tombursch/kitchenowl": "v0.8.1",
     "tooljet/tooljet": "v3.21.99-lts",
@@ -1067,7 +1067,8 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "pending": false
+    "next": "listenarrs/listenarr",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -5830,7 +5831,8 @@
         "210900333",
         "210899549",
         "210898921",
-        "210763350"
+        "210763350",
+        "462131211"
       ]
     },
     "anycable/anycable": {
@@ -19052,7 +19054,8 @@
         "186285862",
         "186167531",
         "186027083",
-        "185514578"
+        "185514578",
+        "462297834"
       ]
     },
     "clemcer/loggifly": {
@@ -19913,7 +19916,9 @@
         "461555365",
         "461589288",
         "461619384",
-        "461721156"
+        "461721156",
+        "462349696",
+        "462394844"
       ]
     },
     "clidey/whodb": {
@@ -24715,7 +24720,8 @@
         "65314208",
         "65163981",
         "65137226",
-        "461307348"
+        "461307348",
+        "462234848"
       ]
     },
     "damian-krychowski/plikshare": {
@@ -37012,7 +37018,10 @@
         "461840331",
         "461902857",
         "462070375",
-        "462075308"
+        "462075308",
+        "462098176",
+        "462398975",
+        "462429113"
       ]
     },
     "foldergram/foldergram": {
@@ -44365,7 +44374,8 @@
         "9823931",
         "2212901",
         "2095196",
-        "1907967"
+        "1907967",
+        "462227588"
       ]
     },
     "glanceapp/glance": {
@@ -50120,7 +50130,8 @@
         "459938216",
         "460007064",
         "460275845",
-        "460394517"
+        "460394517",
+        "462376209"
       ]
     },
     "homarr-labs/homarr": {
@@ -55421,7 +55432,8 @@
         "25411697",
         "24474276",
         "460218862",
-        "461179333"
+        "461179333",
+        "461710408"
       ]
     },
     "jakubito/spotify-release-list": {
@@ -58919,7 +58931,8 @@
         "260813204",
         "260596818",
         "260582085",
-        "260510683"
+        "260510683",
+        "462240335"
       ]
     },
     "karatektus/pl_mail": {
@@ -60754,7 +60767,8 @@
         "245935625",
         "244874703",
         "243916953",
-        "243918944"
+        "243918944",
+        "462145602"
       ]
     },
     "kittendevv/invio": {
@@ -61154,7 +61168,8 @@
         "2526401",
         "2409345",
         "2524787",
-        "2524780"
+        "2524780",
+        "462371023"
       ]
     },
     "koenkk/zigbee2mqtt": {
@@ -62239,7 +62254,8 @@
         "29943512",
         "29835295",
         "29784841",
-        "29729848"
+        "29729848",
+        "462195168"
       ]
     },
     "kyonew/dvinyl": {
@@ -63894,7 +63910,8 @@
         "345283916",
         "345272570",
         "345267025",
-        "342509334"
+        "342509334",
+        "462223751"
       ]
     },
     "librespeed/speedtest": {
@@ -99920,7 +99937,8 @@
         "138066347",
         "136575147",
         "135418292",
-        "132581908"
+        "132581908",
+        "462268110"
       ]
     },
     "redlib-org/redlib": {
@@ -112619,7 +112637,8 @@
         "256922022",
         "256671894",
         "256520731",
-        "256149877"
+        "256149877",
+        "462281868"
       ]
     },
     "th0th/poeticmetric": {
@@ -114532,7 +114551,8 @@
         "175078317",
         "168483035",
         "166032628",
-        "55944982"
+        "55944982",
+        "462425437"
       ]
     },
     "toeverything/affine": {
