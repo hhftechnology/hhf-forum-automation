@@ -123,7 +123,7 @@
     "budgetbee/budgetbee": "v0.17",
     "budibase/budibase": "v4.1.0",
     "bugsink/bugsink": "2.7.1",
-    "bulwarkmail/webmail": "1.22.0",
+    "bulwarkmail/webmail": "1.22.1",
     "bunkeriot/bunkerm": "v2.0.0",
     "bunkerity/bunkerweb": "v1.6.18",
     "c4illin/convertx": "v0.20.0",
@@ -259,7 +259,7 @@
     "dribdat/dribdat": "v0.9.5",
     "drivebase/drivebase": "v4.0.0",
     "drop-oss/drop": "v0.4.0-rc-6",
-    "droppedneedle/droppedneedle": "v3.1.0",
+    "droppedneedle/droppedneedle": "v3.2.0",
     "drytrix/timetracker": "v5.22.0",
     "dullage/flatnotes": "v5.5.5",
     "dumbwareio/dumbassets": "v1.0.11",
@@ -307,7 +307,7 @@
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v2.0.0",
     "flohoss/gocron": "v0.14.3",
-    "fluxerapp/fluxer": "fluxer-api@2026.1128.221841",
+    "fluxerapp/fluxer": "fluxer-docs@2026.1129.43238",
     "foldergram/foldergram": "v1.4.1",
     "forceu/gokapi": "v2.2.4",
     "formbricks/formbricks": "6.1.8",
@@ -641,7 +641,7 @@
     "mr-karan/logchef": "v2.8.3",
     "mrjackwills/oxker": "v0.13.4",
     "msgbyte/tianji": "v1.34.8",
-    "mudler/localai": "v5.0.1",
+    "mudler/localai": "v5.1.0",
     "muety/anchr": "3.5.2",
     "muety/wakapi": "2.18.2",
     "mumble-voip/mumble": "v1.5.939",
@@ -805,7 +805,7 @@
     "rajnandan1/kener": "v4.2.2",
     "ralex91/razzia": "4.1.1",
     "raunot/rewindarr": "v5.17.0",
-    "raydak-labs/configarr": "v1.40.0",
+    "raydak-labs/configarr": "v1.41.1",
     "rclone/rclone": "v1.76.0",
     "rcourtman/pulse": "v6.9.0",
     "reactive-resume/reactive-resume": "android-354",
@@ -1067,7 +1067,8 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "pending": false
+    "next": "rzru/nightingale",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -13436,7 +13437,8 @@
         "298856003",
         "298736766",
         "298203088",
-        "297690516"
+        "297690516",
+        "461951611"
       ]
     },
     "bunkeriot/bunkerm": {
@@ -29419,7 +29421,8 @@
         "305277251",
         "305186005",
         "305174878",
-        "305088765"
+        "305088765",
+        "462016068"
       ]
     },
     "drytrix/timetracker": {
@@ -37003,7 +37006,9 @@
         "461769484",
         "461839148",
         "461840331",
-        "461902857"
+        "461902857",
+        "462070375",
+        "462075308"
       ]
     },
     "foldergram/foldergram": {
@@ -75843,7 +75848,8 @@
         "105372739",
         "105266716",
         "104653737",
-        "104004168"
+        "104004168",
+        "461937241"
       ]
     },
     "muety/anchr": {
@@ -99034,7 +99040,9 @@
         "149464004",
         "149458308",
         "149267885",
-        "459540374"
+        "459540374",
+        "461929529",
+        "461960335"
       ]
     },
     "rclone/rclone": {
