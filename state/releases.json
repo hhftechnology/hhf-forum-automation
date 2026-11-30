@@ -225,7 +225,7 @@
     "denho/faved": "v2.10.1",
     "dgtlmoon/changedetection.io": "0.70.4",
     "dh1011/subscription-manager": "3.2.12",
-    "dialmasterorg/youtarr": "v1.97.0",
+    "dialmasterorg/youtarr": "v1.97.1",
     "diced/zipline": "v4.8.4",
     "dictionarry-hub/profilarr": "v2.3.1",
     "diogovalentte/homarr-iframes": "v1.27.0",
@@ -353,7 +353,7 @@
     "getmaxun/maxun": "v0.1.1",
     "getsentry/sentry": "api@3.5.0",
     "getumbrel/umbrel": "2.0.1",
-    "getwud/wud": "9.10.0",
+    "getwud/wud": "9.10.1",
     "ghjj123/brainrotguard": "v1.33.0",
     "ghostfolio/ghostfolio": "3.101.0",
     "ghostwriters/dockstarter": "v1.20260831.1",
@@ -640,7 +640,7 @@
     "mozzo1000/booklogr": "v1.12.0",
     "mr-karan/logchef": "v2.8.3",
     "mrjackwills/oxker": "v0.13.4",
-    "msgbyte/tianji": "v1.34.11",
+    "msgbyte/tianji": "v1.34.12",
     "mudler/localai": "v5.1.0",
     "muety/anchr": "3.5.2",
     "muety/wakapi": "2.18.2",
@@ -816,7 +816,7 @@
     "redlib-org/redlib": "v0.40.0",
     "relaticle/relaticle": "v3.14.1",
     "release-argus/argus": "0.40.2",
-    "requarks/wiki": "3.6.1",
+    "requarks/wiki": "3.7.0",
     "requestly/requestly": "changelog-2026.03.23",
     "restic/restic": "v0.20.0",
     "reviewboard/reviewboard": "release-8.0",
@@ -998,7 +998,7 @@
     "typemill/typemill": "v2.28.3",
     "typetype-video/typetype": "v1.21.0",
     "tzahi12345/youtubedl-material": "v4.3.2",
-    "ulsklyc/yuvomi": "v2.96.0",
+    "ulsklyc/yuvomi": "v2.97.0",
     "umami-software/umami": "v3.5.0",
     "undernightcore/dockerizalo": "v1.7.0",
     "unpackerr/unpackerr": "v1.0.1",
@@ -1026,12 +1026,12 @@
     "webdecoy/fcaptcha": "v1.53.0",
     "weblateorg/weblate": "weblate-2026.11.2",
     "webmin/webmin": "2.680",
-    "wekan/wekan": "v13.36",
+    "wekan/wekan": "v13.37",
     "wg-easy/wg-easy": "v15.5.0",
     "wgdashboard/wgdashboard": "v4.3.4",
     "wger-project/wger": "2.7",
     "will-be-done/will-be-done": "v0.15.0",
-    "windmill-labs/windmill": "v1.890.0",
+    "windmill-labs/windmill": "v1.891.0",
     "windshiftapp/core": "v0.9.6",
     "wiredoor/wiredoor": "v1.8.1",
     "wizarrrr/wizarr": "v2026.10.1",
@@ -1067,8 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "biru-scop/tenzu-back",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -26475,7 +26474,8 @@
         "246642232",
         "245399046",
         "245321692",
-        "462124882"
+        "462124882",
+        "462589878"
       ]
     },
     "diced/zipline": {
@@ -42895,7 +42895,8 @@
         "26797942",
         "23383421",
         "22541135",
-        "462504751"
+        "462504751",
+        "462582346"
       ]
     },
     "ghjj123/brainrotguard": {
@@ -75772,7 +75773,8 @@
         "461114494",
         "462149448",
         "462413683",
-        "462444697"
+        "462444697",
+        "462570246"
       ]
     },
     "mudler/localai": {
@@ -100404,7 +100406,8 @@
         "5430163",
         "5423623",
         "5310148",
-        "5291113"
+        "5291113",
+        "462746111"
       ]
     },
     "requestly/requestly": {
@@ -118973,7 +118976,8 @@
         "303583116",
         "303583202",
         "303386842",
-        "303031314"
+        "303031314",
+        "462796835"
       ]
     },
     "umami-software/umami": {
@@ -123021,7 +123025,8 @@
         "2324476",
         "1795377",
         "460070529",
-        "460955633"
+        "460955633",
+        "462720917"
       ]
     },
     "wg-easy/wg-easy": {
@@ -124751,7 +124756,8 @@
         "461687825",
         "461785756",
         "461805667",
-        "462460593"
+        "462460593",
+        "462728267"
       ]
     },
     "windshiftapp/core": {
