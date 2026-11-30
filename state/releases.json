@@ -94,7 +94,7 @@
     "baserow/baserow": "2.4.3",
     "basicmachines-co/basic-memory": "v1.0.0",
     "bayang/jelu": "v0.88.4",
-    "benjaminjonard/koillection": "1.8.6",
+    "benjaminjonard/koillection": "1.9.0",
     "beryju/gravity": "v0.34.0",
     "bewcloud/bewcloud": "v4.24.0",
     "bifrost0x/webssh": "v3.4.2",
@@ -218,7 +218,7 @@
     "daya0576/beaverhabits": "v0.10.1",
     "dbgate/dbgate": "v7.3.6",
     "ddclient/ddclient": "v4.0.0",
-    "dedicatedcode/reitti": "v5.13.0",
+    "dedicatedcode/reitti": "v5.13.1",
     "deeztek/hermes-secure-email-gateway": "v261123",
     "defguard/defguard": "v2.2.1",
     "degoog-org/degoog": "1.2.0",
@@ -233,7 +233,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.11.29-8789.gec227fa",
+    "diygod/rsshub": "v2026.11.30-8790.g12fead5",
     "diyhue/diyhue": "2022.8",
     "dkorecko/ticky": "v1.15.3",
     "dockpeek/dockpeek": "v1.7.3",
@@ -341,7 +341,7 @@
     "games-on-whales/wolf": "v2026.11",
     "gameservermanagers/linuxgsm": "v26.6.0",
     "gameyfin/gameyfin": "v2.8.0",
-    "gamosoft/notediscovery": "v0.36.1",
+    "gamosoft/notediscovery": "v0.36.2",
     "garethgeorge/backrest": "v1.14.1",
     "gaseous-project/gaseous-server": "v1.7.14",
     "gchq/cyberchef": "v11.6.0",
@@ -457,7 +457,7 @@
     "jellydeck/moocup": "1.0.53",
     "jellyfin/jellyfin": "v12.4",
     "jesec/flood": "v4.16.4",
-    "jez500/pricebuddy": "v1.0.59",
+    "jez500/pricebuddy": "v1.0.60",
     "jgraph/drawio": "v32.7.7",
     "jhuckaby/cronicle": "v0.9.149",
     "jitsi/jitsi-meet": "stable/jitsi-meet_11509",
@@ -533,7 +533,7 @@
     "leomoon-studios/wiki-go": "v1.9.7",
     "leonmuscoden/letterfeed": "0.5.3",
     "lessify/localess": "v4.1.0",
-    "letsrevel/revel-backend": "v3.3.0",
+    "letsrevel/revel-backend": "v3.3.1",
     "libredb/libredb-studio": "1.3.0",
     "librephotos/librephotos": "1.7.0",
     "librespeed/speedtest": "v6.3.1",
@@ -591,7 +591,7 @@
     "marcantondahmen/automad": "2.0.0-beta.74",
     "marcpope/borgbackupserver": "v2.102.1",
     "markbeep/audiobookrequest": "v2.0.3",
-    "markusthiel/lumio": "v0.98.1",
+    "markusthiel/lumio": "v0.100.0",
     "marmelab/atomic-crm": "v2.0.0",
     "marvinvr/docktail": "1.9.0",
     "mastodon/mastodon": "v4.7.6",
@@ -607,7 +607,7 @@
     "mautic/mautic": "7.2.3",
     "maxdorninger/mediamanager": "v1.12.3",
     "mayswind/ezbookkeeping": "v2.2.0",
-    "mbinorg/mbin": "v1.11.1",
+    "mbinorg/mbin": "v1.11.2",
     "mbombeck/healthlog": "v1.49.1",
     "mealie-recipes/mealie": "v3.31.0",
     "meceware/wapy.dev": "v2.2.0",
@@ -620,16 +620,16 @@
     "memtly/memtly.community": "1.0.7.7",
     "mertjsx/folderhost": "v26.11.0",
     "meta/docusaurus": "v3.10.2",
-    "metabase/metabase": "v0.65.6",
+    "metabase/metabase": "v0.65.7",
     "miantiao-me/broadcastchannel": "v0.3.0",
     "miantiao-me/sink": "v0.3.1",
-    "miniflux/v2": "2.3.5",
+    "miniflux/v2": "2.3.6",
     "minthcm/minthcm": "4.3.6",
     "misskey-dev/misskey": "2026.11.1",
     "mizuchilabs/tether": "v0.7.0",
     "mkdocs/mkdocs": "1.6.1",
     "mkucej/i-librarian-free": "5.11.4",
-    "mnfst/llm-gateway": "manifest@6.29.4",
+    "mnfst/llm-gateway": "manifest@6.30.0",
     "modom-ofn/auth-portal": "v2.0.7",
     "moghtech/komodo": "v2.3.4",
     "monetr/monetr": "v1.22.2",
@@ -652,7 +652,7 @@
     "n8n-io/n8n#n8n@": "n8n@2.49.8",
     "nandyalu/trailarr": "v0.14.2",
     "nanocoai/nanoclaw": "v2026.11.0",
-    "navidrome/navidrome": "v0.64.2",
+    "navidrome/navidrome": "v0.65.0",
     "neodb-social/neodb": "0.21.0",
     "nesaku/biblioreads": "v4.6.0",
     "netalertx/netalertx": "v26.10.28",
@@ -696,7 +696,7 @@
     "nzbgetcom/nzbget": "v26.3",
     "oak-and-sprout/sprout-track": "1.6.8",
     "oauth2-proxy/oauth2-proxy": "v7.15.6",
-    "octelium/octelium": "v0.52.0",
+    "octelium/octelium": "v0.53.0",
     "octoprint/octoprint": "2.0.2",
     "oetiker/smokeping": "v2.9.0",
     "offen/docker-volume-backup": "v2.51.0",
@@ -778,7 +778,7 @@
     "portabase/portabase": "1.37.1",
     "portainer/portainer": "2.45.4",
     "postalserver/postal": "3.5.0",
-    "posthog/posthog": "agent-skills-v0.6045.0",
+    "posthog/posthog": "agent-skills-v0.6067.0",
     "pouzor/homelable": "v3.8.0",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
@@ -814,14 +814,14 @@
     "recyclarr/recyclarr": "v9.0.0",
     "redimp/otterwiki": "v2.28.0",
     "redlib-org/redlib": "v0.40.0",
-    "relaticle/relaticle": "v3.14.0",
+    "relaticle/relaticle": "v3.14.1",
     "release-argus/argus": "0.40.2",
     "requarks/wiki": "3.6.1",
     "requestly/requestly": "changelog-2026.03.23",
     "restic/restic": "v0.20.0",
     "reviewboard/reviewboard": "release-8.0",
-    "richardr1126/openreader": "v5.5.4",
-    "ridafkih/keeper.sh": "v2.34.6",
+    "richardr1126/openreader": "v5.6.0",
+    "ridafkih/keeper.sh": "v2.34.7",
     "rivenmedia/riven": "v0.23.6",
     "roastslav/quickdrop": "v2.0.2",
     "rocketchat/rocket.chat": "9.0.0",
@@ -948,7 +948,7 @@
     "teelur/budget-board": "v3.9.2",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "v26.11.3",
-    "terry90/soulbeet": "v1.0.0-alpha-3",
+    "terry90/soulbeet": "v1.0.0-alpha-4",
     "teslamate-org/teslamate": "v4.5.0",
     "tess1o/geopulse": "v2.5.0",
     "th0th/poeticmetric": "v2.0.0-beta.8",
@@ -979,7 +979,7 @@
     "tobychui/zoraxy": "v3.3.5",
     "toddsundsted/ktistec": "v3.16.2",
     "toeverything/affine": "v0.27.4",
-    "tombursch/kitchenowl": "v0.8.1",
+    "tombursch/kitchenowl": "v0.9.1",
     "tooljet/tooljet": "v3.21.99-lts",
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.0",
@@ -1046,7 +1046,7 @@
     "xwiki/xwiki-platform": "xwiki-platform-18.10.0-rc-1",
     "yamlresume/yamlresume": "v0.18.1",
     "ylianst/meshcentral": "1.3.2",
-    "yoloyash/overtchat": "v0.36.0",
+    "yoloyash/overtchat": "mobile-v1.29.0",
     "yooooomi/your_spotify": "1.20.0",
     "yourls/yourls": "1.10.6",
     "yourselfhosted/slash": "v0.5.3",
@@ -1067,7 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "usekaneo/kaneo",
+    "next": "biru-scop/tenzu-back",
     "pending": true
   },
   "tracking": {
@@ -10008,7 +10008,8 @@
         "15830235",
         "13145532",
         "12955673",
-        "12348006"
+        "12348006",
+        "462596381"
       ]
     },
     "beryju/gravity": {
@@ -25930,7 +25931,8 @@
         "223480794",
         "223347296",
         "223267115",
-        "460757857"
+        "460757857",
+        "462597696"
       ]
     },
     "deeztek/hermes-secure-email-gateway": {
@@ -27560,7 +27562,8 @@
         "462123745",
         "462198576",
         "462309385",
-        "462385535"
+        "462385535",
+        "462777250"
       ]
     },
     "diyhue/diyhue": {
@@ -41440,7 +41443,8 @@
         "263230315",
         "262968466",
         "262883080",
-        "262689207"
+        "262689207",
+        "462693781"
       ]
     },
     "garethgeorge/backrest": {
@@ -56106,7 +56110,8 @@
         "207994563",
         "207980788",
         "461314839",
-        "461930326"
+        "461930326",
+        "462692152"
       ]
     },
     "jgraph/drawio": {
@@ -63726,7 +63731,8 @@
         "460365210",
         "460641721",
         "460710980",
-        "461582039"
+        "461582039",
+        "462637985"
       ]
     },
     "librechat-ai/librechat": {
@@ -68935,7 +68941,9 @@
         "332956244",
         "332951812",
         "333144309",
-        "333144527"
+        "333144527",
+        "462593412",
+        "462722593"
       ]
     },
     "marmelab/atomic-crm": {
@@ -70992,7 +71000,8 @@
         "134109090",
         "131930168",
         "129258832",
-        "127265886"
+        "127265886",
+        "462703134"
       ]
     },
     "mbombeck/healthlog": {
@@ -73093,7 +73102,10 @@
         "1508218",
         "1489649",
         "1476526",
-        "1452245"
+        "1452245",
+        "456795077",
+        "456801572",
+        "457229201"
       ]
     },
     "miantiao-me/broadcastchannel": {
@@ -73230,7 +73242,8 @@
         "9744484",
         "9547209",
         "9342643",
-        "9207392"
+        "9207392",
+        "462714004"
       ]
     },
     "minthcm/minthcm": {
@@ -74579,7 +74592,8 @@
         "125844399",
         "115504502",
         "115504215",
-        "115504182"
+        "115504182",
+        "462735875"
       ]
     },
     "modom-ofn/auth-portal": {
@@ -77192,7 +77206,8 @@
         "23270978",
         "23163881",
         "23138520",
-        "23138234"
+        "23138234",
+        "462678553"
       ]
     },
     "neodb-social/neodb": {
@@ -82799,7 +82814,8 @@
         "221563024",
         "219629770",
         "219578311",
-        "219529059"
+        "219529059",
+        "462751882"
       ]
     },
     "octoprint/octoprint": {
@@ -97421,7 +97437,29 @@
         "462476911",
         "462480147",
         "462495639",
-        "462505384"
+        "462505384",
+        "462515507",
+        "462535645",
+        "462543336",
+        "462569981",
+        "462602371",
+        "462607608",
+        "462623460",
+        "462634723",
+        "462638554",
+        "462665328",
+        "462674887",
+        "462689925",
+        "462693150",
+        "462702213",
+        "462713305",
+        "462716206",
+        "462730144",
+        "462749179",
+        "462759110",
+        "462762818",
+        "462783765",
+        "462792286"
       ]
     },
     "pouzor/homelable": {
@@ -100129,7 +100167,8 @@
         "216162966",
         "215739101",
         "215121382",
-        "214938542"
+        "214938542",
+        "462714692"
       ]
     },
     "release-argus/argus": {
@@ -100562,7 +100601,8 @@
         "198307203",
         "196994368",
         "196840523",
-        "196220704"
+        "196220704",
+        "462572079"
       ]
     },
     "ridafkih/keeper.sh": {
@@ -100858,7 +100898,8 @@
         "273039301",
         "273037262",
         "273036206",
-        "460083121"
+        "460083121",
+        "462623127"
       ]
     },
     "rivenmedia/riven": {
@@ -112515,7 +112556,8 @@
         "301579038",
         "460484123",
         "461095272",
-        "461872062"
+        "461872062",
+        "462547151"
       ]
     },
     "teslamate-org/teslamate": {
@@ -114803,7 +114845,9 @@
         "47988174",
         "47326697",
         "47218207",
-        "47214321"
+        "47214321",
+        "462734263",
+        "462765238"
       ]
     },
     "tooljet/tooljet": {
@@ -126159,7 +126203,12 @@
         "330441083",
         "330441073",
         "322670997",
-        "322119523"
+        "322119523",
+        "462307688",
+        "462308875",
+        "462313246",
+        "462324610",
+        "462330716"
       ]
     },
     "yooooomi/your_spotify": {
