@@ -5,7 +5,7 @@
     "0x2e/fusion": "v1.3.2",
     "0xerr0r/blocky": "v0.37.0",
     "0xfurai/peekaping": "0.1.0",
-    "0xjacky/nginx-ui": "v3.0.8",
+    "0xjacky/nginx-ui": "v3.0.9",
     "1panel-dev/1panel": "v2.5.0",
     "24eme/signaturepdf": "v1.11.0",
     "291-group/lan-orangutan": "v4.0.0",
@@ -178,7 +178,7 @@
     "coderaiser/cloudcmd": "v19.24.6",
     "codewec/dashlit": "v1.1.3",
     "codewithcj/sparkybudget": "v.21",
-    "codewithcj/sparkyfitness": "v1.12.1",
+    "codewithcj/sparkyfitness": "v1.13.1",
     "coffeetron832/giraffile": "version2.6.0",
     "colanode/colanode": "v0.4.7",
     "composecraft/composecraft": "v1.1.3",
@@ -233,7 +233,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.11.30-8790.g12fead5",
+    "diygod/rsshub": "v2026.11.30-8798.ge5108a1",
     "diyhue/diyhue": "2022.8",
     "dkorecko/ticky": "v1.15.3",
     "dockpeek/dockpeek": "v1.7.3",
@@ -334,7 +334,7 @@
     "freika/dawarich": "1.24.0",
     "freshrss/freshrss": "1.31.0",
     "friendica/friendica": "2026.05-1",
-    "fscorrupt/posterizarr": "4.0.5",
+    "fscorrupt/posterizarr": "4.0.6",
     "fuzzygrim/yamtrack": "v0.26.3",
     "gabehf/koito": "v0.3.2",
     "galaksiotech/kontoj": "v2.0",
@@ -655,7 +655,7 @@
     "navidrome/navidrome": "v0.65.0",
     "neodb-social/neodb": "0.21.0",
     "nesaku/biblioreads": "v4.6.0",
-    "netalertx/netalertx": "v26.10.28",
+    "netalertx/netalertx": "v26.11.0",
     "netbirdio/netbird": "v0.84.0",
     "netbox-community/netbox": "v4.7.6",
     "netdata/netdata": "v2.13.0",
@@ -669,7 +669,7 @@
     "nextcloud/spreed": "v25.0.8",
     "nextcloud/tables": "v2.5.0",
     "nextcloud/tasks": "v0.18.1",
-    "nezhahq/nezha": "v2.8.3",
+    "nezhahq/nezha": "v2.8.4",
     "nezreka/soulsync": "3.7.0",
     "nicolargo/glances": "v4.5.9",
     "nicotsx/zerobyte": "v0.46.0",
@@ -778,7 +778,7 @@
     "portabase/portabase": "1.37.1",
     "portainer/portainer": "2.45.4",
     "postalserver/postal": "3.5.0",
-    "posthog/posthog": "agent-skills-v0.6067.0",
+    "posthog/posthog": "agent-skills-v0.6086.0",
     "pouzor/homelable": "v3.8.0",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
@@ -858,7 +858,7 @@
     "schelskedevco/ignidash": "v0.4.0",
     "schlagmichdoch/pairdrop": "v1.11.3",
     "seanmorley15/adventurelog": "v0.14.0",
-    "seaweedfs/seaweedfs": "4.55",
+    "seaweedfs/seaweedfs": "4.56",
     "sebadob/rauthy": "v0.37.2",
     "secrover/secrover": "0.13.0",
     "securo-finance/securo": "v0.23.0",
@@ -903,7 +903,7 @@
     "sonarsource/sonarqube": "26.11.0.134175",
     "southclaws/storyden": "v1.26.17",
     "spliit-app/spliit": "1.30.0",
-    "stalwartlabs/stalwart": "v1.2.1",
+    "stalwartlabs/stalwart": "v1.2.2",
     "standardnotes/app": "@standardnotes/desktop@3.203.0",
     "stashapp/stash": "v0.32.0",
     "statamic/cms": "v6.44.1",
@@ -984,7 +984,7 @@
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.0",
     "traceapps/nutritrace": "v1.4.0",
-    "tracewayapp/traceway": "cli/v2.0.20",
+    "tracewayapp/traceway": "cli/v2.1.0",
     "traefik/traefik": "v3.8.0",
     "traggo/server": "v0.8.3",
     "transmute-app/transmute": "v2.1.1",
@@ -1001,7 +1001,7 @@
     "ulsklyc/yuvomi": "v2.97.0",
     "umami-software/umami": "v3.5.0",
     "undernightcore/dockerizalo": "v1.7.0",
-    "unpackerr/unpackerr": "v1.0.1",
+    "unpackerr/unpackerr": "v1.1.0",
     "unslothai/unsloth": "v0.1.925-beta",
     "usekaneo/kaneo": "cli-v0.2.0",
     "usememos/memos": "26.11.3",
@@ -1067,7 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.0"
   },
   "polling": {
-    "next": "mylarcomics/mylar3",
+    "next": "chocomeow/vocard",
     "pending": true
   },
   "tracking": {
@@ -1450,7 +1450,8 @@
         "63579376",
         "61124533",
         "60914380",
-        "460584880"
+        "460584880",
+        "462969538"
       ]
     },
     "1panel-dev/1panel": {
@@ -21956,7 +21957,9 @@
         "228157158",
         "228106190",
         "227522344",
-        "227130765"
+        "227130765",
+        "462829004",
+        "462888570"
       ]
     },
     "coffeetron832/giraffile": {
@@ -27564,7 +27567,15 @@
         "462198576",
         "462309385",
         "462385535",
-        "462777250"
+        "462777250",
+        "462809542",
+        "462809958",
+        "462842282",
+        "462862959",
+        "462945674",
+        "462957932",
+        "462999299",
+        "463025455"
       ]
     },
     "diyhue/diyhue": {
@@ -40998,7 +41009,8 @@
         "163402593",
         "460266554",
         "462173663",
-        "462495882"
+        "462495882",
+        "463063511"
       ]
     },
     "fuzzygrim/yamtrack": {
@@ -77534,7 +77546,8 @@
         "89825269",
         "89833499",
         "88950738",
-        "87755978"
+        "87755978",
+        "462929531"
       ]
     },
     "netbirdio/netbird": {
@@ -80228,7 +80241,8 @@
         "460738704",
         "461432252",
         "461602623",
-        "462483064"
+        "462483064",
+        "462907733"
       ]
     },
     "nezreka/soulsync": {
@@ -97469,7 +97483,29 @@
         "462759110",
         "462762818",
         "462783765",
-        "462792286"
+        "462792286",
+        "462823951",
+        "462814300",
+        "462838420",
+        "462854518",
+        "462888403",
+        "462913921",
+        "462918435",
+        "462950672",
+        "462955659",
+        "462961338",
+        "462993862",
+        "463038621",
+        "463070766",
+        "463078710",
+        "463082212",
+        "463100514",
+        "463100690",
+        "463103612",
+        "463107544",
+        "463115668",
+        "463120387",
+        "463127646"
       ]
     },
     "pouzor/homelable": {
@@ -104082,7 +104118,8 @@
         "11620559",
         "10974315",
         "6527781",
-        "1196594"
+        "1196594",
+        "462858642"
       ]
     },
     "sebadob/rauthy": {
@@ -108083,7 +108120,8 @@
         "114858071",
         "113878141",
         "113187119",
-        "112401655"
+        "112401655",
+        "463070958"
       ]
     },
     "standardnotes/app": {
@@ -115787,7 +115825,9 @@
         "316790692",
         "316790690",
         "316790685",
-        "316790680"
+        "316790680",
+        "462908301",
+        "462909505"
       ]
     },
     "traefik/traefik": {
@@ -119162,7 +119202,8 @@
         "18262165",
         "15174860",
         "11770836",
-        "10877498"
+        "10877498",
+        "462935716"
       ]
     },
     "unslothai/unsloth": {
