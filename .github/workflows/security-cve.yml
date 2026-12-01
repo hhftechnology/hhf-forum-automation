@@ -4,8 +4,8 @@ name: Security CVE feed
 # is merged. Uncomment it after merge.
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: '30 2 * * *'
+  schedule:
+    - cron: '30 2 * * *'
 
 # The workflow needs only contents: write (to commit the feed back).
 permissions:
