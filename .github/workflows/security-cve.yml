@@ -20,12 +20,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out
-        uses: actions/checkout@v4
+        # Pinned by commit SHA: the workflow runs with repository write
+        # permission, so a mutable tag could run replacement code. The
+        # SHAs below are the current v4 / v5 tips; bump them deliberately.
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.12'
 
@@ -51,6 +54,11 @@ jobs:
                    security/ignore.json security/osv-map.json; do
             python3 -m json.tool "$f" > /dev/null
           done
+          # ghsa-state.json exists only once a GHSA scan has run (the
+          # workflow always has a token, but a --no-ghsa run does not
+          # create it); validate it when present.
+          [ -f security/ghsa-state.json ] && \
+            python3 -m json.tool security/ghsa-state.json > /dev/null
 
       - name: Abort if anything outside security/ changed
         run: |
