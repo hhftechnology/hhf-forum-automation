@@ -27,8 +27,13 @@ Confidence (documented in security/README.md):
            GHSA/OSV record for the repo.
   text  -- description text only: the app is the subject of an NVD
            description (first-named product, passing the subject
-           guard), or a KEV vendor/product name match. The CVE does
-           not reference the repo.
+           guard), or a KEV vendor/product name match that does not
+           name the same app in both fields. The CVE does not
+           reference the repo.
+  product -- a KEV hit where BOTH the KEV vendorProject and product
+           exactly match the same app in releases.yml. (A plugin
+           entry names the vendor but a different product, so it
+           lands in text, not product.)
   ghsa  -- the hit came from the GHSA source for that repo.
   name  -- low confidence; goes to security/review/name-matches.json only,
            never to latest.json.
@@ -1166,66 +1171,80 @@ def main() -> int:
             continue
         # KEV-direct: the v3.6 rule, validated in the dry run. Match on
         # the vendor OR the product, exact key, skipping blocklisted
-        # generic keys (Core, Server, Windows, macOS). A vendor/product
-        # name match is a text hit, not repo: KEV names the product,
-        # it does not reference the repo (the vendor often names the
-        # company, not the product: Teclib -> GLPI, Apache -> Superset,
-        # Grafana Labs -> Grafana). KEV_EXCLUDE pairs above name a
-        # different product entirely.
-        if vendor and vendor in by_key and vendor not in BLOCKLIST:
-            conf, matched, kev_reason = "text", by_key[vendor], None
-        elif prod and prod in by_key and prod not in BLOCKLIST:
-            conf, matched, kev_reason = "text", by_key[prod], None
-        elif vendor and vendor in by_key:
-            conf, matched, kev_reason = "name", by_key[vendor], "blocklist"
+        # generic keys (Core, Server, Windows, macOS).
+        # Confidence: "product" when BOTH the vendor and the product
+        # exactly match the same app in releases.yml; otherwise "text".
+        # This keeps plugin CVEs out of the product tier: a WordPress
+        # plugin entry names the vendor WordPress but a different
+        # product, so it lands in text. KEV_EXCLUDE pairs above name a
+        # different product entirely. KEV hits never get "repo".
+        vendor_apps = (by_key.get(vendor, []) if vendor
+                       and vendor not in BLOCKLIST else [])
+        prod_apps = (by_key.get(prod, []) if prod
+                     and prod not in BLOCKLIST else [])
+        both_keys = ({app_key(a) for a in vendor_apps}
+                     & {app_key(a) for a in prod_apps})
+        kev_hits = []
+        seen_keys = set()
+        for a in vendor_apps + prod_apps:
+            k = app_key(a)
+            if k in seen_keys:
+                continue
+            seen_keys.add(k)
+            kev_hits.append((a, "product" if k in both_keys else "text"))
+        if kev_hits:
+            for a, conf in kev_hits:
+                key = app_key(a)
+                if (cid, key) in ignore:
+                    continue
+                if (cid, key) in incoming:
+                    continue
+                date_added = (v.get("dateAdded") or "")[:10]
+                links = [f"https://nvd.nist.gov/vuln/detail/{cid}",
+                         KEV_CATALOG_URL]
+                incoming[(cid, key)] = new_advisory(
+                    adv_id=cid, aliases=[], source="kev", confidence=conf,
+                    severity="UNKNOWN", score=None, kev=True,
+                    title=v.get("vulnerabilityName") or cid,
+                    summary=(f"Added to CISA KEV {date_added}: "
+                             f"{v.get('vulnerabilityName', '')}"),
+                    affected=None, fixed_in=None, latest_release=None,
+                    workaround=None, links=links, published=date_added,
+                    first_seen=run_date,
+                    references={"nvd": links[0], "ghsa": None,
+                                "kev": KEV_CATALOG_URL})
+            continue
+        # No non-blocklisted match: name candidates for blocklisted
+        # vendor/product matches, listed only when the KEV entry was
+        # added in this run's window. Without this, every daily run
+        # would re-list the same stale entries.
+        if vendor and vendor in by_key:
+            matched, kev_reason = by_key[vendor], "blocklist"
         elif prod and prod in by_key:
-            conf, matched = "name", by_key[prod]
-            kev_reason = "blocklist"
+            matched, kev_reason = by_key[prod], "blocklist"
         else:
             continue
         for a in matched:
             key = app_key(a)
             if (cid, key) in ignore:
                 continue
-            if conf == "name":
-                # Name candidates are the current run's queue: only list
-                # KEV entries added in this run's window. Without this,
-                # every daily run would re-list the same stale entries
-                # (e.g. every Microsoft Windows KEV entry, every year).
-                date_added = (v.get("dateAdded") or "")[:10]
-                if not (win_start.date().isoformat() <= date_added
-                        < win_end.date().isoformat()):
-                    continue
-                k = (cid, key, kev_reason)
-                if k not in review:
-                    review[k] = {
-                        "cve": cid, "app_reference": key,
-                        "app": a.get("name"), "repo": a.get("repo"),
-                        "term": v.get("product") or v.get("vendorProject"),
-                        "reason": kev_reason,
-                        "published": date_added,
-                        "summary": (f"KEV vendorProject "
-                                    f"'{v.get('vendorProject')}' / product "
-                                    f"'{v.get('product')}' matches only via "
-                                    f"a {'blocklisted term' if kev_reason == 'blocklist' else 'product name, not the vendor'}."),
-                    }
-                continue
-            if (cid, key) in incoming:
-                continue
             date_added = (v.get("dateAdded") or "")[:10]
-            links = [f"https://nvd.nist.gov/vuln/detail/{cid}",
-                     KEV_CATALOG_URL]
-            incoming[(cid, key)] = new_advisory(
-                adv_id=cid, aliases=[], source="kev", confidence="text",
-                severity="UNKNOWN", score=None, kev=True,
-                title=v.get("vulnerabilityName") or cid,
-                summary=(f"Added to CISA KEV {date_added}: "
-                         f"{v.get('vulnerabilityName', '')}"),
-                affected=None, fixed_in=None, latest_release=None,
-                workaround=None, links=links, published=date_added,
-                first_seen=run_date,
-                references={"nvd": links[0], "ghsa": None,
-                            "kev": KEV_CATALOG_URL})
+            if not (win_start.date().isoformat() <= date_added
+                    < win_end.date().isoformat()):
+                continue
+            k = (cid, key, kev_reason)
+            if k not in review:
+                review[k] = {
+                    "cve": cid, "app_reference": key,
+                    "app": a.get("name"), "repo": a.get("repo"),
+                    "term": v.get("product") or v.get("vendorProject"),
+                    "reason": kev_reason,
+                    "published": date_added,
+                    "summary": (f"KEV vendorProject "
+                                f"'{v.get('vendorProject')}' / product "
+                                f"'{v.get('product')}' matches only via "
+                                f"a blocklisted term."),
+                }
 
     # ---- OSV (Go packages only, plus the curated osv-map.json) ----
     osv_in_window = 0
