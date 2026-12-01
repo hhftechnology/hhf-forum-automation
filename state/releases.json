@@ -82,7 +82,7 @@
     "authgear/authgear-server": "2026-11-19.0",
     "autobrr/autobrr": "v1.91.1",
     "autobrr/dashbrr": "v0.9.0",
-    "autobrr/mkbrr": "v1.29.0",
+    "autobrr/mkbrr": "v1.30.0",
     "autobrr/netronome": "v0.17.0",
     "axllent/mailpit": "v1.34.1",
     "babybuddy/babybuddy": "v2.11.0",
@@ -132,7 +132,7 @@
     "caddyserver/caddy": "v2.11.9",
     "calagopus/panel": "release-1.2.11",
     "calcom/cal.diy": "v6.2.0",
-    "calibrain/shelfmark": "v1.7.2",
+    "calibrain/shelfmark": "v1.8.0",
     "caprover/caprover": "v1.16.1",
     "carlnewton/habitat": "1.8.0",
     "caronc/apprise": "v2.3.0",
@@ -171,7 +171,7 @@
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.3",
     "cloudflare/cloudflared": "2026.11.2",
     "cloudpanel-io/cloudpanel-ce": "v2.5.4",
-    "clusterzx/paperless-ai": "v4.8.1",
+    "clusterzx/paperless-ai": "v4.8.2",
     "cmintey/wishlist": "v0.69.0",
     "coder/code-server": "v4.146.0",
     "coder/coder": "v2.37.15",
@@ -218,7 +218,7 @@
     "daya0576/beaverhabits": "v0.10.1",
     "dbgate/dbgate": "v7.3.7",
     "ddclient/ddclient": "v4.0.0",
-    "dedicatedcode/reitti": "v5.13.1",
+    "dedicatedcode/reitti": "v5.13.2",
     "deeztek/hermes-secure-email-gateway": "v261123",
     "defguard/defguard": "v2.2.1",
     "degoog-org/degoog": "1.2.0",
@@ -233,7 +233,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.11.30-8799.gafc4ca6",
+    "diygod/rsshub": "v2026.12.1-8803.gfe9a010",
     "diyhue/diyhue": "2022.8",
     "dkorecko/ticky": "v1.15.3",
     "dockpeek/dockpeek": "v1.7.3",
@@ -351,7 +351,7 @@
     "getfider/fider": "v0.41.0",
     "gethomepage/homepage": "v2.8.0",
     "getmaxun/maxun": "v0.1.1",
-    "getsentry/sentry": "api@3.13.0",
+    "getsentry/sentry": "api@3.14.0",
     "getumbrel/umbrel": "2.0.1",
     "getwud/wud": "9.10.1",
     "ghjj123/brainrotguard": "v1.33.0",
@@ -457,7 +457,7 @@
     "jellydeck/moocup": "1.0.53",
     "jellyfin/jellyfin": "v12.4",
     "jesec/flood": "v4.16.4",
-    "jez500/pricebuddy": "v1.0.60",
+    "jez500/pricebuddy": "v1.1.0",
     "jgraph/drawio": "v32.7.10",
     "jhuckaby/cronicle": "v0.9.149",
     "jitsi/jitsi-meet": "stable/jitsi-meet_11509",
@@ -533,7 +533,7 @@
     "leomoon-studios/wiki-go": "v1.9.7",
     "leonmuscoden/letterfeed": "0.5.3",
     "lessify/localess": "v4.1.0",
-    "letsrevel/revel-backend": "v3.4.0",
+    "letsrevel/revel-backend": "v3.4.1",
     "libredb/libredb-studio": "1.3.0",
     "librephotos/librephotos": "1.7.0",
     "librespeed/speedtest": "v6.3.1",
@@ -546,7 +546,7 @@
     "linkstackorg/linkstack": "v4.8.8",
     "linkwarden/linkwarden": "v2.17.0",
     "linuxserver/docker-swag": "5.10.0-ls504",
-    "linuxserver/docker-webtop": "6846b674-ls329",
+    "linuxserver/docker-webtop": "ab1b818d-ls330",
     "linuxserver/heimdall": "v2.8.4",
     "lissy93/dashy": "4.10.0",
     "lissy93/domain-locker": "v0.3.0",
@@ -574,7 +574,7 @@
     "lyqht/mini-qr": "v0.34.0",
     "m1k1o/neko": "v3.2.0",
     "m3ue/m3u-editor": "v0.14.8",
-    "maathimself/mailflow": "v4.5.1",
+    "maathimself/mailflow": "v4.5.2",
     "macarooni-man/auto-mcs": "v2.4.1",
     "madeofpendletonwool/pinepods": "0.9.2",
     "maelgangloff/domain-watchdog": "v1.4.7",
@@ -595,12 +595,12 @@
     "marmelab/atomic-crm": "v2.0.0",
     "marvinvr/docktail": "1.9.0",
     "mastodon/mastodon": "v4.7.6",
-    "materialious/materialious": "1.19.0",
+    "materialious/materialious": "1.19.1",
     "mateusz-bak/openreads": "v2.12.0",
     "mathesar-foundation/mathesar": "0.12.0",
     "matomo-org/matomo": "6.0.0",
     "matszwe02/ytdlp_web_player": "v1.3.4",
-    "mattermost/mattermost": "v11.11.5",
+    "mattermost/mattermost": "v11.7.16",
     "mattogodoy/nametag": "v0.68.0",
     "matze/wastebin": "3.9.0",
     "mauricenino/dashdot": "v6.3.4",
@@ -711,7 +711,7 @@
     "open-wanderer/wanderer": "v0.21.2",
     "open-webui/open-webui": "v0.13.5",
     "openbao/openbao": "v2.7.3",
-    "openclaw/openclaw": "v2026.11.12",
+    "openclaw/openclaw": "v2026.11.13",
     "opencloud-eu/opencloud": "v9.2.0",
     "opencut-app/opencut": "v0.3.0",
     "openemr/openemr": "v8_5_0",
@@ -750,7 +750,7 @@
     "pelski/ytzero": "2026.09.9",
     "penpot/penpot": "2.19.5",
     "pentacent/keila": "0.40.2",
-    "perber/leafwiki": "v0.15.0",
+    "perber/leafwiki": "v0.15.1",
     "perminder-klair/subwave": "v1.35.0",
     "perses/perses": "v0.55.1",
     "perstarkse/minne": "v1.0.5",
@@ -778,7 +778,7 @@
     "portabase/portabase": "1.37.1",
     "portainer/portainer": "2.45.4",
     "postalserver/postal": "3.5.0",
-    "posthog/posthog": "desktop-v0.61.1150",
+    "posthog/posthog": "hobby-latest",
     "pouzor/homelable": "v3.8.0",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
@@ -841,7 +841,7 @@
     "rybbit-io/rybbit": "v2.9.3",
     "rzru/nightingale": "v1.4.1",
     "s1t5/mail-archiver": "2611.3",
-    "sablierapp/sablier": "v1.22.0",
+    "sablierapp/sablier": "v1.22.1",
     "sabre-io/baikal": "0.13.0",
     "sabre-io/dav": "4.7.1",
     "safebucket/safebucket": "v0.9.0",
@@ -1067,7 +1067,7 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "next": "zoriya/kyoo",
+    "next": "skyfay/skysend",
     "pending": true
   },
   "tracking": {
@@ -7698,7 +7698,8 @@
         "200474695",
         "197863584",
         "197235109",
-        "195656957"
+        "195656957",
+        "464080737"
       ]
     },
     "autobrr/netronome": {
@@ -14482,7 +14483,8 @@
         "241206335",
         "240976846",
         "240695550",
-        "240650711"
+        "240650711",
+        "464373305"
       ]
     },
     "caninehq/canine": {
@@ -20398,7 +20400,8 @@
         "189663839",
         "460470051",
         "461117221",
-        "462355163"
+        "462355163",
+        "464064110"
       ]
     },
     "cmintey/wishlist": {
@@ -25965,7 +25968,8 @@
         "223347296",
         "223267115",
         "460757857",
-        "462597696"
+        "462597696",
+        "464614302"
       ]
     },
     "deeztek/hermes-secure-email-gateway": {
@@ -27608,7 +27612,11 @@
         "462957932",
         "462999299",
         "463025455",
-        "463302264"
+        "463302264",
+        "464198987",
+        "464237584",
+        "464382763",
+        "464646110"
       ]
     },
     "diyhue/diyhue": {
@@ -42793,7 +42801,8 @@
         "463845852",
         "463859888",
         "463989554",
-        "464144111"
+        "464144111",
+        "464445994"
       ]
     },
     "getumbrel/umbrel": {
@@ -56222,7 +56231,8 @@
         "207980788",
         "461314839",
         "461930326",
-        "462692152"
+        "462692152",
+        "464317219"
       ]
     },
     "jgraph/drawio": {
@@ -63850,7 +63860,8 @@
         "460710980",
         "461582039",
         "462637985",
-        "463679637"
+        "463679637",
+        "464456417"
       ]
     },
     "librechat-ai/librechat": {
@@ -65695,7 +65706,8 @@
         "44162942",
         "43816972",
         "42324570",
-        "41857462"
+        "41857462",
+        "464289165"
       ]
     },
     "linuxserver/heimdall": {
@@ -67383,7 +67395,8 @@
         "338340440",
         "337252550",
         "336934948",
-        "331521448"
+        "331521448",
+        "464270264"
       ]
     },
     "macarooni-man/auto-mcs": {
@@ -69684,7 +69697,8 @@
         "154487443",
         "154486740",
         "154484040",
-        "463441117"
+        "463441117",
+        "464330899"
       ]
     },
     "mateusz-bak/openreads": {
@@ -70665,7 +70679,10 @@
         "11412329",
         "11412136",
         "11411958",
-        "460313757"
+        "460313757",
+        "464360028",
+        "464422356",
+        "464509662"
       ]
     },
     "mattogodoy/nametag": {
@@ -85452,7 +85469,8 @@
         "265132845",
         "265131910",
         "461272325",
-        "462084849"
+        "462084849",
+        "464115412"
       ]
     },
     "opencloud-eu/opencloud": {
@@ -88205,7 +88223,8 @@
         "220129991",
         "220124169",
         "218390043",
-        "218324677"
+        "218324677",
+        "464651675"
       ]
     },
     "perminder-klair/subwave": {
@@ -97635,7 +97654,12 @@
         "463559162",
         "463559378",
         "463700928",
-        "463765781"
+        "463765781",
+        "464059733",
+        "464190333",
+        "464316688",
+        "464639006",
+        "464639128"
       ]
     },
     "pouzor/homelable": {
@@ -103056,7 +103080,8 @@
         "82891262",
         "82860462",
         "82707813",
-        "461670862"
+        "461670862",
+        "464338176"
       ]
     },
     "sabre-io/baikal": {
