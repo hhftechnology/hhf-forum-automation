@@ -13,6 +13,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-123626",
           "kev": false,
@@ -46,6 +47,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-126536",
           "kev": false,
@@ -89,6 +91,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2023-27524",
           "kev": true,
@@ -133,6 +136,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-28",
+          "fixed_branches": [
+            "1.12.0"
+          ],
           "fixed_in": "1.12.0",
           "id": "CVE-2026-138256",
           "kev": false,
@@ -178,6 +184,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "3.0.0"
+          ],
           "fixed_in": "3.0.0",
           "id": "CVE-2026-135687",
           "kev": false,
@@ -224,6 +233,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "0.24.1"
+          ],
           "fixed_in": "0.24.1",
           "id": "CVE-2026-137515",
           "kev": false,
@@ -260,6 +272,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "0.24.0"
+          ],
           "fixed_in": "0.24.0",
           "id": "CVE-2026-137516",
           "kev": false,
@@ -298,7 +313,7 @@
       "name": "Bazarr",
       "open": [
         {
-          "affected": "< 1.6.1-beta.29",
+          "affected": ">= 1.4.4, < 1.6.1-beta.29",
           "aliases": [
             "GHSA-V569-4W84-GRXQ"
           ],
@@ -306,6 +321,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "1.6.1-beta.29"
+          ],
           "fixed_in": "1.6.1-beta.29",
           "id": "CVE-2026-137585",
           "kev": false,
@@ -350,6 +368,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "0.36.0"
+          ],
           "fixed_in": "0.36.0",
           "id": "CVE-2026-139893",
           "kev": false,
@@ -395,6 +416,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "2.100.0"
+          ],
           "fixed_in": "2.100.0",
           "id": "CVE-2026-140131",
           "kev": false,
@@ -439,6 +463,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "2.4.1"
+          ],
           "fixed_in": "2.4.1",
           "id": "CVE-2026-136455",
           "kev": false,
@@ -476,7 +503,7 @@
       "name": "Budibase",
       "open": [
         {
-          "affected": "< 4.0.0",
+          "affected": ">= 3.39.18, < 4.0.0",
           "aliases": [
             "GHSA-X4W8-596Q-FMH7"
           ],
@@ -484,6 +511,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137498",
           "kev": false,
@@ -512,7 +542,7 @@
           "title": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase\u2026"
         },
         {
-          "affected": "< 4.0.0",
+          "affected": ">= 3.41.0, < 4.0.0",
           "aliases": [
             "GHSA-JM85-CRV2-88PX"
           ],
@@ -520,6 +550,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137499",
           "kev": false,
@@ -556,6 +589,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137491",
           "kev": false,
@@ -592,6 +628,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137492",
           "kev": false,
@@ -620,7 +659,7 @@
           "title": "Budibase before 4.0.0 contains an authorization bypass vulnerability that allows workspace-scoped builders to access other workspaces'\u2026"
         },
         {
-          "affected": "< 4.0.0",
+          "affected": ">= 3.0.0, < 4.0.0",
           "aliases": [
             "GHSA-P5GP-4J5Q-985C"
           ],
@@ -628,6 +667,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137493",
           "kev": false,
@@ -664,6 +706,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137494",
           "kev": false,
@@ -700,6 +745,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137495",
           "kev": false,
@@ -736,6 +784,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137496",
           "kev": false,
@@ -772,6 +823,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137497",
           "kev": false,
@@ -808,6 +862,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137500",
           "kev": false,
@@ -844,6 +901,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137501",
           "kev": false,
@@ -880,6 +940,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "4.0.0"
+          ],
           "fixed_in": "4.0.0",
           "id": "CVE-2026-137503",
           "kev": false,
@@ -916,6 +979,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.48.0"
+          ],
           "fixed_in": "3.48.0",
           "id": "CVE-2026-137962",
           "kev": false,
@@ -952,6 +1018,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.49.0"
+          ],
           "fixed_in": "3.49.0",
           "id": "CVE-2026-137960",
           "kev": false,
@@ -988,6 +1057,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.51.0"
+          ],
           "fixed_in": "3.51.0",
           "id": "CVE-2026-137961",
           "kev": false,
@@ -1032,6 +1104,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "0.71.1"
+          ],
           "fixed_in": "0.71.1",
           "id": "CVE-2026-140123",
           "kev": false,
@@ -1065,9 +1140,45 @@
     "chatwoot": {
       "app_reference": "chatwoot",
       "archived": [],
-      "max_severity": "MEDIUM",
+      "max_severity": "HIGH",
       "name": "Chatwoot",
       "open": [
+        {
+          "affected": "< 4.17.0",
+          "aliases": [],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.17.0"
+          ],
+          "fixed_in": "4.17.0",
+          "id": "CVE-2026-66024",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-11-30",
+          "references": {
+            "ghsa": null,
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-66024"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-66024"
+            ],
+            "text": "Upgrade to 4.17.0 or later.",
+            "workaround": null
+          },
+          "score": 8.3,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "open",
+          "summary": "Chatwoot before 4.17.0 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server issue HTTP requests to arbitrary hosts by exploiting missing Twilio request signature validation on the /twilio/callback endpoint. Attackers who know a channel's\u2026",
+          "title": "Chatwoot before 4.17.0 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server issue\u2026"
+        },
         {
           "affected": "< 4.20.0",
           "aliases": [],
@@ -1075,10 +1186,13 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "4.20.0"
+          ],
           "fixed_in": "4.20.0",
           "id": "CVE-2026-137064",
           "kev": false,
-          "last_seen": "2026-11-25",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-25",
           "references": {
@@ -1108,6 +1222,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "4.20.0"
+          ],
           "fixed_in": "4.20.0",
           "id": "CVE-2026-137065",
           "kev": false,
@@ -1135,7 +1252,7 @@
           "title": "Chatwoot before 4.20.0 contains an authorization bypass vulnerability that allows account administrators to attach integration hooks to\u2026"
         }
       ],
-      "open_count": 2,
+      "open_count": 3,
       "repo": "chatwoot/chatwoot"
     },
     "coder": {
@@ -1153,6 +1270,17 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.29.27",
+            "2.30.0",
+            "2.34.19",
+            "2.35.0",
+            "2.37.11",
+            "2.38.0",
+            "2.38.7",
+            "2.39.0",
+            "2.39.1"
+          ],
           "fixed_in": "2.39.1",
           "id": "CVE-2026-137547",
           "kev": false,
@@ -1170,7 +1298,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137547",
               "https://github.com/advisories/GHSA-W4M3-QHX8-C649"
             ],
-            "text": "Upgrade to 2.39.1 or later.",
+            "text": "Upgrade to 2.39.1 or later. Also fixed in 2.29.27, 2.30.0, 2.34.19, 2.35.0, 2.37.11, 2.38.0, 2.38.7, 2.39.0.",
             "workaround": null
           },
           "score": 9.2,
@@ -1189,6 +1317,17 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.29.27",
+            "2.30.0",
+            "2.34.12",
+            "2.35.0",
+            "2.35.9",
+            "2.36.0",
+            "2.36.7",
+            "2.37.0",
+            "2.37.3"
+          ],
           "fixed_in": "2.37.3",
           "id": "CVE-2026-137545",
           "kev": false,
@@ -1206,7 +1345,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137545",
               "https://github.com/advisories/GHSA-7HF9-GP2X-PPFM"
             ],
-            "text": "Upgrade to 2.37.3 or later.",
+            "text": "Upgrade to 2.37.3 or later. Also fixed in 2.29.27, 2.30.0, 2.34.12, 2.35.0, 2.35.9, 2.36.0, 2.36.7, 2.37.0.",
             "workaround": null
           },
           "score": 7.1,
@@ -1225,6 +1364,21 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.29.27",
+            "2.32.7",
+            "2.33.0",
+            "2.33.8",
+            "2.34.0",
+            "2.34.2",
+            "2.34.19",
+            "2.35.0",
+            "2.37.11",
+            "2.38.0",
+            "2.38.7",
+            "2.39.0",
+            "2.39.1"
+          ],
           "fixed_in": "2.39.1",
           "id": "CVE-2026-137546",
           "kev": false,
@@ -1242,7 +1396,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137546",
               "https://github.com/advisories/GHSA-6G9G-VMP7-R45P"
             ],
-            "text": "Upgrade to 2.39.1 or later.",
+            "text": "Upgrade to 2.39.1 or later. Also fixed in 2.29.27, 2.32.7, 2.33.0, 2.33.8, 2.34.0, 2.34.2, 2.34.19, 2.35.0, 2.37.11, 2.38.0, 2.38.7, 2.39.0.",
             "workaround": null
           },
           "score": 8.4,
@@ -1261,6 +1415,15 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.29.27",
+            "2.30.0",
+            "2.34.19",
+            "2.35.0",
+            "2.37.11",
+            "2.38.0",
+            "2.38.7"
+          ],
           "fixed_in": "2.38.7",
           "id": "CVE-2026-137548",
           "kev": false,
@@ -1278,7 +1441,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137548",
               "https://github.com/advisories/GHSA-5WCX-V9QJ-4GJ6"
             ],
-            "text": "Upgrade to 2.38.7 or later.",
+            "text": "Upgrade to 2.38.7 or later. Also fixed in 2.29.27, 2.30.0, 2.34.19, 2.35.0, 2.37.11, 2.38.0.",
             "workaround": null
           },
           "score": 5.1,
@@ -1305,6 +1468,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.33.0"
+          ],
           "fixed_in": "0.33.0",
           "id": "CVE-2026-135818",
           "kev": false,
@@ -1350,6 +1516,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "1.0.57"
+          ],
           "fixed_in": "1.0.57",
           "id": "CVE-2026-137556",
           "kev": false,
@@ -1396,6 +1565,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.20.0"
+          ],
           "fixed_in": "0.20.0",
           "id": "CVE-2026-136178",
           "kev": false,
@@ -1442,6 +1614,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.40.0"
+          ],
           "fixed_in": "0.40.0",
           "id": "CVE-2026-136165",
           "kev": false,
@@ -1486,6 +1661,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136123",
           "kev": false,
@@ -1519,6 +1695,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-137309",
           "kev": false,
@@ -1552,75 +1729,9 @@
     "fusion-rss": {
       "app_reference": "fusion-rss",
       "archived": [],
-      "max_severity": "HIGH",
+      "max_severity": "MEDIUM",
       "name": "Fusion",
       "open": [
-        {
-          "affected": null,
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-12-01",
-          "fixed_in": null,
-          "id": "CVE-2026-88911",
-          "kev": false,
-          "last_seen": "2026-12-01",
-          "latest_release": null,
-          "published": "2026-12-01",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-88911"
-          },
-          "remediation": {
-            "action": "monitor",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-88911"
-            ],
-            "text": "No fix published yet.",
-            "workaround": null
-          },
-          "score": 7.8,
-          "severity": "HIGH",
-          "source": "nvd",
-          "status": "open",
-          "summary": "A maliciously crafted F3D file containing a malformed Softimage PIC decal texture, when opened in the Autodesk Fusion desktop application, can trigger a Heap-Based Overflow vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary code in the context of the current\u2026",
-          "title": "A maliciously crafted F3D file containing a malformed Softimage PIC decal texture, when opened in the Autodesk Fusion desktop application,\u2026"
-        },
-        {
-          "affected": null,
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-12-01",
-          "fixed_in": null,
-          "id": "CVE-2026-88913",
-          "kev": false,
-          "last_seen": "2026-12-01",
-          "latest_release": null,
-          "published": "2026-12-01",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-88913"
-          },
-          "remediation": {
-            "action": "monitor",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-88913"
-            ],
-            "text": "No fix published yet.",
-            "workaround": null
-          },
-          "score": 7.8,
-          "severity": "HIGH",
-          "source": "nvd",
-          "status": "open",
-          "summary": "A maliciously crafted F3D file, when opened in the Autodesk Fusion desktop application and processed during B-rep geometry restoration, can trigger a Heap-Based Overflow vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary code in the context of the current process.",
-          "title": "A maliciously crafted F3D file, when opened in the Autodesk Fusion desktop application and processed during B-rep geometry restoration, can\u2026"
-        },
         {
           "affected": "< 1.3.1",
           "aliases": [],
@@ -1628,6 +1739,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-28",
+          "fixed_branches": [
+            "1.3.1"
+          ],
           "fixed_in": "1.3.1",
           "id": "CVE-2026-138078",
           "kev": false,
@@ -1655,51 +1769,8 @@
           "title": "A weakness has been identified in 0x2E fusion up to 1.3.0"
         }
       ],
-      "open_count": 3,
-      "repo": "0x2e/fusion"
-    },
-    "games-on-whales": {
-      "app_reference": "games-on-whales",
-      "archived": [],
-      "max_severity": "MEDIUM",
-      "name": "Games on Whales",
-      "open": [
-        {
-          "affected": "<= 1.1.2",
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-11-25",
-          "fixed_in": null,
-          "id": "CVE-2026-134128",
-          "kev": false,
-          "last_seen": "2026-11-25",
-          "latest_release": null,
-          "published": "2026-11-25",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134128"
-          },
-          "remediation": {
-            "action": "monitor",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-134128"
-            ],
-            "text": "No fix published yet.",
-            "workaround": null
-          },
-          "score": 6.5,
-          "severity": "MEDIUM",
-          "source": "nvd",
-          "status": "open",
-          "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net WOLF bulk-editor allows Stored XSS.This issue affects WOLF: from n/a through 1.1.2.",
-          "title": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net WOLF bulk-editor allows\u2026"
-        }
-      ],
       "open_count": 1,
-      "repo": "games-on-whales/wolf"
+      "repo": "0x2e/fusion"
     },
     "ghost": {
       "app_reference": "ghost",
@@ -1708,7 +1779,7 @@
       "name": "Ghost",
       "open": [
         {
-          "affected": "< 6.76.0",
+          "affected": ">= 1.0.0-alpha.8, < 6.76.0",
           "aliases": [
             "GHSA-FXXR-GQX3-P253"
           ],
@@ -1716,6 +1787,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.76.0"
+          ],
           "fixed_in": "6.76.0",
           "id": "CVE-2026-140406",
           "kev": false,
@@ -1744,7 +1818,7 @@
           "title": "Ghost from 1.0.0-alpha.8 before 6.76.0 contains a brute-force protection bypass that lets unauthenticated attackers exceed configured\u2026"
         },
         {
-          "affected": "< 6.76.0",
+          "affected": ">= 1.0.0, < 6.76.0",
           "aliases": [
             "GHSA-8JQQ-QQ46-C657"
           ],
@@ -1752,6 +1826,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.76.0"
+          ],
           "fixed_in": "6.76.0",
           "id": "CVE-2026-140396",
           "kev": false,
@@ -1780,7 +1857,7 @@
           "title": "Ghost from 1.0.0 before 6.76.0 contains a privilege escalation vulnerability that allows Administrators and import-capable integrations to\u2026"
         },
         {
-          "affected": "< 6.76.0",
+          "affected": ">= 5.26.0, < 6.76.0",
           "aliases": [
             "GHSA-9WP5-GVXP-8WV6"
           ],
@@ -1788,6 +1865,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.76.0"
+          ],
           "fixed_in": "6.76.0",
           "id": "CVE-2026-140399",
           "kev": false,
@@ -1824,6 +1904,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.77.0"
+          ],
           "fixed_in": "6.77.0",
           "id": "CVE-2026-140403",
           "kev": false,
@@ -1852,7 +1935,7 @@
           "title": "Ghost before 6.77.0 contains a denial of service vulnerability in its bundled express-hbs theme renderer, where rendering a page containing\u2026"
         },
         {
-          "affected": "< 6.72.0",
+          "affected": ">= 6.62.0, < 6.72.0",
           "aliases": [
             "GHSA-M978-HRWP-8XG5"
           ],
@@ -1860,6 +1943,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.72.0"
+          ],
           "fixed_in": "6.72.0",
           "id": "CVE-2026-140397",
           "kev": false,
@@ -1888,7 +1974,7 @@
           "title": "Ghost from 6.62.0 before 6.72.0 contains an information disclosure vulnerability that allows unauthenticated attackers to enumerate member\u2026"
         },
         {
-          "affected": "< 6.76.0",
+          "affected": ">= 5.9.0, < 6.76.0",
           "aliases": [
             "GHSA-9C5C-W94H-XP32"
           ],
@@ -1896,6 +1982,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.76.0"
+          ],
           "fixed_in": "6.76.0",
           "id": "CVE-2026-140400",
           "kev": false,
@@ -1924,7 +2013,7 @@
           "title": "Ghost from 5.9.0 before 6.76.0 contains an information disclosure vulnerability that allows unauthenticated visitors to infer content of\u2026"
         },
         {
-          "affected": "< 6.76.0",
+          "affected": ">= 4.22.2, < 6.76.0",
           "aliases": [
             "GHSA-86PW-GH6F-CPMG"
           ],
@@ -1932,6 +2021,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.76.0"
+          ],
           "fixed_in": "6.76.0",
           "id": "CVE-2026-140401",
           "kev": false,
@@ -1960,7 +2052,7 @@
           "title": "Ghost from 4.22.2 before 6.76.0 contains an improper authorization vulnerability that allows any staff user, including Contributors, to\u2026"
         },
         {
-          "affected": "< 6.76.0",
+          "affected": ">= 5.77.0, < 6.76.0",
           "aliases": [
             "GHSA-VH3J-4GG7-7VJW"
           ],
@@ -1968,6 +2060,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.76.0"
+          ],
           "fixed_in": "6.76.0",
           "id": "CVE-2026-140402",
           "kev": false,
@@ -2004,6 +2099,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.77.0"
+          ],
           "fixed_in": "6.77.0",
           "id": "CVE-2026-140404",
           "kev": false,
@@ -2032,7 +2130,7 @@
           "title": "Ghost before 6.77.0 contains a brute-force protection bypass vulnerability that allows unauthenticated visitors to guess private site\u2026"
         },
         {
-          "affected": "< 6.77.0",
+          "affected": ">= 5.109.0, < 6.77.0",
           "aliases": [
             "GHSA-994C-84QF-J7Q9"
           ],
@@ -2040,6 +2138,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.77.0"
+          ],
           "fixed_in": "6.77.0",
           "id": "CVE-2026-140405",
           "kev": false,
@@ -2068,7 +2169,7 @@
           "title": "Ghost from 5.109.0 before 6.77.0 contains an information disclosure vulnerability that allows unauthenticated visitors to read members-only\u2026"
         },
         {
-          "affected": "< 6.76.0",
+          "affected": ">= 5.70.0, < 6.76.0",
           "aliases": [
             "GHSA-P6X5-MFV9-84QX"
           ],
@@ -2076,6 +2177,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "6.76.0"
+          ],
           "fixed_in": "6.76.0",
           "id": "CVE-2026-140398",
           "kev": false,
@@ -2120,6 +2224,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-60004",
           "kev": true,
@@ -2151,6 +2256,50 @@
       "open_count": 1,
       "repo": "go-gitea/gitea"
     },
+    "glance": {
+      "app_reference": "glance",
+      "archived": [],
+      "max_severity": "MEDIUM",
+      "name": "Glance",
+      "open": [
+        {
+          "affected": null,
+          "aliases": [],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-64593",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-08-06",
+          "references": {
+            "ghsa": null,
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-64593"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-64593"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 5.5,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "open",
+          "summary": "In the Linux kernel, the following vulnerability has been resolved: btrfs: do not trim a device which is not writeable [BUG] There is a bug report that btrfs/242 can randomly fail with the following NULL pointer dereference: run fstests btrfs/242 at 2026-06-01 10:25:08 BTRFS: device fsid\u2026",
+          "title": "In the Linux kernel, the following vulnerability has been resolved: btrfs: do not trim a device which is not writeable [BUG] There is a bug\u2026"
+        }
+      ],
+      "open_count": 1,
+      "repo": "glanceapp/glance"
+    },
     "glances": {
       "app_reference": "glances",
       "archived": [],
@@ -2166,6 +2315,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "4.5.7"
+          ],
           "fixed_in": "4.5.7",
           "id": "CVE-2026-133465",
           "kev": false,
@@ -2200,9 +2352,48 @@
     "glpi": {
       "app_reference": "glpi",
       "archived": [],
-      "max_severity": "UNKNOWN",
+      "max_severity": "HIGH",
       "name": "GLPI",
       "open": [
+        {
+          "affected": ">= 11.0.0, < 11.0.9",
+          "aliases": [
+            "GHSA-753W-2942-4PXM"
+          ],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "11.0.9"
+          ],
+          "fixed_in": "11.0.9",
+          "id": "CVE-2026-139990",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-11-30",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-753W-2942-4PXM",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139990"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-139990",
+              "https://github.com/advisories/GHSA-753W-2942-4PXM"
+            ],
+            "text": "Upgrade to 11.0.9 or later.",
+            "workaround": null
+          },
+          "score": 8.7,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "open",
+          "summary": "GLPI 11.0.0 before 11.0.9 contains an unauthenticated sql injection vulnerability in the planning availability check via the begin and end parameters. Attackers can send genical and checkavailability parameters to front/planning.php, bypassing authentication, and inject time-based blind SQL to\u2026",
+          "title": "GLPI 11.0.0 before 11.0.9 contains an unauthenticated sql injection vulnerability in the planning availability check via the begin and end\u2026"
+        },
         {
           "affected": null,
           "aliases": [],
@@ -2210,6 +2401,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2022-35914",
           "kev": true,
@@ -2238,7 +2430,7 @@
           "title": "Teclib GLPI Remote Code Execution Vulnerability"
         }
       ],
-      "open_count": 1,
+      "open_count": 2,
       "repo": "glpi-project/glpi"
     },
     "gogs": {
@@ -2256,6 +2448,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "0.15.0"
+          ],
           "fixed_in": "0.15.0",
           "id": "CVE-2026-52803",
           "kev": false,
@@ -2290,6 +2485,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-77918",
           "kev": false,
@@ -2323,6 +2519,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2025-8110",
           "kev": true,
@@ -2367,6 +2564,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-29",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138383",
           "kev": false,
@@ -2410,6 +2608,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-10084",
           "kev": false,
@@ -2443,6 +2642,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2021-39226",
           "kev": true,
@@ -2477,6 +2677,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2021-43798",
           "kev": true,
@@ -2508,92 +2709,6 @@
       "open_count": 3,
       "repo": "grafana/grafana"
     },
-    "hedgedoc": {
-      "app_reference": "hedgedoc",
-      "archived": [],
-      "max_severity": "MEDIUM",
-      "name": "HedgeDoc",
-      "open": [
-        {
-          "affected": "< 4.1.0",
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-11-27",
-          "fixed_in": "4.1.0",
-          "id": "CVE-2026-137888",
-          "kev": false,
-          "last_seen": "2026-11-27",
-          "latest_release": null,
-          "published": "2026-11-27",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137888"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-137888"
-            ],
-            "text": "Upgrade to 4.1.0 or later.",
-            "workaround": null
-          },
-          "score": 6.3,
-          "severity": "MEDIUM",
-          "source": "nvd",
-          "status": "open",
-          "summary": "Flowintel contains a Server-Side Request Forgery (SSRF) vulnerability in its HedgeDoc case-notes integration. When a user with editor or administrator privileges associates a HedgeDoc URL with a case, the application later issues a server-side HTTP GET request to that URL to retrieve note content.\u2026",
-          "title": "Flowintel contains a Server-Side Request Forgery (SSRF) vulnerability in its HedgeDoc case-notes integration"
-        }
-      ],
-      "open_count": 1,
-      "repo": "hedgedoc/hedgedoc"
-    },
-    "homepage": {
-      "app_reference": "homepage",
-      "archived": [],
-      "max_severity": "CRITICAL",
-      "name": "Homepage",
-      "open": [
-        {
-          "affected": "< 2026.11.2",
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-11-25",
-          "fixed_in": "2026.11.2",
-          "id": "CVE-2026-135888",
-          "kev": false,
-          "last_seen": "2026-11-25",
-          "latest_release": null,
-          "published": "2026-11-25",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-135888"
-          },
-          "remediation": {
-            "action": "upgrade_urgent",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-135888"
-            ],
-            "text": "Upgrade to 2026.11.2 or later.",
-            "workaround": null
-          },
-          "score": 9.2,
-          "severity": "CRITICAL",
-          "source": "nvd",
-          "status": "open",
-          "summary": "Directory traversal vulnerability in the custom-homepage asset endpoint (/__api__/custom/home/) allows remote attackers to read arbitrary files readable by the Package Manager service account via a filesystem path appended to the request URI in Posit Software, PBC Posit Package Manager: * before\u2026",
-          "title": "Directory traversal vulnerability in the custom-homepage asset endpoint (/__api__/custom/home/) allows remote attackers to read arbitrary\u2026"
-        }
-      ],
-      "open_count": 1,
-      "repo": "gethomepage/homepage"
-    },
     "hortusfox": {
       "app_reference": "hortusfox",
       "archived": [],
@@ -2609,6 +2724,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "6.2"
+          ],
           "fixed_in": "6.2",
           "id": "CVE-2026-134034",
           "kev": false,
@@ -2645,6 +2763,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "6.2"
+          ],
           "fixed_in": "6.2",
           "id": "CVE-2026-135387",
           "kev": false,
@@ -2681,6 +2802,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136915",
           "kev": false,
@@ -2717,6 +2839,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136916",
           "kev": false,
@@ -2748,6 +2871,50 @@
       "open_count": 4,
       "repo": "danielbrendel/hortusfox-web"
     },
+    "invidious": {
+      "app_reference": "invidious",
+      "archived": [],
+      "max_severity": "MEDIUM",
+      "name": "Invidious",
+      "open": [
+        {
+          "affected": "<= 2.20261114.0",
+          "aliases": [],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-141315",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": null,
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141315"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-141315"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 6.9,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "open",
+          "summary": "Invidious through 2.20261114.0 contains a server-side request forgery vulnerability in the /videoplayback route that allows unauthenticated attackers to bypass host validation via an unanchored regular expression. Attackers can supply a host parameter like evil.googlevideo.com.attacker.net to make\u2026",
+          "title": "Invidious through 2.20261114.0 contains a server-side request forgery vulnerability in the /videoplayback route that allows unauthenticated\u2026"
+        }
+      ],
+      "open_count": 1,
+      "repo": "iv-org/invidious"
+    },
     "jelu": {
       "app_reference": "jelu",
       "archived": [],
@@ -2761,6 +2928,9 @@
           "archived_at": null,
           "confidence": "repo",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "0.88.3"
+          ],
           "fixed_in": "0.88.3",
           "id": "CVE-2026-137689",
           "kev": false,
@@ -2806,6 +2976,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "0.35.0"
+          ],
           "fixed_in": "0.35.0",
           "id": "CVE-2026-136618",
           "kev": false,
@@ -2842,6 +3015,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "0.35.0"
+          ],
           "fixed_in": "0.35.0",
           "id": "CVE-2026-136619",
           "kev": false,
@@ -2888,6 +3064,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-28",
+          "fixed_branches": [
+            "1.3.36"
+          ],
           "fixed_in": "1.3.36",
           "id": "CVE-2026-138119",
           "kev": false,
@@ -2916,7 +3095,7 @@
           "title": "Kestra before 1.3.36 contains a reflected cross-site scripting vulnerability that allows unauthenticated attackers to execute JavaScript by\u2026"
         },
         {
-          "affected": "< 1.3.41",
+          "affected": ">= 1.3.24, < 1.3.41",
           "aliases": [
             "GHSA-94PV-F379-3GP3"
           ],
@@ -2924,6 +3103,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-28",
+          "fixed_branches": [
+            "1.3.41"
+          ],
           "fixed_in": "1.3.41",
           "id": "CVE-2026-138121",
           "kev": false,
@@ -2952,7 +3134,7 @@
           "title": "Kestra 1.3.24 before 1.3.41 contains an insufficient credential expiration vulnerability that allows holders of a revoked administrator\u2026"
         },
         {
-          "affected": "< 2.0.0",
+          "affected": ">= 1.3.24, < 2.0.0",
           "aliases": [
             "GHSA-38RC-2JXJ-2H75"
           ],
@@ -2960,6 +3142,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-28",
+          "fixed_branches": [
+            "2.0.0"
+          ],
           "fixed_in": "2.0.0",
           "id": "CVE-2026-138120",
           "kev": false,
@@ -2996,6 +3181,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.0.1"
+          ],
           "fixed_in": "2.0.1",
           "id": "CVE-2026-122263",
           "kev": false,
@@ -3030,6 +3218,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-49869",
           "kev": true,
@@ -3074,6 +3263,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-125168",
           "kev": false,
@@ -3107,6 +3297,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-135768",
           "kev": false,
@@ -3140,6 +3331,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136451",
           "kev": false,
@@ -3173,6 +3365,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136703",
           "kev": false,
@@ -3206,6 +3399,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-137431",
           "kev": false,
@@ -3239,6 +3433,41 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-137435",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-11-26",
+          "references": {
+            "ghsa": null,
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 5.4,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "open",
+          "summary": "A flaw was found in the SAML identity brokering component of Keycloak. When Keycloak is configured to use a database with case-insensitive collation, it may incorrectly match a SAML subject name to an existing user account if the names differ only by case. This issue allows an attacker to log in as\u2026",
+          "title": "A flaw was found in the SAML identity brokering component of Keycloak"
+        },
+        {
+          "affected": null,
+          "aliases": [],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "text",
+          "first_seen": "2026-11-26",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-137602",
           "kev": false,
@@ -3272,6 +3501,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-140884",
           "kev": false,
@@ -3297,39 +3527,6 @@
           "status": "open",
           "summary": "A flaw was found in the first broker login flow of Keycloak, an identity and access management solution. The issue occurs when a user submits the Review profile page multiple times, which causes the system to lose track of whether the email address was modified. This can allow an attacker to bypass\u2026",
           "title": "A flaw was found in the first broker login flow of Keycloak, an identity and access management solution"
-        },
-        {
-          "affected": null,
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-11-26",
-          "fixed_in": null,
-          "id": "CVE-2026-137435",
-          "kev": false,
-          "last_seen": "2026-11-26",
-          "latest_release": null,
-          "published": "2026-11-26",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
-          },
-          "remediation": {
-            "action": "monitor",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
-            ],
-            "text": "No fix published yet.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "UNKNOWN",
-          "source": "nvd",
-          "status": "open",
-          "summary": "A flaw was found in the SAML identity brokering component of Keycloak. When Keycloak is configured to use a database with case-insensitive collation, it may incorrectly match a SAML subject name to an existing user account if the names differ only by case. This issue allows an attacker to log in as\u2026",
-          "title": "A flaw was found in the SAML identity brokering component of Keycloak"
         }
       ],
       "open_count": 8,
@@ -3342,7 +3539,7 @@
       "name": "LibreChat",
       "open": [
         {
-          "affected": "< 0.8.9",
+          "affected": ">= 0.7.3, < 0.8.9",
           "aliases": [
             "GHSA-572G-G8HC-W8C9"
           ],
@@ -3350,10 +3547,13 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "0.8.9"
+          ],
           "fixed_in": "0.8.9",
           "id": "CVE-2026-137586",
           "kev": false,
-          "last_seen": "2026-11-26",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-26",
           "references": {
@@ -3378,7 +3578,7 @@
           "title": "LibreChat 0.7.3 before 0.8.9 contains an improper input type validation vulnerability in the requireLdapAuth middleware of the\u2026"
         },
         {
-          "affected": "< 0.8.8",
+          "affected": ">= 0.7.6, < 0.8.8",
           "aliases": [
             "GHSA-R38Q-3G6W-GC58"
           ],
@@ -3386,6 +3586,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "0.8.8"
+          ],
           "fixed_in": "0.8.8",
           "id": "CVE-2026-137588",
           "kev": false,
@@ -3414,7 +3617,7 @@
           "title": "LibreChat 0.7.6 before 0.8.8 contains a denial of service vulnerability that allows authenticated users to block the server event loop by\u2026"
         },
         {
-          "affected": "< 0.8.9",
+          "affected": ">= 0.7.8, < 0.8.9",
           "aliases": [
             "GHSA-32PJ-J526-963J"
           ],
@@ -3422,6 +3625,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "0.8.9"
+          ],
           "fixed_in": "0.8.9",
           "id": "CVE-2026-137656",
           "kev": false,
@@ -3468,6 +3674,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "1.3.0"
+          ],
           "fixed_in": "1.3.0",
           "id": "CVE-2026-136697",
           "kev": false,
@@ -3506,12 +3715,13 @@
       "name": "listmonk",
       "open": [
         {
-          "affected": "<= 7.0.0-beta.2",
+          "affected": ">= 4.1.0, <= 7.0.0-beta.2",
           "aliases": [],
           "archive_reason": null,
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-137575",
           "kev": false,
@@ -3539,12 +3749,13 @@
           "title": "Listmonk 4.1.0 through 7.0.0-beta.2 contains an authorization bypass vulnerability in CSV subscriber import that allows list-scoped users\u2026"
         },
         {
-          "affected": "<= 7.0.0-beta.2",
+          "affected": ">= 2.3.0, <= 7.0.0-beta.2",
           "aliases": [],
           "archive_reason": null,
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-28",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138261",
           "kev": false,
@@ -3582,7 +3793,7 @@
       "name": "Mastodon",
       "open": [
         {
-          "affected": "< 5.0.0-beta.1",
+          "affected": ">= 4.8.0-alpha.3, < 5.0.0-beta.1",
           "aliases": [
             "GHSA-3XJW-GV43-3W62"
           ],
@@ -3590,6 +3801,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "5.0.0-beta.1"
+          ],
           "fixed_in": "5.0.0-beta.1",
           "id": "CVE-2026-136631",
           "kev": false,
@@ -3636,6 +3850,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "3.30.0"
+          ],
           "fixed_in": "3.30.0",
           "id": "CVE-2026-136134",
           "kev": false,
@@ -3680,6 +3897,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-112189",
           "kev": false,
@@ -3710,49 +3928,6 @@
       "open_count": 1,
       "repo": "medusajs/medusa"
     },
-    "meshcentral": {
-      "app_reference": "meshcentral",
-      "archived": [],
-      "max_severity": "LOW",
-      "name": "MeshCentral",
-      "open": [
-        {
-          "affected": "<= 1.3.1",
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-11-29",
-          "fixed_in": null,
-          "id": "CVE-2026-138308",
-          "kev": false,
-          "last_seen": "2026-11-29",
-          "latest_release": null,
-          "published": "2026-11-29",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138308"
-          },
-          "remediation": {
-            "action": "monitor",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-138308"
-            ],
-            "text": "No fix published yet.",
-            "workaround": null
-          },
-          "score": 2.1,
-          "severity": "LOW",
-          "source": "nvd",
-          "status": "open",
-          "summary": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a manipulation of the argument rights can lead to improper privilege management. The attack can be launched remotely. The exploit has\u2026",
-          "title": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1"
-        }
-      ],
-      "open_count": 1,
-      "repo": "ylianst/meshcentral"
-    },
     "metabase": {
       "app_reference": "metabase",
       "archived": [],
@@ -3766,6 +3941,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2021-41277",
           "kev": true,
@@ -3800,6 +3976,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-72898",
           "kev": true,
@@ -3846,6 +4023,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-28",
+          "fixed_branches": [
+            "2026.09.25"
+          ],
           "fixed_in": "2026.09.25",
           "id": "CVE-2026-138081",
           "kev": false,
@@ -3892,6 +4072,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.78.0"
+          ],
           "fixed_in": "0.78.0",
           "id": "CVE-2026-136180",
           "kev": false,
@@ -3938,6 +4121,12 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "1.123.96",
+            "2.47.6",
+            "2.48.3",
+            "3.2.2"
+          ],
           "fixed_in": "3.2.2",
           "id": "CVE-2026-137957",
           "kev": false,
@@ -3955,7 +4144,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137957",
               "https://github.com/advisories/GHSA-C772-HJFP-GFC2"
             ],
-            "text": "Upgrade to 3.2.2 or later.",
+            "text": "Upgrade to 3.2.2 or later. Also fixed in 1.123.96, 2.47.6, 2.48.3.",
             "workaround": null
           },
           "score": 5.3,
@@ -3974,6 +4163,12 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "2.47.6",
+            "2.48",
+            "2.48.3",
+            "3.2.2"
+          ],
           "fixed_in": "3.2.2",
           "id": "CVE-2026-137958",
           "kev": false,
@@ -3991,7 +4186,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137958",
               "https://github.com/advisories/GHSA-G333-HR44-G82P"
             ],
-            "text": "Upgrade to 3.2.2 or later.",
+            "text": "Upgrade to 3.2.2 or later. Also fixed in 2.47.6, 2.48, 2.48.3.",
             "workaround": null
           },
           "score": 5.3,
@@ -4010,6 +4205,13 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "1.123.96",
+            "2.47.6",
+            "2.48",
+            "2.48.3",
+            "3.2.2"
+          ],
           "fixed_in": "3.2.2",
           "id": "CVE-2026-137959",
           "kev": false,
@@ -4027,7 +4229,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137959",
               "https://github.com/advisories/GHSA-H59H-RF6M-7JP5"
             ],
-            "text": "Upgrade to 3.2.2 or later.",
+            "text": "Upgrade to 3.2.2 or later. Also fixed in 1.123.96, 2.47.6, 2.48, 2.48.3.",
             "workaround": null
           },
           "score": 5.3,
@@ -4044,6 +4246,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2025-68613",
           "kev": true,
@@ -4088,6 +4291,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-139887",
           "kev": false,
@@ -4133,6 +4337,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "0.76.0"
+          ],
           "fixed_in": "0.76.0",
           "id": "CVE-2026-115576",
           "kev": false,
@@ -4169,6 +4376,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.74.7"
+          ],
           "fixed_in": "0.74.7",
           "id": "CVE-2026-105428",
           "kev": false,
@@ -4205,6 +4415,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.75.0"
+          ],
           "fixed_in": "0.75.0",
           "id": "CVE-2026-105430",
           "kev": false,
@@ -4241,6 +4454,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.75.0"
+          ],
           "fixed_in": "0.75.0",
           "id": "CVE-2026-135779",
           "kev": false,
@@ -4277,6 +4493,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "0.74.7"
+          ],
           "fixed_in": "0.74.7",
           "id": "CVE-2026-105431",
           "kev": false,
@@ -4308,6 +4527,50 @@
       "open_count": 5,
       "repo": "netbirdio/netbird"
     },
+    "nextcloud": {
+      "app_reference": "nextcloud",
+      "archived": [],
+      "max_severity": "HIGH",
+      "name": "Nextcloud",
+      "open": [
+        {
+          "affected": "<= 0.6.0",
+          "aliases": [],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-141330",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": null,
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141330"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-141330"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.6,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "open",
+          "summary": "oPodSync through 0.6.0 contains a session fixation vulnerability that allows unauthenticated attackers to hijack sessions because GPodder::startSession() accepts an attacker-supplied token passed to session_id() without regeneration after login. Attackers can send victims a login.php link with a\u2026",
+          "title": "oPodSync through 0.6.0 contains a session fixation vulnerability that allows unauthenticated attackers to hijack sessions because\u2026"
+        }
+      ],
+      "open_count": 1,
+      "repo": "nextcloud/server"
+    },
     "nocodb": {
       "app_reference": "nocodb",
       "archived": [],
@@ -4323,6 +4586,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "2026.08.0"
+          ],
           "fixed_in": "2026.08.0",
           "id": "CVE-2026-116681",
           "kev": false,
@@ -4359,6 +4625,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "2026.10.2"
+          ],
           "fixed_in": "2026.10.2",
           "id": "CVE-2026-136133",
           "kev": false,
@@ -4397,12 +4666,15 @@
       "name": "NodeBB",
       "open": [
         {
-          "affected": "< 4.16.4",
+          "affected": ">= 4.12.0, < 4.16.4",
           "aliases": [],
           "archive_reason": null,
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "4.16.4"
+          ],
           "fixed_in": "4.16.4",
           "id": "CVE-2026-137084",
           "kev": false,
@@ -4446,6 +4718,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "v2.38.3"
+          ],
           "fixed_in": "v2.38.3",
           "id": "CVE-2026-138048",
           "kev": false,
@@ -4489,6 +4764,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "17.2.4"
+          ],
           "fixed_in": "17.2.4",
           "id": "CVE-2026-136920",
           "kev": false,
@@ -4534,6 +4812,17 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "17.5.2",
+            "17.6.0",
+            "17.6.1",
+            "17.7.0",
+            "17.7.3",
+            "17.8.0",
+            "17.8.2",
+            "17.9.0",
+            "17.9.7"
+          ],
           "fixed_in": "17.9.7",
           "id": "CVE-2026-136632",
           "kev": false,
@@ -4551,7 +4840,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-136632",
               "https://github.com/advisories/GHSA-9C69-V342-VQR7"
             ],
-            "text": "Upgrade to 17.9.7 or later.",
+            "text": "Upgrade to 17.9.7 or later. Also fixed in 17.5.2, 17.6.0, 17.6.1, 17.7.0, 17.7.3, 17.8.0, 17.8.2, 17.9.0.",
             "workaround": null
           },
           "score": 7.2,
@@ -4578,6 +4867,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-108043",
           "kev": false,
@@ -4611,6 +4901,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134896",
           "kev": false,
@@ -4654,6 +4945,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2023-49103",
           "kev": true,
@@ -4688,6 +4980,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2023-49105",
           "kev": true,
@@ -4734,6 +5027,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "1.21.0"
+          ],
           "fixed_in": "1.21.0",
           "id": "CVE-2026-136132",
           "kev": false,
@@ -4778,6 +5074,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2009-1151",
           "kev": true,
@@ -4822,6 +5119,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2020-8816",
           "kev": true,
@@ -4866,6 +5164,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-141281",
           "kev": false,
@@ -4899,6 +5198,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-141283",
           "kev": false,
@@ -4932,6 +5232,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-141291",
           "kev": false,
@@ -4965,6 +5266,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-141294",
           "kev": false,
@@ -4998,6 +5300,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-130025",
           "kev": false,
@@ -5031,6 +5334,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-141287",
           "kev": false,
@@ -5064,6 +5368,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-141289",
           "kev": false,
@@ -5097,6 +5402,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-141297",
           "kev": false,
@@ -5140,6 +5446,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2024-11680",
           "kev": true,
@@ -5184,6 +5491,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136421",
           "kev": false,
@@ -5227,6 +5535,10 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "1.6.19",
+            "1.7.4"
+          ],
           "fixed_in": "1.7.4",
           "id": "CVE-2026-137942",
           "kev": false,
@@ -5243,7 +5555,7 @@
             "links": [
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137942"
             ],
-            "text": "Upgrade to 1.7.4 or later.",
+            "text": "Upgrade to 1.7.4 or later. Also fixed in 1.6.19.",
             "workaround": null
           },
           "score": 5.3,
@@ -5260,6 +5572,10 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "1.6.19",
+            "1.7.4"
+          ],
           "fixed_in": "1.7.4",
           "id": "CVE-2026-137943",
           "kev": false,
@@ -5276,7 +5592,7 @@
             "links": [
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137943"
             ],
-            "text": "Upgrade to 1.7.4 or later.",
+            "text": "Upgrade to 1.7.4 or later. Also fixed in 1.6.19.",
             "workaround": null
           },
           "score": 5.1,
@@ -5293,6 +5609,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2017-16651",
           "kev": true,
@@ -5327,6 +5644,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2020-12641",
           "kev": true,
@@ -5361,6 +5679,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2020-13965",
           "kev": true,
@@ -5395,6 +5714,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2020-35730",
           "kev": true,
@@ -5429,6 +5749,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2021-44026",
           "kev": true,
@@ -5463,6 +5784,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2023-43770",
           "kev": true,
@@ -5497,6 +5819,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2023-5631",
           "kev": true,
@@ -5531,6 +5854,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2024-37383",
           "kev": true,
@@ -5565,6 +5889,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2024-42009",
           "kev": true,
@@ -5599,6 +5924,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2025-49113",
           "kev": true,
@@ -5633,6 +5959,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2025-68461",
           "kev": true,
@@ -5679,6 +6006,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "4.46"
+          ],
           "fixed_in": "4.46",
           "id": "CVE-2026-133464",
           "kev": false,
@@ -5715,6 +6045,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "4.46"
+          ],
           "fixed_in": "4.46",
           "id": "CVE-2026-133463",
           "kev": false,
@@ -5761,6 +6094,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-29",
+          "fixed_branches": [
+            "1.13.1"
+          ],
           "fixed_in": "1.13.1",
           "id": "CVE-2026-138379",
           "kev": false,
@@ -5807,6 +6143,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.10"
+          ],
           "fixed_in": "3.8.10",
           "id": "CVE-2026-137471",
           "kev": false,
@@ -5843,6 +6182,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.11"
+          ],
           "fixed_in": "3.8.11",
           "id": "CVE-2026-137467",
           "kev": false,
@@ -5871,7 +6213,7 @@
           "title": "SiYuan before 3.8.11 uses DejaVu sync code that accepts a non-hexadecimal 40-byte remote index ID from WebDAV responses and joins it into\u2026"
         },
         {
-          "affected": "< 3.8.11",
+          "affected": ">= 3.8.0, < 3.8.11",
           "aliases": [
             "GHSA-6FW6-H6P3-C6GF"
           ],
@@ -5879,6 +6221,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.11"
+          ],
           "fixed_in": "3.8.11",
           "id": "CVE-2026-137468",
           "kev": false,
@@ -5907,7 +6252,7 @@
           "title": "SiYuan from 3.8.0 before 3.8.11 contains a lockout bypass vulnerability that allows remote attackers to brute-force publish passwords by\u2026"
         },
         {
-          "affected": "< 3.8.11",
+          "affected": ">= 3.7.0, < 3.8.11",
           "aliases": [
             "GHSA-3RVG-QXWG-F3C6"
           ],
@@ -5915,6 +6260,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.11"
+          ],
           "fixed_in": "3.8.11",
           "id": "CVE-2026-137469",
           "kev": false,
@@ -5951,6 +6299,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.11"
+          ],
           "fixed_in": "3.8.11",
           "id": "CVE-2026-137470",
           "kev": false,
@@ -5979,7 +6330,7 @@
           "title": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability that allows attackers to inject DOM event handlers by storing\u2026"
         },
         {
-          "affected": "< 3.8.10",
+          "affected": ">= 3.6.2, < 3.8.10",
           "aliases": [
             "GHSA-WG79-89VP-F9VW"
           ],
@@ -5987,6 +6338,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.10"
+          ],
           "fixed_in": "3.8.10",
           "id": "CVE-2026-137472",
           "kev": false,
@@ -6015,7 +6369,7 @@
           "title": "SiYuan from 3.6.2 before 3.8.10 contains a path traversal vulnerability that allows admin token holders to read files outside the workspace\u2026"
         },
         {
-          "affected": "< 3.8.10",
+          "affected": ">= 3.8.8, < 3.8.10",
           "aliases": [
             "GHSA-4MWH-6232-9FRP"
           ],
@@ -6023,6 +6377,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.10"
+          ],
           "fixed_in": "3.8.10",
           "id": "CVE-2026-137474",
           "kev": false,
@@ -6051,7 +6408,7 @@
           "title": "SiYuan 3.8.8 before 3.8.10 contains an incorrect permission assignment vulnerability that creates workspace directories with mode 0755 and\u2026"
         },
         {
-          "affected": "< 3.8.10",
+          "affected": ">= 3.8.6-beta.1, < 3.8.10",
           "aliases": [
             "GHSA-CVCW-64HW-HVHF"
           ],
@@ -6059,6 +6416,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.8.10"
+          ],
           "fixed_in": "3.8.10",
           "id": "CVE-2026-137473",
           "kev": false,
@@ -6095,6 +6455,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "3.8.11"
+          ],
           "fixed_in": "3.8.11",
           "id": "CVE-2026-140380",
           "kev": false,
@@ -6131,6 +6494,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "3.8.11"
+          ],
           "fixed_in": "3.8.11",
           "id": "CVE-2026-140381",
           "kev": false,
@@ -6167,6 +6533,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "3.8.11"
+          ],
           "fixed_in": "3.8.11",
           "id": "CVE-2026-140382",
           "kev": false,
@@ -6198,6 +6567,55 @@
       "open_count": 11,
       "repo": "siyuan-note/siyuan"
     },
+    "snipe-it": {
+      "app_reference": "snipe-it",
+      "archived": [],
+      "max_severity": "MEDIUM",
+      "name": "Snipe-IT",
+      "open": [
+        {
+          "affected": "< 8.6.2",
+          "aliases": [
+            "GHSA-FC33-6W3Q-538H"
+          ],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "cpe",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "8.6.2"
+          ],
+          "fixed_in": "8.6.2",
+          "id": "CVE-2026-55462",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-07-10",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FC33-6W3Q-538H",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-55462"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-55462",
+              "https://github.com/advisories/GHSA-FC33-6W3Q-538H"
+            ],
+            "text": "Upgrade to 8.6.2 or later.",
+            "workaround": null
+          },
+          "score": 4.3,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "open",
+          "summary": "Snipe-IT is an IT asset/license management system. Prior to 8.6.2, UsersController::show() and printInventory() authorize only user viewing before loading and rendering assigned license, accessory, and consumable relationships, allowing an authenticated user with only users.view to see inventory\u2026",
+          "title": "Snipe-IT is an IT asset/license management system"
+        }
+      ],
+      "open_count": 1,
+      "repo": "grokability/snipe-it"
+    },
     "sparkyfitness": {
       "app_reference": "sparkyfitness",
       "archived": [],
@@ -6213,6 +6631,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "1.12.0"
+          ],
           "fixed_in": "1.12.0",
           "id": "CVE-2026-135684",
           "kev": false,
@@ -6249,6 +6670,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "1.12.0"
+          ],
           "fixed_in": "1.12.0",
           "id": "CVE-2026-135685",
           "kev": false,
@@ -6295,6 +6719,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-139978",
           "kev": false,
@@ -6326,49 +6751,6 @@
       "open_count": 1,
       "repo": "statamic/cms"
     },
-    "taskview": {
-      "app_reference": "taskview",
-      "archived": [],
-      "max_severity": "MEDIUM",
-      "name": "TaskView",
-      "open": [
-        {
-          "affected": "< 1.57.0",
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-11-28",
-          "fixed_in": "1.57.0",
-          "id": "CVE-2026-138076",
-          "kev": false,
-          "last_seen": "2026-11-28",
-          "latest_release": null,
-          "published": "2026-11-28",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138076"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-138076"
-            ],
-            "text": "Upgrade to 1.57.0 or later.",
-            "workaround": null
-          },
-          "score": 6.3,
-          "severity": "MEDIUM",
-          "source": "nvd",
-          "status": "open",
-          "summary": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the file api/src/tv-modules/auth/AuthController.ts of the component Magic-link Login. Such manipulation leads to improper restriction of excessive authentication attempts. It is\u2026",
-          "title": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0"
-        }
-      ],
-      "open_count": 1,
-      "repo": "gimanh/taskview-community"
-    },
     "tinyauth": {
       "app_reference": "tinyauth",
       "archived": [],
@@ -6376,19 +6758,24 @@
       "name": "Tinyauth",
       "open": [
         {
-          "affected": "< 1.0.1-0.20260825140756-847d8325c70b",
+          "affected": "< 5.2.0",
           "aliases": [
             "CVE-2026-137182",
+            "GHSA-VX8C-F5HH-C8PF",
             "GHSA-vx8c-f5hh-c8pf"
           ],
           "archive_reason": null,
           "archived_at": null,
           "confidence": "repo",
           "first_seen": "2026-11-30",
-          "fixed_in": "1.0.1-0.20260825140756-847d8325c70b",
+          "fixed_branches": [
+            "1.0.1-0.20260825140756-847d8325c70b",
+            "5.2.0"
+          ],
+          "fixed_in": "5.2.0",
           "id": "CVE-2026-137182",
           "kev": false,
-          "last_seen": "2026-11-30",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-30",
           "references": {
@@ -6402,10 +6789,10 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137182",
               "https://github.com/advisories/GHSA-VX8C-F5HH-C8PF"
             ],
-            "text": "Upgrade to 1.0.1-0.20260825140756-847d8325c70b or later.",
+            "text": "Upgrade to 5.2.0 or later. Also fixed in 1.0.1-0.20260825140756-847d8325c70b.",
             "workaround": null
           },
-          "score": null,
+          "score": 9.1,
           "severity": "CRITICAL",
           "source": "osv",
           "status": "open",
@@ -6429,12 +6816,15 @@
           ],
           "archive_reason": null,
           "archived_at": null,
-          "confidence": "text",
+          "confidence": "cpe",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.94-beta"
+          ],
           "fixed_in": "3.21.94-beta",
           "id": "CVE-2026-137536",
           "kev": false,
-          "last_seen": "2026-11-26",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-26",
           "references": {
@@ -6467,6 +6857,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137964",
           "kev": false,
@@ -6495,7 +6888,7 @@
           "title": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow, which interpolates the pull\u2026"
         },
         {
-          "affected": "< 3.20.256",
+          "affected": ">= 3.16.0, < 3.20.256",
           "aliases": [
             "GHSA-H6RR-PV45-9PV8"
           ],
@@ -6503,6 +6896,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "3.20.256"
+          ],
           "fixed_in": "3.20.256",
           "id": "CVE-2026-137059",
           "kev": false,
@@ -6539,6 +6935,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.94-beta"
+          ],
           "fixed_in": "3.21.94-beta",
           "id": "CVE-2026-137519",
           "kev": false,
@@ -6575,6 +6974,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137523",
           "kev": false,
@@ -6611,6 +7013,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137525",
           "kev": false,
@@ -6647,6 +7052,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137526",
           "kev": false,
@@ -6683,6 +7091,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137531",
           "kev": false,
@@ -6719,6 +7130,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137534",
           "kev": false,
@@ -6753,12 +7167,15 @@
           ],
           "archive_reason": null,
           "archived_at": null,
-          "confidence": "text",
+          "confidence": "cpe",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137537",
           "kev": false,
-          "last_seen": "2026-11-26",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-26",
           "references": {
@@ -6789,12 +7206,15 @@
           ],
           "archive_reason": null,
           "archived_at": null,
-          "confidence": "text",
+          "confidence": "cpe",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137963",
           "kev": false,
-          "last_seen": "2026-11-27",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-27",
           "references": {
@@ -6827,6 +7247,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137969",
           "kev": false,
@@ -6855,7 +7278,7 @@
           "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery protection bypass because getSSRFProtectionOptions passes its safe\u2026"
         },
         {
-          "affected": "< 3.21.96-LTS",
+          "affected": ">= 3.8.0, < 3.21.96-LTS",
           "aliases": [
             "GHSA-JF7P-X5PR-RH7M"
           ],
@@ -6863,6 +7286,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137517",
           "kev": false,
@@ -6899,6 +7325,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137520",
           "kev": false,
@@ -6935,6 +7364,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137521",
           "kev": false,
@@ -6971,6 +7403,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137522",
           "kev": false,
@@ -6999,7 +7434,7 @@
           "title": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability in QueryAuthGuard that allows unauthenticated attackers to\u2026"
         },
         {
-          "affected": "< 3.21.96-LTS",
+          "affected": ">= 3.20.84, < 3.21.96-LTS",
           "aliases": [
             "GHSA-MQM7-JW6Q-G78G"
           ],
@@ -7007,6 +7442,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137524",
           "kev": false,
@@ -7043,6 +7481,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137527",
           "kev": false,
@@ -7079,6 +7520,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137528",
           "kev": false,
@@ -7115,6 +7559,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.94-beta"
+          ],
           "fixed_in": "3.21.94-beta",
           "id": "CVE-2026-137530",
           "kev": false,
@@ -7151,6 +7598,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137535",
           "kev": false,
@@ -7187,6 +7637,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137538",
           "kev": false,
@@ -7221,12 +7674,15 @@
           ],
           "archive_reason": null,
           "archived_at": null,
-          "confidence": "text",
+          "confidence": "cpe",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137965",
           "kev": false,
-          "last_seen": "2026-11-27",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-27",
           "references": {
@@ -7259,6 +7715,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137966",
           "kev": false,
@@ -7293,12 +7752,15 @@
           ],
           "archive_reason": null,
           "archived_at": null,
-          "confidence": "text",
+          "confidence": "cpe",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137967",
           "kev": false,
-          "last_seen": "2026-11-27",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-27",
           "references": {
@@ -7331,6 +7793,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137968",
           "kev": false,
@@ -7367,6 +7832,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137970",
           "kev": false,
@@ -7403,6 +7871,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137971",
           "kev": false,
@@ -7439,6 +7910,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.21.96-LTS"
+          ],
           "fixed_in": "3.21.96-LTS",
           "id": "CVE-2026-137532",
           "kev": false,
@@ -7485,6 +7959,10 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.11.62",
+            "3.7.18"
+          ],
           "fixed_in": "3.7.18",
           "id": "CVE-2026-137478",
           "kev": false,
@@ -7502,7 +7980,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137478",
               "https://github.com/advisories/GHSA-P956-6GVV-MXQP"
             ],
-            "text": "Upgrade to 3.7.18 or later.",
+            "text": "Upgrade to 3.7.18 or later. Also fixed in 2.11.62.",
             "workaround": null
           },
           "score": 7.0,
@@ -7513,7 +7991,7 @@
           "title": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authentication bypass in the ForwardAuth middleware because connection\u2026"
         },
         {
-          "affected": "< 3.7.18",
+          "affected": ">= 3.1.0, < 3.7.18",
           "aliases": [
             "GHSA-X5PF-CQH3-2GV8"
           ],
@@ -7521,6 +7999,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.7.18"
+          ],
           "fixed_in": "3.7.18",
           "id": "CVE-2026-137479",
           "kev": false,
@@ -7557,6 +8038,10 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "3.7.18",
+            "3.8.0-rc.2"
+          ],
           "fixed_in": "3.8.0-rc.2",
           "id": "CVE-2026-137480",
           "kev": false,
@@ -7574,7 +8059,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137480",
               "https://github.com/advisories/GHSA-CCGH-9G52-6VWG"
             ],
-            "text": "Upgrade to 3.8.0-rc.2 or later.",
+            "text": "Upgrade to 3.8.0-rc.2 or later. Also fixed in 3.7.18.",
             "workaround": null
           },
           "score": 7.0,
@@ -7593,6 +8078,10 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.11.62",
+            "3.7.18"
+          ],
           "fixed_in": "3.7.18",
           "id": "CVE-2026-137481",
           "kev": false,
@@ -7610,7 +8099,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137481",
               "https://github.com/advisories/GHSA-CP28-5662-543F"
             ],
-            "text": "Upgrade to 3.7.18 or later.",
+            "text": "Upgrade to 3.7.18 or later. Also fixed in 2.11.62.",
             "workaround": null
           },
           "score": 7.8,
@@ -7629,6 +8118,11 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
+          "fixed_branches": [
+            "2.11.62",
+            "3.7.18",
+            "3.8.0-rc.2"
+          ],
           "fixed_in": "3.8.0-rc.2",
           "id": "CVE-2026-137482",
           "kev": false,
@@ -7646,7 +8140,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137482",
               "https://github.com/advisories/GHSA-RR42-H8R2-F28G"
             ],
-            "text": "Upgrade to 3.8.0-rc.2 or later.",
+            "text": "Upgrade to 3.8.0-rc.2 or later. Also fixed in 2.11.62, 3.7.18.",
             "workaround": null
           },
           "score": 6.3,
@@ -7673,6 +8167,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-135686",
           "kev": false,
@@ -7710,7 +8205,7 @@
       "name": "Typebot",
       "open": [
         {
-          "affected": "< 3.19.0",
+          "affected": ">= 2.14.0, < 3.19.0",
           "aliases": [
             "GHSA-W4H3-92QG-F374"
           ],
@@ -7718,6 +8213,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "3.19.0"
+          ],
           "fixed_in": "3.19.0",
           "id": "CVE-2026-138031",
           "kev": false,
@@ -7762,6 +8260,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138244",
           "kev": false,
@@ -7795,6 +8294,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-125166",
           "kev": false,
@@ -7828,6 +8328,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138245",
           "kev": false,
@@ -7859,8 +8360,44 @@
           "aliases": [],
           "archive_reason": null,
           "archived_at": null,
+          "confidence": "cpe",
+          "first_seen": "2026-11-30",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-125160",
+          "kev": true,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-11-30",
+          "references": {
+            "ghsa": null,
+            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 6.3,
+          "severity": "MEDIUM",
+          "source": "kev",
+          "status": "open",
+          "summary": "Added to CISA KEV 2026-11-30: TYPO3 CMS Information Disclosure Vulnerability",
+          "title": "TYPO3 CMS Information Disclosure Vulnerability"
+        },
+        {
+          "affected": null,
+          "aliases": [],
+          "archive_reason": null,
+          "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138246",
           "kev": false,
@@ -7894,6 +8431,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138247",
           "kev": false,
@@ -7927,6 +8465,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138253",
           "kev": false,
@@ -7952,40 +8491,6 @@
           "status": "open",
           "summary": "The extension stores values submitted through forms that use its logging finisher and shows them in the record view of a log entry in the TYPO3 backend. The stored values were output without HTML encoding, so markup submitted by any visitor is interpreted in the browser of every backend user who\u2026",
           "title": "The extension stores values submitted through forms that use its logging finisher and shows them in the record view of a log entry in the\u2026"
-        },
-        {
-          "affected": null,
-          "aliases": [],
-          "archive_reason": null,
-          "archived_at": null,
-          "confidence": "text",
-          "first_seen": "2026-11-24",
-          "fixed_in": null,
-          "id": "CVE-2026-125160",
-          "kev": true,
-          "last_seen": "2026-12-01",
-          "latest_release": null,
-          "published": "2026-11-30",
-          "references": {
-            "ghsa": null,
-            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
-          },
-          "remediation": {
-            "action": "monitor",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-            ],
-            "text": "No fix published yet.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "UNKNOWN",
-          "source": "kev",
-          "status": "open",
-          "summary": "Added to CISA KEV 2026-11-30: TYPO3 CMS Information Disclosure Vulnerability",
-          "title": "TYPO3 CMS Information Disclosure Vulnerability"
         }
       ],
       "open_count": 7,
@@ -8004,6 +8509,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-29",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-138445",
           "kev": false,
@@ -8049,6 +8555,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136135",
           "kev": false,
@@ -8095,6 +8602,17 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "7.2.16",
+            "8.0",
+            "8.0.13",
+            "8.1",
+            "8.1.12",
+            "9.0",
+            "9.0.8",
+            "9.1",
+            "9.1.4"
+          ],
           "fixed_in": "9.1.4",
           "id": "CVE-2026-130822",
           "kev": false,
@@ -8112,7 +8630,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-130822",
               "https://github.com/advisories/GHSA-3885-PQ5F-788J"
             ],
-            "text": "Upgrade to 9.1.4 or later.",
+            "text": "Upgrade to 9.1.4 or later. Also fixed in 7.2.16, 8.0, 8.0.13, 8.1, 8.1.12, 9.0, 9.0.8, 9.1.",
             "workaround": null
           },
           "score": 7.5,
@@ -8131,10 +8649,11 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136155",
           "kev": false,
-          "last_seen": "2026-11-24",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-24",
           "references": {
@@ -8167,10 +8686,21 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "7.2.15",
+            "8.0",
+            "8.0.12",
+            "8.1",
+            "8.1.11",
+            "9.0",
+            "9.0.7",
+            "9.1",
+            "9.1.3"
+          ],
           "fixed_in": "9.1.3",
           "id": "CVE-2026-136156",
           "kev": false,
-          "last_seen": "2026-11-24",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-24",
           "references": {
@@ -8184,7 +8714,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-136156",
               "https://github.com/advisories/GHSA-F4Q9-J22M-XQQ9"
             ],
-            "text": "Upgrade to 9.1.3 or later.",
+            "text": "Upgrade to 9.1.3 or later. Also fixed in 7.2.15, 8.0, 8.0.12, 8.1, 8.1.11, 9.0, 9.0.7, 9.1.",
             "workaround": null
           },
           "score": 8.8,
@@ -8203,6 +8733,14 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "8.0.11",
+            "8.1",
+            "8.1.10",
+            "9.0",
+            "9.0.6",
+            "9.1.2"
+          ],
           "fixed_in": "9.1.2",
           "id": "CVE-2026-136157",
           "kev": false,
@@ -8220,7 +8758,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-136157",
               "https://github.com/advisories/GHSA-JCJ7-V34W-V9VV"
             ],
-            "text": "Upgrade to 9.1.2 or later.",
+            "text": "Upgrade to 9.1.2 or later. Also fixed in 8.0.11, 8.1, 8.1.10, 9.0, 9.0.6.",
             "workaround": null
           },
           "score": 7.5,
@@ -8231,7 +8769,7 @@
           "title": "In Valkey 8.0.x before 8.0.11, 8.1.x before 8.1.10, 9.0.x before 9.0.6 and 9.1.x before 9.1.2, the RDMA transport's pending-data handler\u2026"
         },
         {
-          "affected": "<= 1.0.2",
+          "affected": ">= 1.0.0, <= 1.0.2",
           "aliases": [
             "GHSA-Q7RF-74QM-HR9G"
           ],
@@ -8239,10 +8777,11 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136158",
           "kev": false,
-          "last_seen": "2026-11-24",
+          "last_seen": "2026-12-01",
           "latest_release": null,
           "published": "2026-11-24",
           "references": {
@@ -8270,6 +8809,52 @@
       "open_count": 5,
       "repo": "valkey-io/valkey"
     },
+    "vanilla-cookbook": {
+      "app_reference": "vanilla-cookbook",
+      "archived": [],
+      "max_severity": "MEDIUM",
+      "name": "Vanilla Cookbook",
+      "open": [
+        {
+          "affected": "< 1.9.0",
+          "aliases": [],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "1.9.0"
+          ],
+          "fixed_in": "1.9.0",
+          "id": "CVE-2026-141332",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": null,
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": null,
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141332"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-141332"
+            ],
+            "text": "Upgrade to 1.9.0 or later.",
+            "workaround": null
+          },
+          "score": 6.3,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "open",
+          "summary": "Vanilla Cookbook before 1.9.0 contains a missing authorization vulnerability that allows unauthenticated attackers to retrieve recipe photos through the GET handler of /api/recipe/image/[id]. Attackers who know a photo's UUID from logs, shared links, or earlier public recipes can keep downloading\u2026",
+          "title": "Vanilla Cookbook before 1.9.0 contains a missing authorization vulnerability that allows unauthenticated attackers to retrieve recipe\u2026"
+        }
+      ],
+      "open_count": 1,
+      "repo": "jt196/vanilla-cookbook"
+    },
     "wallabag": {
       "app_reference": "wallabag",
       "archived": [],
@@ -8277,7 +8862,7 @@
       "name": "Wallabag",
       "open": [
         {
-          "affected": "< 2.6.16",
+          "affected": ">= 2.0.0-beta.1, < 2.6.16",
           "aliases": [
             "GHSA-Q2R9-JQP3-5F26"
           ],
@@ -8285,6 +8870,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": [
+            "2.6.16"
+          ],
           "fixed_in": "2.6.16",
           "id": "CVE-2026-136166",
           "kev": false,
@@ -8329,6 +8917,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "5.11.2"
+          ],
           "fixed_in": "5.11.2",
           "id": "CVE-2026-137061",
           "kev": false,
@@ -8372,6 +8963,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134639",
           "kev": false,
@@ -8405,6 +8997,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134283",
           "kev": false,
@@ -8438,6 +9031,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134323",
           "kev": false,
@@ -8471,6 +9065,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134326",
           "kev": false,
@@ -8504,6 +9099,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134438",
           "kev": false,
@@ -8537,6 +9133,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134440",
           "kev": false,
@@ -8570,6 +9167,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134444",
           "kev": false,
@@ -8603,6 +9201,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134463",
           "kev": false,
@@ -8636,6 +9235,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134630",
           "kev": false,
@@ -8669,6 +9269,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134635",
           "kev": false,
@@ -8702,6 +9303,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134637",
           "kev": false,
@@ -8735,6 +9337,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134638",
           "kev": false,
@@ -8768,6 +9371,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134640",
           "kev": false,
@@ -8801,6 +9405,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134642",
           "kev": false,
@@ -8834,6 +9439,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134643",
           "kev": false,
@@ -8867,6 +9473,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134644",
           "kev": false,
@@ -8900,6 +9507,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134646",
           "kev": false,
@@ -8933,6 +9541,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134647",
           "kev": false,
@@ -8966,6 +9575,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-137715",
           "kev": false,
@@ -8999,6 +9609,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134305",
           "kev": false,
@@ -9032,6 +9643,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134328",
           "kev": false,
@@ -9065,6 +9677,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134333",
           "kev": false,
@@ -9098,6 +9711,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134336",
           "kev": false,
@@ -9131,6 +9745,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134340",
           "kev": false,
@@ -9164,6 +9779,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134437",
           "kev": false,
@@ -9197,6 +9813,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134439",
           "kev": false,
@@ -9230,6 +9847,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134441",
           "kev": false,
@@ -9263,6 +9881,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134442",
           "kev": false,
@@ -9296,6 +9915,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134446",
           "kev": false,
@@ -9329,6 +9949,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134447",
           "kev": false,
@@ -9362,6 +9983,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134627",
           "kev": false,
@@ -9395,6 +10017,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134628",
           "kev": false,
@@ -9428,6 +10051,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134631",
           "kev": false,
@@ -9461,6 +10085,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134632",
           "kev": false,
@@ -9494,6 +10119,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134634",
           "kev": false,
@@ -9527,6 +10153,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134636",
           "kev": false,
@@ -9560,6 +10187,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134648",
           "kev": false,
@@ -9593,6 +10221,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-137713",
           "kev": false,
@@ -9626,6 +10255,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134304",
           "kev": false,
@@ -9659,6 +10289,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134365",
           "kev": false,
@@ -9692,6 +10323,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134368",
           "kev": false,
@@ -9725,6 +10357,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134445",
           "kev": false,
@@ -9758,6 +10391,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134462",
           "kev": false,
@@ -9791,6 +10425,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134629",
           "kev": false,
@@ -9824,6 +10459,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134633",
           "kev": false,
@@ -9857,6 +10493,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134641",
           "kev": false,
@@ -9890,6 +10527,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134645",
           "kev": false,
@@ -9923,6 +10561,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134649",
           "kev": false,
@@ -9956,6 +10595,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-134650",
           "kev": false,
@@ -9989,6 +10629,7 @@
           "archived_at": null,
           "confidence": "product",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2019-15107",
           "kev": true,
@@ -10035,6 +10676,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "12.78"
+          ],
           "fixed_in": "12.78",
           "id": "CVE-2026-136622",
           "kev": false,
@@ -10071,6 +10715,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-25",
+          "fixed_branches": [
+            "12.78"
+          ],
           "fixed_in": "12.78",
           "id": "CVE-2026-136623",
           "kev": false,
@@ -10109,7 +10756,7 @@
       "name": "WhoDB",
       "open": [
         {
-          "affected": "< 0.132.0",
+          "affected": ">= 0.88.0, < 0.132.0",
           "aliases": [
             "GHSA-6MR5-WX6P-65FG",
             "GHSA-PVF2-6H4X-R24J"
@@ -10118,6 +10765,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-27",
+          "fixed_branches": [
+            "0.132.0"
+          ],
           "fixed_in": "0.132.0",
           "id": "CVE-2026-138032",
           "kev": false,
@@ -10162,6 +10812,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2019-9978",
           "kev": true,
@@ -10196,6 +10847,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2020-11738",
           "kev": true,
@@ -10230,6 +10882,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2020-25213",
           "kev": true,
@@ -10264,6 +10917,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-119977",
           "kev": true,
@@ -10298,6 +10952,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-60137",
           "kev": true,
@@ -10332,6 +10987,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-63030",
           "kev": true,
@@ -10366,6 +11022,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-87902",
           "kev": true,
@@ -10410,6 +11067,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2025-24893",
           "kev": true,
@@ -10454,6 +11112,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2022-23131",
           "kev": true,
@@ -10488,6 +11147,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2022-23134",
           "kev": true,
@@ -10532,6 +11192,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-102489",
           "kev": true,
@@ -10566,6 +11227,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-102490",
           "kev": true,
@@ -10612,6 +11274,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-136120",
           "kev": false,
@@ -10650,7 +11313,7 @@
       "name": "Zitadel",
       "open": [
         {
-          "affected": "< 4.20.3",
+          "affected": ">= 4.0.0, < 4.20.3",
           "aliases": [
             "GHSA-VG5J-VF6H-586M"
           ],
@@ -10658,6 +11321,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
           "fixed_in": "4.20.3",
           "id": "CVE-2026-140409",
           "kev": false,
@@ -10686,7 +11352,7 @@
           "title": "ZITADEL from 4.0.0 before 4.20.3 contains a missing authentication vulnerability in Login V2 that allows unauthenticated attackers to\u2026"
         },
         {
-          "affected": "< 4.20.3",
+          "affected": ">= 4.0.0, < 4.20.3",
           "aliases": [
             "GHSA-3GWF-PH53-V73C"
           ],
@@ -10694,6 +11360,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
           "fixed_in": "4.20.3",
           "id": "CVE-2026-140412",
           "kev": false,
@@ -10722,7 +11391,7 @@
           "title": "ZITADEL 4.0.0 before 4.20.3 completes OIDC and SAML authorization requests without requiring a login client holding session.link to verify\u2026"
         },
         {
-          "affected": "< 4.20.3",
+          "affected": ">= 4.0.0, < 4.20.3",
           "aliases": [
             "GHSA-3985-45JM-558M"
           ],
@@ -10730,6 +11399,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
           "fixed_in": "4.20.3",
           "id": "CVE-2026-140407",
           "kev": false,
@@ -10758,7 +11430,7 @@
           "title": "ZITADEL 4.0.0 before 4.20.3 contains an authentication bypass vulnerability in the hosted Login V1 UI that allows authenticated attackers\u2026"
         },
         {
-          "affected": "< 4.20.3",
+          "affected": ">= 4.0.0, < 4.20.3",
           "aliases": [
             "GHSA-GX82-3GQQ-J4H5"
           ],
@@ -10766,6 +11438,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
           "fixed_in": "4.20.3",
           "id": "CVE-2026-140413",
           "kev": false,
@@ -10794,7 +11469,7 @@
           "title": "ZITADEL from 4.0.0 before 4.20.3 contains an authentication bypass vulnerability that allows attackers with a known user password to sign\u2026"
         },
         {
-          "affected": "< 4.20.3",
+          "affected": ">= 4.5.0, < 4.20.3",
           "aliases": [
             "GHSA-PM3X-9HH8-G745"
           ],
@@ -10802,6 +11477,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
           "fixed_in": "4.20.3",
           "id": "CVE-2026-140408",
           "kev": false,
@@ -10830,7 +11508,7 @@
           "title": "ZITADEL 4.5.0 before 4.20.3 contains an open redirect vulnerability in Login V2 external identity provider error pages that take the Back\u2026"
         },
         {
-          "affected": "< 4.20.3",
+          "affected": ">= 4.0.0, < 4.20.3",
           "aliases": [
             "GHSA-9VFG-MJ6P-VWJC"
           ],
@@ -10838,6 +11516,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
           "fixed_in": "4.20.3",
           "id": "CVE-2026-140410",
           "kev": false,
@@ -10866,7 +11547,7 @@
           "title": "ZITADEL from 4.0.0 before 4.20.3 contains a cross-site request forgery vulnerability in the hosted Login V2 UI that adds OTP-Email or\u2026"
         },
         {
-          "affected": "< 4.20.3",
+          "affected": ">= 4.0.0, < 4.20.3",
           "aliases": [
             "GHSA-FPHG-99FF-7QRP"
           ],
@@ -10874,6 +11555,9 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
           "fixed_in": "4.20.3",
           "id": "CVE-2026-140411",
           "kev": false,
@@ -10918,6 +11602,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-105304",
           "kev": false,
@@ -10951,6 +11636,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-105303",
           "kev": false,
@@ -10984,6 +11670,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-24",
+          "fixed_branches": null,
           "fixed_in": null,
           "id": "CVE-2026-129544",
           "kev": false,
@@ -11015,7 +11702,7 @@
       "repo": "tobychui/zoraxy"
     }
   },
-  "generated_at": "2026-12-01T15:55:18Z",
+  "generated_at": "2026-12-01T16:38:32Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -11024,9 +11711,9 @@
   "schema_version": 1,
   "summary": {
     "archived": 0,
-    "critical_open": 19,
+    "critical_open": 18,
     "kev_open": 40,
-    "new_today": 45,
+    "new_today": 50,
     "open": 293
   }
 }

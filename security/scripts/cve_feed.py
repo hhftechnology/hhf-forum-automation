@@ -8,8 +8,14 @@ inventory_delta.
 
 Sources (all feed-pull, no per-app scraping):
   NVD   -- 24h publication window for the run date (keyless, or with the
-           optional NVD_API_KEY env var when present).
+           optional NVD_API_KEY env var when present). A second query
+           by modification date (lastMod) reconciles CVEs NVD rejects
+           or enriches after their publication day; it runs on live
+           runs only, not on --from-file replays.
   KEV   -- CISA Known Exploited Vulnerabilities catalogue (one file).
+           A KEV entry is only flagged when CISA had already added it
+           on the run date (dateAdded <= run date), so a backfill does
+           not assign later KEV membership to an earlier run.
   OSV   -- batch query for Go packages only (github.com/{owner}/{repo},
            ecosystem Go), plus any curated mapping in security/osv-map.json.
            The batch endpoint returns only id + modified, so the full
@@ -20,7 +26,11 @@ Sources (all feed-pull, no per-app scraping):
            Actions token allows 1,000 REST requests/hour and the
            catalogue has 1,148 repos, so the scan resumes from
            security/ghsa-state.json (an index into the sorted repo
-           list) and wraps once the whole list has been covered.
+           list) and wraps once the whole list has been covered. Only
+           published and withdrawn items are merged (a draft or closed
+           advisory is unpublished and must not reach the public
+           feed); a repo that returns items has its visibility checked
+           first, and a private repo's advisories are skipped.
 
 State model: security/latest.json IS the state. There is no separate seen
 file. A (CVE, app) pair already open in latest.json is not "new" again;
@@ -67,6 +77,7 @@ import re
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from functools import cmp_to_key
 from pathlib import Path
 
 import requests
@@ -78,6 +89,7 @@ KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulner
 KEV_CATALOG_URL = "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
 OSV_BATCH_URL = "https://api.osv.dev/v1/querybatch"
 GHSA_URL = "https://api.github.com/repos/{owner}/{repo}/security-advisories"
+REPO_URL = "https://api.github.com/repos/{owner}/{repo}"
 RELEASES_LATEST_URL = "https://api.github.com/repos/{owner}/{repo}/releases/latest"
 RELEASES_LIST_URL = "https://api.github.com/repos/{owner}/{repo}/releases"
 
@@ -242,9 +254,11 @@ def parse_version(v):
     """Parse a version string into (core tuple, pre-release identifiers),
     or None.
 
-    The pre-release part is the suffix after the first "-" (or "+",
-    treated the same way) split on "."; None when the version is a
-    plain release. Semver orders pre-release identifiers, not just
+    The pre-release part is the suffix after the first "-" split on
+    "."; None when the version is a plain release. Build metadata
+    after "+" is ignored for precedence (semver 10): "1.2.3+build.7"
+    is the release 1.2.3, not a pre-release of it, so it can establish
+    a fix at 1.2.3. Semver orders pre-release identifiers, not just
     their presence: "3.8.0-rc.1" < "3.8.0-rc.2", and a release sorts
     above its own pre-releases. Safe fallback: anything that does not
     look like a dotted numeric version (optionally v-prefixed,
@@ -254,9 +268,8 @@ def parse_version(v):
     if not v or not isinstance(v, str):
         return None
     s = v.strip().lstrip("vV")
+    s = s.split("+", 1)[0]  # build metadata carries no precedence
     core, sep, suffix = s.partition("-")
-    if not sep:
-        core, sep, suffix = s.partition("+")
     parts = core.split(".")
     if not 1 <= len(parts) <= 4 or not all(p.isdigit() for p in parts):
         return None
@@ -331,6 +344,24 @@ def score_to_severity(score):
     return "UNKNOWN"
 
 
+def _v2_severity(score):
+    """CVSS v2 bands (v2 has no CRITICAL: 7.0-10.0 is HIGH). Used only
+    when a V2-only record carries a score but no baseSeverity."""
+    if score is None:
+        return "UNKNOWN"
+    try:
+        s = float(score)
+    except (TypeError, ValueError):
+        return "UNKNOWN"
+    if s >= 7.0:
+        return "HIGH"
+    if s >= 4.0:
+        return "MEDIUM"
+    if s > 0:
+        return "LOW"
+    return "UNKNOWN"
+
+
 def nvd_severity(cve):
     # CVSS 4.0 first: NVD now scores some records only under V40, and
     # dropping it turned a 7.1 HIGH (CVE-2026-125166, TYPO3) into UNKNOWN.
@@ -343,10 +374,13 @@ def nvd_severity(cve):
             return "UNKNOWN", d.get("baseScore")
     for m in cve.get("metrics", {}).get("cvssMetricV2", []) or []:
         d = m.get("cvssData", {})
-        sev = d.get("baseSeverity")
+        # V2 puts baseSeverity BESIDE cvssData, not inside it (unlike
+        # V31/V30/V40); reading it from cvssData lost the severity for
+        # V2-only records.
+        sev = m.get("baseSeverity") or d.get("baseSeverity")
         if sev and sev != "?":
             return sev.upper(), d.get("baseScore")
-        return "UNKNOWN", d.get("baseScore")
+        return _v2_severity(d.get("baseScore")), d.get("baseScore")
     return "UNKNOWN", None
 
 
@@ -373,6 +407,26 @@ def _highest(versions):
     return best
 
 
+def _sort_versions(versions):
+    """Deduped, ascending (semver) list of the parseable versions."""
+    seen = []
+    for v in versions or []:
+        if v and parse_version(v) is not None and v not in seen:
+            seen.append(v)
+    return sorted(seen, key=cmp_to_key(
+        lambda a, b: version_cmp(a, b) or 0))
+
+
+def _of_other_product(desc, end):
+    """True when the version ending at desc[:end] is followed by
+    "of <product>" -- the version belongs to another component, not
+    the matched app ("upgrade to 2.4.1 of the proxy as a workaround").
+    A fix for a dependency must not become the app's fix, and must
+    not archive the advisory against an unrelated version."""
+    return re.match(r"\s+of\s+(?:the\s+|a\s+|an\s+|this\s+|that\s+)?[A-Za-z]",
+                    desc[end:]) is not None
+
+
 def _collect_versions(pat, desc):
     """All versions a pattern names, including a comma/and-separated
     list after one match ("before 1.123.96, 2.47.6, 2.48.3, and 3.2.2").
@@ -384,14 +438,20 @@ def _collect_versions(pat, desc):
     Traefik batch recommended the still-vulnerable 3.8.0-rc.1 as the
     fix for CVE-2026-137478 and CVE-2026-137481.
     A list continuation is only ever versions directly after a comma,
-    so it cannot pick up unrelated version numbers from the prose."""
+    so it cannot pick up unrelated version numbers from the prose.
+    A version followed by "of <product>" is a dependency's version,
+    not the app's, and is skipped (see _of_other_product)."""
     out = []
     tail_re = re.compile(r"((?:\s*,\s*(?:and\s+)?" + VERSION_TOKEN + r")*)")
     for m in pat.finditer(desc):
-        out.append(m.group(1))
+        if not _of_other_product(desc, m.end()):
+            out.append(m.group(1))
         tail = tail_re.match(desc, m.end())
         if tail and tail.group(1):
-            for v in re.findall(VERSION_TOKEN, tail.group(1)):
+            for vm in re.finditer(VERSION_TOKEN, tail.group(1)):
+                v = vm.group(0)
+                if _of_other_product(desc, m.end() + vm.end()):
+                    continue
                 pv = parse_version(v)
                 if pv is not None and pv[1] is not None:
                     continue  # pre-release list item: a vulnerable version
@@ -399,18 +459,36 @@ def _collect_versions(pat, desc):
     return out
 
 
+# A version directly before "before"/"through" is the range's lower
+# bound ("Kestra 1.3.24 before 2.0.0" affects >= 1.3.24, < 2.0.0).
+# Without it the feed reports "< 2.0.0" and wrongly marks versions
+# below 1.3.24 as affected.
+INTRODUCED_BEFORE_RE = re.compile(
+    r"(" + VERSION_TOKEN + r")\s+(?:before|prior to|earlier than)"
+    r"\s+(?:version\s+)?(" + VERSION_TOKEN + r")", re.I)
+INTRODUCED_THROUGH_RE = re.compile(
+    r"(" + VERSION_TOKEN + r")\s+(?:through|up to)"
+    r"\s+(?:version\s+)?(" + VERSION_TOKEN + r")", re.I)
+
+
 def parse_fixed_affected(desc):
-    """Derive (affected, fixed_in) from a free-text description.
+    """Derive (affected, fixed_in, fixed_branches) from a free-text
+    description.
 
     fixed_in is the first version NOT affected. NVD/CNA descriptions state
     it as "before X" / "prior to X" (X is the first fixed version) or
     explicitly as "fixed in X". When several branches are named
     ("before 2.11.62, 3.x before 3.7.18", or one "before" introducing a
     list, "before 1.123.96, 2.47.6, 2.48.3, and 3.2.2"), fixed_in is the
-    highest bound (the current line's fix); older branches are visible in
-    the summary. Taking only the first version of a list is unsafe: the
-    remediation "upgrade to 1.123.96 or later" would bless 2.47.5, which
-    predates its branch's fix (2.47.6).
+    highest bound (the current line's fix) and fixed_branches is the
+    sorted list of every branch's fix, so the remediation can name
+    each branch instead of only the highest. Taking only the first
+    version of a list is unsafe: the remediation "upgrade to 1.123.96
+    or later" would bless 2.47.5, which predates its branch's fix
+    (2.47.6). When one branch names its lower bound ("Kestra 1.3.24
+    before 2.0.0"), affected keeps it (">= 1.3.24, < 2.0.0"); with
+    several branches the range is ambiguous and only the upper bound
+    is kept.
     "through X" / "X and earlier" mean X is still vulnerable, so fixed_in
     stays unknown. Nothing is invented: no bound, no fixed_in.
     """
@@ -420,12 +498,21 @@ def parse_fixed_affected(desc):
         cands.extend(_collect_versions(pat, desc))
     cands.extend(_collect_versions(BEFORE_RE, desc))
     fixed = _highest(cands)
+    branches = _sort_versions(cands) or None
     if fixed:
-        return f"< {fixed}", fixed
+        affected = f"< {fixed}"
+        if branches and len(branches) == 1:
+            m = INTRODUCED_BEFORE_RE.search(desc)
+            if m and m.group(2) == fixed:
+                affected = f">= {m.group(1)}, < {fixed}"
+        return affected, fixed, branches
     m = THROUGH_RE.search(desc) or EARLIER_RE.search(desc)
     if m:
-        return f"<= {m.group(1)}", None
-    return None, None
+        intro = INTRODUCED_THROUGH_RE.search(desc)
+        if intro and intro.group(2) == m.group(1):
+            return f">= {intro.group(1)}, <= {m.group(1)}", None, None
+        return f"<= {m.group(1)}", None, None
+    return None, None, None
 
 
 def _short(text, limit):
@@ -447,13 +534,22 @@ def first_sentence(text, limit=140):
     return _short(head, limit) or None
 
 
-def derive_remediation(fixed_in, kev, severity, workaround, links):
-    """Remediation comes only from source data. Never invent a fix."""
+def derive_remediation(fixed_in, kev, severity, workaround, links,
+                       fixed_branches=None):
+    """Remediation comes only from source data. Never invent a fix.
+    When several release branches name a fix, the text names each
+    branch: "Upgrade to 3.2.2 or later" alone would tell a 2.x user
+    to move to 3.2.2 (or wrongly bless 2.47.0, which predates its
+    branch's fix 2.47.6)."""
     if fixed_in:
         action = ("upgrade_urgent"
                   if (kev or severity == "CRITICAL") else "upgrade")
+        text = f"Upgrade to {fixed_in} or later."
+        others = [b for b in (fixed_branches or []) if b != fixed_in]
+        if others:
+            text += f" Also fixed in {', '.join(others)}."
         return {"action": action,
-                "text": f"Upgrade to {fixed_in} or later.",
+                "text": text,
                 "workaround": workaround,
                 "links": links}
     if workaround:
@@ -470,7 +566,8 @@ def derive_remediation(fixed_in, kev, severity, workaround, links):
 
 def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
                  kev, title, summary, affected, fixed_in, latest_release,
-                 workaround, links, published, first_seen, references):
+                 workaround, links, published, first_seen, references,
+                 fixed_branches=None):
     return {
         "id": adv_id,
         "aliases": sorted(set(aliases or [])),
@@ -483,9 +580,10 @@ def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
         "summary": _short(summary, 300),
         "affected": affected,
         "fixed_in": fixed_in,
+        "fixed_branches": fixed_branches,
         "latest_release": latest_release,
         "remediation": derive_remediation(fixed_in, kev, severity,
-                                          workaround, links),
+                                          workaround, links, fixed_branches),
         "published": published,
         "first_seen": first_seen,
         "last_seen": first_seen,
@@ -504,7 +602,8 @@ def refresh_remediation(adv):
     links = adv["remediation"].get("links", []) if adv.get("remediation") else []
     adv["remediation"] = derive_remediation(
         adv.get("fixed_in"), adv.get("kev"), adv.get("severity"),
-        adv.get("remediation", {}).get("workaround"), links)
+        adv.get("remediation", {}).get("workaround"), links,
+        adv.get("fixed_branches"))
 
 
 def en_description(cve):
@@ -530,6 +629,13 @@ def cpe_products(cve):
     def walk(nodes):
         for node in nodes or []:
             for m in node.get("cpeMatch", []) or []:
+                # A cpeMatch with vulnerable: false is a platform the
+                # app runs on, not a vulnerable product; it must not
+                # become a CPE hit for that platform's app. Child
+                # nodes are still traversed (an affected product can
+                # sit below a non-vulnerable platform node).
+                if m.get("vulnerable", True) is False:
+                    continue
                 parts = m.get("criteria", "").split(":")
                 if len(parts) >= 5:
                     products.add(norm(parts[4]))
@@ -591,10 +697,18 @@ def load_inventory(releases_file, root):
 
 
 def app_key(a):
-    """Map key for latest.json. app_reference when present; the repo slug
-    is the documented fallback for the entries that have no app_reference
-    in releases.yml (13 Pangolin-family sub-entries)."""
-    return a.get("app_reference") or a.get("repo_slug") or a.get("repo")
+    """Map key for latest.json. app_reference when present; the full
+    repo (owner/slug) is the fallback for the entries that have no
+    app_reference in releases.yml (13 Pangolin-family sub-entries).
+    The repo slug alone is not unique: alpha/agent and beta/agent
+    would collide on "agent", share one entry, and apply one repo's
+    release to the other's advisory. Platform entries for the same
+    full repo (the fosrl/apple iOS/macOS pair) still share a key, as
+    before. Changing the fallback migrates those keys (the next run's
+    inventory_delta records the old slug keys removed and the full
+    repo keys added); none of them has an advisory today, so nothing
+    is archived by the migration."""
+    return a.get("app_reference") or a.get("repo") or a.get("repo_slug")
 
 
 def build_indexes(apps):
@@ -616,12 +730,9 @@ def build_indexes(apps):
 
 # ------------------------------------------------------------------ sources
 
-def fetch_nvd(start, end, api_key=None):
-    params = {
-        "pubStartDate": start.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
-        "pubEndDate": end.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
-        "resultsPerPage": 2000, "startIndex": 0,
-    }
+def _nvd_query(params, api_key):
+    """One NVD query (publication or modification window), paginated.
+    Returns the vulnerability items."""
     headers = dict(UA)
     if api_key:
         headers["apiKey"] = api_key
@@ -636,6 +747,69 @@ def fetch_nvd(start, end, api_key=None):
         params["startIndex"] = len(out)
         time.sleep(0.5 if api_key else 7)
     return out
+
+
+def fetch_nvd(start, end, api_key=None):
+    params = {
+        "pubStartDate": start.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+        "pubEndDate": end.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+        "resultsPerPage": 2000, "startIndex": 0,
+    }
+    return _nvd_query(params, api_key)
+
+
+def fetch_nvd_modified(start, end, api_key=None):
+    """NVD records MODIFIED in the window (lastModStartDate /
+    lastModEndDate). The publication pull only sees a CVE on its
+    publication day: a CVE NVD rejects the next day, or one that
+    gains its first usable CPE after publication, is never re-fetched
+    and stays open (or stays missed). Same shape as fetch_nvd."""
+    params = {
+        "lastModStartDate": start.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+        "lastModEndDate": end.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+        "resultsPerPage": 2000, "startIndex": 0,
+    }
+    return _nvd_query(params, api_key)
+
+
+def reconcile_nvd_modified(mod_vulns, pub_ids, tracked_ids, apps, by_key,
+                           terms, run_date, ignore, incoming, review,
+                           withdrawn_ids):
+    """Reconcile NVD records modified in the run window against the
+    publication pull. Returns the count reconciled (a rejection
+    applied or a match admitted).
+
+    Publication date and modification date stay distinct: a CVE
+    published before the window but modified in it is evaluated here,
+    not in the publication pull. A CVE already in the publication
+    pull is skipped (it was evaluated there). A tracked CVE that NVD
+    now marks Rejected is withdrawn; any other modified CVE is
+    re-matched, so one that gains its first usable CPE (or a repo
+    reference) after publication is admitted, and a tracked one whose
+    match strengthened upgrades its confidence via merge_into."""
+    reconciled = 0
+    for item in mod_vulns or []:
+        cve = item.get("cve", {})
+        cid = cve.get("id")
+        if not cid or cid in pub_ids:
+            continue
+        if cve.get("vulnStatus") == "Rejected":
+            if cid in tracked_ids:
+                withdrawn_ids.add(cid)
+                reconciled += 1
+            continue
+        hits, mod_review, mod_rejected = match_nvd(
+            [item], apps, by_key, terms, run_date, ignore)
+        for (mcid, mkey), madv in hits.items():
+            if (mcid, mkey) in incoming:
+                merge_into(incoming[(mcid, mkey)], madv, run_date)
+            else:
+                incoming[(mcid, mkey)] = madv
+            reconciled += 1
+        for k, r in mod_review.items():
+            review.setdefault(k, r)
+        withdrawn_ids |= mod_rejected
+    return reconciled
 
 
 def fetch_kev():
@@ -733,6 +907,27 @@ def fetch_ghsa(owner, repo, token, timeout=30):
     return items, None
 
 
+def fetch_repo_private(owner, repo, token, timeout=30):
+    """True when the repo is private, False when public, None when the
+    check failed. A private repo's published advisories are not public,
+    so they must not enter the public feed. (The workflow's
+    GITHUB_TOKEN is scoped to its own repo, so a private catalogue
+    repo 404s on the advisories call already; this covers a run with
+    a broader token.)"""
+    headers = {"Accept": "application/vnd.github+json",
+               "Authorization": f"Bearer {token}", "User-Agent": UA["User-Agent"]}
+    try:
+        _count_gh_request()
+        r = requests.get(REPO_URL.format(owner=owner, repo=repo),
+                         headers=headers, timeout=timeout)
+        if r.status_code == 404:
+            return None
+        r.raise_for_status()
+        return bool(r.json().get("private"))
+    except Exception:
+        return None
+
+
 def _link_next(link_header):
     """The rel="next" URL from a GitHub Link header, or None."""
     if not link_header:
@@ -784,6 +979,42 @@ def fetch_latest_release(owner, repo, include_prereleases, token,
 
 # ------------------------------------------------------------------ matching
 
+# Words that can precede a product name without being part of it
+# ("The Traefik dashboard", "In Nextcloud"): a capitalised word that
+# is one of these does not make the term a qualified product name.
+QUALIFIED_STOPWORDS = {
+    "the", "a", "an", "in", "on", "for", "with", "this", "that", "it",
+    "its", "their", "his", "her", "of", "to", "by", "and", "or", "from",
+    "at", "as", "is", "are", "was", "were", "be", "been", "has", "have",
+    "had", "not", "no", "after", "before", "when", "while", "if",
+}
+# A term followed by one of these (and possessed by the subject
+# product) is a component of that product, not the product itself.
+COMPONENT_WORDS = {"integration", "component", "module", "extension",
+                   "connector", "adapter"}
+
+
+def _word_before(text, pos):
+    """The word immediately before position pos in text (original
+    case), or None when there is none or the previous token is a
+    sentence terminator. Dotted tokens ("PluginUs.Net") count as one
+    word."""
+    i = pos - 1
+    while i >= 0 and text[i] == " ":
+        i -= 1
+    if i < 0 or text[i] in ".!?:;\n":
+        return None
+    j = i
+    while j >= 0 and (text[j].isalnum() or text[j] in "._-"):
+        j -= 1
+    return text[j + 1:i + 1]
+
+
+def _words_after(desc_norm, pos, count=3):
+    """The next `count` words of the normalised description after pos."""
+    return re.findall(r"[a-z0-9]+", desc_norm[pos:])[:count]
+
+
 def _combined_regex(terms):
     """One alternation regex over all terms, longest first so the longest
     term wins at a position. Terms are [a-z0-9 ] only, so no escaping
@@ -821,6 +1052,12 @@ def match_nvd(vulns, apps, by_key, terms, run_date, ignore):
                     a.get("app_reference")):
             if raw and "." in raw:
                 dotted_names.setdefault(app_key(a), set()).add(raw.lower())
+    # Per-app term sets (for the qualified-name / hyphen guards below):
+    # app key -> the app's own description terms.
+    app_terms = {}
+    for term, term_apps in match_terms.items():
+        for a in term_apps:
+            app_terms.setdefault(app_key(a), set()).add(term)
 
     def ignored(cid, key):
         return (cid, key) in ignore
@@ -833,7 +1070,7 @@ def match_nvd(vulns, apps, by_key, terms, run_date, ignore):
         if k in hits:
             return
         sev, score = nvd_severity(cve)
-        affected, fixed = parse_fixed_affected(desc)
+        affected, fixed, branches = parse_fixed_affected(desc)
         aliases = ghsa_aliases_from_refs(cve.get("references", []))
         links = [f"https://nvd.nist.gov/vuln/detail/{cid}"]
         ghsa = next((a for a in aliases if a.startswith("GHSA-")), None)
@@ -847,6 +1084,7 @@ def match_nvd(vulns, apps, by_key, terms, run_date, ignore):
             severity=sev, score=score, kev=False,
             title=first_sentence(desc) or cid,
             summary=desc, affected=affected, fixed_in=fixed,
+            fixed_branches=branches,
             latest_release=None, workaround=None, links=links,
             published=(cve.get("published") or "")[:10],
             first_seen=run_date, references=refs)
@@ -935,6 +1173,39 @@ def match_nvd(vulns, apps, by_key, terms, run_date, ignore):
                             for dn in dotted_names.get(app_key(a), ())):
                         add_review(cid, a, term, "dotted_name", cve, desc)
                         continue
+                    own = app_terms.get(app_key(a), set())
+                    # Second half of a hyphenated compound
+                    # ("custom-homepage"): a passing mention of another
+                    # product's feature, not the app. The app's own
+                    # hyphenated name is exempt: the word before the
+                    # hyphen is one of the app's own terms.
+                    if m.start() > 0 and desc_l[m.start() - 1] == "-":
+                        before = _word_before(desc_l, m.start() - 1)
+                        if before is None or before.lower() not in own:
+                            add_review(cid, a, term, "hyphen_compound",
+                                       cve, desc)
+                            continue
+                    # Part of a longer product name ("Autodesk Fusion",
+                    # "PluginUs.Net WOLF"): the term is qualified by a
+                    # capitalised word that is not the app's own name,
+                    # so the app is not the description's subject.
+                    prev = _word_before(desc, m.start())
+                    if (prev and prev[0].isupper()
+                            and prev.lower() not in QUALIFIED_STOPWORDS
+                            and prev.lower() not in own):
+                        add_review(cid, a, term, "qualified_name",
+                                   cve, desc)
+                        continue
+                    # A component of another product ("in its HedgeDoc
+                    # case-notes integration"): the term is possessed
+                    # by the subject product and followed by an
+                    # integration/component word.
+                    if prev and prev.lower() in ("its", "their"):
+                        after = _words_after(desc_norm, term_end, 3)
+                        if any(w in COMPONENT_WORDS for w in after):
+                            add_review(cid, a, term, "component_mention",
+                                       cve, desc)
+                            continue
                     cands.append((m.start(), len(term), term, a))
             if cands:
                 first = min(p for p, _, _, _ in cands)
@@ -1042,16 +1313,27 @@ def apps_by_key_map(apps):
     return out
 
 
+# Confidence order (strongest evidence first). A merge never
+# downgrades an advisory's confidence, but it upgrades it when a
+# stronger source confirms the same (CVE, app): an NVD text hit that
+# gains a repo-level OSV record, or a CVE that gains its first usable
+# CPE after publication, is a repo/cpe hit, not a text one.
+_CONF_ORDER = {"text": 1, "product": 2, "ghsa": 3, "repo": 4, "cpe": 5}
+
+
 def merge_into(existing, incoming, run_date):
     """Merge an incoming advisory into an existing open one.
 
     Only fills unknowns and unions aliases/references/links; a known
     severity/score is never overwritten. fixed_in takes the higher of the
     two when both are set (multi-branch advisories name several fixed
-    versions; the highest is the current line's fix). Returns True when
-    any material field changed (latest_release refreshes and last_seen
-    do not count)."""
+    versions; the highest is the current line's fix), and
+    fixed_branches is the union of both branch lists. Confidence only
+    ever upgrades (see _CONF_ORDER). Returns True when any material
+    field changed (latest_release refreshes and last_seen do not
+    count)."""
     changed = False
+    fix_changed = False
 
     def fill(field):
         nonlocal changed
@@ -1066,20 +1348,41 @@ def merge_into(existing, incoming, run_date):
         if not existing.get("fixed_in"):
             existing["fixed_in"] = incoming["fixed_in"]
             changed = True
+            fix_changed = True
         elif existing["fixed_in"] != incoming["fixed_in"]:
             c = version_cmp(incoming["fixed_in"], existing["fixed_in"])
             if c == 1:
                 existing["fixed_in"] = incoming["fixed_in"]
                 changed = True
+                fix_changed = True
+    if incoming.get("fixed_branches"):
+        merged = _sort_versions(
+            list(existing.get("fixed_branches") or []) +
+            list(incoming["fixed_branches"]))
+        if merged != (existing.get("fixed_branches") or []):
+            existing["fixed_branches"] = merged
+            changed = True
     if incoming.get("affected"):
         if not existing.get("affected"):
             existing["affected"] = incoming["affected"]
             changed = True
-        elif changed and existing.get("fixed_in"):
-            # fixed_in was just raised: the affected bound moves with it,
-            # unless the incoming range is a precise GHSA-style range.
-            if "," not in incoming["affected"]:
+        elif fix_changed and existing.get("fixed_in"):
+            # fixed_in was just raised: the affected bound moves with
+            # it. A severity-only fill must not rewrite the range, and
+            # a precise stored range (it carries a lower bound) keeps
+            # that bound; only the upper bound moves.
+            stored = existing.get("affected") or ""
+            if "," in stored:
+                lower = stored.split(",", 1)[0].strip()
+                existing["affected"] = (f"{lower}, "
+                                        f"< {existing['fixed_in']}")
+            else:
                 existing["affected"] = f"< {existing['fixed_in']}"
+    if incoming.get("confidence") and _CONF_ORDER.get(
+            incoming["confidence"], 0) > _CONF_ORDER.get(
+            existing.get("confidence"), 0):
+        existing["confidence"] = incoming["confidence"]
+        changed = True
     old_aliases = set(existing.get("aliases", []) or [])
     new_aliases = old_aliases | set(incoming.get("aliases", []) or [])
     if new_aliases != old_aliases:
@@ -1125,6 +1428,16 @@ def recompute_entry(entry):
                                reverse=True)
 
 
+def _kev_current(entry, run_date):
+    """True when a KEV entry was already in the catalogue on the run
+    date. dateAdded is when CISA added it; flagging it earlier would
+    assign later KEV membership to an earlier run (and inflate that
+    run's historical KEV counts). A missing dateAdded is treated as
+    current (the safe default for a malformed entry)."""
+    added = (entry.get("dateAdded") or "")[:10]
+    return not added or added <= run_date
+
+
 def osv_to_advisory(rec, adv_id, ghsa_ids, cve_ids, package_name, run_date,
                     kev_by_id):
     affected, fixed = osv_fixed_affected(rec, package_name)
@@ -1140,7 +1453,8 @@ def osv_to_advisory(rec, adv_id, ghsa_ids, cve_ids, package_name, run_date,
     for r in rec.get("references", []) or []:
         if r.get("type") == "ADVISORY" and r.get("url") not in links:
             links.append(r["url"])
-    kev = adv_id in kev_by_id
+    kev = adv_id in kev_by_id and _kev_current(kev_by_id[adv_id],
+                                               run_date)
     if kev:
         refs["kev"] = KEV_CATALOG_URL
         links.append(KEV_CATALOG_URL)
@@ -1150,7 +1464,9 @@ def osv_to_advisory(rec, adv_id, ghsa_ids, cve_ids, package_name, run_date,
         severity=sev, score=score, kev=kev,
         title=rec.get("summary") or adv_id,
         summary=rec.get("details") or rec.get("summary") or "",
-        affected=affected, fixed_in=fixed, latest_release=None,
+        affected=affected, fixed_in=fixed,
+        fixed_branches=[fixed] if fixed else None,
+        latest_release=None,
         workaround=None, links=links,
         published=(rec.get("published") or "")[:10],
         first_seen=run_date, references=refs)
@@ -1202,7 +1518,8 @@ def ghsa_to_advisory(item, run_date, kev_by_id):
     if cve_id:
         refs["nvd"] = f"https://nvd.nist.gov/vuln/detail/{cve_id}"
         links.append(refs["nvd"])
-    kev = adv_id in kev_by_id
+    kev = adv_id in kev_by_id and _kev_current(kev_by_id[adv_id],
+                                               run_date)
     if kev:
         refs["kev"] = KEV_CATALOG_URL
         links.append(KEV_CATALOG_URL)
@@ -1211,7 +1528,9 @@ def ghsa_to_advisory(item, run_date, kev_by_id):
         source="ghsa", confidence="ghsa", severity=sev, score=score,
         kev=kev, title=item.get("summary") or adv_id,
         summary=item.get("description") or "",
-        affected=affected, fixed_in=fixed, latest_release=None,
+        affected=affected, fixed_in=fixed,
+        fixed_branches=[fixed] if fixed else None,
+        latest_release=None,
         workaround=None, links=links,
         published=(item.get("published_at") or "")[:10],
         first_seen=run_date, references=refs)
@@ -1221,11 +1540,15 @@ def _same_material(a, b):
     """True when two advisory records agree on every field that would
     justify reopening an archived advisory. History fields (first_seen,
     last_seen, status, archived_*, latest_release, references, links)
-    do not count: the archived copy keeps its own."""
+    do not count: the archived copy keeps its own. Confidence does not
+    count either: stronger evidence for the same advisory is not a
+    reason to reopen an archived one."""
     for f in ("severity", "score", "title", "summary", "fixed_in",
               "affected", "kev"):
         if a.get(f) != b.get(f):
             return False
+    if (a.get("fixed_branches") or []) != (b.get("fixed_branches") or []):
+        return False
     return set(a.get("aliases", []) or []) == set(b.get("aliases", []) or [])
 
 
@@ -1358,7 +1681,7 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
               run_date, start_index, withdrawn_ids):
     """Scan repos[start_index:] for GHSA advisories, resuming from a
     saved cursor. Returns (count, error, next_index, repos_scanned,
-    budget_hit).
+    budget_hit, private_skipped).
 
     The Actions token allows 1,000 REST requests/hour and the catalogue
     has 1,148 repos, so one run cannot cover the whole list: the scan
@@ -1368,10 +1691,18 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
     the next run retries it. A repo counts as scanned only when
     fetch_ghsa returns no error; partial items from a failed page are
     still merged (they are real advisories) but the cursor stays on
-    that repo."""
+    that repo. Only published and withdrawn items are merged: a draft
+    or closed advisory is unpublished and must not reach the public
+    feed (the request carries no state filter because that would drop
+    the withdrawn items the withdrawal branch needs). A private repo's
+    published advisories are not public either, so a repo that returns
+    items has its visibility checked first; a failed visibility check
+    stops the scan like any other error (the cursor stays on the
+    repo)."""
     ghsa_count = 0
     ghsa_error = None
     budget_hit = False
+    private_skipped = 0
     idx = start_index
     while idx < len(repos):
         if GH_API_REQUESTS["count"] >= GHSA_REQUEST_BUDGET:
@@ -1379,8 +1710,24 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
             break
         owner, slug = repos[idx]
         items, err = fetch_ghsa(owner, slug, token)
-        ghsa_count += len(items)
+        if items:
+            private = fetch_repo_private(owner, slug, token)
+            if private is None:
+                ghsa_error = (f"GHSA visibility check failed for "
+                              f"{owner}/{slug}")
+                print(f"GHSA stopped: {ghsa_error}")
+                break
+            if private:
+                # Private advisories are never public: skip the repo's
+                # items and advance (there is nothing to retry).
+                private_skipped += len(items)
+                idx += 1
+                continue
         for item in items:
+            state = item.get("state")
+            if state not in (None, "published", "withdrawn"):
+                continue  # draft/closed: unpublished, not for the feed
+            ghsa_count += 1
             ghsa_id = item.get("ghsa_id")
             cve_id = item.get("cve_id")
             adv_id = cve_id or ghsa_id
@@ -1409,7 +1756,8 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
         idx += 1
         if (idx - start_index) % 200 == 0:
             print(f"  ghsa: {idx}/{len(repos)} repos")
-    return ghsa_count, ghsa_error, idx, idx - start_index, budget_hit
+    return (ghsa_count, ghsa_error, idx, idx - start_index, budget_hit,
+            private_skipped)
 
 
 def _kev_hits_for(vendor, prod, by_key):
@@ -1524,6 +1872,7 @@ def main() -> int:
     print(f"ignore list: {len(ignore)} entries")
 
     # ---- NVD ----
+    api_key = os.environ.get("NVD_API_KEY") or None
     if args.from_file:
         vulns = json.loads(Path(args.from_file).read_text())
         vulns = [v for v in vulns
@@ -1532,7 +1881,6 @@ def main() -> int:
                  < win_end.date().isoformat()]
         print(f"NVD from file: {args.from_file} ({len(vulns)} in window)")
     else:
-        api_key = os.environ.get("NVD_API_KEY") or None
         vulns = fetch_nvd(win_start, win_end, api_key)
         print(f"NVD pulled: {len(vulns)} (api key: {'yes' if api_key else 'no'})")
 
@@ -1547,9 +1895,42 @@ def main() -> int:
     withdrawn_ids = set(rejected_ids)
     print(f"NVD matches: {len(incoming)}  review candidates: {len(review)}")
 
-    # KEV flag on NVD hits, and KEV-direct hits.
+    # ---- NVD modifications (live runs only) ----
+    # A CVE NVD rejects after its publication day, or one that gains
+    # its first usable CPE after publication, is invisible to the
+    # publication pull. The modification pull (same window, by
+    # lastMod date) reconciles those against the tracked ids. A
+    # --from-file backfill skips it: the saved pull is the snapshot
+    # being replayed, and the live modification query would make the
+    # replay non-deterministic. On failure the run continues without
+    # it (the publication pull is the primary source).
+    nvd_modified_checked = 0
+    nvd_modified_reconciled = 0
+    if not args.from_file:
+        try:
+            mod_vulns = fetch_nvd_modified(win_start, win_end, api_key)
+            nvd_modified_checked = len(mod_vulns)
+        except Exception as exc:
+            print(f"NVD modification pull failed ({exc}); "
+                  f"continuing without it")
+            mod_vulns = []
+        if mod_vulns:
+            pub_ids = {v["cve"]["id"] for v in vulns}
+            tracked_ids = {a["id"] for e in state["apps"].values()
+                           for a in e.get("open", []) + e.get("archived", [])}
+            nvd_modified_reconciled = reconcile_nvd_modified(
+                mod_vulns, pub_ids, tracked_ids, apps, by_key, terms,
+                run_date, ignore, incoming, review, withdrawn_ids)
+            print(f"NVD modified: {nvd_modified_checked} in window, "
+                  f"{nvd_modified_reconciled} reconciled")
+
+    # KEV flag on NVD hits, and KEV-direct hits. A KEV entry is only
+    # flagged when it was already in the catalogue on the run date
+    # (see _kev_current): flagging CVE-2026-125160 (added 30 Nov) in
+    # the 24 Nov backfill run assigned later KEV membership to an
+    # earlier run and inflated its historical KEV counts.
     for (cid, key), adv in list(incoming.items()):
-        if cid in kev_by_id:
+        if cid in kev_by_id and _kev_current(kev_by_id[cid], run_date):
             adv["kev"] = True
             adv["references"]["kev"] = KEV_CATALOG_URL
             if KEV_CATALOG_URL not in adv["remediation"]["links"]:
@@ -1557,6 +1938,8 @@ def main() -> int:
             refresh_remediation(adv)
     for v in kev_list:
         cid = v["cveID"]
+        if not _kev_current(v, run_date):
+            continue  # not in KEV yet on the run date
         vendor, prod = norm(v.get("vendorProject", "")), norm(v.get("product", ""))
         if (vendor, prod) in KEV_EXCLUDE:
             continue
@@ -1713,6 +2096,7 @@ def main() -> int:
     token = os.environ.get("GITHUB_TOKEN") or None
     ghsa_checked, ghsa_error, ghsa_count = False, None, 0
     ghsa_repos_scanned, ghsa_next_index, ghsa_budget_hit = 0, 0, False
+    ghsa_private_skipped = 0
     if token and not args.no_ghsa:
         ghsa_checked = True
         repos = sorted({(a["owner"], a["repo_slug"]) for a in apps
@@ -1724,7 +2108,7 @@ def main() -> int:
         if start_index >= len(repos):
             start_index = 0
         (ghsa_count, ghsa_error, ghsa_next_index, ghsa_repos_scanned,
-         ghsa_budget_hit) = scan_ghsa(
+         ghsa_budget_hit, ghsa_private_skipped) = scan_ghsa(
             repos, token, apps_by_repo, ignore, incoming, kev_by_id,
             run_date, start_index, withdrawn_ids)
         if ghsa_next_index >= len(repos):
@@ -1783,9 +2167,11 @@ def main() -> int:
 
     # KEV post-pass: an open advisory that enters KEV later gets its flag
     # (it is not in today's NVD intake, so the merge above never sees it).
+    # Only when the entry was already in KEV on the run date (thread 15).
     for key, entry in state["apps"].items():
         for adv in entry.get("open", []):
-            if adv["id"] in kev_by_id and not adv.get("kev"):
+            if (adv["id"] in kev_by_id and not adv.get("kev")
+                    and _kev_current(kev_by_id[adv["id"]], run_date)):
                 adv["kev"] = True
                 adv["references"]["kev"] = KEV_CATALOG_URL
                 if KEV_CATALOG_URL not in adv["remediation"]["links"]:
@@ -1902,6 +2288,8 @@ def main() -> int:
             # File name only: never record a local absolute path in a
             # file destined for a public repo.
             "nvd_file": Path(args.from_file).name if args.from_file else None,
+            "nvd_modified_checked": nvd_modified_checked,
+            "nvd_modified_reconciled": nvd_modified_reconciled,
             "kev_entries": len(kev_list),
             "osv_queried": osv_queried,
             "osv_records_in_window": osv_in_window,
@@ -1911,6 +2299,7 @@ def main() -> int:
             "ghsa_repos_scanned": ghsa_repos_scanned,
             "ghsa_next_index": ghsa_next_index,
             "ghsa_budget_hit": ghsa_budget_hit,
+            "ghsa_private_skipped": ghsa_private_skipped,
         },
         "inventory": {"source": "config/releases.yml", "apps": len(apps)},
         "inventory_delta": {"added": added, "removed": removed},

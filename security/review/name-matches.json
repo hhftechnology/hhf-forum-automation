@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T15:55:18Z",
+  "generated_at": "2026-12-01T16:38:32Z",
   "matches": [
     {
       "app": "WordPress",
@@ -141,6 +141,16 @@
       "repo": "haproxy/haproxy",
       "summary": "A flaw was found in OpenShift Router. The regular expression used to validate the haproxy.router.openshift.io/hsts_header route annotation matches the whitespace character class, which includes\u2026",
       "term": "haproxy"
+    },
+    {
+      "app": "Ansible",
+      "app_reference": "ansible",
+      "cve": "CVE-2026-105929",
+      "published": "2026-11-18",
+      "reason": "hyphen_compound",
+      "repo": "ansible/ansible",
+      "summary": "A path traversal vulnerability (CWE-22) was found in ansible-core's ansible-galaxy role installation. An explicit role \"name\" taken from a role's meta/requirements.yml is used to construct the\u2026",
+      "term": "ansible"
     },
     {
       "app": "WordPress",
@@ -1323,6 +1333,16 @@
       "term": "wordpress"
     },
     {
+      "app": "Ansible",
+      "app_reference": "ansible",
+      "cve": "CVE-2026-130644",
+      "published": "2026-11-18",
+      "reason": "hyphen_compound",
+      "repo": "ansible/ansible",
+      "summary": "A path traversal flaw was found in ansible-core. When installing a collection with ansible-galaxy collection install, the install destination directory is derived from the namespace and name fields\u2026",
+      "term": "ansible"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-130805",
@@ -1753,16 +1773,6 @@
       "term": "wordpress"
     },
     {
-      "app": "Games on Whales",
-      "app_reference": "games-on-whales",
-      "cve": "CVE-2026-134128",
-      "published": "2026-11-25",
-      "reason": "passing_mention",
-      "repo": "games-on-whales/wolf",
-      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net WOLF bulk-editor allows Stored XSS.This issue affects WOLF: from n/a through 1.1.2.",
-      "term": "wolf"
-    },
-    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-134173",
@@ -1870,6 +1880,16 @@
       "reason": "passing_mention",
       "repo": "webmin/webmin",
       "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-server/edit_browser.cgi that allows attackers with write access to LDAP entry attributes to inject script by storing\u2026",
+      "term": "webmin"
+    },
+    {
+      "app": "Webmin",
+      "app_reference": "webmin",
+      "cve": "CVE-2026-134438",
+      "published": "2026-11-25",
+      "reason": "hyphen_compound",
+      "repo": "webmin/webmin",
+      "summary": "Webmin through 2.670 contains an insecure download vulnerability in webmin/upgrade.cgi, cluster-webmin/upgrade.cgi and cluster-usermin/upgrade.cgi that fetches upgrade packages over plaintext HTTP\u2026",
       "term": "webmin"
     },
     {
@@ -3133,6 +3153,16 @@
       "term": "wordpress"
     },
     {
+      "app": "Nginx Proxy Manager",
+      "app_reference": "nginx-proxy-manager",
+      "cve": "CVE-2026-137182",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "NginxProxyManager/nginx-proxy-manager",
+      "summary": "Tinyauth is an authentication and authorization server. From 5.0.5 until 5.2.0, the /api/auth/nginx endpoint trusts a client-supplied X-Original-URL header when selecting application access controls\u2026",
+      "term": "nginx proxy manager"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-137280",
@@ -3253,16 +3283,6 @@
       "term": "bazarr"
     },
     {
-      "app": "HedgeDoc",
-      "app_reference": "hedgedoc",
-      "cve": "CVE-2026-137888",
-      "published": "2026-11-27",
-      "reason": "passing_mention",
-      "repo": "hedgedoc/hedgedoc",
-      "summary": "Flowintel contains a Server-Side Request Forgery (SSRF) vulnerability in its HedgeDoc case-notes integration. When a user with editor or administrator privileges associates a HedgeDoc URL with a\u2026",
-      "term": "hedgedoc"
-    },
-    {
       "app": "n8n",
       "app_reference": "n8n",
       "cve": "CVE-2026-137958",
@@ -3343,6 +3363,16 @@
       "term": "outline"
     },
     {
+      "app": "TaskView",
+      "app_reference": "taskview",
+      "cve": "CVE-2026-138076",
+      "published": "2026-11-28",
+      "reason": "qualified_name",
+      "repo": "gimanh/taskview-community",
+      "summary": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the file api/src/tv-modules/auth/AuthController.ts of the component Magic-link\u2026",
+      "term": "taskview community"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-138113",
@@ -3361,6 +3391,16 @@
       "repo": "postalserver/postal",
       "summary": "POSTAL 2 before build 26810491 contains a sandbox escape vulnerability that allows malicious Steam Workshop mods to execute code by calling ConsoleCommand with a start file URI. Attackers can ship a\u2026",
       "term": "postal"
+    },
+    {
+      "app": "MeshCentral",
+      "app_reference": "meshcentral",
+      "cve": "CVE-2026-138308",
+      "published": "2026-11-29",
+      "reason": "qualified_name",
+      "repo": "ylianst/meshcentral",
+      "summary": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a manipulation of the argument\u2026",
+      "term": "meshcentral"
     },
     {
       "app": "Pterodactyl",
@@ -3543,6 +3583,16 @@
       "term": "postiz"
     },
     {
+      "app": "Melody Auth",
+      "app_reference": "melody-auth",
+      "cve": "CVE-2026-141334",
+      "published": "2026-12-01",
+      "reason": "qualified_name",
+      "repo": "valuemelody/melody-auth",
+      "summary": "ValueMelody melody-auth through 1.3.8 contains a privilege escalation vulnerability in impersonateUser that allows users with a limited impersonation role to impersonate super_admin accounts. When\u2026",
+      "term": "melody auth"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-27431",
@@ -3621,6 +3671,26 @@
       "repo": "wordpress/wordpress",
       "summary": "The Warehouse Cargo theme for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 2.7.4 via the warehouse_cargo_install_and_activate_plugin() AJAX handler. The handler\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "Ansible",
+      "app_reference": "ansible",
+      "cve": "CVE-2026-84503",
+      "published": "2026-11-09",
+      "reason": "dotted_name",
+      "repo": "ansible/ansible",
+      "summary": "A flaw was found in ansible-core's ansible.builtin.git module. The module invokes git (ls-remote, clone, fetch) with the repository URL as a positional argument and without a \"--\" separator, so a\u2026",
+      "term": "ansible"
+    },
+    {
+      "app": "Ansible",
+      "app_reference": "ansible",
+      "cve": "CVE-2026-84503",
+      "published": "2026-11-09",
+      "reason": "hyphen_compound",
+      "repo": "ansible/ansible",
+      "summary": "A flaw was found in ansible-core's ansible.builtin.git module. The module invokes git (ls-remote, clone, fetch) with the repository URL as a positional argument and without a \"--\" separator, so a\u2026",
+      "term": "ansible"
     },
     {
       "app": "WordPress",

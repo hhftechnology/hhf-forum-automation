@@ -1,7 +1,7 @@
 {
   "archived": [],
   "date": "2026-11-29",
-  "generated_at": "2026-12-01T15:54:54Z",
+  "generated_at": "2026-12-01T16:37:57Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -12,40 +12,6 @@
   },
   "new": [
     {
-      "affected": "<= 1.3.1",
-      "aliases": [],
-      "app_reference": "meshcentral",
-      "archive_reason": null,
-      "archived_at": null,
-      "confidence": "text",
-      "first_seen": "2026-11-29",
-      "fixed_in": null,
-      "id": "CVE-2026-138308",
-      "kev": false,
-      "last_seen": "2026-11-29",
-      "latest_release": null,
-      "published": "2026-11-29",
-      "references": {
-        "ghsa": null,
-        "kev": null,
-        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138308"
-      },
-      "remediation": {
-        "action": "monitor",
-        "links": [
-          "https://nvd.nist.gov/vuln/detail/CVE-2026-138308"
-        ],
-        "text": "No fix published yet.",
-        "workaround": null
-      },
-      "score": 2.1,
-      "severity": "LOW",
-      "source": "nvd",
-      "status": "open",
-      "summary": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a manipulation of the argument rights can lead to improper privilege management. The attack can be launched remotely. The exploit has\u2026",
-      "title": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1"
-    },
-    {
       "affected": "< 1.13.1",
       "aliases": [
         "GHSA-3W4P-RH85-RPRM"
@@ -55,6 +21,9 @@
       "archived_at": null,
       "confidence": "text",
       "first_seen": "2026-11-29",
+      "fixed_branches": [
+        "1.13.1"
+      ],
       "fixed_in": "1.13.1",
       "id": "CVE-2026-138379",
       "kev": false,
@@ -90,6 +59,7 @@
       "archived_at": null,
       "confidence": "text",
       "first_seen": "2026-11-29",
+      "fixed_branches": null,
       "fixed_in": null,
       "id": "CVE-2026-138383",
       "kev": false,
@@ -124,6 +94,7 @@
       "archived_at": null,
       "confidence": "text",
       "first_seen": "2026-11-29",
+      "fixed_branches": null,
       "fixed_in": null,
       "id": "CVE-2026-138445",
       "kev": false,
@@ -158,32 +129,36 @@
     "ghsa_checked": false,
     "ghsa_error": null,
     "ghsa_next_index": 0,
+    "ghsa_private_skipped": 0,
     "ghsa_repos_scanned": 0,
     "kev_entries": 1810,
     "nvd_file": "nvd-7d.json",
+    "nvd_modified_checked": 0,
+    "nvd_modified_reconciled": 0,
     "nvd_pulled": 138,
     "osv_queried": 1148,
     "osv_records_in_window": 0
   },
   "state_after": {
     "archived": 0,
-    "critical_open": 13,
-    "kev_open": 40,
-    "open": 247
+    "critical_open": 12,
+    "kev_open": 39,
+    "open": 241
   },
   "summary": {
     "archived": 0,
     "by_confidence": {
-      "text": 4
+      "text": 3
     },
     "kev_new": 0,
     "name_matches_by_reason": {
       "blocklist": 190,
       "hyphen_compound": 1,
+      "qualified_name": 1,
       "term_exclude": 2
     },
-    "name_matches_set_aside": 193,
-    "new": 4,
+    "name_matches_set_aside": 194,
+    "new": 3,
     "updated": 0
   },
   "updated": [],
