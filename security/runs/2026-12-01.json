@@ -1,0 +1,226 @@
+{
+  "archived": [],
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:07:50Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [
+    {
+      "affected": "<= 2026.11.0",
+      "aliases": [],
+      "app_reference": "nanoclaw",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-139887",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139887"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139887"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability was found in nanocoai NanoClaw up to 2026.11.0. This affects the function readEnvFile of the file src/env.ts of the component Lockdown. The manipulation results in improper check for unusual conditions. Attacking locally is a requirement. The exploit has been made public and could\u2026",
+      "title": "A vulnerability was found in nanocoai NanoClaw up to 2026.11.0"
+    },
+    {
+      "affected": "< 0.36.0",
+      "aliases": [],
+      "app_reference": "blocky",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-12-01",
+      "fixed_in": "0.36.0",
+      "id": "CVE-2026-139893",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139893"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139893"
+        ],
+        "text": "Upgrade to 0.36.0 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability has been found in 0xERR0R blocky up to 0.35.0. Impacted is the function configureDebugHandler of the file server/server_endpoints.go. Such manipulation leads to information disclosure. The attack may be performed from remote. Upgrading to version 0.36.0 is recommended to address\u2026",
+      "title": "A vulnerability has been found in 0xERR0R blocky up to 0.35.0"
+    },
+    {
+      "affected": "<= 6.43.1",
+      "aliases": [
+        "GHSA-JPC4-W9R8-43J3"
+      ],
+      "app_reference": "statamic",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-139978",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-JPC4-W9R8-43J3",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139978"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139978",
+          "https://github.com/advisories/GHSA-JPC4-W9R8-43J3"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability was determined in Statamic CMS up to 6.43.1. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Control Panel Files Fieldtype Handler. This manipulation causes missing authorization. The attack can be\u2026",
+      "title": "A vulnerability was determined in Statamic CMS up to 6.43.1"
+    },
+    {
+      "affected": "< 0.71.1",
+      "aliases": [],
+      "app_reference": "changedetection",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-12-01",
+      "fixed_in": "0.71.1",
+      "id": "CVE-2026-140123",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140123"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140123"
+        ],
+        "text": "Upgrade to 0.71.1 or later.",
+        "workaround": null
+      },
+      "score": 3.7,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "changedetection.io before 0.71.1 contains a missing authentication vulnerability in the static_content handler that allows unauthenticated attackers to access watch data when the password is set via SALTED_PASS. Attackers who know a watch UUID can request /static/screenshot, /static/favicon and\u2026",
+      "title": "changedetection.io before 0.71.1 contains a missing authentication vulnerability in the static_content handler that allows unauthenticated\u2026"
+    },
+    {
+      "affected": "< 2.100.0",
+      "aliases": [
+        "GHSA-WQ74-JRRV-F584"
+      ],
+      "app_reference": "borg-backup-server",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-12-01",
+      "fixed_in": "2.100.0",
+      "id": "CVE-2026-140131",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-WQ74-JRRV-F584",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140131"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140131",
+          "https://github.com/advisories/GHSA-WQ74-JRRV-F584"
+        ],
+        "text": "Upgrade to 2.100.0 or later.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability has been found in marcpope borgbackupserver up to 2.99.7. This impacts the function restoreOrphan of the file src/Controllers/RepositoryController.php. Such manipulation of the argument repo_name leads to path traversal. It is possible to launch the attack remotely. The exploit has\u2026",
+      "title": "A vulnerability has been found in marcpope borgbackupserver up to 2.99.7"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "kev_entries": 1810,
+    "nvd_file": null,
+    "nvd_pulled": 106,
+    "osv_queried": 1148,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 8,
+    "kev_open": 40,
+    "open": 251
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {},
+    "kev_new": 0,
+    "name_matches_by_reason": {
+      "blocklist": 125,
+      "subject_guard": 14,
+      "term_exclude": 1
+    },
+    "name_matches_set_aside": 140,
+    "new": 5,
+    "updated": 0
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-12-02T00:00:00Z",
+    "start": "2026-12-01T00:00:00Z"
+  }
+}

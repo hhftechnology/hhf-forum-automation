@@ -1,0 +1,50 @@
+{
+  "archived": [],
+  "date": "2026-11-30",
+  "generated_at": "2026-12-01T08:06:33Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "kev_entries": 1810,
+    "nvd_file": "nvd-7d.json",
+    "nvd_pulled": 1629,
+    "osv_queried": 1148,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 8,
+    "kev_open": 40,
+    "open": 246
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {},
+    "kev_new": 0,
+    "name_matches_by_reason": {
+      "blocklist": 2600,
+      "hyphen_compound": 3,
+      "subject_guard": 1,
+      "term_exclude": 7
+    },
+    "name_matches_set_aside": 2611,
+    "new": 0,
+    "updated": 0
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-12-01T00:00:00Z",
+    "start": "2026-11-30T00:00:00Z"
+  }
+}

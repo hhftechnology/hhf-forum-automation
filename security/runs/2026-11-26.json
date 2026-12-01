@@ -1,0 +1,2370 @@
+{
+  "archived": [],
+  "date": "2026-11-26",
+  "generated_at": "2026-12-01T08:06:09Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [
+    {
+      "affected": "< 0.76.0",
+      "aliases": [
+        "GHSA-QCPP-8VWJ-HHWR"
+      ],
+      "app_reference": "netbird",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "0.76.0",
+      "id": "CVE-2026-115576",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-QCPP-8VWJ-HHWR",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-115576"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-115576",
+          "https://github.com/advisories/GHSA-QCPP-8VWJ-HHWR"
+        ],
+        "text": "Upgrade to 0.76.0 or later.",
+        "workaround": null
+      },
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network. From versions 0.5.0 through 0.75.1, the client daemon exposes its gRPC control interface to any local process without authentication. On Linux, macOS, and FreeBSD, the interface is a Unix\u2026",
+      "title": "NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network"
+    },
+    {
+      "affected": "< 2.0.1",
+      "aliases": [
+        "GHSA-9GP7-896W-M3R7"
+      ],
+      "app_reference": "kestra",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "2.0.1",
+      "id": "CVE-2026-122263",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-9GP7-896W-M3R7",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-122263"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-122263",
+          "https://github.com/advisories/GHSA-9GP7-896W-M3R7"
+        ],
+        "text": "Upgrade to 2.0.1 or later.",
+        "workaround": null
+      },
+      "score": 2.6,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Kestra is an open-source control plane for workflows across data, infrastructure, and applications. Prior to version 2.0.1, the namespace-files export endpoint places an unvalidated namespace path segment into the Content-Disposition filename of the ZIP download. An attacker who tricks a user into\u2026",
+      "title": "Kestra is an open-source control plane for workflows across data, infrastructure, and applications"
+    },
+    {
+      "affected": "<= 2026.05-1",
+      "aliases": [],
+      "app_reference": "friendica",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": null,
+      "id": "CVE-2026-137309",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137309"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137309"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Friendica through 2026.05-1 contains an incorrect authorization vulnerability in item_edit() that allows authenticated local users to edit other authors' posts by submitting their own stored copy's post_id. Attackers can POST to /item to delete attachments and overwrite the shared body, title and\u2026",
+      "title": "Friendica through 2026.05-1 contains an incorrect authorization vulnerability in item_edit() that allows authenticated local users to edit\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": null,
+      "id": "CVE-2026-137431",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137431"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137431"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.2,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the keycloak-services component of Keycloak, which is used to handle OpenID Connect authentication flows. The issue occurs because the security check that prevents attackers from pre-seeding security parameters in a redirect URL can be bypassed by adding an extra question mark\u2026",
+      "title": "A flaw was found in the keycloak-services component of Keycloak, which is used to handle OpenID Connect authentication flows"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": null,
+      "id": "CVE-2026-137435",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the SAML identity brokering component of Keycloak. When Keycloak is configured to use a database with case-insensitive collation, it may incorrectly match a SAML subject name to an existing user account if the names differ only by case. This issue allows an attacker to log in as\u2026",
+      "title": "A flaw was found in the SAML identity brokering component of Keycloak"
+    },
+    {
+      "affected": "< 3.8.11",
+      "aliases": [
+        "GHSA-24V5-VJQF-QHV9"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.11",
+      "id": "CVE-2026-137467",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-24V5-VJQF-QHV9",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137467"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137467",
+          "https://github.com/advisories/GHSA-24V5-VJQF-QHV9"
+        ],
+        "text": "Upgrade to 3.8.11 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan before 3.8.11 uses DejaVu sync code that accepts a non-hexadecimal 40-byte remote index ID from WebDAV responses and joins it into the repository indexes path unchecked, allowing path traversal. An on-path attacker altering plaintext HTTP WebDAV sync responses can overwrite a workspace data\u2026",
+      "title": "SiYuan before 3.8.11 uses DejaVu sync code that accepts a non-hexadecimal 40-byte remote index ID from WebDAV responses and joins it into\u2026"
+    },
+    {
+      "affected": "< 3.8.11",
+      "aliases": [
+        "GHSA-6FW6-H6P3-C6GF"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.11",
+      "id": "CVE-2026-137468",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-6FW6-H6P3-C6GF",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137468"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137468",
+          "https://github.com/advisories/GHSA-6FW6-H6P3-C6GF"
+        ],
+        "text": "Upgrade to 3.8.11 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan from 3.8.0 before 3.8.11 contains a lockout bypass vulnerability that allows remote attackers to brute-force publish passwords by forging client-computable publish-auth-<ID> cookies. Attackers can compute SHA-256(ID + candidate) locally and send it on content requests like\u2026",
+      "title": "SiYuan from 3.8.0 before 3.8.11 contains a lockout bypass vulnerability that allows remote attackers to brute-force publish passwords by\u2026"
+    },
+    {
+      "affected": "< 3.8.11",
+      "aliases": [
+        "GHSA-3RVG-QXWG-F3C6"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.11",
+      "id": "CVE-2026-137469",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-3RVG-QXWG-F3C6",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137469"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137469",
+          "https://github.com/advisories/GHSA-3RVG-QXWG-F3C6"
+        ],
+        "text": "Upgrade to 3.8.11 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan 3.7.0 before 3.8.11 contains a DOM-based cross-site scripting vulnerability in the AI agent chat panel, which renders final and saved assistant replies into innerHTML without HTML sanitisation. Attackers influencing model replies via indirect prompt injection or a configured model endpoint\u2026",
+      "title": "SiYuan 3.7.0 before 3.8.11 contains a DOM-based cross-site scripting vulnerability in the AI agent chat panel, which renders final and\u2026"
+    },
+    {
+      "affected": "< 3.8.11",
+      "aliases": [
+        "GHSA-X62V-7955-XX6V"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.11",
+      "id": "CVE-2026-137470",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-X62V-7955-XX6V",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137470"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137470",
+          "https://github.com/advisories/GHSA-X62V-7955-XX6V"
+        ],
+        "text": "Upgrade to 3.8.11 or later.",
+        "workaround": null
+      },
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability that allows attackers to inject DOM event handlers by storing handler-named block attributes such as onmouseover. Attackers can share crafted .sy.zip packages or Markdown files whose attributes reach renderCustom or the\u2026",
+      "title": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability that allows attackers to inject DOM event handlers by storing\u2026"
+    },
+    {
+      "affected": "< 3.8.10",
+      "aliases": [
+        "GHSA-7258-5HPF-XQ6W"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.10",
+      "id": "CVE-2026-137471",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-7258-5HPF-XQ6W",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137471"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137471",
+          "https://github.com/advisories/GHSA-7258-5HPF-XQ6W"
+        ],
+        "text": "Upgrade to 3.8.10 or later.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan before 3.8.10 contains a cross-site scripting vulnerability where WebDAV sync error formatting skips HTML escaping for certain malformed-response errors, passing raw markup to the Electron notification renderer. A network attacker who alters a cleartext HTTP WebDAV response can inject\u2026",
+      "title": "SiYuan before 3.8.10 contains a cross-site scripting vulnerability where WebDAV sync error formatting skips HTML escaping for certain\u2026"
+    },
+    {
+      "affected": "< 3.8.10",
+      "aliases": [
+        "GHSA-WG79-89VP-F9VW"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.10",
+      "id": "CVE-2026-137472",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-WG79-89VP-F9VW",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137472"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137472",
+          "https://github.com/advisories/GHSA-WG79-89VP-F9VW"
+        ],
+        "text": "Upgrade to 3.8.10 or later.",
+        "workaround": null
+      },
+      "score": 6.8,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan from 3.6.2 before 3.8.10 contains a path traversal vulnerability that allows admin token holders to read files outside the workspace because the globalCopyFiles and workspaceCopyFiles denylist omits /home, /mnt, /media, and /snap. Attackers can copy other users' SSH authorized_keys, Docker\u2026",
+      "title": "SiYuan from 3.6.2 before 3.8.10 contains a path traversal vulnerability that allows admin token holders to read files outside the workspace\u2026"
+    },
+    {
+      "affected": "< 3.8.10",
+      "aliases": [
+        "GHSA-CVCW-64HW-HVHF"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.10",
+      "id": "CVE-2026-137473",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-CVCW-64HW-HVHF",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137473"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137473",
+          "https://github.com/advisories/GHSA-CVCW-64HW-HVHF"
+        ],
+        "text": "Upgrade to 3.8.10 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan from 3.8.6-beta.1 before 3.8.10 contains a missing authorization vulnerability that allows read-only publish users (RoleReader) to modify persistent workspace configuration via /api/system/getChangelog. Attackers can send POST requests through the publish service proxy, even anonymously when\u2026",
+      "title": "SiYuan from 3.8.6-beta.1 before 3.8.10 contains a missing authorization vulnerability that allows read-only publish users (RoleReader) to\u2026"
+    },
+    {
+      "affected": "< 3.8.10",
+      "aliases": [
+        "GHSA-4MWH-6232-9FRP"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.10",
+      "id": "CVE-2026-137474",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-4MWH-6232-9FRP",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137474"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137474",
+          "https://github.com/advisories/GHSA-4MWH-6232-9FRP"
+        ],
+        "text": "Upgrade to 3.8.10 or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan 3.8.8 before 3.8.10 contains an incorrect permission assignment vulnerability that creates workspace directories with mode 0755 and conf.json with mode 0644, exposing the cleartext AccessAuthCode administrator credential. Local users able to traverse the SiYuan user's home path can read it\u2026",
+      "title": "SiYuan 3.8.8 before 3.8.10 contains an incorrect permission assignment vulnerability that creates workspace directories with mode 0755 and\u2026"
+    },
+    {
+      "affected": "< 3.7.18",
+      "aliases": [
+        "GHSA-P956-6GVV-MXQP"
+      ],
+      "app_reference": "traefik",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.7.18",
+      "id": "CVE-2026-137478",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-P956-6GVV-MXQP",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137478"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137478",
+          "https://github.com/advisories/GHSA-P956-6GVV-MXQP"
+        ],
+        "text": "Upgrade to 3.7.18 or later.",
+        "workaround": null
+      },
+      "score": 8.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authentication bypass in the ForwardAuth middleware because connection isolation for NTLM and Negotiate credentials checks only the Authorization header, not Proxy-Authorization. Unauthenticated attackers can send such credentials\u2026",
+      "title": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authentication bypass in the ForwardAuth middleware because connection\u2026"
+    },
+    {
+      "affected": "< 3.7.18",
+      "aliases": [
+        "GHSA-X5PF-CQH3-2GV8"
+      ],
+      "app_reference": "traefik",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.7.18",
+      "id": "CVE-2026-137479",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-X5PF-CQH3-2GV8",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137479"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137479",
+          "https://github.com/advisories/GHSA-X5PF-CQH3-2GV8"
+        ],
+        "text": "Upgrade to 3.7.18 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Traefik 3.1.0 before 3.7.18 and 3.8.0-rc.1 contain a memory exhaustion vulnerability in the Compress middleware, which creates zstd encoders with library default options that retain about 18 MiB of state per response until it is fully written. Unauthenticated remote attackers can open many\u2026",
+      "title": "Traefik 3.1.0 before 3.7.18 and 3.8.0-rc.1 contain a memory exhaustion vulnerability in the Compress middleware, which creates zstd\u2026"
+    },
+    {
+      "affected": "< 3.8.0-rc.2",
+      "aliases": [
+        "GHSA-CCGH-9G52-6VWG"
+      ],
+      "app_reference": "traefik",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.0-rc.2",
+      "id": "CVE-2026-137480",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-CCGH-9G52-6VWG",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137480"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137480",
+          "https://github.com/advisories/GHSA-CCGH-9G52-6VWG"
+        ],
+        "text": "Upgrade to 3.8.0-rc.2 or later.",
+        "workaround": null
+      },
+      "score": 8.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Traefik 3.7.15 before 3.7.18 and 3.8.0-rc.1 before 3.8.0-rc.2 contains a client certificate authentication bypass in the Kubernetes Ingress NGINX provider because, on hosts shared by multiple Ingresses using auth-tls-secret, Ssl-Client-* headers are built per Ingress while the TLS handshake uses\u2026",
+      "title": "Traefik 3.7.15 before 3.7.18 and 3.8.0-rc.1 before 3.8.0-rc.2 contains a client certificate authentication bypass in the Kubernetes Ingress\u2026"
+    },
+    {
+      "affected": "< 3.7.18",
+      "aliases": [
+        "GHSA-CP28-5662-543F"
+      ],
+      "app_reference": "traefik",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.7.18",
+      "id": "CVE-2026-137481",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-CP28-5662-543F",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137481"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137481",
+          "https://github.com/advisories/GHSA-CP28-5662-543F"
+        ],
+        "text": "Upgrade to 3.7.18 or later.",
+        "workaround": null
+      },
+      "score": 9.3,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option leaves dot-segments carrying path parameters, such as /..;x/, unresolved when matching routers and applying middlewares. Unauthenticated attackers can send requests\u2026",
+      "title": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option\u2026"
+    },
+    {
+      "affected": "< 3.8.0-rc.2",
+      "aliases": [
+        "GHSA-RR42-H8R2-F28G"
+      ],
+      "app_reference": "traefik",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.8.0-rc.2",
+      "id": "CVE-2026-137482",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-RR42-H8R2-F28G",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137482"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137482",
+          "https://github.com/advisories/GHSA-RR42-H8R2-F28G"
+        ],
+        "text": "Upgrade to 3.8.0-rc.2 or later.",
+        "workaround": null
+      },
+      "score": 3.7,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 before 3.8.0-rc.2 contain a denial of service vulnerability in the BasicAuth middleware, which does not limit password length before MD5-crypt ($apr1$, $1$) hashing. Unauthenticated attackers can send passwords up to the entry point\u2026",
+      "title": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 before 3.8.0-rc.2 contain a denial of service vulnerability in the BasicAuth\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-P25H-79JV-PPH3"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137491",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-P25H-79JV-PPH3",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137491"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137491",
+          "https://github.com/advisories/GHSA-P25H-79JV-PPH3"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 8.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains a query injection vulnerability that allows low-privilege or anonymous users to inject AQL or SQL by supplying unescaped parameters to ArangoDB and Snowflake queries. Attackers can execute published queries with crafted parameter values to bypass filters, read entire\u2026",
+      "title": "Budibase before 4.0.0 contains a query injection vulnerability that allows low-privilege or anonymous users to inject AQL or SQL by\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-MVG6-4XVW-GPVC"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137492",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-MVG6-4XVW-GPVC",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137492"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137492",
+          "https://github.com/advisories/GHSA-MVG6-4XVW-GPVC"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains an authorization bypass vulnerability that allows workspace-scoped builders to access other workspaces' backups by supplying a foreign backupId. Attackers can substitute predictable backup IDs in backup download, import, update, or delete routes to steal archives,\u2026",
+      "title": "Budibase before 4.0.0 contains an authorization bypass vulnerability that allows workspace-scoped builders to access other workspaces'\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-P5GP-4J5Q-985C"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137493",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-P5GP-4J5Q-985C",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137493"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137493",
+          "https://github.com/advisories/GHSA-P5GP-4J5Q-985C"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 8.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase server from 3.0.0 before 4.0.0 contains an authorization bypass vulnerability that allows view users and anonymous visitors to access entire base tables by passing a view id to the /api/:viewId/rows routes. Attackers can read, export, modify, and delete rows outside the view filter,\u2026",
+      "title": "Budibase server from 3.0.0 before 4.0.0 contains an authorization bypass vulnerability that allows view users and anonymous visitors to\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-WR7J-R9V4-6RJH"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137494",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-WR7J-R9V4-6RJH",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137494"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137494",
+          "https://github.com/advisories/GHSA-WR7J-R9V4-6RJH"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 9.9,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allows authenticated users with table write access to reference other tenants' files by supplying arbitrary attachment keys on row save. Attackers can inject a victim app's attachment key into a row, then update\u2026",
+      "title": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allows authenticated users with table write access to\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-JM6F-XHR9-26FF"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137495",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-JM6F-XHR9-26FF",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137495"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137495",
+          "https://github.com/advisories/GHSA-JM6F-XHR9-26FF"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains an insecure direct object reference vulnerability in the bulkDestroy function that allows authenticated users to delete rows from any workspace table by supplying foreign row IDs. Attackers with TABLE WRITE on one table can send row _id values from other tables to the\u2026",
+      "title": "Budibase before 4.0.0 contains an insecure direct object reference vulnerability in the bulkDestroy function that allows authenticated\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-W7M4-JHQ6-JMRG"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137496",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-W7M4-JHQ6-JMRG",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137496"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137496",
+          "https://github.com/advisories/GHSA-W7M4-JHQ6-JMRG"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 7.6,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains a server-side template injection vulnerability that allows authenticated users with table read permission to execute JavaScript by injecting Handlebars js helpers into row search query values. Attackers can submit base64-encoded JavaScript through the search endpoint,\u2026",
+      "title": "Budibase before 4.0.0 contains a server-side template injection vulnerability that allows authenticated users with table read permission to\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-C24R-7GMQ-4RGM"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137497",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-C24R-7GMQ-4RGM",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137497"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137497",
+          "https://github.com/advisories/GHSA-C24R-7GMQ-4RGM"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve legacy LiteLLM credentials by querying the public settings endpoint. Attackers can send unauthenticated GET requests to /api/global/configs/public to obtain liteLLM.keyId and\u2026",
+      "title": "Budibase before 4.0.0 contains an information disclosure vulnerability that allows unauthenticated attackers to retrieve legacy LiteLLM\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-X4W8-596Q-FMH7"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137498",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-X4W8-596Q-FMH7",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137498"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137498",
+          "https://github.com/advisories/GHSA-X4W8-596Q-FMH7"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 10.0,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase MongoDB query filters by supplying __proto__ as a dynamic JSON key in PUBLIC queries. Attackers can send a single request to the query execution endpoint, reducing\u2026",
+      "title": "Budibase Server from 3.39.18 before 4.0.0 contains a prototype pollution vulnerability that allows unauthenticated attackers to erase\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-JM85-CRV2-88PX"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137499",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-JM85-CRV2-88PX",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137499"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137499",
+          "https://github.com/advisories/GHSA-JM85-CRV2-88PX"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over password-less global Builder accounts via unverified-email OIDC/SSO account linking. Attackers can assert a victim's email with email_verified=false at a trusted IdP,\u2026",
+      "title": "Budibase from 3.41.0 before 4.0.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to take over\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-J3JQ-GQ5M-GV3V"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137500",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-J3JQ-GQ5M-GV3V",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137500"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137500",
+          "https://github.com/advisories/GHSA-J3JQ-GQ5M-GV3V"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 7.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains a privilege escalation vulnerability that allows non-admin Creator or app-builder users to read pending invite bearer codes via GET /api/global/users/invites. Attackers can submit a stolen code with a chosen password to the public /api/global/users/invite/accept\u2026",
+      "title": "Budibase before 4.0.0 contains a privilege escalation vulnerability that allows non-admin Creator or app-builder users to read pending\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-GVXV-2HPP-8FWV"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137501",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-GVXV-2HPP-8FWV",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137501"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137501",
+          "https://github.com/advisories/GHSA-GVXV-2HPP-8FWV"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase Server before 4.0.0 contains an authorization bypass in its single-row read and attachment endpoints, which fetch rows by ID without enforcing the requesting view's row filter. Authenticated users with read access to a filtered view can request GET /api/:viewId/rows/:rowId or GET\u2026",
+      "title": "Budibase Server before 4.0.0 contains an authorization bypass in its single-row read and attachment endpoints, which fetch rows by ID\u2026"
+    },
+    {
+      "affected": "< 4.0.0",
+      "aliases": [
+        "GHSA-7H79-CMQ7-455P"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "4.0.0",
+      "id": "CVE-2026-137503",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-7H79-CMQ7-455P",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137503"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137503",
+          "https://github.com/advisories/GHSA-7H79-CMQ7-455P"
+        ],
+        "text": "Upgrade to 4.0.0 or later.",
+        "workaround": null
+      },
+      "score": 8.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 4.0.0 contains a JSON injection vulnerability that allows attackers to inject JSON structure into S3 delete and Google Sheets row fields via unescaped template parameters. Attackers can submit crafted parameters to the queries endpoint to add extra Key entries, deleting chosen S3\u2026",
+      "title": "Budibase before 4.0.0 contains a JSON injection vulnerability that allows attackers to inject JSON structure into S3 delete and Google\u2026"
+    },
+    {
+      "affected": "< 0.24.1",
+      "aliases": [
+        "GHSA-X5G5-H4R5-QXVF"
+      ],
+      "app_reference": "azuracast",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "0.24.1",
+      "id": "CVE-2026-137515",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-X5G5-H4R5-QXVF",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137515"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137515",
+          "https://github.com/advisories/GHSA-X5G5-H4R5-QXVF"
+        ],
+        "text": "Upgrade to 0.24.1 or later.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "AzuraCast before 0.24.1 contains a missing authorization vulnerability in RelaysController::updateAction that allows any authenticated user to modify shared relays and delete other stations' relay associations. Attackers can POST a relay base_url to /internal/relays to rename the relay, wipe\u2026",
+      "title": "AzuraCast before 0.24.1 contains a missing authorization vulnerability in RelaysController::updateAction that allows any authenticated user\u2026"
+    },
+    {
+      "affected": "< 0.24.0",
+      "aliases": [
+        "GHSA-8W86-H2H5-W4CC"
+      ],
+      "app_reference": "azuracast",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "0.24.0",
+      "id": "CVE-2026-137516",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-8W86-H2H5-W4CC",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137516"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137516",
+          "https://github.com/advisories/GHSA-8W86-H2H5-W4CC"
+        ],
+        "text": "Upgrade to 0.24.0 or later.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "AzuraCast before 0.24.0 contains a missing authorization vulnerability in the StationPublicApi middleware that allows any authenticated user to access non-public stations without per-station permissions. Attackers can change the station_id path parameter to list and download on-demand media, read\u2026",
+      "title": "AzuraCast before 0.24.0 contains a missing authorization vulnerability in the StationPublicApi middleware that allows any authenticated\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-JF7P-X5PR-RH7M"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137517",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-JF7P-X5PR-RH7M",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137517"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137517",
+          "https://github.com/advisories/GHSA-JF7P-X5PR-RH7M"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet from 3.8.0 before 3.21.96-LTS contains an authorization bypass vulnerability that allows authenticated builders to modify queries in view-only apps by supplying cross-app query IDs. Attackers can send PATCH requests to /api/data-queries/versions/:versionId naming an editable app version\u2026",
+      "title": "ToolJet from 3.8.0 before 3.21.96-LTS contains an authorization bypass vulnerability that allows authenticated builders to modify queries\u2026"
+    },
+    {
+      "affected": "< 3.21.94-beta",
+      "aliases": [
+        "GHSA-XPPG-V9WX-GH3Q"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.94-beta",
+      "id": "CVE-2026-137519",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-XPPG-V9WX-GH3Q",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137519"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137519",
+          "https://github.com/advisories/GHSA-XPPG-V9WX-GH3Q"
+        ],
+        "text": "Upgrade to 3.21.94-beta or later.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.94-beta contains an improper authorization vulnerability that allows Builders with only data source Delete permission to update global data sources via the PUT /api/data-sources endpoint. Attackers can change a REST data source base URL so later query executions send stored\u2026",
+      "title": "ToolJet before 3.21.94-beta contains an improper authorization vulnerability that allows Builders with only data source Delete permission\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-G69G-2VHG-X75G"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137520",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-G69G-2VHG-X75G",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137520"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137520",
+          "https://github.com/advisories/GHSA-G69G-2VHG-X75G"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS is missing the ValidateDataSourceGuard on the dependent-queries route of the data-sources controller and does not scope the datasource lookup to the caller's organization. An authenticated admin or builder with dataSourceDelete can request\u2026",
+      "title": "ToolJet before 3.21.96-LTS is missing the ValidateDataSourceGuard on the dependent-queries route of the data-sources controller and does\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-4WR6-43PG-RQ78"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137521",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-4WR6-43PG-RQ78",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137521"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137521",
+          "https://github.com/advisories/GHSA-4WR6-43PG-RQ78"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an insecure direct object reference vulnerability that allows authenticated builders to read, modify, or delete other organizations' app-builder components, pages, and events. Attackers can target their own app/version in the URL to pass ValidAppGuard, then\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an insecure direct object reference vulnerability that allows authenticated builders to read, modify,\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-GRW5-2FVF-VWM4"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137522",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-GRW5-2FVF-VWM4",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137522"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137522",
+          "https://github.com/advisories/GHSA-GRW5-2FVF-VWM4"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability in QueryAuthGuard that allows unauthenticated attackers to execute queries from unreleased app versions. Attackers can POST to the data-queries run endpoint with a draft query ID from any public app to execute unpublished\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability in QueryAuthGuard that allows unauthenticated attackers to\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-XFJ2-R6PF-4HMG"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137523",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-XFJ2-R6PF-4HMG",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137523"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137523",
+          "https://github.com/advisories/GHSA-XFJ2-R6PF-4HMG"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an authentication bypass in instance-level Google SSO because the id_token audience is not verified when no Google OAuth client ID is configured, the shipped default. Unauthenticated attackers can submit a Google-signed id_token minted for their own OAuth client\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an authentication bypass in instance-level Google SSO because the id_token audience is not verified\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-MQM7-JW6Q-G78G"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137524",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-MQM7-JW6Q-G78G",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137524"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137524",
+          "https://github.com/advisories/GHSA-MQM7-JW6Q-G78G"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet from 3.20.84 before 3.21.96-LTS contains an authentication bypass vulnerability in the instance-level SSO sign-in path that hardcodes signup as enabled, ignoring all signup-disable controls. Any user with an account on the configured GitHub or Google identity provider can sign in via the\u2026",
+      "title": "ToolJet from 3.20.84 before 3.21.96-LTS contains an authentication bypass vulnerability in the instance-level SSO sign-in path that\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-CPFV-XW32-MQJ7"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137525",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-CPFV-XW32-MQJ7",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137525"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137525",
+          "https://github.com/advisories/GHSA-CPFV-XW32-MQJ7"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows users with TEST_CONNECTION ability to exfiltrate organization secrets by resolving secret placeholders in test-connection options. Attackers can point the host and port at a listener they control and set the\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows users with TEST_CONNECTION ability to exfiltrate\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-R8Q6-5WQ4-P659"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137526",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-R8Q6-5WQ4-P659",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137526"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137526",
+          "https://github.com/advisories/GHSA-R8Q6-5WQ4-P659"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an authorization bypass in the internal database (TJDB) PostgREST proxy, which grants proxy access to every logged-in user and derives the database role and schema from the client-supplied tj-workspace-id header. Any authenticated workspace member can send\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an authorization bypass in the internal database (TJDB) PostgREST proxy, which grants proxy access to\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-M8XC-FPM4-W553"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137527",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-M8XC-FPM4-W553",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137527"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137527",
+          "https://github.com/advisories/GHSA-M8XC-FPM4-W553"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a cross-workspace authorization bypass in the organization-users archive and unarchive endpoints, which take the target organizationId from the request body without validating it against the caller's authorized workspaces. An admin of any workspace who knows a\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a cross-workspace authorization bypass in the organization-users archive and unarchive endpoints, which\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-HVP6-4M78-GPQH"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137528",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-HVP6-4M78-GPQH",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137528"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137528",
+          "https://github.com/advisories/GHSA-HVP6-4M78-GPQH"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability that allows authenticated same-organization users to invoke OAuth2 authorization on data sources they cannot configure. Attackers can send POST requests to /api/data-sources/:id/authorize_oauth2 to bind attacker-controlled\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability that allows authenticated same-organization users to invoke\u2026"
+    },
+    {
+      "affected": "< 3.21.94-beta",
+      "aliases": [
+        "GHSA-8732-XCR7-G45H"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.94-beta",
+      "id": "CVE-2026-137530",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-8732-XCR7-G45H",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137530"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137530",
+          "https://github.com/advisories/GHSA-8732-XCR7-G45H"
+        ],
+        "text": "Upgrade to 3.21.94-beta or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.94-beta contains an authorization bypass vulnerability in getVersionsByEnvironment that allows authenticated users to read another organization's application versions due to missing organizationId scoping. Attackers can request the app-environments versions route with their own\u2026",
+      "title": "ToolJet before 3.21.94-beta contains an authorization bypass vulnerability in getVersionsByEnvironment that allows authenticated users to\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-XJ6P-6RGW-R7PP"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137531",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-XJ6P-6RGW-R7PP",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137531"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137531",
+          "https://github.com/advisories/GHSA-XJ6P-6RGW-R7PP"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability that allows view-only workspace users to execute queries in restricted environments by supplying an arbitrary environmentId. Attackers can call the data-queries run endpoint for draft app versions to execute queries with\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability that allows view-only workspace users to execute queries in\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-69P8-5H7M-23CM"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137532",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-69P8-5H7M-23CM",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137532"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137532",
+          "https://github.com/advisories/GHSA-69P8-5H7M-23CM"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 3.5,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an insecure direct object reference vulnerability that allows authenticated users to read cross-workspace files by requesting a known File UUID. Attackers can request GET /api/files/:id with another workspace's File UUID to retrieve stored file bytes, such as\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an insecure direct object reference vulnerability that allows authenticated users to read\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-FH59-QRP9-3R65"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137534",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-FH59-QRP9-3R65",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137534"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137534",
+          "https://github.com/advisories/GHSA-FH59-QRP9-3R65"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows low-privilege app/query viewers to obtain plaintext workspace secrets by running REST queries. Attackers can execute queries via POST /data-queries/:id/run whose URL params or non-redacted headers reference\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows low-privilege app/query viewers to obtain plaintext\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-6C72-FXVV-XP9F"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137535",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-6C72-FXVV-XP9F",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137535"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137535",
+          "https://github.com/advisories/GHSA-6C72-FXVV-XP9F"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows authenticated low-privilege users to recover plaintext workspace secret constants through OAuth URL generation. Attackers can send POST /api/data-sources/fetch-oauth2-base-url with {{secrets.*}} in\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows authenticated low-privilege users to recover\u2026"
+    },
+    {
+      "affected": "< 3.21.94-beta",
+      "aliases": [
+        "GHSA-7G4Q-WMW6-7R36"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.94-beta",
+      "id": "CVE-2026-137536",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-7G4Q-WMW6-7R36",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
+          "https://github.com/advisories/GHSA-7G4Q-WMW6-7R36"
+        ],
+        "text": "Upgrade to 3.21.94-beta or later.",
+        "workaround": null
+      },
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a trusted-issuer\u2026",
+      "title": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-RHM7-C77Q-G5CQ"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137537",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-RHM7-C77Q-G5CQ",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137537"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137537",
+          "https://github.com/advisories/GHSA-RHM7-C77Q-G5CQ"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a missing authorization vulnerability that allows authenticated End Users to execute data queries of apps in other organizations via POST /api/data-queries/:id/run. Attackers can supply a target data-query id and runtime resolvedOptions to run queries with the\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a missing authorization vulnerability that allows authenticated End Users to execute data queries of\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-9W67-HFXR-J8X9"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137538",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-9W67-HFXR-J8X9",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137538"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137538",
+          "https://github.com/advisories/GHSA-9W67-HFXR-J8X9"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 7.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an insufficient session expiration vulnerability that allows attackers to reuse expired JWTs because the passport-jwt strategy sets ignoreExpiration to true. Attackers holding a leaked tj_auth_token can keep sessions alive through auto-extended expiry and\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an insufficient session expiration vulnerability that allows attackers to reuse expired JWTs because\u2026"
+    },
+    {
+      "affected": "< 2.37.3",
+      "aliases": [
+        "GHSA-7HF9-GP2X-PPFM"
+      ],
+      "app_reference": "coder",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "2.37.3",
+      "id": "CVE-2026-137545",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-7HF9-GP2X-PPFM",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137545"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137545",
+          "https://github.com/advisories/GHSA-7HF9-GP2X-PPFM"
+        ],
+        "text": "Upgrade to 2.37.3 or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Coder 2.9.0 before 2.29.27, 2.30.0 before 2.34.12, 2.35.0 before 2.35.9, 2.36.0 before 2.36.7, and 2.37.0 before 2.37.3 contains a nil pointer dereference in the tailnet coordinator, which reads UpdateSelf.Node fields during authorization without checking that Node is set. An authenticated user or\u2026",
+      "title": "Coder 2.9.0 before 2.29.27, 2.30.0 before 2.34.12, 2.35.0 before 2.35.9, 2.36.0 before 2.36.7, and 2.37.0 before 2.37.3 contains a nil\u2026"
+    },
+    {
+      "affected": "< 2.39.1",
+      "aliases": [
+        "GHSA-6G9G-VMP7-R45P"
+      ],
+      "app_reference": "coder",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "2.39.1",
+      "id": "CVE-2026-137546",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-6G9G-VMP7-R45P",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137546"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137546",
+          "https://github.com/advisories/GHSA-6G9G-VMP7-R45P"
+        ],
+        "text": "Upgrade to 2.39.1 or later.",
+        "workaround": null
+      },
+      "score": 6.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Coder 2.29.17 before 2.29.27, 2.32.7 before 2.33.0, 2.33.8 before 2.34.0, 2.34.2 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before 2.38.7, and 2.39.0 before 2.39.1 contains a credential exposure vulnerability that allows malicious template authors to steal session tokens because coder open app\u2026",
+      "title": "Coder 2.29.17 before 2.29.27, 2.32.7 before 2.33.0, 2.33.8 before 2.34.0, 2.34.2 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before\u2026"
+    },
+    {
+      "affected": "< 2.39.1",
+      "aliases": [
+        "GHSA-W4M3-QHX8-C649"
+      ],
+      "app_reference": "coder",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "2.39.1",
+      "id": "CVE-2026-137547",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-W4M3-QHX8-C649",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137547"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137547",
+          "https://github.com/advisories/GHSA-W4M3-QHX8-C649"
+        ],
+        "text": "Upgrade to 2.39.1 or later.",
+        "workaround": null
+      },
+      "score": 8.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before 2.38.7, and 2.39.0 before 2.39.1 returns database connection errors containing a temporary AWS IAM database password in API key middleware responses. During database connection failures, unauthenticated attackers can\u2026",
+      "title": "Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before 2.38.7, and 2.39.0 before 2.39.1 returns database\u2026"
+    },
+    {
+      "affected": "< 2.38.7",
+      "aliases": [
+        "GHSA-5WCX-V9QJ-4GJ6"
+      ],
+      "app_reference": "coder",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "2.38.7",
+      "id": "CVE-2026-137548",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-5WCX-V9QJ-4GJ6",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137548"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137548",
+          "https://github.com/advisories/GHSA-5WCX-V9QJ-4GJ6"
+        ],
+        "text": "Upgrade to 2.38.7 or later.",
+        "workaround": null
+      },
+      "score": 4.6,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, and 2.38.0 before 2.38.7 does not validate the URL scheme of the agent-supplied uri field in app status updates, which the dashboard renders as a clickable link. An attacker holding a workspace agent token, including a\u2026",
+      "title": "Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, and 2.38.0 before 2.38.7 does not validate the URL scheme of the\u2026"
+    },
+    {
+      "affected": "< 1.0.57",
+      "aliases": [
+        "GHSA-97WR-GV48-X7FM"
+      ],
+      "app_reference": "dockhand",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "1.0.57",
+      "id": "CVE-2026-137556",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-97WR-GV48-X7FM",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137556"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137556",
+          "https://github.com/advisories/GHSA-97WR-GV48-X7FM"
+        ],
+        "text": "Upgrade to 1.0.57 or later.",
+        "workaround": null
+      },
+      "score": 8.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Dockhand before 1.0.57 contains a path traversal vulnerability in validateStackPath, which omits the isProtectedPath() check and permits writes to protected system directories. Authenticated users with stacks:edit permission can send a crafted composePath to PUT /api/stacks/[name]/compose to write\u2026",
+      "title": "Dockhand before 1.0.57 contains a path traversal vulnerability in validateStackPath, which omits the isProtectedPath() check and permits\u2026"
+    },
+    {
+      "affected": "<= 7.0.0-beta.2",
+      "aliases": [],
+      "app_reference": "listmonk",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": null,
+      "id": "CVE-2026-137575",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137575"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137575"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Listmonk 4.1.0 through 7.0.0-beta.2 contains an authorization bypass vulnerability in CSV subscriber import that allows list-scoped users to overwrite subscribers outside their permitted lists. Attackers holding subscribers:import and list:manage on one list can import CSV rows with victims' emails\u2026",
+      "title": "Listmonk 4.1.0 through 7.0.0-beta.2 contains an authorization bypass vulnerability in CSV subscriber import that allows list-scoped users\u2026"
+    },
+    {
+      "affected": "< 1.6.1-beta.29",
+      "aliases": [
+        "GHSA-V569-4W84-GRXQ"
+      ],
+      "app_reference": "bazarr",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "1.6.1-beta.29",
+      "id": "CVE-2026-137585",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-V569-4W84-GRXQ",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137585"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137585",
+          "https://github.com/advisories/GHSA-V569-4W84-GRXQ"
+        ],
+        "text": "Upgrade to 1.6.1-beta.29 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Bazarr 1.4.4 before 1.6.1-beta.29 on Windows contains an unauthenticated path traversal vulnerability in the catch_all() handler in bazarr/app/ui.py. Attackers can append percent-encoded '..' segments after the 'workbox-' prefix to read files like config.yaml containing stored API keys and\u2026",
+      "title": "Bazarr 1.4.4 before 1.6.1-beta.29 on Windows contains an unauthenticated path traversal vulnerability in the catch_all() handler in\u2026"
+    },
+    {
+      "affected": "< 0.8.9",
+      "aliases": [
+        "GHSA-572G-G8HC-W8C9"
+      ],
+      "app_reference": "librechat",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "0.8.9",
+      "id": "CVE-2026-137586",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-572G-G8HC-W8C9",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137586"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137586",
+          "https://github.com/advisories/GHSA-572G-G8HC-W8C9"
+        ],
+        "text": "Upgrade to 0.8.9 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "LibreChat 0.7.3 before 0.8.9 contains an improper input type validation vulnerability in the requireLdapAuth middleware of the /api/auth/login route that allows unauthenticated attackers to crash the server. Attackers can send a JSON login request with an existing directory user's email and a\u2026",
+      "title": "LibreChat 0.7.3 before 0.8.9 contains an improper input type validation vulnerability in the requireLdapAuth middleware of the\u2026"
+    },
+    {
+      "affected": "< 0.8.8",
+      "aliases": [
+        "GHSA-R38Q-3G6W-GC58"
+      ],
+      "app_reference": "librechat",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "0.8.8",
+      "id": "CVE-2026-137588",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-R38Q-3G6W-GC58",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137588"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137588",
+          "https://github.com/advisories/GHSA-R38Q-3G6W-GC58"
+        ],
+        "text": "Upgrade to 0.8.8 or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "LibreChat 0.7.6 before 0.8.8 contains a denial of service vulnerability that allows authenticated users to block the server event loop by uploading a crafted conversation import file to POST /api/convos/import. Attackers can submit many messages with unresolvable parentMessageId values, triggering\u2026",
+      "title": "LibreChat 0.7.6 before 0.8.8 contains a denial of service vulnerability that allows authenticated users to block the server event loop by\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": null,
+      "id": "CVE-2026-137602",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137602"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137602"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in Keycloak. This vulnerability enables information disclosure when the parameterized-scopes feature is enabled. The protocol mapper fails to enforce authorization checks for certain scope parameter types during token and authorization requests. An authenticated remote attacker can\u2026",
+      "title": "A flaw was found in Keycloak"
+    },
+    {
+      "affected": "< 0.8.9",
+      "aliases": [
+        "GHSA-32PJ-J526-963J"
+      ],
+      "app_reference": "librechat",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "0.8.9",
+      "id": "CVE-2026-137656",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-32PJ-J526-963J",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137656"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137656",
+          "https://github.com/advisories/GHSA-32PJ-J526-963J"
+        ],
+        "text": "Upgrade to 0.8.9 or later.",
+        "workaround": null
+      },
+      "score": 3.1,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "LibreChat 0.7.8 before 0.8.9 contains a race condition vulnerability in checkBalance that allows authenticated users to obtain multiple auto-refill credits by sending concurrent requests. Attackers can send simultaneous chat requests that each pass the unlocked lastRefill check, receiving repeated\u2026",
+      "title": "LibreChat 0.7.8 before 0.8.9 contains a race condition vulnerability in checkBalance that allows authenticated users to obtain multiple\u2026"
+    },
+    {
+      "affected": "< 0.15.0",
+      "aliases": [
+        "GHSA-H48F-PXP7-C4MJ"
+      ],
+      "app_reference": "gogs",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-26",
+      "fixed_in": "0.15.0",
+      "id": "CVE-2026-52803",
+      "kev": false,
+      "last_seen": "2026-11-26",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-H48F-PXP7-C4MJ",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-52803"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-52803",
+          "https://github.com/advisories/GHSA-H48F-PXP7-C4MJ"
+        ],
+        "text": "Upgrade to 0.15.0 or later.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Gogs is an open source self-hosted Git service. Prior to 0.15.0, Gogs does not regenerate the session ID after successful authentication. An attacker who forces a victim to use a known session ID can hijack the session after the victim logs in and take over the account. This issue is fixed in\u2026",
+      "title": "Gogs is an open source self-hosted Git service"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "kev_entries": 1810,
+    "nvd_file": "nvd-7d.json",
+    "nvd_pulled": 528,
+    "osv_queried": 1148,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 6,
+    "kev_open": 40,
+    "open": 209
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {
+      "repo": 63
+    },
+    "kev_new": 0,
+    "name_matches_by_reason": {
+      "blocklist": 775,
+      "hyphen_compound": 3,
+      "passing_mention": 7,
+      "subject_guard": 159,
+      "term_exclude": 4
+    },
+    "name_matches_set_aside": 948,
+    "new": 63,
+    "updated": 0
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-11-27T00:00:00Z",
+    "start": "2026-11-26T00:00:00Z"
+  }
+}

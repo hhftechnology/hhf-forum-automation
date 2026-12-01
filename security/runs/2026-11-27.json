@@ -1,0 +1,956 @@
+{
+  "archived": [],
+  "date": "2026-11-27",
+  "generated_at": "2026-12-01T08:06:15Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "medusa",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": null,
+      "id": "CVE-2026-112189",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-112189"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-112189"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A path traversal vulnerability in Medusa\u2019s product import functionality, specifically in the handling of the 'file_key' parameter of the '/admin/products/imports' endpoint. The lack of proper validation allows an authenticated remote attacker with administrative access to reference system files\u2026",
+      "title": "A path traversal vulnerability in Medusa\u2019s product import functionality, specifically in the handling of the 'file_key' parameter of the\u2026"
+    },
+    {
+      "affected": "< 0.88.3",
+      "aliases": [],
+      "app_reference": "jelu",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "0.88.3",
+      "id": "CVE-2026-137689",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137689"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137689"
+        ],
+        "text": "Upgrade to 0.88.3 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability was detected in bayang jelu up to 0.88.2. Affected by this vulnerability is the function addResourceHandlers of the file src/main/kotlin/io/github/bayang/jelu/config/WebMvcConfig.kt of the component CSV Export File Handler. The manipulation results in missing authorization. The\u2026",
+      "title": "A vulnerability was detected in bayang jelu up to 0.88.2"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": null,
+      "id": "CVE-2026-137713",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137713"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137713"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 before ae8feb1 allows XSS via an SVG attachment in a mail queue, relevant if an authenticated user uploads an SVG document and an administrator views it.",
+      "title": "Webmin through 2.670 before ae8feb1 allows XSS via an SVG attachment in a mail queue, relevant if an authenticated user uploads an SVG\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": null,
+      "id": "CVE-2026-137715",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137715"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137715"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 before 07d1949 does not escape a save_log.cgi log file path. This is relevant for code execution if a shared-hosting provider offers Webalizer module access.",
+      "title": "Webmin through 2.670 before 07d1949 does not escape a save_log.cgi log file path"
+    },
+    {
+      "affected": "< 4.1.0",
+      "aliases": [],
+      "app_reference": "hedgedoc",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "4.1.0",
+      "id": "CVE-2026-137888",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137888"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137888"
+        ],
+        "text": "Upgrade to 4.1.0 or later.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Flowintel contains a Server-Side Request Forgery (SSRF) vulnerability in its HedgeDoc case-notes integration. When a user with editor or administrator privileges associates a HedgeDoc URL with a case, the application later issues a server-side HTTP GET request to that URL to retrieve note content.\u2026",
+      "title": "Flowintel contains a Server-Side Request Forgery (SSRF) vulnerability in its HedgeDoc case-notes integration"
+    },
+    {
+      "affected": "< 1.7.4",
+      "aliases": [],
+      "app_reference": "roundcube",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "1.7.4",
+      "id": "CVE-2026-137942",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137942"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137942"
+        ],
+        "text": "Upgrade to 1.7.4 or later.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Roundcube Webmail before 1.6.19 and 1.7.x before 1.7.4 contains an authorization bypass in add_to_group() and remove_from_group() in program/lib/Roundcube/rcube_contacts.php, which did not verify that the contact group and the contacts belong to the current user. An authenticated user of the SQL\u2026",
+      "title": "Roundcube Webmail before 1.6.19 and 1.7.x before 1.7.4 contains an authorization bypass in add_to_group() and remove_from_group() in\u2026"
+    },
+    {
+      "affected": "< 1.7.4",
+      "aliases": [],
+      "app_reference": "roundcube",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "1.7.4",
+      "id": "CVE-2026-137943",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137943"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137943"
+        ],
+        "text": "Upgrade to 1.7.4 or later.",
+        "workaround": null
+      },
+      "score": 6.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Roundcube Webmail before 1.6.19 and 1.7.x before 1.7.4 contains a cross-site scripting vulnerability in compose_part_body() in program/actions/mail/compose.php, which converts a text/enriched message part to HTML for the HTML editor without sanitizing the result. Attackers can send a crafted email\u2026",
+      "title": "Roundcube Webmail before 1.6.19 and 1.7.x before 1.7.4 contains a cross-site scripting vulnerability in compose_part_body() in\u2026"
+    },
+    {
+      "affected": "< 1.123.96",
+      "aliases": [
+        "GHSA-C772-HJFP-GFC2"
+      ],
+      "app_reference": "n8n",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "1.123.96",
+      "id": "CVE-2026-137957",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-C772-HJFP-GFC2",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137957"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137957",
+          "https://github.com/advisories/GHSA-C772-HJFP-GFC2"
+        ],
+        "text": "Upgrade to 1.123.96 or later.",
+        "workaround": null
+      },
+      "score": 8.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 contains a path traversal vulnerability in integration nodes that build API request paths from unencoded record, table, or resource ID parameters. Attackers can supply relative path segments through untrusted input such as webhook bodies to read,\u2026",
+      "title": "n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 contains a path traversal vulnerability in integration nodes that build API request paths\u2026"
+    },
+    {
+      "affected": "< 3.2.2",
+      "aliases": [
+        "GHSA-G333-HR44-G82P"
+      ],
+      "app_reference": "n8n",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.2.2",
+      "id": "CVE-2026-137958",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-G333-HR44-G82P",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137958"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137958",
+          "https://github.com/advisories/GHSA-G333-HR44-G82P"
+        ],
+        "text": "Upgrade to 3.2.2 or later.",
+        "workaround": null
+      },
+      "score": 6.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "n8n before 2.47.6, 2.48.x before 2.48.3, and 3.x before 3.2.2 contains a server-side request forgery vulnerability in the AWS Bedrock Chat Model and Embeddings AWS Bedrock nodes, where requests to a custom Bedrock runtime endpoint set in an AWS credential bypass n8n's SSRF protection. An\u2026",
+      "title": "n8n before 2.47.6, 2.48.x before 2.48.3, and 3.x before 3.2.2 contains a server-side request forgery vulnerability in the AWS Bedrock Chat\u2026"
+    },
+    {
+      "affected": "< 3.2.2",
+      "aliases": [
+        "GHSA-H59H-RF6M-7JP5"
+      ],
+      "app_reference": "n8n",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.2.2",
+      "id": "CVE-2026-137959",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-H59H-RF6M-7JP5",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137959"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137959",
+          "https://github.com/advisories/GHSA-H59H-RF6M-7JP5"
+        ],
+        "text": "Upgrade to 3.2.2 or later.",
+        "workaround": null
+      },
+      "score": 8.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "n8n before 1.123.96, 2.x before 2.47.6, 2.48.x before 2.48.3, and 3.x before 3.2.2 does not verify that the user activating a workflow can access the credentials set on its trigger nodes. An authenticated member who knows another user's credential ID can activate a workflow whose trigger uses it,\u2026",
+      "title": "n8n before 1.123.96, 2.x before 2.47.6, 2.48.x before 2.48.3, and 3.x before 3.2.2 does not verify that the user activating a workflow can\u2026"
+    },
+    {
+      "affected": "< 3.49.0",
+      "aliases": [
+        "GHSA-M2MM-7XVW-9623"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.49.0",
+      "id": "CVE-2026-137960",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-M2MM-7XVW-9623",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137960"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137960",
+          "https://github.com/advisories/GHSA-M2MM-7XVW-9623"
+        ],
+        "text": "Upgrade to 3.49.0 or later.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase backend-core before 3.49.0 contains a server-side request forgery vulnerability that allows authenticated Builder/Creator users to bypass the outbound-fetch deny list by targeting the IPv6 unspecified address. Attackers can supply URLs with host [::] to features like Outgoing Webhook or\u2026",
+      "title": "Budibase backend-core before 3.49.0 contains a server-side request forgery vulnerability that allows authenticated Builder/Creator users to\u2026"
+    },
+    {
+      "affected": "< 3.51.0",
+      "aliases": [
+        "GHSA-4XQP-VFH8-4FV7"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.51.0",
+      "id": "CVE-2026-137961",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-4XQP-VFH8-4FV7",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137961"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137961",
+          "https://github.com/advisories/GHSA-4XQP-VFH8-4FV7"
+        ],
+        "text": "Upgrade to 3.51.0 or later.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase before 3.51.0 contains a path traversal vulnerability in the workspace create handler that allows authenticated CREATOR users to probe server paths by supplying an unvalidated body.file.path value. Attackers can enumerate filesystem existence and type, and for directories containing\u2026",
+      "title": "Budibase before 3.51.0 contains a path traversal vulnerability in the workspace create handler that allows authenticated CREATOR users to\u2026"
+    },
+    {
+      "affected": "< 3.48.0",
+      "aliases": [
+        "GHSA-8WQW-XG9X-89H8"
+      ],
+      "app_reference": "budibase",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.48.0",
+      "id": "CVE-2026-137962",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-8WQW-XG9X-89H8",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137962"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137962",
+          "https://github.com/advisories/GHSA-8WQW-XG9X-89H8"
+        ],
+        "text": "Upgrade to 3.48.0 or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Budibase server before 3.48.0 contains an authorization bypass vulnerability in the public API view row search endpoint that skips per-view permission checks due to a tableId/viewId parameter mismatch. Authenticated users with READ_ONLY role and an API key can query restricted views to read data\u2026",
+      "title": "Budibase server before 3.48.0 contains an authorization bypass vulnerability in the public API view row search endpoint that skips per-view\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-7J2R-JRX9-GQWX"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137963",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-7J2R-JRX9-GQWX",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137963"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137963",
+          "https://github.com/advisories/GHSA-7J2R-JRX9-GQWX"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and lockbox_key to a static published constant. Unauthenticated attackers can sign session tokens with the known key to impersonate any user and decrypt all stored\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-74H3-686H-CMVF"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137964",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-74H3-686H-CMVF",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137964"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137964",
+          "https://github.com/advisories/GHSA-74H3-686H-CMVF"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow, which interpolates the pull request title directly into a shell run block. Attackers can submit a pull request against a release branch with shell metacharacters in its title that, once\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a command injection vulnerability in its GitHub Actions release workflow, which interpolates the pull\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-V64H-HQHJ-2H7R"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137965",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-V64H-HQHJ-2H7R",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137965"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137965",
+          "https://github.com/advisories/GHSA-V64H-HQHJ-2H7R"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users with the TEST_CONNECTION ability to reach arbitrary hosts by supplying body-controlled datasource options. Attackers can set kind, plugin_id, and host options for plugins like influxdb or\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users with the TEST_CONNECTION\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-WM89-9QP9-FMP8"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137966",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-WM89-9QP9-FMP8",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137966"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137966",
+          "https://github.com/advisories/GHSA-WM89-9QP9-FMP8"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains an arbitrary file read and SSRF vulnerability in the SMTP plugin that allows authenticated app builders to pass object values to Nodemailer. Attackers can set textContent or htmlContent to path or href content objects to email server files or internal cloud\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains an arbitrary file read and SSRF vulnerability in the SMTP plugin that allows authenticated app builders\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-QMM2-755W-926F"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137967",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-QMM2-755W-926F",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137967"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137967",
+          "https://github.com/advisories/GHSA-QMM2-755W-926F"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users to make the server fetch internal URLs via the gRPC v2 proto_file_url option. Attackers can target loopback, private, cloud metadata, or redirect-controlled addresses, or serve oversized\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users to make the server fetch\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-V93V-C4V6-CQW9"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137968",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-V93V-C4V6-CQW9",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137968"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137968",
+          "https://github.com/advisories/GHSA-V93V-C4V6-CQW9"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the OAuth token exchange for custom datasources, which sends requests to an unvalidated, user-configured access_token_url. Authenticated users can trigger the authorize_oauth2 endpoint to reach loopback, cloud\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the OAuth token exchange for custom datasources, which\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-VCR4-8492-6C9X"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137969",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-VCR4-8492-6C9X",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137969"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137969",
+          "https://github.com/advisories/GHSA-VCR4-8492-6C9X"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery protection bypass because getSSRFProtectionOptions passes its safe resolver as dnsLookup instead of lookup. Attackers controlling datasource hostnames can use DNS rebinding in REST API, GraphQL, OpenAPI, or OAuth requests to reach\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery protection bypass because getSSRFProtectionOptions passes its safe\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-FH5H-X2XG-6GQ8"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137970",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-FH5H-X2XG-6GQ8",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137970"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137970",
+          "https://github.com/advisories/GHSA-FH5H-X2XG-6GQ8"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in ssrf-protection.ts that fails to classify NAT64 (64:ff9b::/96, 64:ff9b:1::/48) and 6to4 (2002::/16) IPv6 addresses embedding internal IPv4. Authenticated users can set REST API, GraphQL, OpenAPI, or OAuth data-source\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in ssrf-protection.ts that fails to classify NAT64\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-QW9Q-V8F8-V2PJ"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137971",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-QW9Q-V8F8-V2PJ",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137971"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137971",
+          "https://github.com/advisories/GHSA-QW9Q-V8F8-V2PJ"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the n8n, nocodb, baserow, couchdb, elasticsearch, influxdb, and databricks datasource plugins, which skip the validateUrlForSSRF check. Authenticated builders, or unauthenticated visitors of public apps with\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability in the n8n, nocodb, baserow, couchdb, elasticsearch,\u2026"
+    },
+    {
+      "affected": "< 3.19.0",
+      "aliases": [
+        "GHSA-W4H3-92QG-F374"
+      ],
+      "app_reference": "typebot",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "3.19.0",
+      "id": "CVE-2026-138031",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-W4H3-92QG-F374",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138031"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138031",
+          "https://github.com/advisories/GHSA-W4H3-92QG-F374"
+        ],
+        "text": "Upgrade to 3.19.0 or later.",
+        "workaround": null
+      },
+      "score": 6.8,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Typebot from 2.14.0 before 3.19.0 contains an authorization flaw that allows authenticated bot authors to reference another workspace's legacy webhook by saving a foreign webhookId in an HTTP request block. Attackers can have executeHttpRequestBlock return the victim's URL, headers and body\u2026",
+      "title": "Typebot from 2.14.0 before 3.19.0 contains an authorization flaw that allows authenticated bot authors to reference another workspace's\u2026"
+    },
+    {
+      "affected": "< 0.132.0",
+      "aliases": [
+        "GHSA-6MR5-WX6P-65FG",
+        "GHSA-PVF2-6H4X-R24J"
+      ],
+      "app_reference": "whodb",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "0.132.0",
+      "id": "CVE-2026-138032",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-6MR5-WX6P-65FG",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138032"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138032",
+          "https://github.com/advisories/GHSA-6MR5-WX6P-65FG"
+        ],
+        "text": "Upgrade to 0.132.0 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "WhoDB from 0.88.0 before 0.132.0 contains an access control bypass in the MCP whodb_query tool, letting callers run file-writing statements without approval because the sqlguard keyword classifier omits INTO, OUTFILE and DUMPFILE. MCP clients or prompt-injected models can execute PostgreSQL\u2026",
+      "title": "WhoDB from 0.88.0 before 0.132.0 contains an access control bypass in the MCP whodb_query tool, letting callers run file-writing statements\u2026"
+    },
+    {
+      "affected": "< v2.38.3",
+      "aliases": [],
+      "app_reference": "ntfy",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-27",
+      "fixed_in": "v2.38.3",
+      "id": "CVE-2026-138048",
+      "kev": false,
+      "last_seen": "2026-11-27",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138048"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138048"
+        ],
+        "text": "Upgrade to v2.38.3 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ntfy before v2.38.3 contains a server-side request forgery vulnerability that allows remote attackers to bypass the web push endpoint allow-list by crafting a URL containing '#' or '?' characters that satisfy the [^/]+ regex pattern used to validate mozaws.net and notify.windows.com hosts.\u2026",
+      "title": "ntfy before v2.38.3 contains a server-side request forgery vulnerability that allows remote attackers to bypass the web push endpoint\u2026"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "kev_entries": 1810,
+    "nvd_file": "nvd-7d.json",
+    "nvd_pulled": 353,
+    "osv_queried": 1148,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 7,
+    "kev_open": 40,
+    "open": 234
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {
+      "repo": 25
+    },
+    "kev_new": 0,
+    "name_matches_by_reason": {
+      "blocklist": 424,
+      "hyphen_compound": 4,
+      "passing_mention": 8,
+      "subject_guard": 35,
+      "term_exclude": 4
+    },
+    "name_matches_set_aside": 475,
+    "new": 25,
+    "updated": 0
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-11-28T00:00:00Z",
+    "start": "2026-11-27T00:00:00Z"
+  }
+}

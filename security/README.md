@@ -1,0 +1,337 @@
+# HHF App Catalogue — daily CVE feed
+
+One JSON feed of new CVEs and security advisories for the apps in the
+HHF Technology Forum app catalogue, rebuilt every day and committed to
+this repo so every run is traceable in git history. The forum's apps
+page re-ingests `security/latest.json` (one fetch, one stable URL).
+
+## Files
+
+```
+security/
+  latest.json                  current state: open + archived advisories
+  runs/YYYY-MM-DD.json         that day's new / updated / archived / delta
+  runs/index.json              listing of all run files
+  review/name-matches.json     low-confidence candidates for human review
+  ignore.json                  [{id, app_reference, reason}] — never output
+  osv-map.json                 curated non-Go OSV package mappings ({} now)
+  scripts/cve_feed.py          the runner (stdlib + requests + PyYAML)
+  README.md                    this file
+.github/workflows/security-cve.yml   the daily workflow
+```
+
+## Inventory — the only source
+
+`config/releases.yml` is the only inventory source. No scraping of
+`/apps`, no forum API, no other repos. Every run parses it fresh, so an
+app added to the forum appears in the next morning's run.
+
+- `app_reference` is the exact key/slug `releases.yml` uses for the
+  entry, copied unchanged. `name` and `repo` are copied verbatim too.
+  Nothing is normalised, guessed or enriched.
+- 13 entries have no `app_reference` (Pangolin-family sub-entries using
+  `icon_app`). They are keyed by their repo slug instead (e.g. `newt`,
+  `badger`); when several share one slug (the `fosrl/apple` iOS/macOS
+  pair) they share one entry, named after the repo slug. The entry's
+  `app_reference` field is `null` for these.
+- `inventory_delta` in each run file lists the keys added to or removed
+  from `releases.yml` since the previous run. The previous inventory is
+  reconstructed from the run-file ledger (union of all `added` keys
+  minus all `removed` keys), so **do not delete run files** — they are
+  the inventory ledger as well as the audit trail.
+
+## Sources
+
+All feed-pull, no per-app scraping. A run covers the calendar day given
+by `--date` (default: yesterday, UTC — the last complete day).
+
+| Source | What it contributes |
+| --- | --- |
+| **NVD** | CVEs published in the 24 h window. Keyless by default (5 req/30 s); the optional `NVD_API_KEY` env var is honoured when set (50 req/30 s). |
+| **CISA KEV** | The full Known Exploited Vulnerabilities catalogue (one file). Sets the `kev` flag on any advisory whose CVE is listed, and adds KEV-direct advisories for catalogue apps even when the CVE is older than the window. |
+| **OSV** | Batch query for Go packages only — `github.com/{owner}/{repo}`, ecosystem `Go` — plus any curated mapping in `osv-map.json`. Adds structured `fixed_in` (from version ranges), GHSA aliases, and GHSA-only advisories (no CVE) published in the window. Records modified in the window refresh already-open advisories. |
+| **GHSA** | Per-repo `/repos/{owner}/{repo}/security-advisories`. Only runs when `GITHUB_TOKEN` is set (the daily workflow provides it); local runs skip it and note that in the run file. Returns all open advisories for the repo, so it also catches advisories NVD has not enriched yet. |
+
+## Confidence
+
+Every advisory carries one of these. `cpe`, `repo` and `ghsa` are high
+confidence and go into `latest.json`; `name` is low confidence and goes
+only to `security/review/name-matches.json`.
+
+| Confidence | Meaning |
+| --- | --- |
+| `cpe` | A CPE product name in the NVD record equals the app's normalised repo slug or `app_reference`. |
+| `repo` | The advisory is about this repo: a GHSA/OSV record for the repo, an NVD description naming `owner/repo`, or an NVD description whose subject is the app — the app is the first-named product in the description, passing the subject guard. |
+| `ghsa` | The hit came from the GHSA source for that repo. |
+| `name` | Low confidence, review file only: matched only by the display name as a passing mention, or via a generic/blocklisted term. |
+
+Matching rules (from the v3.6 dry-run matcher, verified on 4,232 CVEs):
+
+- **First-term-wins.** A CVE description usually leads with the
+  vulnerable product; other inventory apps named later are connectors,
+  components or mentions. Only the app(s) named first count; the rest
+  become `passing_mention` review candidates.
+- **Blocklist.** Single generic words (`linux`, `server`, `core`, `app`,
+  `windows`, …) and measured collision terms (`panel`, `notes`,
+  `webmail`, `webhook`, `relay`, `trip`, `vector`, `pulse`, `unbound`,
+  `dash`, `manifest`, `gravity`, `apple`, `plane`, `frontend`,
+  `recipes`, `certificates`, `flood`, `sink`, `anchor`, `slash`,
+  `memories`, `haven`, `operational`, `wishlist`, `twenty`,
+  `analytics`, `plausible`, `news`, `docs`, `runs on`, `sync in`,
+  `self hosted`) never produce a hit. They are counted per day in the
+  run files instead of being dropped, but are not listed in the review
+  file (see `security/review/name-matches.json` below).
+- **Subject guard** (`wordpress`, `woocommerce`, `semaphore`, `bracket`,
+  `prestashop`, `sunshine`): the description must start with the app
+  name, so plugin CVEs and kernel mentions do not match the core app.
+  Failures become `subject_guard` review candidates.
+- **Hyphen-compound guard.** A term followed by `-` in the original
+  text (`gitea-mirror`, `pterodactyl-addon`) names a different product.
+  Recorded as `hyphen_compound` review candidates.
+- **Path guard.** A term preceded by `/` (`/api/gitea/test-connection`)
+  is part of a URL/file path, not the product.
+- **Dotted-name guard.** A term followed by `.` plus a letter
+  (`haproxy.router.openshift.io`) is part of a domain/annotation.
+  Recorded as `dotted_name` review candidates — unless the dotted name
+  is the app's own name (`changedetection.io`, `rocket.chat`,
+  `draw.io`, …), in which case the mention is the product.
+- **Per-term exclusions** (`TERM_EXCLUDE` in the script): a term is
+  skipped when the description contains a marker naming a different
+  product or context — `fusion` + VMware/ThemeFusion, `ghost` + Hide My
+  WP Ghost, `postal` + POSTAL 2/Steam, `coder` + Kiro, `outline` + Leo,
+  `bracket` + Typesense, `semaphore` + kernel, `keycloak` + HCL,
+  `atuin`/`stash` + linux kernel, `prometheus` + LXD,
+  `ntfy` + linux kernel (nouveau kernel code), `gitea` + gitea-mirror,
+  `haproxy` + openshift (OpenShift Router is HAProxy-based; HAProxy
+  itself is only the injection target). Recorded as `term_exclude`
+  review candidates.
+- **KEV.** `kev` is a separate boolean flag on the advisory, not a
+  confidence tier. A KEV-direct hit (CVE known only from the KEV feed)
+  matches on the KEV `vendorProject` OR the `product`, exact key,
+  skipping blocklisted generic keys — the v3.6 rule, validated in the
+  dry run. A product-only match is a `repo` hit: the vendor often
+  names the company, not the product (Teclib → GLPI, Apache →
+  Superset, Grafana Labs → Grafana). Excluded pairs — Ivanti Sentry
+  and ONLYOFFICE Docs — never match. A vendor or product that matches
+  only via a blocklisted term (Apple → the Pangolin Apple client,
+  Linux → the Pangolin Linux client) is a `name` candidate (`blocklist`
+  reason). KEV `name` candidates are listed only when the KEV entry
+  was added in the run window, so stale entries are not re-listed
+  every day.
+- **Ignored ids.** Any `(id, app_reference)` in `security/ignore.json`
+  never appears in any output. An open advisory that is added to the
+  ignore list is archived with reason `ignored`.
+
+## `security/latest.json`
+
+Top-level keys:
+
+| Field | Meaning |
+| --- | --- |
+| `schema_version` | `1`. Bump when the shape changes. |
+| `generated_at` | UTC timestamp of the run that wrote the file. |
+| `inventory` | `{"source": "config/releases.yml", "apps": <entry count>}`. |
+| `summary` | `{"open": N, "archived": N, "new_today": N, "critical_open": N, "kev_open": N}` — counts over open advisories, except `archived` (all archived) and `new_today` (this run's new count). |
+| `apps` | Map keyed by `app_reference` (or the repo-slug fallback). Only apps with at least one open or archived advisory appear. |
+| `removed_apps` | Whole entries for apps gone from `releases.yml` that had advisories. Never dropped. |
+
+Per-app entry:
+
+| Field | Meaning |
+| --- | --- |
+| `app_reference` | The map key; `null` when the entry has none in `releases.yml`. |
+| `name` | Display name, verbatim from `releases.yml` (repo slug when several entries share a fallback key). |
+| `repo` | `owner/repo`, verbatim from `releases.yml`. |
+| `open_count` | Number of open advisories. |
+| `max_severity` | Highest severity among open advisories, or `null` when none are open. |
+| `open` | List of advisory objects (below), severity descending, then id. |
+| `archived` | List of advisory objects, most recently archived first. |
+
+Advisory object — every field is always present; `null` when unknown:
+
+| Field | Meaning |
+| --- | --- |
+| `id` | `CVE-…` when one exists, else the `GHSA-…` id. |
+| `aliases` | Other ids for the same advisory (GHSA, CVE, GO-…). Sorted. |
+| `source` | `nvd`, `ghsa`, `osv` or `kev` — the source that first found it. |
+| `confidence` | `cpe`, `repo` or `ghsa` (see above). |
+| `severity` | `CRITICAL`, `HIGH`, `MEDIUM`, `LOW` or `UNKNOWN`. |
+| `score` | Numeric CVSS base score, or `null` (KEV and OSV-only records carry no score). |
+| `kev` | `true` when the CVE is in the CISA KEV catalogue. |
+| `title` | One line: first sentence of the description, or the KEV vulnerability name. |
+| `summary` | Short plain text (description truncated to 300 chars). |
+| `affected` | Affected range as stated by the source, e.g. `< 3.7.18`, `<= 6.43.1`, `>= 1.6.0, < 1.6.6`. |
+| `fixed_in` | First version not affected, or `null`. See "Fixed versions" below. |
+| `latest_release` | The repo's latest GitHub release tag (leading `v` stripped), or `null`. Populated only when a token is available; see "Archiving". |
+| `remediation` | `{"action", "text", "workaround", "links"}` — see "Remediation". |
+| `published` | CVE/advisory publication date (`YYYY-MM-DD`). For KEV-direct hits, the date the CVE was added to KEV. |
+| `first_seen` | Date this feed first saw the advisory. |
+| `last_seen` | Last date the advisory appeared in a source pull (NVD window, KEV catalogue, OSV batch or GHSA list). |
+| `status` | `open` or `archived`. |
+| `archived_at` | Date it was archived, or `null`. |
+| `archive_reason` | `fixed_in_latest`, `withdrawn`, `ignored`, `app_removed`, or `null`. |
+| `references` | `{"nvd": <url or null>, "ghsa": <url or null>, "kev": <catalogue url or null>}`. |
+
+### Fixed versions
+
+`fixed_in` is derived from source data only, never invented:
+
+- NVD descriptions state it as `before X` / `prior to X` (`X` is the
+  first fixed version) or explicitly as `fixed in X` / `patched in X` /
+  `upgrading to X`. When several branches are named (`before 2.11.62,
+  3.x before 3.7.18`), `fixed_in` is the highest bound — the current
+  line's fix. `through X` / `X and earlier` / `up to X` mean `X` is
+  still vulnerable, so `fixed_in` stays unknown and `affected` is
+  `<= X`.
+- OSV records give it structurally (version-range `fixed` events);
+  GHSA gives `first_patched_version`. When sources disagree, the
+  highest fixed version wins.
+- No bound in the source means `fixed_in` is `null` — even when a fix
+  obviously exists somewhere. The advisory then says so (`monitor`).
+
+### Remediation
+
+Derived from the source data only:
+
+| `action` | When |
+| --- | --- |
+| `upgrade_urgent` | `fixed_in` is known and the advisory is KEV-listed or CRITICAL. Text: `Upgrade to <fixed_in> or later.` |
+| `upgrade` | `fixed_in` is known. Text: `Upgrade to <fixed_in> or later.` |
+| `mitigate` | No fix, but the source provides a workaround. `workaround` holds it. |
+| `monitor` | No fix published yet. Text: `No fix published yet.` |
+
+`links` lists the source URLs (NVD detail, GHSA advisory, KEV
+catalogue, and any advisory-type references from OSV/GHSA).
+
+## Archiving (never delete history)
+
+An open advisory moves to `archived` when:
+
+| Reason | Trigger |
+| --- | --- |
+| `fixed_in_latest` | `latest_release >= fixed_in`. Compared semver-style; anything unparseable leaves the advisory open (safe fallback). |
+| `withdrawn` | Rejected/withdrawn upstream (NVD `vulnStatus: Rejected`, an OSV `withdrawn` field, or a GHSA `withdrawn_at`). |
+| `ignored` | The `(id, app_reference)` pair was added to `security/ignore.json`. |
+| `app_removed` | The app left `releases.yml`. The whole app entry moves under `removed_apps`; its open advisories are archived with this reason. |
+
+Archiving sets `status`, `archived_at` and `archive_reason` and keeps
+every other field unchanged. An archived advisory that comes back (for
+example, a regression, or an app returning to `releases.yml`) returns
+to `open` with a new `first_seen`; the old archive copy stays.
+
+`latest_release` is fetched only for apps with open advisories that
+have a `fixed_in`, and only when a token is available — so
+`fixed_in_latest` archiving first fires on the first scheduled run.
+Until then the safe fallback keeps those advisories open.
+
+## `security/runs/YYYY-MM-DD.json`
+
+One file per run. Fields:
+
+| Field | Meaning |
+| --- | --- |
+| `schema_version`, `date`, `generated_at` | As in `latest.json`; `date` is the run date. |
+| `window` | `{"start", "end"}` — the UTC day covered (`[date 00:00Z, next day 00:00Z)`). |
+| `sources` | `{"nvd_pulled", "nvd_file", "kev_entries", "osv_queried", "osv_records_in_window", "ghsa_checked", "ghsa_advisories", "ghsa_error"}`. `nvd_file` is the file name of the saved pull used (never a local path), or `null` for a live pull. |
+| `inventory` | `{"source": "config/releases.yml", "apps": <entry count>}`. |
+| `inventory_delta` | `{"added": [keys…], "removed": [keys…]}`. The first run lists every key under `added`. |
+| `new` | Advisory objects that entered `open` this run. Each carries an extra `app_reference` field (and `reopened: true` when it returns from the archive). |
+| `updated` | Open advisories whose material fields changed this run (severity/score assigned later, `fixed_in` now known, KEV flag newly set, aliases added). `last_seen` bumps and `latest_release` refreshes do not count. |
+| `archived` | Advisory objects archived this run (with `app_reference`). |
+| `summary` | `{"new", "updated", "archived", "by_confidence": {cpe/repo/ghsa counts among new}, "kev_new", "name_matches_set_aside", "name_matches_by_reason": {reason: count}}`. |
+| `state_after` | `{"open", "archived", "critical_open", "kev_open"}` after the run. |
+
+`security/runs/index.json` lists every run file with its date, file
+name and counts. Re-running a date merges with that date's existing
+run file: entries a previous execution recorded stay, and only
+genuinely new ones are added. The state, not the run file, decides
+what counts as new.
+
+## `security/review/name-matches.json`
+
+A cumulative queue of plausible low-confidence candidates, one entry
+per `(cve, app, reason)`, carried forward across runs:
+
+| Field | Meaning |
+| --- | --- |
+| `cve`, `app_reference`, `app`, `repo` | What matched. |
+| `term` | The term that matched (description term, or KEV product/vendor name). |
+| `reason` | `hyphen_compound`, `term_exclude`, `subject_guard`, `passing_mention`, `dotted_name`. |
+| `published`, `summary` | Date and a short description excerpt. |
+
+Generic-term `blocklist` matches are counted per day in each run
+file's `summary.name_matches_set_aside` (with a
+`summary.name_matches_by_reason` breakdown) but are not listed here:
+they are dominated by common words (`server`, `core`, `linux`) and
+number in the thousands per week — noise, not reviewable candidates.
+The file is a queue for a human to confirm or add to `ignore.json`,
+not a feed.
+
+## `security/ignore.json` and `security/osv-map.json`
+
+- `ignore.json`: `[{"id": "CVE-…", "app_reference": "…", "reason": "…"}]`.
+  Ignored ids never appear in any output. Starts empty.
+- `osv-map.json`: `{"owner/repo": {"ecosystem": "npm", "package": "name"}}`
+  for repos whose package lives in an ecosystem other than Go. Starts
+  empty; Go packages need no entry (the mapping is deterministic).
+
+## Running locally
+
+```bash
+# One day from the saved NVD pull (backfill):
+python3 security/scripts/cve_feed.py --from-file nvd-7d.json \
+    --date 2026-11-24 --releases-file releases.yml
+
+# A full live run (needs no token; GHSA and latest_release are skipped):
+python3 security/scripts/cve_feed.py --live --date 2026-12-01
+
+# With a token (GHSA + latest_release, as the workflow does):
+GITHUB_TOKEN=ghp_… python3 security/scripts/cve_feed.py --live
+```
+
+Options: `--root PATH` (repo root, default: parent of `security/`),
+`--releases-file PATH` (default: `config/releases.yml` in the repo
+checkout), `--date YYYY-MM-DD` (default: yesterday UTC), `--from-file
+PATH`, `--live`, `--no-kev`, `--no-osv`, `--no-ghsa`. Dependencies:
+Python 3.12, `requests`, `PyYAML`. The script never writes outside
+`security/` and never touches `config/releases.yml`.
+
+## The workflow
+
+`.github/workflows/security-cve.yml` runs the script daily at 02:30
+UTC (08:00 IST) — **the schedule is commented out until the initial
+PR is merged**; `workflow_dispatch` is enabled for manual runs.
+
+- Concurrency group `security-cve`, `cancel-in-progress: false`.
+- Permissions: `contents: write` only.
+- It fetches `releases.yml` from the checkout, runs the script, validates
+  every JSON output, aborts if anything outside `security/` changed
+  (`git status --porcelain` guard), then commits only paths under
+  `security/` with message `security: daily CVE run YYYY-MM-DD`,
+  runs `git pull --rebase`, and pushes.
+- Commits use the neutral `github-actions[bot]` identity. No personal
+  name, login or email appears in any file, commit or branch name.
+- `NVD_API_KEY` is read only if the secret exists; no secrets are
+  created by the workflow.
+
+## Known limitations
+
+- **NVD enrichment lag.** In the 24–30 Nov 2026 window only 60 of
+  4,232 new CVEs (1.4%) had any CPE data, and most sat at
+  Received/Deferred for days. Description matching carries the signal;
+  the 24 h window means a CVE is evaluated once, at publication. KEV,
+  OSV and GHSA (not window-bound in the same way) partly compensate.
+- **No deployed-version data.** A hit means "this app has a new CVE,
+  fixed in X", not "your install is vulnerable". `fixed_in_latest`
+  compares against the repo's latest release, which is the closest
+  available proxy.
+- **Coverage.** 1,150 inventory entries cover ~89% of the 1,294
+  catalogue apps; the 144-app gap is a separate reconciliation (the
+  catalogue lists apps `releases.yml` does not).
+- **GHSA and `latest_release` need a token.** Local runs skip both;
+  the first scheduled run populates them.
+- **Matcher false positives.** Description matching is heuristic. The
+  backfill cross-check against the v3.6 dry run found and fixed three
+  (Linux-kernel `ntfy` code identifiers, `gitea-mirror`, OpenShift
+  Router vs HAProxy); the review file and `ignore.json` exist for the
+  rest. See the run files' `name_matches_set_aside` counts.

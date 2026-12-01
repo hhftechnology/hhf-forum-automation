@@ -1,0 +1,191 @@
+{
+  "archived": [],
+  "date": "2026-11-29",
+  "generated_at": "2026-12-01T08:06:27Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [
+    {
+      "affected": "<= 1.3.1",
+      "aliases": [],
+      "app_reference": "meshcentral",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-29",
+      "fixed_in": null,
+      "id": "CVE-2026-138308",
+      "kev": false,
+      "last_seen": "2026-11-29",
+      "latest_release": null,
+      "published": "2026-11-29",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138308"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138308"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAddDeviceUser of the file meshuser.js. Executing a manipulation of the argument rights can lead to improper privilege management. The attack can be launched remotely. The exploit has\u2026",
+      "title": "A vulnerability was determined in Ylianst MeshCentral up to 1.3.1"
+    },
+    {
+      "affected": "< 1.13.1",
+      "aliases": [
+        "GHSA-3W4P-RH85-RPRM"
+      ],
+      "app_reference": "sentry",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-29",
+      "fixed_in": "1.13.1",
+      "id": "CVE-2026-138379",
+      "kev": false,
+      "last_seen": "2026-11-29",
+      "latest_release": null,
+      "published": "2026-11-29",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-3W4P-RH85-RPRM",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138379"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138379",
+          "https://github.com/advisories/GHSA-3W4P-RH85-RPRM"
+        ],
+        "text": "Upgrade to 1.13.1 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "flare-redact before 1.13.1 contains a redaction bypass vulnerability that leaks secrets because the redact() object walker masks sensitive keys only when values are strings. Numbers, objects, arrays and binary data under keys such as password, cvv, pin, cookie or authorization pass through\u2026",
+      "title": "flare-redact before 1.13.1 contains a redaction bypass vulnerability that leaks secrets because the redact() object walker masks sensitive\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "gokapi",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-29",
+      "fixed_in": null,
+      "id": "CVE-2026-138383",
+      "kev": false,
+      "last_seen": "2026-11-29",
+      "latest_release": null,
+      "published": "2026-11-29",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138383"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138383"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize limit through apiChunkUploadRequestComplete. Attackers can upload chunks through a link with a larger limit and complete via a smaller-limit link, storing\u2026",
+      "title": "Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the per-file MaxSize\u2026"
+    },
+    {
+      "affected": "<= 3.5.0",
+      "aliases": [],
+      "app_reference": "umami",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-29",
+      "fixed_in": null,
+      "id": "CVE-2026-138445",
+      "kev": false,
+      "last_seen": "2026-11-29",
+      "latest_release": null,
+      "published": "2026-11-29",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138445"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138445"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 9.9,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by supplying a crafted prefix field in Reports API object filters. Attackers can send crafted filters to /api/reports/ endpoints, which getFilterQuery concatenates\u2026",
+      "title": "Umami through 3.5.0 contains an sql injection vulnerability that allows share token holders or authenticated users to inject SQL by\u2026"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "kev_entries": 1810,
+    "nvd_file": "nvd-7d.json",
+    "nvd_pulled": 138,
+    "osv_queried": 1148,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 8,
+    "kev_open": 40,
+    "open": 246
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {
+      "repo": 4
+    },
+    "kev_new": 0,
+    "name_matches_by_reason": {
+      "blocklist": 190,
+      "hyphen_compound": 1,
+      "term_exclude": 2
+    },
+    "name_matches_set_aside": 193,
+    "new": 4,
+    "updated": 0
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-11-30T00:00:00Z",
+    "start": "2026-11-29T00:00:00Z"
+  }
+}
