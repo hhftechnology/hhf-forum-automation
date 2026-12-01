@@ -239,11 +239,17 @@ VERSION_TOKEN = r"v?\d+(?:\.\d+){1,3}(?:[-+][0-9A-Za-z.\-]+)?"
 
 
 def parse_version(v):
-    """Parse a version string into (core tuple, is_prerelease), or None.
+    """Parse a version string into (core tuple, pre-release identifiers),
+    or None.
 
-    Safe fallback: anything that does not look like a dotted numeric
-    version (optionally v-prefixed, optionally with a pre-release suffix)
-    returns None, and the caller must leave the advisory open.
+    The pre-release part is the suffix after the first "-" (or "+",
+    treated the same way) split on "."; None when the version is a
+    plain release. Semver orders pre-release identifiers, not just
+    their presence: "3.8.0-rc.1" < "3.8.0-rc.2", and a release sorts
+    above its own pre-releases. Safe fallback: anything that does not
+    look like a dotted numeric version (optionally v-prefixed,
+    optionally with a pre-release suffix) returns None, and the caller
+    must leave the advisory open.
     """
     if not v or not isinstance(v, str):
         return None
@@ -255,7 +261,28 @@ def parse_version(v):
     if not 1 <= len(parts) <= 4 or not all(p.isdigit() for p in parts):
         return None
     nums = tuple(int(p) for p in parts)
-    return (nums, bool(suffix))
+    return (nums, tuple(suffix.split(".")) if suffix else None)
+
+
+def _cmp_pre(a, b):
+    """Semver pre-release comparison. Numeric identifiers compare
+    numerically and sort below alphanumeric ones; alphanumeric ones
+    compare lexically; a shorter list sorts below a longer one when
+    all preceding identifiers are equal ("alpha" < "alpha.1")."""
+    for x, y in zip(a, b):
+        if x == y:
+            continue
+        xd, yd = x.isdigit(), y.isdigit()
+        if xd and yd:
+            return -1 if int(x) < int(y) else 1
+        if xd:
+            return -1
+        if yd:
+            return 1
+        return -1 if x < y else 1
+    if len(a) == len(b):
+        return 0
+    return -1 if len(a) < len(b) else 1
 
 
 def version_cmp(a, b):
@@ -269,9 +296,13 @@ def version_cmp(a, b):
     nb = nb + (0,) * (n - len(nb))
     if na != nb:
         return -1 if na < nb else 1
-    if prea == preb:
+    if prea is None and preb is None:
         return 0
-    return -1 if prea else 1  # a pre-release sorts below its release
+    if prea is None:
+        return 1  # a release sorts above its pre-release
+    if preb is None:
+        return -1
+    return _cmp_pre(prea, preb)
 
 
 def version_gte(a, b):
@@ -345,6 +376,13 @@ def _highest(versions):
 def _collect_versions(pat, desc):
     """All versions a pattern names, including a comma/and-separated
     list after one match ("before 1.123.96, 2.47.6, 2.48.3, and 3.2.2").
+    A version directly after the marker is always collected (a fix can
+    itself be a pre-release, "fixed in 3.8.0-rc.2"), but a
+    comma/and-separated list item that is a pre-release is a vulnerable
+    version of another branch ("...before 3.7.18, and 3.8.0-rc.1
+    contain..."), not a fix, so it is skipped. Without the skip, the
+    Traefik batch recommended the still-vulnerable 3.8.0-rc.1 as the
+    fix for CVE-2026-137478 and CVE-2026-137481.
     A list continuation is only ever versions directly after a comma,
     so it cannot pick up unrelated version numbers from the prose."""
     out = []
@@ -353,7 +391,11 @@ def _collect_versions(pat, desc):
         out.append(m.group(1))
         tail = tail_re.match(desc, m.end())
         if tail and tail.group(1):
-            out.extend(re.findall(VERSION_TOKEN, tail.group(1)))
+            for v in re.findall(VERSION_TOKEN, tail.group(1)):
+                pv = parse_version(v)
+                if pv is not None and pv[1] is not None:
+                    continue  # pre-release list item: a vulnerable version
+                out.append(v)
     return out
 
 
@@ -1114,6 +1156,29 @@ def osv_to_advisory(rec, adv_id, ghsa_ids, cve_ids, package_name, run_date,
         first_seen=run_date, references=refs)
 
 
+def osv_best_advisory(rec, adv_id, ghsa_ids, cve_ids, pkgs, run_date,
+                      kev_by_id):
+    """The advisory for an OSV record, using the best package for the
+    repo. A repo can be queried under several package identities (the
+    automatic Go lookup plus a curated osv-map.json entry); using only
+    the first one can miss the curated package's fix. Build a
+    candidate per package and take the one with a fixed version (the
+    highest, if several); with no fix anywhere, the first candidate.
+    The advisory is the same record either way -- only the
+    affected/fixed_in fields depend on the package."""
+    best = None
+    for pkg in pkgs:
+        cand = osv_to_advisory(rec, adv_id, ghsa_ids, cve_ids, pkg,
+                               run_date, kev_by_id)
+        if best is None:
+            best = cand
+        elif cand.get("fixed_in") and (
+                not best.get("fixed_in") or
+                version_cmp(cand["fixed_in"], best["fixed_in"]) == 1):
+            best = cand
+    return best
+
+
 def ghsa_to_advisory(item, run_date, kev_by_id):
     ghsa_id = item.get("ghsa_id")
     cve_id = item.get("cve_id")
@@ -1164,18 +1229,40 @@ def _same_material(a, b):
     return set(a.get("aliases", []) or []) == set(b.get("aliases", []) or [])
 
 
-def compute_inventory_delta(sec, run_date, cur_keys):
-    """(added, removed) for this run's inventory_delta.
+def _should_reopen(archived, adv, key, ignore, withdrawn_ids):
+    """True when an archived advisory returned by a source should come
+    back to open. The _same_material guard must not block a reopen
+    whose archive reason no longer applies: a maintainer un-ignoring
+    an advisory (the ignore entry is gone) or an upstream withdrawal
+    being lifted. Any other reason still needs a material change
+    (new fixed version, severity, aliases)."""
+    reason = archived.get("archive_reason")
+    if reason == "ignored" and (adv["id"], key) not in ignore:
+        return True
+    if reason == "withdrawn" and adv["id"] not in withdrawn_ids:
+        return True
+    return not _same_material(archived, adv)
 
-    The previous inventory comes from the run-file ledger: the union of
-    all added keys minus all removed keys across committed run files,
-    EXCLUDING this date's file (it is being rewritten). On a rerun the
-    recorded delta is composed with the old one instead of recomputed
-    from scratch: recomputing would replace the recorded additions with
-    an empty delta (the replay already includes them), and the next run
-    would then report all 1,148 apps as newly added. When the rerun sees
-    no change relative to the inventory the old delta implies, the old
-    delta is preserved exactly."""
+
+def compute_inventory_delta(sec, run_date, cur_keys):
+    """(added, removed, implied) for this run.
+
+    added/removed are the PERSISTED delta for this date: the net change
+    from the inventory before that date (the run-file ledger replayed
+    without this date's file). Replaying all persisted deltas in order
+    reconstructs the current inventory, so a rerun recomputes the same
+    net delta when nothing changed (the 24 Nov +1,148 survives a
+    rerun, and a removal plus a same-date re-add net to no change).
+
+    implied is the inventory the ledger currently implies for this
+    date (the replay plus this date's OLD recorded delta): the live
+    state was built from it. The live-state transitions are computed
+    from implied, separately from the persisted delta: restore =
+    cur - implied, remove = implied - cur. Without the split, an app
+    removed and then restored on a same-date rerun lands in both
+    added and removed: the feed restores its advisories and
+    immediately re-archives them, and the next day restores both
+    archive copies as duplicate open advisories."""
     prev_keys = set()
     runs_dir = sec / "runs"
     if runs_dir.is_dir():
@@ -1193,14 +1280,10 @@ def compute_inventory_delta(sec, run_date, cur_keys):
     old_delta = old.get("inventory_delta", {}) or {}
     old_added = set(old_delta.get("added", []) or [])
     old_removed = set(old_delta.get("removed", []) or [])
-    if old_added or old_removed:
-        implied = (prev_keys | old_added) - old_removed
-        added = sorted(old_added | (set(cur_keys) - implied))
-        removed = sorted(old_removed | (implied - set(cur_keys)))
-    else:
-        added = sorted(set(cur_keys) - prev_keys)
-        removed = sorted(prev_keys - set(cur_keys))
-    return added, removed
+    implied = (prev_keys | old_added) - old_removed
+    added = sorted(set(cur_keys) - prev_keys)
+    removed = sorted(prev_keys - set(cur_keys))
+    return added, removed, implied
 
 
 def merge_review(prev_matches, review, ignore):
@@ -1226,15 +1309,23 @@ def merge_review(prev_matches, review, ignore):
 
 
 def enrich_osv(results, win_start, win_end):
-    """Fetch full OSV records for batch results modified in-window.
+    """Fetch full OSV records for batch results modified on or after
+    the window start.
 
     The batch endpoint returns only id + modified, and the intake needs
     the publication date (plus aliases, ranges, withdrawal status) to
     admit a new advisory. Detail requests are deduplicated by id: the
-    same advisory can appear for several packages. Records whose
-    modification is outside the window are not fetched (nothing new
-    about them this run); the caller falls back to the batch record,
-    which cannot admit a new advisory without a publication date."""
+    same advisory can appear for several packages. The gate is the
+    window START, not the window: a record OSV publishes late in the
+    day and edits after midnight (published 23:45, modified 01:00)
+    must still be fetched by the run for the publication date, or it
+    never enters the feed -- the next run only refreshes already-open
+    entries for that publication date. Records modified before the
+    window start are not fetched (nothing new about them this run);
+    the caller falls back to the batch record, which cannot admit a
+    new advisory without a publication date. The extra fetches are
+    bounded: a record is fetched by at most the run for its
+    publication date and the run for its modification date."""
     details = {}
     for recs in results.values():
         for rec in recs:
@@ -1242,7 +1333,7 @@ def enrich_osv(results, win_start, win_end):
             mod = (rec.get("modified") or "")[:10]
             if not vid or vid in details:
                 continue
-            if win_start.date().isoformat() <= mod < win_end.date().isoformat():
+            if mod >= win_start.date().isoformat():
                 full = fetch_osv_vuln(vid)
                 if full:
                     details[vid] = full
@@ -1288,10 +1379,6 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
             break
         owner, slug = repos[idx]
         items, err = fetch_ghsa(owner, slug, token)
-        if err:
-            ghsa_error = err
-            print(f"GHSA stopped: {err}")
-            break
         ghsa_count += len(items)
         for item in items:
             ghsa_id = item.get("ghsa_id")
@@ -1312,10 +1399,43 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
                              run_date)
                 else:
                     incoming[(adv_id, key)] = ghsa_adv
+        if err:
+            # The items above are already merged; the error only stops
+            # the scan and keeps the cursor on this repo, so the next
+            # run retries the remaining pages.
+            ghsa_error = err
+            print(f"GHSA stopped: {err}")
+            break
         idx += 1
         if (idx - start_index) % 200 == 0:
             print(f"  ghsa: {idx}/{len(repos)} repos")
     return ghsa_count, ghsa_error, idx, idx - start_index, budget_hit
+
+
+def _kev_hits_for(vendor, prod, by_key):
+    """(app, confidence) pairs for one KEV entry. The product names the
+    vulnerable product: when it matches a catalogue app, a vendor match
+    to a DIFFERENT app is the ecosystem/company, not the product, and
+    gets no hit (e.g. vendor WordPress / product Elementor must not
+    flag the WordPress core app). When only the vendor matches, that
+    app gets a text hit (the v3.6 rule). Confidence is "product" when
+    vendor and product match the same app, else "text". KEV hits never
+    get "repo"."""
+    vendor_apps = (by_key.get(vendor, []) if vendor
+                   and vendor not in BLOCKLIST else [])
+    prod_apps = (by_key.get(prod, []) if prod
+                 and prod not in BLOCKLIST else [])
+    both_keys = ({app_key(a) for a in vendor_apps}
+                 & {app_key(a) for a in prod_apps})
+    apps = prod_apps if prod_apps else vendor_apps
+    out, seen = [], set()
+    for a in apps:
+        k = app_key(a)
+        if k in seen:
+            continue
+        seen.add(k)
+        out.append((a, "product" if k in both_keys else "text"))
+    return out
 
 
 # --------------------------------------------------------------------- main
@@ -1357,19 +1477,29 @@ def main() -> int:
     # Previous inventory keys come from the run-file ledger (see
     # compute_inventory_delta): the union of all added keys minus all
     # removed keys across committed run files, excluding this date's
-    # file, composed with that file's recorded delta on a rerun.
-    # latest.json's apps map cannot reconstruct the inventory -- it only
-    # holds apps with advisories. (Do not delete run files: they are the
-    # inventory ledger as well as the audit trail.)
+    # file. The persisted delta is the NET change for the date, while
+    # the live-state transitions (restore/remove) are computed from
+    # the inventory the ledger currently implies for the date -- an
+    # app removed and restored on a same-date rerun must not land in
+    # both lists. latest.json's apps map cannot reconstruct the
+    # inventory -- it only holds apps with advisories. (Do not delete
+    # run files: they are the inventory ledger as well as the audit
+    # trail.)
     cur_keys = set(by_key_app)
-    added, removed = compute_inventory_delta(sec, run_date, cur_keys)
-    print(f"inventory delta: +{len(added)} -{len(removed)}")
+    added, removed, implied = compute_inventory_delta(sec, run_date,
+                                                      cur_keys)
+    restore_keys = sorted(set(cur_keys) - implied)
+    remove_keys = sorted(implied - set(cur_keys))
+    print(f"inventory delta: +{len(added)} -{len(removed)}"
+          + (f"  (restore {len(restore_keys)},"
+             f" remove {len(remove_keys)})"
+             if restore_keys or remove_keys else ""))
 
     # Apps that returned after being removed: restore the entry, and
     # advisories archived as app_removed return to open (new first_seen;
     # the old archive copy stays).
     restored_new = []
-    for key in added:
+    for key in restore_keys:
         if key in state["removed_apps"]:
             entry = state["removed_apps"].pop(key)
             for old in list(entry.get("archived", [])):
@@ -1439,20 +1569,7 @@ def main() -> int:
         # plugin entry names the vendor WordPress but a different
         # product, so it lands in text. KEV_EXCLUDE pairs above name a
         # different product entirely. KEV hits never get "repo".
-        vendor_apps = (by_key.get(vendor, []) if vendor
-                       and vendor not in BLOCKLIST else [])
-        prod_apps = (by_key.get(prod, []) if prod
-                     and prod not in BLOCKLIST else [])
-        both_keys = ({app_key(a) for a in vendor_apps}
-                     & {app_key(a) for a in prod_apps})
-        kev_hits = []
-        seen_keys = set()
-        for a in vendor_apps + prod_apps:
-            k = app_key(a)
-            if k in seen_keys:
-                continue
-            seen_keys.add(k)
-            kev_hits.append((a, "product" if k in both_keys else "text"))
+        kev_hits = _kev_hits_for(vendor, prod, by_key)
         if kev_hits:
             for a, conf in kev_hits:
                 key = app_key(a)
@@ -1526,9 +1643,11 @@ def main() -> int:
             results = {}
         # The batch endpoint returns only id + modified per advisory;
         # fetch the full record (published, aliases, ranges, withdrawn)
-        # for results modified in this run's window, deduplicated by id.
-        # Without it, no new OSV advisory can enter the feed: the intake
-        # below needs a publication date to admit one.
+        # for results modified on or after the window start (a record
+        # OSV edits after midnight must still be fetched by the run
+        # for its publication date), deduplicated by id. Without it,
+        # no new OSV advisory can enter the feed: the intake below
+        # needs a publication date to admit one.
         details = enrich_osv(results, win_start, win_end)
         for repo, recs in results.items():
             keys = {app_key(a) for a in apps_by_repo.get(repo, [])}
@@ -1552,12 +1671,12 @@ def main() -> int:
                 for key in keys:
                     if (adv_id, key) in ignore:
                         continue
+                    pkgs = [p[2] for p in packages if p[0] == repo] or \
+                        [f"github.com/{repo}"]
                     if in_window:
-                        pkg = next((p[2] for p in packages if p[0] == repo),
-                                   f"github.com/{repo}")
-                        osv_adv = osv_to_advisory(rec, adv_id, ghsa_ids,
-                                                  cve_ids, pkg, run_date,
-                                                  kev_by_id)
+                        osv_adv = osv_best_advisory(rec, adv_id, ghsa_ids,
+                                                    cve_ids, pkgs, run_date,
+                                                    kev_by_id)
                         if (adv_id, key) in incoming:
                             merge_into(incoming[(adv_id, key)], osv_adv,
                                      run_date)
@@ -1575,11 +1694,9 @@ def main() -> int:
                                          if a["id"] == adv_id), None)
                         if existing is None:
                             continue
-                        pkg = next((p[2] for p in packages if p[0] == repo),
-                                   f"github.com/{repo}")
-                        osv_adv = osv_to_advisory(rec, adv_id, ghsa_ids,
-                                                  cve_ids, pkg, run_date,
-                                                  kev_by_id)
+                        osv_adv = osv_best_advisory(rec, adv_id, ghsa_ids,
+                                                    cve_ids, pkgs, run_date,
+                                                    kev_by_id)
                         if merge_into(existing, osv_adv, run_date):
                             e = dict(existing)
                             e["app_reference"] = key
@@ -1646,12 +1763,15 @@ def main() -> int:
         else:
             archived = next((a for a in entry.get("archived", [])
                              if a["id"] == cid), None)
-            if archived is not None and _same_material(archived, adv):
+            if archived is not None and not _should_reopen(
+                    archived, adv, key, ignore, withdrawn_ids):
                 # Unchanged archived advisory, returned by the source:
                 # reopening it would archive it again on the same run
                 # and add a duplicate new+archived event to every day's
                 # history. It stays archived; only a material change
-                # (new fixed version, severity, aliases) reopens it.
+                # (new fixed version, severity, aliases) -- or an
+                # archive reason that no longer applies (un-ignored,
+                # un-withdrawn) -- reopens it.
                 continue
             reopened = archived is not None
             entry.setdefault("open", []).append(dict(adv))
@@ -1696,7 +1816,7 @@ def main() -> int:
               "advisories stay open)")
 
     archived_entries = []
-    for key in removed:
+    for key in remove_keys:
         if key in state["apps"]:
             entry = state["apps"].pop(key)
             for adv in entry.get("open", []):

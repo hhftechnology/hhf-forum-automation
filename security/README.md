@@ -39,10 +39,14 @@ app added to the forum appears in the next morning's run.
   from `releases.yml` since the previous run. The previous inventory is
   reconstructed from the run-file ledger (union of all `added` keys
   minus all `removed` keys), so **do not delete run files** — they are
-  the inventory ledger as well as the audit trail. Re-running a date
-  preserves that date's recorded delta: the ledger replay excludes the
-  date being rerun, and the new delta is composed with the old one, so
-  a rerun never erases the recorded additions.
+  the inventory ledger as well as the audit trail. The persisted delta
+  is the NET change for the date, from the inventory before that date:
+  re-running a date recomputes it, so a rerun never erases the recorded
+  additions (the 24 Nov +1,148 survives), and a removal plus a
+  same-date re-add nets to no change. The live-state transitions are
+  computed separately, from the inventory the ledger currently implies
+  for the date: an app that returns is restored exactly once, and an
+  app that is gone is removed exactly once.
 
 ## Sources
 
@@ -53,7 +57,7 @@ by `--date` (default: yesterday, UTC — the last complete day).
 | --- | --- |
 | **NVD** | CVEs published in the 24 h window. Keyless by default (5 req/30 s); the optional `NVD_API_KEY` env var is honoured when set (50 req/30 s). |
 | **CISA KEV** | The full Known Exploited Vulnerabilities catalogue (one file). Sets the `kev` flag on any advisory whose CVE is listed, and adds KEV-direct advisories for catalogue apps even when the CVE is older than the window. |
-| **OSV** | Batch query for Go packages only — `github.com/{owner}/{repo}`, ecosystem `Go` — plus any curated mapping in `osv-map.json`. The batch endpoint returns only id + modified per advisory, so the full record is fetched from `/v1/vulns/{id}` for results modified in the window (that is where the publication date, aliases, version ranges and withdrawal status live); without it no new OSV advisory can enter the feed. Adds structured `fixed_in` (from version ranges), GHSA aliases, and GHSA-only advisories (no CVE) published in the window. Records modified in the window refresh already-open advisories. Per-query pagination (`next_page_token`) is followed. |
+| **OSV** | Batch query for Go packages only — `github.com/{owner}/{repo}`, ecosystem `Go` — plus any curated mapping in `osv-map.json`. The batch endpoint returns only id + modified per advisory, so the full record is fetched from `/v1/vulns/{id}` for results modified on or after the window start (that is where the publication date, aliases, version ranges and withdrawal status live); without it no new OSV advisory can enter the feed. The gate is the window start, not the window: a record OSV publishes late in the day and edits after midnight must still be fetched by the run for its publication date. When a repo is queried under several package identities (the Go lookup plus a curated mapping), the record is evaluated against each package and the one with a fixed version wins, so a curated package's fix is not missed. Adds structured `fixed_in` (from version ranges), GHSA aliases, and GHSA-only advisories (no CVE) published in the window. Records modified in the window refresh already-open advisories. Per-query pagination (`next_page_token`) is followed. |
 | **GHSA** | Per-repo `/repos/{owner}/{repo}/security-advisories`. Only runs when `GITHUB_TOKEN` is set (the daily workflow provides it); local runs skip it and note that in the run file. Returns all open advisories for the repo, so it also catches advisories NVD has not enriched yet. Pages are followed via the `Link` header's `rel="next"` URL. The Actions token allows 1,000 REST requests/hour and the catalogue has 1,148 repos, so one run cannot cover the whole list: the scan stops at 800 requests and resumes from `security/ghsa-state.json` (an index into the sorted repo list) on the next run, wrapping to 0 once the whole list has been covered. A quota error stops the scan cleanly without advancing past the failing repo. |
 
 ## Confidence
@@ -122,7 +126,10 @@ Matching rules (from the v3.6 dry-run matcher, verified on 4,232 CVEs):
   otherwise it is `text`. KEV names the product, it does not reference
   the repo, so KEV hits never get `repo`. This keeps plugin CVEs out of
   the product tier: a WordPress plugin entry names the vendor WordPress
-  but a different product, so it lands in `text`. The vendor often names
+  but a different product, so it lands in `text`. The product names the
+  vulnerable product, so when it matches a catalogue app, a vendor match
+  to a DIFFERENT app gets no hit at all (the vendor is the
+  ecosystem/company, not the product). The vendor often names
   the company, not the product (Teclib → GLPI, Apache → Superset,
   Grafana Labs → Grafana), so those hits are `text` too. Excluded pairs
   — Ivanti Sentry and ONLYOFFICE Docs — never match. A vendor or product
@@ -197,7 +204,13 @@ Advisory object — every field is always present; `null` when unknown:
   1.123.96, 2.47.6, 2.48.3, and 3.2.2`), `fixed_in` is the highest bound
   — the current line's fix. Taking only the first version of a list is
   unsafe: `Upgrade to 1.123.96 or later` would bless 2.47.5, which
-  predates its branch's fix (2.47.6). `through X` / `X and earlier` /
+  predates its branch's fix (2.47.6). A comma/and-separated list item
+  that is a pre-release (`3.8.0-rc.1` in `before 3.7.18, and 3.8.0-rc.1
+  contain...`) is a vulnerable version of another branch, not a fix, so
+  it is skipped; only a version directly after a `before`/`fixed in`
+  marker counts as a fix (`3.8.0-rc.1 before 3.8.0-rc.2` fixes in
+  rc.2). Pre-release versions compare semver-style (`rc.1` < `rc.2` <
+  the release). `through X` / `X and earlier` /
   `up to X` mean `X` is still vulnerable, so `fixed_in` stays unknown
   and `affected` is `<= X`.
 - OSV records give it structurally (version-range `fixed` events);
@@ -238,7 +251,10 @@ aliases — for example, a regression, or an app returning to
 `releases.yml`) returns to `open` with a new `first_seen`; the old
 archive copy stays. An unchanged archived advisory returned by a
 source is not reopened: it would be archived again on the same run and
-add a duplicate new+archived event to every day's history.
+add a duplicate new+archived event to every day's history — unless its
+archive reason no longer applies (an ignore entry was removed from
+`ignore.json`, or an upstream withdrawal was lifted), in which case it
+reopens.
 
 `latest_release` is fetched only for apps with open advisories that
 have a `fixed_in`, and only when a token is available — so

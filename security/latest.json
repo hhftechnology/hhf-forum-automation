@@ -7477,7 +7477,7 @@
       "name": "Traefik",
       "open": [
         {
-          "affected": "< 3.8.0-rc.1",
+          "affected": "< 3.7.18",
           "aliases": [
             "GHSA-P956-6GVV-MXQP"
           ],
@@ -7485,7 +7485,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
-          "fixed_in": "3.8.0-rc.1",
+          "fixed_in": "3.7.18",
           "id": "CVE-2026-137478",
           "kev": false,
           "last_seen": "2026-11-26",
@@ -7502,7 +7502,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137478",
               "https://github.com/advisories/GHSA-P956-6GVV-MXQP"
             ],
-            "text": "Upgrade to 3.8.0-rc.1 or later.",
+            "text": "Upgrade to 3.7.18 or later.",
             "workaround": null
           },
           "score": 7.0,
@@ -7585,7 +7585,7 @@
           "title": "Traefik 3.7.15 before 3.7.18 and 3.8.0-rc.1 before 3.8.0-rc.2 contains a client certificate authentication bypass in the Kubernetes Ingress\u2026"
         },
         {
-          "affected": "< 3.8.0-rc.1",
+          "affected": "< 3.7.18",
           "aliases": [
             "GHSA-CP28-5662-543F"
           ],
@@ -7593,7 +7593,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
-          "fixed_in": "3.8.0-rc.1",
+          "fixed_in": "3.7.18",
           "id": "CVE-2026-137481",
           "kev": false,
           "last_seen": "2026-11-26",
@@ -7610,7 +7610,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137481",
               "https://github.com/advisories/GHSA-CP28-5662-543F"
             ],
-            "text": "Upgrade to 3.8.0-rc.1 or later.",
+            "text": "Upgrade to 3.7.18 or later.",
             "workaround": null
           },
           "score": 7.8,
@@ -7621,7 +7621,7 @@
           "title": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option\u2026"
         },
         {
-          "affected": "< 3.8.0-rc.1",
+          "affected": "< 3.8.0-rc.2",
           "aliases": [
             "GHSA-RR42-H8R2-F28G"
           ],
@@ -7629,7 +7629,7 @@
           "archived_at": null,
           "confidence": "text",
           "first_seen": "2026-11-26",
-          "fixed_in": "3.8.0-rc.1",
+          "fixed_in": "3.8.0-rc.2",
           "id": "CVE-2026-137482",
           "kev": false,
           "last_seen": "2026-11-26",
@@ -7646,7 +7646,7 @@
               "https://nvd.nist.gov/vuln/detail/CVE-2026-137482",
               "https://github.com/advisories/GHSA-RR42-H8R2-F28G"
             ],
-            "text": "Upgrade to 3.8.0-rc.1 or later.",
+            "text": "Upgrade to 3.8.0-rc.2 or later.",
             "workaround": null
           },
           "score": 6.3,
@@ -11015,7 +11015,7 @@
       "repo": "tobychui/zoraxy"
     }
   },
-  "generated_at": "2026-12-01T15:34:20Z",
+  "generated_at": "2026-12-01T15:55:18Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
