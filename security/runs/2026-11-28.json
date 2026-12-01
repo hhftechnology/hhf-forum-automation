@@ -1,7 +1,7 @@
 {
   "archived": [],
   "date": "2026-11-28",
-  "generated_at": "2026-12-01T08:06:21Z",
+  "generated_at": "2026-12-01T14:39:46Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -17,7 +17,7 @@
       "app_reference": "taskview",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": "1.57.0",
       "id": "CVE-2026-138076",
@@ -51,7 +51,7 @@
       "app_reference": "fusion-rss",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": "1.3.1",
       "id": "CVE-2026-138078",
@@ -87,7 +87,7 @@
       "app_reference": "metube",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": "2026.09.25",
       "id": "CVE-2026-138081",
@@ -124,7 +124,7 @@
       "app_reference": "kestra",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": "1.3.36",
       "id": "CVE-2026-138119",
@@ -161,7 +161,7 @@
       "app_reference": "kestra",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": "2.0.0",
       "id": "CVE-2026-138120",
@@ -198,7 +198,7 @@
       "app_reference": "kestra",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": "1.3.41",
       "id": "CVE-2026-138121",
@@ -233,7 +233,7 @@
       "app_reference": "apprise",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": "1.12.0",
       "id": "CVE-2026-138256",
@@ -267,7 +267,7 @@
       "app_reference": "listmonk",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-28",
       "fixed_in": null,
       "id": "CVE-2026-138261",
@@ -316,7 +316,7 @@
   "summary": {
     "archived": 0,
     "by_confidence": {
-      "repo": 8
+      "text": 8
     },
     "kev_new": 0,
     "name_matches_by_reason": {

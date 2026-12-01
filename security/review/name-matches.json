@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T08:07:50Z",
+  "generated_at": "2026-12-01T14:40:43Z",
   "matches": [
     {
       "app": "WordPress",
@@ -171,6 +171,16 @@
       "repo": "wordpress/wordpress",
       "summary": "The Fluent Forms \u2013 Customizable Contact Forms, Survey, Quiz, & Conversational Form Builder plugin for WordPress is vulnerable to Account Pre-Hijacking via Unverified Identifier in all versions up to,\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "OpenVPN",
+      "app_reference": "openvpn",
+      "cve": "CVE-2026-108043",
+      "published": "2026-12-01",
+      "reason": "dotted_name",
+      "repo": "openvpn/openvpn",
+      "summary": "An unauthenticated remote attacker who controls the server responses (e.g. through a man-in-the-middle position or a compromised server) can inject arbitrary OpenVPN options into the command line of\u2026",
+      "term": "openvpn"
     },
     {
       "app": "WordPress",
@@ -831,6 +841,26 @@
       "repo": "wordpress/wordpress",
       "summary": "The Forminator Forms \u2013 Contact Form, Payment Form & Custom Form Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'textarea-1' parameter in all versions up to, and\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "Keycloak",
+      "app_reference": "keycloak",
+      "cve": "CVE-2026-125168",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "keycloak/keycloak",
+      "summary": "The Keycloak resource server grants administrator rights to every new user, and with \"overrideUser\" enabled also to existing users on each login, unless the site defines a rule for administrators.\u2026",
+      "term": "keycloak"
+    },
+    {
+      "app": "TYPO3",
+      "app_reference": "typo3",
+      "cve": "CVE-2026-125168",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "typo3/typo3",
+      "summary": "The Keycloak resource server grants administrator rights to every new user, and with \"overrideUser\" enabled also to existing users on each login, unless the site defines a rule for administrators.\u2026",
+      "term": "typo3"
     },
     {
       "app": "WooCommerce",
@@ -3490,6 +3520,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Lenix Leads Collector plugin for WordPress is vulnerable to Stored Cross-Site Scripting via Form Field Name in all versions up to, and including, 2.0.0 due to insufficient input sanitization and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-90468",
+      "published": "2026-12-01",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Quiz Cat \u2013 WordPress Quiz Plugin plugin for WordPress is vulnerable to generic SQL Injection via the 'meta_key' parameter in all versions up to, and including, 3.1.1 due to insufficient escaping\u2026",
       "term": "wordpress"
     },
     {

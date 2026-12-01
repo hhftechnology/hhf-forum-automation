@@ -1,7 +1,7 @@
 {
   "archived": [],
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T08:07:50Z",
+  "generated_at": "2026-12-01T14:40:43Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -12,12 +12,284 @@
   },
   "new": [
     {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "openvpn",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-108043",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-108043"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-108043"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "An unauthenticated remote attacker who controls the server responses (e.g. through a man-in-the-middle position or a compromised server) can inject arbitrary OpenVPN options into the command line of openvpn.exe and write server-controlled files to arbitrary paths, which leads to code execution in\u2026",
+      "title": "An unauthenticated remote attacker who controls the server responses (e.g"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-125166",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125166"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-125166"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The extension renders documentation files in the TYPO3 backend. It did not verify that a requested file lies inside the configured documentation directory, so relative path segments could point to files elsewhere on the server. Any authenticated backend user, including users with minimal\u2026",
+      "title": "The extension renders documentation files in the TYPO3 backend"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-125168",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125168"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-125168"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The Keycloak resource server grants administrator rights to every new user, and with \"overrideUser\" enabled also to existing users on each login, unless the site defines a rule for administrators. Any user of the Keycloak realm who may sign in to the TYPO3 client can therefore obtain a backend\u2026",
+      "title": "The Keycloak resource server grants administrator rights to every new user, and with \"overrideUser\" enabled also to existing users on each\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-138244",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138244"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138244"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. The target file name of the copy was not checked. An attacker could place a file with a PHP-executable name, loaded from a URL, in a public directory, which leads to remote code\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-138245",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138245"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138245"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. The source of the copy was not restricted. Local files readable by PHP, such as environment or configuration files with database credentials and the encryption key, could be copied\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-138246",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138246"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138246"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. Any URL was loaded, including internal hosts and redirects, and the response was stored in the target storage. This allowed server-side request forgery against internal services.\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-138247",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138247"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138247"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. Files with active content, such as HTML, JavaScript or SVG, could be written into a public storage and executed in the context of the website. This leads to stored cross-site scripting\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-138253",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138253"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138253"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The extension stores values submitted through forms that use its logging finisher and shows them in the record view of a log entry in the TYPO3 backend. The stored values were output without HTML encoding, so markup submitted by any visitor is interpreted in the browser of every backend user who\u2026",
+      "title": "The extension stores values submitted through forms that use its logging finisher and shows them in the record view of a log entry in the\u2026"
+    },
+    {
       "affected": "<= 2026.11.0",
       "aliases": [],
       "app_reference": "nanoclaw",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-12-01",
       "fixed_in": null,
       "id": "CVE-2026-139887",
@@ -51,7 +323,7 @@
       "app_reference": "blocky",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-12-01",
       "fixed_in": "0.36.0",
       "id": "CVE-2026-139893",
@@ -87,7 +359,7 @@
       "app_reference": "statamic",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-12-01",
       "fixed_in": null,
       "id": "CVE-2026-139978",
@@ -122,7 +394,7 @@
       "app_reference": "changedetection",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-12-01",
       "fixed_in": "0.71.1",
       "id": "CVE-2026-140123",
@@ -158,7 +430,7 @@
       "app_reference": "borg-backup-server",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-12-01",
       "fixed_in": "2.100.0",
       "id": "CVE-2026-140131",
@@ -186,6 +458,108 @@
       "status": "open",
       "summary": "A vulnerability has been found in marcpope borgbackupserver up to 2.99.7. This impacts the function restoreOrphan of the file src/Controllers/RepositoryController.php. Such manipulation of the argument repo_name leads to path traversal. It is possible to launch the attack remotely. The exploit has\u2026",
       "title": "A vulnerability has been found in marcpope borgbackupserver up to 2.99.7"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-140884",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140884"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140884"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the first broker login flow of Keycloak, an identity and access management solution. The issue occurs when a user submits the Review profile page multiple times, which causes the system to lose track of whether the email address was modified. This can allow an attacker to bypass\u2026",
+      "title": "A flaw was found in the first broker login flow of Keycloak, an identity and access management solution"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "fusion-rss",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-88911",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-88911"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-88911"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A maliciously crafted F3D file containing a malformed Softimage PIC decal texture, when opened in the Autodesk Fusion desktop application, can trigger a Heap-Based Overflow vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary code in the context of the current\u2026",
+      "title": "A maliciously crafted F3D file containing a malformed Softimage PIC decal texture, when opened in the Autodesk Fusion desktop application,\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "fusion-rss",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_in": null,
+      "id": "CVE-2026-88913",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-88913"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-88913"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.8,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A maliciously crafted F3D file, when opened in the Autodesk Fusion desktop application and processed during B-rep geometry restoration, can trigger a Heap-Based Overflow vulnerability. A malicious actor may leverage this vulnerability to execute arbitrary code in the context of the current process.",
+      "title": "A maliciously crafted F3D file, when opened in the Autodesk Fusion desktop application and processed during B-rep geometry restoration, can\u2026"
     }
   ],
   "schema_version": 1,
@@ -195,7 +569,7 @@
     "ghsa_error": null,
     "kev_entries": 1810,
     "nvd_file": null,
-    "nvd_pulled": 106,
+    "nvd_pulled": 234,
     "osv_queried": 1148,
     "osv_records_in_window": 0
   },
@@ -203,19 +577,23 @@
     "archived": 0,
     "critical_open": 8,
     "kev_open": 40,
-    "open": 251
+    "open": 262
   },
   "summary": {
     "archived": 0,
-    "by_confidence": {},
+    "by_confidence": {
+      "text": 16
+    },
     "kev_new": 0,
     "name_matches_by_reason": {
-      "blocklist": 125,
-      "subject_guard": 14,
+      "blocklist": 272,
+      "dotted_name": 1,
+      "passing_mention": 2,
+      "subject_guard": 15,
       "term_exclude": 1
     },
-    "name_matches_set_aside": 140,
-    "new": 5,
+    "name_matches_set_aside": 291,
+    "new": 16,
     "updated": 0
   },
   "updated": [],

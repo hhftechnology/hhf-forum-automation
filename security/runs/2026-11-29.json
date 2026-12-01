@@ -1,7 +1,7 @@
 {
   "archived": [],
   "date": "2026-11-29",
-  "generated_at": "2026-12-01T08:06:27Z",
+  "generated_at": "2026-12-01T14:39:54Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -17,7 +17,7 @@
       "app_reference": "meshcentral",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-29",
       "fixed_in": null,
       "id": "CVE-2026-138308",
@@ -53,7 +53,7 @@
       "app_reference": "sentry",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-29",
       "fixed_in": "1.13.1",
       "id": "CVE-2026-138379",
@@ -88,7 +88,7 @@
       "app_reference": "gokapi",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-29",
       "fixed_in": null,
       "id": "CVE-2026-138383",
@@ -122,7 +122,7 @@
       "app_reference": "umami",
       "archive_reason": null,
       "archived_at": null,
-      "confidence": "repo",
+      "confidence": "text",
       "first_seen": "2026-11-29",
       "fixed_in": null,
       "id": "CVE-2026-138445",
@@ -171,7 +171,7 @@
   "summary": {
     "archived": 0,
     "by_confidence": {
-      "repo": 4
+      "text": 4
     },
     "kev_new": 0,
     "name_matches_by_reason": {

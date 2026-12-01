@@ -54,14 +54,15 @@ by `--date` (default: yesterday, UTC — the last complete day).
 
 ## Confidence
 
-Every advisory carries one of these. `cpe`, `repo` and `ghsa` are high
-confidence and go into `latest.json`; `name` is low confidence and goes
-only to `security/review/name-matches.json`.
+Every advisory carries one of these. `cpe`, `repo`, `text` and `ghsa`
+are high confidence and go into `latest.json`; `name` is low confidence
+and goes only to `security/review/name-matches.json`.
 
 | Confidence | Meaning |
 | --- | --- |
 | `cpe` | A CPE product name in the NVD record equals the app's normalised repo slug or `app_reference`. |
-| `repo` | The advisory is about this repo: a GHSA/OSV record for the repo, an NVD description naming `owner/repo`, or an NVD description whose subject is the app — the app is the first-named product in the description, passing the subject guard. |
+| `repo` | The CVE references the exact repo, or the affected product is the repo: a GHSA/OSV record for the repo, or an NVD description naming `owner/repo`. |
+| `text` | Description text only: an NVD description whose subject is the app — the app is the first-named product in the description, passing the subject guard — or a KEV vendor/product name match. The CVE does not reference the repo. |
 | `ghsa` | The hit came from the GHSA source for that repo. |
 | `name` | Low confidence, review file only: matched only by the display name as a passing mention, or via a generic/blocklisted term. |
 
@@ -109,10 +110,11 @@ Matching rules (from the v3.6 dry-run matcher, verified on 4,232 CVEs):
   confidence tier. A KEV-direct hit (CVE known only from the KEV feed)
   matches on the KEV `vendorProject` OR the `product`, exact key,
   skipping blocklisted generic keys — the v3.6 rule, validated in the
-  dry run. A product-only match is a `repo` hit: the vendor often
-  names the company, not the product (Teclib → GLPI, Apache →
-  Superset, Grafana Labs → Grafana). Excluded pairs — Ivanti Sentry
-  and ONLYOFFICE Docs — never match. A vendor or product that matches
+  dry run. A vendor/product name match is a `text` hit: KEV names the
+  product, it does not reference the repo. The vendor often names the
+  company, not the product (Teclib → GLPI, Apache → Superset, Grafana
+  Labs → Grafana). Excluded pairs — Ivanti Sentry and ONLYOFFICE Docs —
+  never match. A vendor or product that matches
   only via a blocklisted term (Apple → the Pangolin Apple client,
   Linux → the Pangolin Linux client) is a `name` candidate (`blocklist`
   reason). KEV `name` candidates are listed only when the KEV entry
@@ -154,7 +156,7 @@ Advisory object — every field is always present; `null` when unknown:
 | `id` | `CVE-…` when one exists, else the `GHSA-…` id. |
 | `aliases` | Other ids for the same advisory (GHSA, CVE, GO-…). Sorted. |
 | `source` | `nvd`, `ghsa`, `osv` or `kev` — the source that first found it. |
-| `confidence` | `cpe`, `repo` or `ghsa` (see above). |
+| `confidence` | `cpe`, `repo`, `text` or `ghsa` (see above). |
 | `severity` | `CRITICAL`, `HIGH`, `MEDIUM`, `LOW` or `UNKNOWN`. |
 | `score` | Numeric CVSS base score, or `null` (KEV and OSV-only records carry no score). |
 | `kev` | `true` when the CVE is in the CISA KEV catalogue. |
@@ -238,7 +240,7 @@ One file per run. Fields:
 | `new` | Advisory objects that entered `open` this run. Each carries an extra `app_reference` field (and `reopened: true` when it returns from the archive). |
 | `updated` | Open advisories whose material fields changed this run (severity/score assigned later, `fixed_in` now known, KEV flag newly set, aliases added). `last_seen` bumps and `latest_release` refreshes do not count. |
 | `archived` | Advisory objects archived this run (with `app_reference`). |
-| `summary` | `{"new", "updated", "archived", "by_confidence": {cpe/repo/ghsa counts among new}, "kev_new", "name_matches_set_aside", "name_matches_by_reason": {reason: count}}`. |
+| `summary` | `{"new", "updated", "archived", "by_confidence": {cpe/repo/text/ghsa counts among new}, "kev_new", "name_matches_set_aside", "name_matches_by_reason": {reason: count}}`. |
 | `state_after` | `{"open", "archived", "critical_open", "kev_open"}` after the run. |
 
 `security/runs/index.json` lists every run file with its date, file

@@ -22,10 +22,13 @@ move to archived (or, for removed apps, under removed_apps).
 
 Confidence (documented in security/README.md):
   cpe   -- CPE product match against the repo slug / app_reference.
-  repo  -- the advisory is about this repo: a GHSA/OSV record for the
-           repo, an NVD description naming "owner/repo", or an NVD
-           description whose subject is the app (first-named product,
-           passing the subject guard).
+  repo  -- the CVE references or the affected product point at the
+           exact repo: an NVD description naming "owner/repo", or a
+           GHSA/OSV record for the repo.
+  text  -- description text only: the app is the subject of an NVD
+           description (first-named product, passing the subject
+           guard), or a KEV vendor/product name match. The CVE does
+           not reference the repo.
   ghsa  -- the hit came from the GHSA source for that repo.
   name  -- low confidence; goes to security/review/name-matches.json only,
            never to latest.json.
@@ -748,7 +751,8 @@ def match_nvd(vulns, apps, by_key, terms, run_date, ignore):
 
         # Description term matches. First-term-wins: only the app(s)
         # named first count as the subject; later names are connectors,
-        # components or passing mentions.
+        # components or passing mentions. Confidence is text: the
+        # description names the product, it does not reference the repo.
         hit_spans = []
         if term_re:
             cands = []  # (pos, len, term, app)
@@ -793,7 +797,7 @@ def match_nvd(vulns, apps, by_key, terms, run_date, ignore):
                 longest = max(n for p, n, _, _ in cands if p == first)
                 for p, n, term, a in cands:
                     if p == first and n == longest:
-                        add_hit(cid, a, "repo", cve, desc)
+                        add_hit(cid, a, "text", cve, desc)
                         hit_spans.append((p, p + n))
                     else:
                         add_review(cid, a, term, "passing_mention", cve, desc)
@@ -1162,15 +1166,16 @@ def main() -> int:
             continue
         # KEV-direct: the v3.6 rule, validated in the dry run. Match on
         # the vendor OR the product, exact key, skipping blocklisted
-        # generic keys (Core, Server, Windows, macOS). A product-only
-        # match is a repo hit, not a name candidate: the vendor often
-        # names the company, not the product (Teclib -> GLPI,
-        # Apache -> Superset, Grafana Labs -> Grafana). KEV_EXCLUDE
-        # pairs above name a different product entirely.
+        # generic keys (Core, Server, Windows, macOS). A vendor/product
+        # name match is a text hit, not repo: KEV names the product,
+        # it does not reference the repo (the vendor often names the
+        # company, not the product: Teclib -> GLPI, Apache -> Superset,
+        # Grafana Labs -> Grafana). KEV_EXCLUDE pairs above name a
+        # different product entirely.
         if vendor and vendor in by_key and vendor not in BLOCKLIST:
-            conf, matched, kev_reason = "repo", by_key[vendor], None
+            conf, matched, kev_reason = "text", by_key[vendor], None
         elif prod and prod in by_key and prod not in BLOCKLIST:
-            conf, matched, kev_reason = "repo", by_key[prod], None
+            conf, matched, kev_reason = "text", by_key[prod], None
         elif vendor and vendor in by_key:
             conf, matched, kev_reason = "name", by_key[vendor], "blocklist"
         elif prod and prod in by_key:
@@ -1211,7 +1216,7 @@ def main() -> int:
             links = [f"https://nvd.nist.gov/vuln/detail/{cid}",
                      KEV_CATALOG_URL]
             incoming[(cid, key)] = new_advisory(
-                adv_id=cid, aliases=[], source="kev", confidence="repo",
+                adv_id=cid, aliases=[], source="kev", confidence="text",
                 severity="UNKNOWN", score=None, kev=True,
                 title=v.get("vulnerabilityName") or cid,
                 summary=(f"Added to CISA KEV {date_added}: "
@@ -1527,6 +1532,15 @@ def main() -> int:
         run_doc["summary"]["new"] = len(run_doc["new"])
         run_doc["summary"]["updated"] = len(run_doc["updated"])
         run_doc["summary"]["archived"] = len(run_doc["archived"])
+        # by_confidence / kev_new describe the merged new list, not just
+        # this execution (which may have added nothing).
+        merged_conf = {}
+        for e in run_doc["new"]:
+            merged_conf[e.get("confidence")] = \
+                merged_conf.get(e.get("confidence"), 0) + 1
+        run_doc["summary"]["by_confidence"] = merged_conf
+        run_doc["summary"]["kev_new"] = sum(
+            1 for e in run_doc["new"] if e.get("kev"))
         # latest.json's new_today tracks the run date's record, not
         # just this execution (which may be a re-run that added nothing).
         latest_doc["summary"]["new_today"] = len(run_doc["new"])
