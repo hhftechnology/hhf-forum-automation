@@ -1,0 +1,2259 @@
+{
+  "archived": [],
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T16:38:32Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "openvpn",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-108043",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-108043"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-108043"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 9.2,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "An unauthenticated remote attacker who controls the server responses (e.g. through a man-in-the-middle position or a compromised server) can inject arbitrary OpenVPN options into the command line of openvpn.exe and write server-controlled files to arbitrary paths, which leads to code execution in\u2026",
+      "title": "An unauthenticated remote attacker who controls the server responses (e.g"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-125166",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125166"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-125166"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The extension renders documentation files in the TYPO3 backend. It did not verify that a requested file lies inside the configured documentation directory, so relative path segments could point to files elsewhere on the server. Any authenticated backend user, including users with minimal\u2026",
+      "title": "The extension renders documentation files in the TYPO3 backend"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-125168",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125168"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-125168"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The Keycloak resource server grants administrator rights to every new user, and with \"overrideUser\" enabled also to existing users on each login, unless the site defines a rule for administrators. Any user of the Keycloak realm who may sign in to the TYPO3 client can therefore obtain a backend\u2026",
+      "title": "The Keycloak resource server grants administrator rights to every new user, and with \"overrideUser\" enabled also to existing users on each\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-130025",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-130025"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-130025"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Postiz associates each post tag with the workspace that owns it. The backend limits tag listings to the caller\u2019s workspace, but the code that saves tag edits looks up the tag by its ID alone. The authenticated workspace is available to the backend when it processes the update. The ownership check\u2026",
+      "title": "Postiz associates each post tag with the workspace that owns it"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-138244",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138244"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138244"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 9.2,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. The target file name of the copy was not checked. An attacker could place a file with a PHP-executable name, loaded from a URL, in a public directory, which leads to remote code\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-138245",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138245"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138245"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. The source of the copy was not restricted. Local files readable by PHP, such as environment or configuration files with database credentials and the encryption key, could be copied\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-138246",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138246"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138246"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. Any URL was loaded, including internal hosts and redirects, and the response was stored in the target storage. This allowed server-side request forgery against internal services.\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-138247",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138247"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138247"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. Files with active content, such as HTML, JavaScript or SVG, could be written into a public storage and executed in the context of the website. This leads to stored cross-site scripting\u2026",
+      "title": "The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-138253",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138253"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-138253"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "The extension stores values submitted through forms that use its logging finisher and shows them in the record view of a log entry in the TYPO3 backend. The stored values were output without HTML encoding, so markup submitted by any visitor is interpreted in the browser of every backend user who\u2026",
+      "title": "The extension stores values submitted through forms that use its logging finisher and shows them in the record view of a log entry in the\u2026"
+    },
+    {
+      "affected": "<= 2026.11.0",
+      "aliases": [],
+      "app_reference": "nanoclaw",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-139887",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139887"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139887"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 1.9,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability was found in nanocoai NanoClaw up to 2026.11.0. This affects the function readEnvFile of the file src/env.ts of the component Lockdown. The manipulation results in improper check for unusual conditions. Attacking locally is a requirement. The exploit has been made public and could\u2026",
+      "title": "A vulnerability was found in nanocoai NanoClaw up to 2026.11.0"
+    },
+    {
+      "affected": "< 0.36.0",
+      "aliases": [],
+      "app_reference": "blocky",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "0.36.0"
+      ],
+      "fixed_in": "0.36.0",
+      "id": "CVE-2026-139893",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139893"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139893"
+        ],
+        "text": "Upgrade to 0.36.0 or later.",
+        "workaround": null
+      },
+      "score": 5.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability has been found in 0xERR0R blocky up to 0.35.0. Impacted is the function configureDebugHandler of the file server/server_endpoints.go. Such manipulation leads to information disclosure. The attack may be performed from remote. Upgrading to version 0.36.0 is recommended to address\u2026",
+      "title": "A vulnerability has been found in 0xERR0R blocky up to 0.35.0"
+    },
+    {
+      "affected": "<= 6.43.1",
+      "aliases": [
+        "GHSA-JPC4-W9R8-43J3"
+      ],
+      "app_reference": "statamic",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-139978",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-JPC4-W9R8-43J3",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139978"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139978",
+          "https://github.com/advisories/GHSA-JPC4-W9R8-43J3"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.1,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability was determined in Statamic CMS up to 6.43.1. This issue affects the function Upload of the file src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php of the component Control Panel Files Fieldtype Handler. This manipulation causes missing authorization. The attack can be\u2026",
+      "title": "A vulnerability was determined in Statamic CMS up to 6.43.1"
+    },
+    {
+      "affected": ">= 11.0.0, < 11.0.9",
+      "aliases": [
+        "GHSA-753W-2942-4PXM"
+      ],
+      "app_reference": "glpi",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "11.0.9"
+      ],
+      "fixed_in": "11.0.9",
+      "id": "CVE-2026-139990",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-30",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-753W-2942-4PXM",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-139990"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-139990",
+          "https://github.com/advisories/GHSA-753W-2942-4PXM"
+        ],
+        "text": "Upgrade to 11.0.9 or later.",
+        "workaround": null
+      },
+      "score": 8.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "GLPI 11.0.0 before 11.0.9 contains an unauthenticated sql injection vulnerability in the planning availability check via the begin and end parameters. Attackers can send genical and checkavailability parameters to front/planning.php, bypassing authentication, and inject time-based blind SQL to\u2026",
+      "title": "GLPI 11.0.0 before 11.0.9 contains an unauthenticated sql injection vulnerability in the planning availability check via the begin and end\u2026"
+    },
+    {
+      "affected": "< 0.71.1",
+      "aliases": [],
+      "app_reference": "changedetection",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "0.71.1"
+      ],
+      "fixed_in": "0.71.1",
+      "id": "CVE-2026-140123",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140123"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140123"
+        ],
+        "text": "Upgrade to 0.71.1 or later.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "changedetection.io before 0.71.1 contains a missing authentication vulnerability in the static_content handler that allows unauthenticated attackers to access watch data when the password is set via SALTED_PASS. Attackers who know a watch UUID can request /static/screenshot, /static/favicon and\u2026",
+      "title": "changedetection.io before 0.71.1 contains a missing authentication vulnerability in the static_content handler that allows unauthenticated\u2026"
+    },
+    {
+      "affected": "< 2.100.0",
+      "aliases": [
+        "GHSA-WQ74-JRRV-F584"
+      ],
+      "app_reference": "borg-backup-server",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "2.100.0"
+      ],
+      "fixed_in": "2.100.0",
+      "id": "CVE-2026-140131",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-WQ74-JRRV-F584",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140131"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140131",
+          "https://github.com/advisories/GHSA-WQ74-JRRV-F584"
+        ],
+        "text": "Upgrade to 2.100.0 or later.",
+        "workaround": null
+      },
+      "score": 2.1,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A vulnerability has been found in marcpope borgbackupserver up to 2.99.7. This impacts the function restoreOrphan of the file src/Controllers/RepositoryController.php. Such manipulation of the argument repo_name leads to path traversal. It is possible to launch the attack remotely. The exploit has\u2026",
+      "title": "A vulnerability has been found in marcpope borgbackupserver up to 2.99.7"
+    },
+    {
+      "affected": "< 3.8.11",
+      "aliases": [
+        "GHSA-3CHM-QRQV-98F4"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "3.8.11"
+      ],
+      "fixed_in": "3.8.11",
+      "id": "CVE-2026-140380",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-3CHM-QRQV-98F4",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140380"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140380",
+          "https://github.com/advisories/GHSA-3CHM-QRQV-98F4"
+        ],
+        "text": "Upgrade to 3.8.11 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan before 3.8.11 contains an information disclosure vulnerability that allows authenticated publish Reader users to retrieve anchor phrases from password-gated notes via the /api/ref/getBackmentionDoc endpoint. Attackers can supply a known public defID and accessible refTreeID to obtain private\u2026",
+      "title": "SiYuan before 3.8.11 contains an information disclosure vulnerability that allows authenticated publish Reader users to retrieve anchor\u2026"
+    },
+    {
+      "affected": "< 3.8.11",
+      "aliases": [
+        "GHSA-JWJ8-3WW9-3WM5"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "3.8.11"
+      ],
+      "fixed_in": "3.8.11",
+      "id": "CVE-2026-140381",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-JWJ8-3WW9-3WM5",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140381"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140381",
+          "https://github.com/advisories/GHSA-JWJ8-3WW9-3WM5"
+        ],
+        "text": "Upgrade to 3.8.11 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan before 3.8.11 contains an information disclosure vulnerability that allows authenticated publish Readers to retrieve metadata of publish-disabled Attribute View rows via global backlink contexts. Attackers can submit a public definition, snapshot, and carrier ID to\u2026",
+      "title": "SiYuan before 3.8.11 contains an information disclosure vulnerability that allows authenticated publish Readers to retrieve metadata of\u2026"
+    },
+    {
+      "affected": "< 3.8.11",
+      "aliases": [
+        "GHSA-9X5W-QPJ8-Q39W"
+      ],
+      "app_reference": "siyuan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "3.8.11"
+      ],
+      "fixed_in": "3.8.11",
+      "id": "CVE-2026-140382",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-9X5W-QPJ8-Q39W",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140382"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140382",
+          "https://github.com/advisories/GHSA-9X5W-QPJ8-Q39W"
+        ],
+        "text": "Upgrade to 3.8.11 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SiYuan before 3.8.11 contains a missing authorization vulnerability in getNotebookConf that allows authenticated publish Readers to bypass notebook publish-password checks. Attackers knowing a visible password-gated notebook ID can POST to /api/notebook/getNotebookConf without the publish-auth\u2026",
+      "title": "SiYuan before 3.8.11 contains a missing authorization vulnerability in getNotebookConf that allows authenticated publish Readers to bypass\u2026"
+    },
+    {
+      "affected": ">= 1.0.0, < 6.76.0",
+      "aliases": [
+        "GHSA-8JQQ-QQ46-C657"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.76.0"
+      ],
+      "fixed_in": "6.76.0",
+      "id": "CVE-2026-140396",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-8JQQ-QQ46-C657",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140396"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140396",
+          "https://github.com/advisories/GHSA-8JQQ-QQ46-C657"
+        ],
+        "text": "Upgrade to 6.76.0 or later.",
+        "workaround": null
+      },
+      "score": 7.0,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 1.0.0 before 6.76.0 contains a privilege escalation vulnerability that allows Administrators and import-capable integrations to create Owner-role users by uploading a crafted import file. Attackers can abuse content import, including via staff tokens or DB Backup and Self-Serve Migration\u2026",
+      "title": "Ghost from 1.0.0 before 6.76.0 contains a privilege escalation vulnerability that allows Administrators and import-capable integrations to\u2026"
+    },
+    {
+      "affected": ">= 6.62.0, < 6.72.0",
+      "aliases": [
+        "GHSA-M978-HRWP-8XG5"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.72.0"
+      ],
+      "fixed_in": "6.72.0",
+      "id": "CVE-2026-140397",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-M978-HRWP-8XG5",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140397"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140397",
+          "https://github.com/advisories/GHSA-M978-HRWP-8XG5"
+        ],
+        "text": "Upgrade to 6.72.0 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 6.62.0 before 6.72.0 contains an information disclosure vulnerability that allows unauthenticated attackers to enumerate member emails via differing checkout endpoint responses. Attackers can submit known or guessed email addresses to the Stripe checkout endpoint to confirm whether each\u2026",
+      "title": "Ghost from 6.62.0 before 6.72.0 contains an information disclosure vulnerability that allows unauthenticated attackers to enumerate member\u2026"
+    },
+    {
+      "affected": ">= 5.70.0, < 6.76.0",
+      "aliases": [
+        "GHSA-P6X5-MFV9-84QX"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.76.0"
+      ],
+      "fixed_in": "6.76.0",
+      "id": "CVE-2026-140398",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-P6X5-MFV9-84QX",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140398"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140398",
+          "https://github.com/advisories/GHSA-P6X5-MFV9-84QX"
+        ],
+        "text": "Upgrade to 6.76.0 or later.",
+        "workaround": null
+      },
+      "score": 2.3,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 5.70.0 before 6.76.0 downloads protocol-relative imported media URLs over plaintext HTTP, allowing network attackers to tamper with fetched files during content import. Attackers intercepting traffic between the Ghost server and media host can substitute malicious files that the site\u2026",
+      "title": "Ghost from 5.70.0 before 6.76.0 downloads protocol-relative imported media URLs over plaintext HTTP, allowing network attackers to tamper\u2026"
+    },
+    {
+      "affected": ">= 5.26.0, < 6.76.0",
+      "aliases": [
+        "GHSA-9WP5-GVXP-8WV6"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.76.0"
+      ],
+      "fixed_in": "6.76.0",
+      "id": "CVE-2026-140399",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-9WP5-GVXP-8WV6",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140399"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140399",
+          "https://github.com/advisories/GHSA-9WP5-GVXP-8WV6"
+        ],
+        "text": "Upgrade to 6.76.0 or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 5.26.0 before 6.76.0 contains a denial of service vulnerability in the Revue importer that keeps the Ghost process busy when processing crafted export files. Attackers can convince an Administrator to import a crafted Revue export, making the site unresponsive to all visitors and staff\u2026",
+      "title": "Ghost from 5.26.0 before 6.76.0 contains a denial of service vulnerability in the Revue importer that keeps the Ghost process busy when\u2026"
+    },
+    {
+      "affected": ">= 5.9.0, < 6.76.0",
+      "aliases": [
+        "GHSA-9C5C-W94H-XP32"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.76.0"
+      ],
+      "fixed_in": "6.76.0",
+      "id": "CVE-2026-140400",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-9C5C-W94H-XP32",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140400"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140400",
+          "https://github.com/advisories/GHSA-9C5C-W94H-XP32"
+        ],
+        "text": "Upgrade to 6.76.0 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 5.9.0 before 6.76.0 contains an information disclosure vulnerability that allows unauthenticated visitors to infer content of deleted and moderator-hidden comments by using Members comments API filters. Attackers can query placeholder comments retained in public threads to reconstruct\u2026",
+      "title": "Ghost from 5.9.0 before 6.76.0 contains an information disclosure vulnerability that allows unauthenticated visitors to infer content of\u2026"
+    },
+    {
+      "affected": ">= 4.22.2, < 6.76.0",
+      "aliases": [
+        "GHSA-86PW-GH6F-CPMG"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.76.0"
+      ],
+      "fixed_in": "6.76.0",
+      "id": "CVE-2026-140401",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-86PW-GH6F-CPMG",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140401"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140401",
+          "https://github.com/advisories/GHSA-86PW-GH6F-CPMG"
+        ],
+        "text": "Upgrade to 6.76.0 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 4.22.2 before 6.76.0 contains an improper authorization vulnerability that allows any staff user, including Contributors, to replace thumbnails of media uploaded by others. Attackers can overwrite video or media thumbnail images on published posts they cannot edit, causing\u2026",
+      "title": "Ghost from 4.22.2 before 6.76.0 contains an improper authorization vulnerability that allows any staff user, including Contributors, to\u2026"
+    },
+    {
+      "affected": ">= 5.77.0, < 6.76.0",
+      "aliases": [
+        "GHSA-VH3J-4GG7-7VJW"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.76.0"
+      ],
+      "fixed_in": "6.76.0",
+      "id": "CVE-2026-140402",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-VH3J-4GG7-7VJW",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140402"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140402",
+          "https://github.com/advisories/GHSA-VH3J-4GG7-7VJW"
+        ],
+        "text": "Upgrade to 6.76.0 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 5.77.0 before 6.76.0 contains an improper authorization vulnerability that allows staff users without member access to read revenue and subscription statistics through Admin API stats endpoints. Contributors, Authors and Editors can query stats endpoints lacking member permission checks\u2026",
+      "title": "Ghost from 5.77.0 before 6.76.0 contains an improper authorization vulnerability that allows staff users without member access to read\u2026"
+    },
+    {
+      "affected": "< 6.77.0",
+      "aliases": [
+        "GHSA-299G-J426-FF48"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.77.0"
+      ],
+      "fixed_in": "6.77.0",
+      "id": "CVE-2026-140403",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-299G-J426-FF48",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140403"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140403",
+          "https://github.com/advisories/GHSA-299G-J426-FF48"
+        ],
+        "text": "Upgrade to 6.77.0 or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost before 6.77.0 contains a denial of service vulnerability in its bundled express-hbs theme renderer, where rendering a page containing specific async helper ID text stops the site from responding to all requests until Ghost is restarted. Staff users with the Contributor role or higher, or\u2026",
+      "title": "Ghost before 6.77.0 contains a denial of service vulnerability in its bundled express-hbs theme renderer, where rendering a page containing\u2026"
+    },
+    {
+      "affected": "< 6.77.0",
+      "aliases": [
+        "GHSA-Q58F-57CG-XFW5"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.77.0"
+      ],
+      "fixed_in": "6.77.0",
+      "id": "CVE-2026-140404",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-Q58F-57CG-XFW5",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140404"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140404",
+          "https://github.com/advisories/GHSA-Q58F-57CG-XFW5"
+        ],
+        "text": "Upgrade to 6.77.0 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost before 6.77.0 contains a brute-force protection bypass vulnerability that allows unauthenticated visitors to guess private site access codes using forged session cookies. Attackers can quickly recover Ghost-generated access codes without rate limiting to read the private site content and its\u2026",
+      "title": "Ghost before 6.77.0 contains a brute-force protection bypass vulnerability that allows unauthenticated visitors to guess private site\u2026"
+    },
+    {
+      "affected": ">= 5.109.0, < 6.77.0",
+      "aliases": [
+        "GHSA-994C-84QF-J7Q9"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.77.0"
+      ],
+      "fixed_in": "6.77.0",
+      "id": "CVE-2026-140405",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-994C-84QF-J7Q9",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140405"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140405",
+          "https://github.com/advisories/GHSA-994C-84QF-J7Q9"
+        ],
+        "text": "Upgrade to 6.77.0 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 5.109.0 before 6.77.0 contains an information disclosure vulnerability that allows unauthenticated visitors to read members-only and paid content through the public Content API plaintext and excerpt fields. Attackers can query the Content API for posts beginning with a paywall card or\u2026",
+      "title": "Ghost from 5.109.0 before 6.77.0 contains an information disclosure vulnerability that allows unauthenticated visitors to read members-only\u2026"
+    },
+    {
+      "affected": ">= 1.0.0-alpha.8, < 6.76.0",
+      "aliases": [
+        "GHSA-FXXR-GQX3-P253"
+      ],
+      "app_reference": "ghost",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "6.76.0"
+      ],
+      "fixed_in": "6.76.0",
+      "id": "CVE-2026-140406",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-FXXR-GQX3-P253",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140406"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140406",
+          "https://github.com/advisories/GHSA-FXXR-GQX3-P253"
+        ],
+        "text": "Upgrade to 6.76.0 or later.",
+        "workaround": null
+      },
+      "score": 9.2,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Ghost from 1.0.0-alpha.8 before 6.76.0 contains a brute-force protection bypass that lets unauthenticated attackers exceed configured attempt limits via concurrent requests. Attackers can make excess staff sign-in, 2FA verification code, member sign-in email, and private site access attempts to\u2026",
+      "title": "Ghost from 1.0.0-alpha.8 before 6.76.0 contains a brute-force protection bypass that lets unauthenticated attackers exceed configured\u2026"
+    },
+    {
+      "affected": ">= 4.0.0, < 4.20.3",
+      "aliases": [
+        "GHSA-3985-45JM-558M"
+      ],
+      "app_reference": "zitadel",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.20.3"
+      ],
+      "fixed_in": "4.20.3",
+      "id": "CVE-2026-140407",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-3985-45JM-558M",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140407"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140407",
+          "https://github.com/advisories/GHSA-3985-45JM-558M"
+        ],
+        "text": "Upgrade to 4.20.3 or later.",
+        "workaround": null
+      },
+      "score": 8.6,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ZITADEL 4.0.0 before 4.20.3 contains an authentication bypass vulnerability in the hosted Login V1 UI that allows authenticated attackers to obtain OIDC tokens for other users. Attackers who sign in with their own account and know a victim's login name can redeem unbound authorization codes to\u2026",
+      "title": "ZITADEL 4.0.0 before 4.20.3 contains an authentication bypass vulnerability in the hosted Login V1 UI that allows authenticated attackers\u2026"
+    },
+    {
+      "affected": ">= 4.5.0, < 4.20.3",
+      "aliases": [
+        "GHSA-PM3X-9HH8-G745"
+      ],
+      "app_reference": "zitadel",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.20.3"
+      ],
+      "fixed_in": "4.20.3",
+      "id": "CVE-2026-140408",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-PM3X-9HH8-G745",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140408"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140408",
+          "https://github.com/advisories/GHSA-PM3X-9HH8-G745"
+        ],
+        "text": "Upgrade to 4.20.3 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ZITADEL 4.5.0 before 4.20.3 contains an open redirect vulnerability in Login V2 external identity provider error pages that take the Back to Login destination unvalidated from the link. Unauthenticated attackers can craft branded links on the trusted ZITADEL domain whose Back to Login button sends\u2026",
+      "title": "ZITADEL 4.5.0 before 4.20.3 contains an open redirect vulnerability in Login V2 external identity provider error pages that take the Back\u2026"
+    },
+    {
+      "affected": ">= 4.0.0, < 4.20.3",
+      "aliases": [
+        "GHSA-VG5J-VF6H-586M"
+      ],
+      "app_reference": "zitadel",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.20.3"
+      ],
+      "fixed_in": "4.20.3",
+      "id": "CVE-2026-140409",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-VG5J-VF6H-586M",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140409"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140409",
+          "https://github.com/advisories/GHSA-VG5J-VF6H-586M"
+        ],
+        "text": "Upgrade to 4.20.3 or later.",
+        "workaround": null
+      },
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ZITADEL from 4.0.0 before 4.20.3 contains a missing authentication vulnerability in Login V2 that allows unauthenticated attackers to invoke internal server functions running with the Login V2 service account. Attackers knowing a user ID can trigger invite or verification emails with\u2026",
+      "title": "ZITADEL from 4.0.0 before 4.20.3 contains a missing authentication vulnerability in Login V2 that allows unauthenticated attackers to\u2026"
+    },
+    {
+      "affected": ">= 4.0.0, < 4.20.3",
+      "aliases": [
+        "GHSA-9VFG-MJ6P-VWJC"
+      ],
+      "app_reference": "zitadel",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.20.3"
+      ],
+      "fixed_in": "4.20.3",
+      "id": "CVE-2026-140410",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-9VFG-MJ6P-VWJC",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140410"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140410",
+          "https://github.com/advisories/GHSA-9VFG-MJ6P-VWJC"
+        ],
+        "text": "Upgrade to 4.20.3 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ZITADEL from 4.0.0 before 4.20.3 contains a cross-site request forgery vulnerability in the hosted Login V2 UI that adds OTP-Email or OTP-SMS factors on page load. Attackers can lure signed-in users into opening a setup link to enroll weaker second factors without confirmation, weakening their\u2026",
+      "title": "ZITADEL from 4.0.0 before 4.20.3 contains a cross-site request forgery vulnerability in the hosted Login V2 UI that adds OTP-Email or\u2026"
+    },
+    {
+      "affected": ">= 4.0.0, < 4.20.3",
+      "aliases": [
+        "GHSA-FPHG-99FF-7QRP"
+      ],
+      "app_reference": "zitadel",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.20.3"
+      ],
+      "fixed_in": "4.20.3",
+      "id": "CVE-2026-140411",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-FPHG-99FF-7QRP",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140411"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140411",
+          "https://github.com/advisories/GHSA-FPHG-99FF-7QRP"
+        ],
+        "text": "Upgrade to 4.20.3 or later.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ZITADEL from 4.0.0 before 4.20.3 contains a login cross-site request forgery vulnerability in Login V2 that allows attackers to swap sessions by not binding external IdP callbacks to the initiating browser. Attackers can send a victim a link completing an attacker-started IdP sign-in, signing the\u2026",
+      "title": "ZITADEL from 4.0.0 before 4.20.3 contains a login cross-site request forgery vulnerability in Login V2 that allows attackers to swap\u2026"
+    },
+    {
+      "affected": ">= 4.0.0, < 4.20.3",
+      "aliases": [
+        "GHSA-3GWF-PH53-V73C"
+      ],
+      "app_reference": "zitadel",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.20.3"
+      ],
+      "fixed_in": "4.20.3",
+      "id": "CVE-2026-140412",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-3GWF-PH53-V73C",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140412"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140412",
+          "https://github.com/advisories/GHSA-3GWF-PH53-V73C"
+        ],
+        "text": "Upgrade to 4.20.3 or later.",
+        "workaround": null
+      },
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ZITADEL 4.0.0 before 4.20.3 completes OIDC and SAML authorization requests without requiring a login client holding session.link to verify the session, allowing completion with unauthenticated sessions. Unauthenticated attackers knowing a victim's login name can obtain tokens via Login V2, and\u2026",
+      "title": "ZITADEL 4.0.0 before 4.20.3 completes OIDC and SAML authorization requests without requiring a login client holding session.link to verify\u2026"
+    },
+    {
+      "affected": ">= 4.0.0, < 4.20.3",
+      "aliases": [
+        "GHSA-GX82-3GQQ-J4H5"
+      ],
+      "app_reference": "zitadel",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.20.3"
+      ],
+      "fixed_in": "4.20.3",
+      "id": "CVE-2026-140413",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-GX82-3GQQ-J4H5",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140413"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140413",
+          "https://github.com/advisories/GHSA-GX82-3GQQ-J4H5"
+        ],
+        "text": "Upgrade to 4.20.3 or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ZITADEL from 4.0.0 before 4.20.3 contains an authentication bypass vulnerability that allows attackers with a known user password to sign in despite organization policies disabling local authentication. Attackers can submit password checks through Login V2 or the Session API CreateSession and\u2026",
+      "title": "ZITADEL from 4.0.0 before 4.20.3 contains an authentication bypass vulnerability that allows attackers with a known user password to sign\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-140884",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140884"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-140884"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the first broker login flow of Keycloak, an identity and access management solution. The issue occurs when a user submits the Review profile page multiple times, which causes the system to lose track of whether the email address was modified. This can allow an attacker to bypass\u2026",
+      "title": "A flaw was found in the first broker login flow of Keycloak, an identity and access management solution"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141281",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141281"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141281"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "When publishing to WordPress, Postiz sends the post to the site's REST API with the user name and application password stored for the channel, at a path built from the post type chosen in the editor. The server took that value from the post's settings without encoding it or checking it against the\u2026",
+      "title": "When publishing to WordPress, Postiz sends the post to the site's REST API with the user name and application password stored for the\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141283",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141283"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141283"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "When a person signs up with a social provider, Postiz redeems the authorization code with its own client credentials and hands the browser a provider token, which the sign-up form sends back to complete registration. The login and registration endpoints accepted any provider access token in that\u2026",
+      "title": "When a person signs up with a social provider, Postiz redeems the authorization code with its own client credentials and hands the browser\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141287",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141287"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141287"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.0,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A Discord channel in Postiz is a Discord server that the organization added the instance's bot to. When publishing a post or its comments, Postiz sent the message to the channel id stored in the post's settings and signed the request with the one bot token the instance uses for every organization.\u2026",
+      "title": "A Discord channel in Postiz is a Discord server that the organization added the instance's bot to"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141289",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141289"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141289"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "To preview a post, Postiz converts its content to the plain text that will be published, which strips tags and then decodes encoded angle brackets back into characters. The editor's preview panes then inserted that text into the page as HTML. Markup written with entities in a post therefore passed\u2026",
+      "title": "To preview a post, Postiz converts its content to the plain text that will be published, which strips tags and then decodes encoded angle\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141291",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141291"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141291"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "When a sign-in or registration request failed, Postiz sent the error message back as the response body with the default HTML content type. One of those messages included the requested authentication provider name exactly as it was sent, and both endpoints accepted cross-site form submissions, so a\u2026",
+      "title": "When a sign-in or registration request failed, Postiz sent the error message back as the response body with the default HTML content type"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141294",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141294"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141294"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.6,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Postiz sanitizes post content when it is saved and again when the public preview page renders it, keeping only an allowlist of tags and attributes. The sanitizer still let every data and aria attribute through, whatever its name or value. The preview page includes a tooltip component that renders\u2026",
+      "title": "Postiz sanitizes post content when it is saved and again when the public preview page renders it, keeping only an allowlist of tags and\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "postiz",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141297",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141297"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141297"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 3.1,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Postiz checked an organization's remaining AI image credits separately from recording their use. Overlapping image generation requests could be approved against the same remaining balance, allowing generation beyond the monthly allowance. The issue affects usage within the caller's own\u2026",
+      "title": "Postiz checked an organization's remaining AI image credits separately from recording their use"
+    },
+    {
+      "affected": "<= 2.20261114.0",
+      "aliases": [],
+      "app_reference": "invidious",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141315",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141315"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141315"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Invidious through 2.20261114.0 contains a server-side request forgery vulnerability in the /videoplayback route that allows unauthenticated attackers to bypass host validation via an unanchored regular expression. Attackers can supply a host parameter like evil.googlevideo.com.attacker.net to make\u2026",
+      "title": "Invidious through 2.20261114.0 contains a server-side request forgery vulnerability in the /videoplayback route that allows unauthenticated\u2026"
+    },
+    {
+      "affected": "<= 0.6.0",
+      "aliases": [],
+      "app_reference": "nextcloud",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-141330",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141330"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141330"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.6,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "oPodSync through 0.6.0 contains a session fixation vulnerability that allows unauthenticated attackers to hijack sessions because GPodder::startSession() accepts an attacker-supplied token passed to session_id() without regeneration after login. Attackers can send victims a login.php link with a\u2026",
+      "title": "oPodSync through 0.6.0 contains a session fixation vulnerability that allows unauthenticated attackers to hijack sessions because\u2026"
+    },
+    {
+      "affected": "< 1.9.0",
+      "aliases": [],
+      "app_reference": "vanilla-cookbook",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "1.9.0"
+      ],
+      "fixed_in": "1.9.0",
+      "id": "CVE-2026-141332",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-12-01",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-141332"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-141332"
+        ],
+        "text": "Upgrade to 1.9.0 or later.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Vanilla Cookbook before 1.9.0 contains a missing authorization vulnerability that allows unauthenticated attackers to retrieve recipe photos through the GET handler of /api/recipe/image/[id]. Attackers who know a photo's UUID from logs, shared links, or earlier public recipes can keep downloading\u2026",
+      "title": "Vanilla Cookbook before 1.9.0 contains a missing authorization vulnerability that allows unauthenticated attackers to retrieve recipe\u2026"
+    },
+    {
+      "affected": "< 8.6.2",
+      "aliases": [
+        "GHSA-FC33-6W3Q-538H"
+      ],
+      "app_reference": "snipe-it",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "cpe",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "8.6.2"
+      ],
+      "fixed_in": "8.6.2",
+      "id": "CVE-2026-55462",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-07-10",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-FC33-6W3Q-538H",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-55462"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-55462",
+          "https://github.com/advisories/GHSA-FC33-6W3Q-538H"
+        ],
+        "text": "Upgrade to 8.6.2 or later.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Snipe-IT is an IT asset/license management system. Prior to 8.6.2, UsersController::show() and printInventory() authorize only user viewing before loading and rendering assigned license, accessory, and consumable relationships, allowing an authenticated user with only users.view to see inventory\u2026",
+      "title": "Snipe-IT is an IT asset/license management system"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "glance",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-64593",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-08-06",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-64593"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-64593"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: btrfs: do not trim a device which is not writeable [BUG] There is a bug report that btrfs/242 can randomly fail with the following NULL pointer dereference: run fstests btrfs/242 at 2026-06-01 10:25:08 BTRFS: device fsid\u2026",
+      "title": "In the Linux kernel, the following vulnerability has been resolved: btrfs: do not trim a device which is not writeable [BUG] There is a bug\u2026"
+    },
+    {
+      "affected": "< 4.17.0",
+      "aliases": [],
+      "app_reference": "chatwoot",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-12-01",
+      "fixed_branches": [
+        "4.17.0"
+      ],
+      "fixed_in": "4.17.0",
+      "id": "CVE-2026-66024",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-30",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-66024"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-66024"
+        ],
+        "text": "Upgrade to 4.17.0 or later.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Chatwoot before 4.17.0 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server issue HTTP requests to arbitrary hosts by exploiting missing Twilio request signature validation on the /twilio/callback endpoint. Attackers who know a channel's\u2026",
+      "title": "Chatwoot before 4.17.0 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server issue\u2026"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_budget_hit": false,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "ghsa_next_index": 0,
+    "ghsa_private_skipped": 0,
+    "ghsa_repos_scanned": 0,
+    "kev_entries": 1810,
+    "nvd_file": null,
+    "nvd_modified_checked": 930,
+    "nvd_modified_reconciled": 17,
+    "nvd_pulled": 379,
+    "osv_queried": 1148,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 18,
+    "kev_open": 40,
+    "open": 293
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {
+      "cpe": 1,
+      "text": 49
+    },
+    "kev_new": 0,
+    "name_matches_by_reason": {
+      "blocklist": 1476,
+      "dotted_name": 2,
+      "hyphen_compound": 8,
+      "passing_mention": 13,
+      "qualified_name": 1,
+      "subject_guard": 21,
+      "term_exclude": 4
+    },
+    "name_matches_set_aside": 1525,
+    "new": 50,
+    "updated": 8
+  },
+  "updated": [
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "cpe",
+      "first_seen": "2026-11-30",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-125160",
+      "kev": true,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-30",
+      "references": {
+        "ghsa": null,
+        "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "kev",
+      "status": "open",
+      "summary": "Added to CISA KEV 2026-11-30: TYPO3 CMS Information Disclosure Vulnerability",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability"
+    },
+    {
+      "affected": "< 5.2.0",
+      "aliases": [
+        "CVE-2026-137182",
+        "GHSA-VX8C-F5HH-C8PF",
+        "GHSA-vx8c-f5hh-c8pf"
+      ],
+      "app_reference": "tinyauth",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-30",
+      "fixed_branches": [
+        "1.0.1-0.20260825140756-847d8325c70b",
+        "5.2.0"
+      ],
+      "fixed_in": "5.2.0",
+      "id": "CVE-2026-137182",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-30",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-VX8C-F5HH-C8PF",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137182"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137182",
+          "https://github.com/advisories/GHSA-VX8C-F5HH-C8PF"
+        ],
+        "text": "Upgrade to 5.2.0 or later. Also fixed in 1.0.1-0.20260825140756-847d8325c70b.",
+        "workaround": null
+      },
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "source": "osv",
+      "status": "open",
+      "summary": "**Summary** Tinyauth's Nginx forward-auth endpoint trusts the client-supplied `X-Original-URL` header when determining which application's access controls to enforce. This allows an attacker to bypass authentication by referencing another application's public path or bypass application-specific\u2026",
+      "title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-26",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-137435",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137435"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the SAML identity brokering component of Keycloak. When Keycloak is configured to use a database with case-insensitive collation, it may incorrectly match a SAML subject name to an existing user account if the names differ only by case. This issue allows an attacker to log in as\u2026",
+      "title": "A flaw was found in the SAML identity brokering component of Keycloak"
+    },
+    {
+      "affected": "< 3.21.94-beta",
+      "aliases": [
+        "GHSA-7G4Q-WMW6-7R36"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "cpe",
+      "first_seen": "2026-11-26",
+      "fixed_branches": [
+        "3.21.94-beta"
+      ],
+      "fixed_in": "3.21.94-beta",
+      "id": "CVE-2026-137536",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-7G4Q-WMW6-7R36",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137536"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137536",
+          "https://github.com/advisories/GHSA-7G4Q-WMW6-7R36"
+        ],
+        "text": "Upgrade to 3.21.94-beta or later.",
+        "workaround": null
+      },
+      "score": 9.3,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO logins solely by the provider-asserted email without checking email_verified or binding the SSO subject. Unauthenticated attackers can submit a trusted-issuer\u2026",
+      "title": "ToolJet before 3.21.94-beta contains an authentication bypass in its server OAuth SSO sign-in module, which resolves Google and Git SSO\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-RHM7-C77Q-G5CQ"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "cpe",
+      "first_seen": "2026-11-26",
+      "fixed_branches": [
+        "3.21.96-LTS"
+      ],
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137537",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-26",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-RHM7-C77Q-G5CQ",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137537"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137537",
+          "https://github.com/advisories/GHSA-RHM7-C77Q-G5CQ"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a missing authorization vulnerability that allows authenticated End Users to execute data queries of apps in other organizations via POST /api/data-queries/:id/run. Attackers can supply a target data-query id and runtime resolvedOptions to run queries with the\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a missing authorization vulnerability that allows authenticated End Users to execute data queries of\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-7J2R-JRX9-GQWX"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "cpe",
+      "first_seen": "2026-11-27",
+      "fixed_branches": [
+        "3.21.96-LTS"
+      ],
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137963",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-7J2R-JRX9-GQWX",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137963"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137963",
+          "https://github.com/advisories/GHSA-7J2R-JRX9-GQWX"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 8.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and lockbox_key to a static published constant. Unauthenticated attackers can sign session tokens with the known key to impersonate any user and decrypt all stored\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-V64H-HQHJ-2H7R"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "cpe",
+      "first_seen": "2026-11-27",
+      "fixed_branches": [
+        "3.21.96-LTS"
+      ],
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137965",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-V64H-HQHJ-2H7R",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137965"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137965",
+          "https://github.com/advisories/GHSA-V64H-HQHJ-2H7R"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users with the TEST_CONNECTION ability to reach arbitrary hosts by supplying body-controlled datasource options. Attackers can set kind, plugin_id, and host options for plugins like influxdb or\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users with the TEST_CONNECTION\u2026"
+    },
+    {
+      "affected": "< 3.21.96-LTS",
+      "aliases": [
+        "GHSA-QMM2-755W-926F"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "cpe",
+      "first_seen": "2026-11-27",
+      "fixed_branches": [
+        "3.21.96-LTS"
+      ],
+      "fixed_in": "3.21.96-LTS",
+      "id": "CVE-2026-137967",
+      "kev": false,
+      "last_seen": "2026-12-01",
+      "latest_release": null,
+      "published": "2026-11-27",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-QMM2-755W-926F",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137967"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137967",
+          "https://github.com/advisories/GHSA-QMM2-755W-926F"
+        ],
+        "text": "Upgrade to 3.21.96-LTS or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users to make the server fetch internal URLs via the gRPC v2 proto_file_url option. Attackers can target loopback, private, cloud metadata, or redirect-controlled addresses, or serve oversized\u2026",
+      "title": "ToolJet before 3.21.96-LTS contains a server-side request forgery vulnerability that allows authenticated users to make the server fetch\u2026"
+    }
+  ],
+  "window": {
+    "end": "2026-12-02T00:00:00Z",
+    "start": "2026-12-01T00:00:00Z"
+  }
+}

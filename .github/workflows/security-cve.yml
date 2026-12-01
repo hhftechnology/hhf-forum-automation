@@ -1,0 +1,88 @@
+name: Security CVE feed
+
+# The schedule stays disabled until the initial PR (branch security/initial)
+# is merged. Uncomment it after merge.
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: '30 2 * * *'
+
+# The workflow needs only contents: write (to commit the feed back).
+permissions:
+  contents: write
+
+concurrency:
+  group: security-cve
+  cancel-in-progress: false
+
+jobs:
+  cve-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        # Pinned by commit SHA: the workflow runs with repository write
+        # permission, so a mutable tag could run replacement code. The
+        # SHAs below are the current v4 / v5 tips; bump them deliberately.
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install pyyaml requests
+
+      - name: Run the CVE feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: a free NVD API key raises the rate limit from 5 to
+          # 50 requests / 30 s. The script works without it; the secret
+          # is only read when it exists and is never created here.
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+        run: |
+          RUN_DATE=$(date -u -d 'yesterday' +%F)
+          python3 security/scripts/cve_feed.py --live --date "$RUN_DATE" \
+            --releases-file config/releases.yml
+
+      - name: Validate JSON outputs
+        run: |
+          python3 -m json.tool security/latest.json > /dev/null
+          for f in security/runs/*.json security/review/name-matches.json \
+                   security/ignore.json security/osv-map.json; do
+            python3 -m json.tool "$f" > /dev/null
+          done
+          # ghsa-state.json exists only once a GHSA scan has run (the
+          # workflow always has a token, but a --no-ghsa run does not
+          # create it); validate it when present.
+          [ -f security/ghsa-state.json ] && \
+            python3 -m json.tool security/ghsa-state.json > /dev/null
+
+      - name: Abort if anything outside security/ changed
+        run: |
+          CHANGED=$(git status --porcelain | awk '{print $2}')
+          for f in $CHANGED; do
+            case "$f" in
+              security/*) ;;
+              *)
+                echo "unexpected change outside security/: $f"
+                exit 1
+                ;;
+            esac
+          done
+
+      - name: Commit and push
+        run: |
+          git add security/
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          RUN_DATE=$(date -u -d 'yesterday' +%F)
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "security: daily CVE run $RUN_DATE"
+          git pull --rebase
+          git push

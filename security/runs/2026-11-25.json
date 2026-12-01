@@ -1,0 +1,2593 @@
+{
+  "archived": [],
+  "date": "2026-11-25",
+  "generated_at": "2026-12-01T16:37:29Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [
+    {
+      "affected": "< 2026.08.0",
+      "aliases": [
+        "GHSA-55W2-5J5J-6Q97"
+      ],
+      "app_reference": "nocodb",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "2026.08.0"
+      ],
+      "fixed_in": "2026.08.0",
+      "id": "CVE-2026-116681",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-55W2-5J5J-6Q97",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-116681"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-116681",
+          "https://github.com/advisories/GHSA-55W2-5J5J-6Q97"
+        ],
+        "text": "Upgrade to 2026.08.0 or later.",
+        "workaround": null
+      },
+      "score": 7.5,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "NocoDB is software for building databases as spreadsheets. Prior to 2026.08.0, the row-scoped endpoints of a public shared view check whether a target record exists by primary key without applying the view's row filter, while the view's list and count endpoints do apply it. A recipient of a\u2026",
+      "title": "NocoDB is software for building databases as spreadsheets"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "akaunting",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-126536",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-126536"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-126536"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.0,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Akaunting 3.3.0 contains a stored cross-site scripting vulnerability in the XLSX tax-import workflow. An authenticated Manager can import HTML in a tax name and associate the tax with an item. When an Administrator attempts to disable that tax, Akaunting renders the original stored name in an error\u2026",
+      "title": "Akaunting 3.3.0 contains a stored cross-site scripting vulnerability in the XLSX tax-import workflow"
+    },
+    {
+      "affected": "< 4.46",
+      "aliases": [
+        "GHSA-QMX6-FPCW-Q3XG"
+      ],
+      "app_reference": "seaweedfs",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "4.46"
+      ],
+      "fixed_in": "4.46",
+      "id": "CVE-2026-133463",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-QMX6-FPCW-Q3XG",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-133463"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-133463",
+          "https://github.com/advisories/GHSA-QMX6-FPCW-Q3XG"
+        ],
+        "text": "Upgrade to 4.46 or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SeaweedFS is a distributed storage system for files and blobs. Prior to version 4.46, the S3 gateway does not evaluate bucket policies on POST Object uploads, which are multipart/form-data POST requests to the bucket. An authenticated S3 identity that a bucket policy restricts, such as to a key\u2026",
+      "title": "SeaweedFS is a distributed storage system for files and blobs"
+    },
+    {
+      "affected": "< 4.46",
+      "aliases": [
+        "GHSA-Q9RJ-8P2J-WHG4"
+      ],
+      "app_reference": "seaweedfs",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "4.46"
+      ],
+      "fixed_in": "4.46",
+      "id": "CVE-2026-133464",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-Q9RJ-8P2J-WHG4",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-133464"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-133464",
+          "https://github.com/advisories/GHSA-Q9RJ-8P2J-WHG4"
+        ],
+        "text": "Upgrade to 4.46 or later.",
+        "workaround": null
+      },
+      "score": 9.1,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "SeaweedFS is a distributed storage system for files and blobs. Prior to version 4.46, FileStore.ValidatePassword in the SFTP server does not reject zero-length secrets before comparing them, causing an empty login password to match any account configured without one, such as public-key-only or\u2026",
+      "title": "SeaweedFS is a distributed storage system for files and blobs"
+    },
+    {
+      "affected": "< 4.5.7",
+      "aliases": [
+        "GHSA-56XW-P9QM-R437"
+      ],
+      "app_reference": "glances",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "4.5.7"
+      ],
+      "fixed_in": "4.5.7",
+      "id": "CVE-2026-133465",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-56XW-P9QM-R437",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-133465"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-133465",
+          "https://github.com/advisories/GHSA-56XW-P9QM-R437"
+        ],
+        "text": "Upgrade to 4.5.7 or later.",
+        "workaround": null
+      },
+      "score": 6.5,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Glances is an open-source system cross-platform monitoring tool. In versions prior to 4.5.7, the on-alert action command tokenizer in secure.py treats quote characters as argument boundaries without escaping. A monitored stat value, such as a mount point name, that is quoted in an action command\u2026",
+      "title": "Glances is an open-source system cross-platform monitoring tool"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134283",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134283"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134283"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in the http_download function of web-lib-funcs.pl that skips TLS chain and hostname verification. Man-in-the-middle attackers can present any certificate and substitute downloaded modules, themes, or catalog content,\u2026",
+      "title": "Webmin through 2.670 contains an improper certificate validation vulnerability in the http_download function of web-lib-funcs.pl that skips\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134304",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134304"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134304"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.3,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in apache/restart.cgi that displays the last five Apache ErrorLog lines without HTML escaping. Unauthenticated attackers can inject script into error_log via malformed requests or denied paths, executing in a Webmin user's\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in apache/restart.cgi that displays the last five Apache ErrorLog\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134305",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134305"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134305"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-useradmin/raw.cgi that allows attackers with LDAP attribute write access to inject markup. Attackers can store script in user or group attributes or the dn, which executes in an administrator's browser when viewing\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-useradmin/raw.cgi that allows attackers with LDAP\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134323",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134323"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134323"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in generic_ldap_connect in ldap-client-lib.pl that accepts any LDAPS or StartTLS server certificate. Man-in-the-middle attackers can impersonate the LDAP server to capture the bind DN password, often the root DN, and\u2026",
+      "title": "Webmin through 2.670 contains an improper certificate validation vulnerability in generic_ldap_connect in ldap-client-lib.pl that accepts\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134326",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134326"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134326"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a signature verification bypass vulnerability in webmin-lib.pl that allows attackers to install unsigned module updates when GnuPG setup fails. Attackers tampering with update downloads via network position or a custom update URL can supply malicious modules that run\u2026",
+      "title": "Webmin through 2.670 contains a signature verification bypass vulnerability in webmin-lib.pl that allows attackers to install unsigned\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134328",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134328"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134328"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in mailboxes/detach.cgi that allows unauthenticated mail senders to bypass the HTML sanitizer. Attackers can send HTML attachments with entity-obfuscated javascript: schemes or encoded script tags in iframe srcdoc to execute\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in mailboxes/detach.cgi that allows unauthenticated mail senders\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134333",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134333"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134333"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in mysql/view_table.cgi that allows MySQL users to inject scripts via unescaped column names. Attackers with CREATE or ALTER privilege can create columns containing HTML payloads that execute in a Webmin administrator's\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in mysql/view_table.cgi that allows MySQL users to inject scripts\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134336",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134336"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134336"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts by submitting malicious failed-login usernames. Attackers can repeatedly submit crafted usernames until blocked, executing script in administrator sessions viewing\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts by\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134340",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134340"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134340"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Servers Index module that allows unauthenticated adjacent attackers to inject scripts via the realhost field of UDP discovery replies. Attackers on the same broadcast domain can answer discovery scans with HTML or\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Servers Index module that allows unauthenticated adjacent\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134365",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134365"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134365"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.3,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability that allows on-path network attackers to inject script by tampering with plaintext HTTP search results rendered unescaped. Attackers who intercept rpmfind.net or Google responses can inject autofocus/onfocus payloads that execute in\u2026",
+      "title": "Webmin through 2.670 contains a cross-site scripting vulnerability that allows on-path network attackers to inject script by tampering with\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134368",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134368"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134368"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.4,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in lpadmin/list_jobs.cgi that allows local users or network IPP clients to inject script via CUPS print-job titles. Attackers can submit a print job with a crafted title, for example using lp -t, to execute script in a\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in lpadmin/list_jobs.cgi that allows local users or network IPP\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134437",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134437"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134437"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-server/edit_browser.cgi that allows attackers with write access to LDAP entry attributes to inject script by storing markup in attribute values. When an administrator browses the entry in the LDAP Server directory\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-server/edit_browser.cgi that allows attackers with write\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134438",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134438"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134438"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an insecure download vulnerability in webmin/upgrade.cgi, cluster-webmin/upgrade.cgi and cluster-usermin/upgrade.cgi that fetches upgrade packages over plaintext HTTP with GnuPG signature verification disabled by default. On-path network attackers can substitute a\u2026",
+      "title": "Webmin through 2.670 contains an insecure download vulnerability in webmin/upgrade.cgi, cluster-webmin/upgrade.cgi and\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134439",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134439"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134439"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability that allows attackers to inject scripts by supplying values from managed hosts that cluster modules render unescaped. Attackers who can edit a Servers Index description, control a managed host, or intercept its RPC link can\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability that allows attackers to inject scripts by supplying values from\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134440",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134440"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134440"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a Perl code injection vulnerability in cluster-useradmin/sync.cgi that allows attackers to run code by placing single quotes in home directory paths. Attackers with root on one managed host can craft a home path that breaks out of remote_eval() string literals during\u2026",
+      "title": "Webmin through 2.670 contains a Perl code injection vulnerability in cluster-useradmin/sync.cgi that allows attackers to run code by\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134441",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134441"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134441"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Upload and Download module that allows attackers to inject script via unescaped HTTP status lines from background downloads. Attackers controlling a download server can return a malicious status line stored by\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Upload and Download module that allows attackers to inject\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134442",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134442"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134442"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-client/popup_browser.cgi that allows attackers to inject markup by storing it in LDAP attribute values printed without HTML encoding. Attackers with write access to an LDAP directory entry, needing no Webmin account,\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-client/popup_browser.cgi that allows attackers to inject\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134444",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134444"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134444"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a cleartext transmission vulnerability in connect_ldap_db in ldap-server/ldap-server-lib.pl that sends the LDAP root DN password unencrypted when encryption is set to Detect automatically. Passive network attackers observing traffic between Webmin and a remote LDAP\u2026",
+      "title": "Webmin through 2.670 contains a cleartext transmission vulnerability in connect_ldap_db in ldap-server/ldap-server-lib.pl that sends the\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134445",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134445"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134445"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.3,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability in status/edit_mon.cgi that allows attackers to inject scripts through unescaped monitor status descriptions. Malicious HTTP or FTPS server operators, on-path attackers, or local users creating crafted filenames in\u2026",
+      "title": "Webmin through 2.670 contains a cross-site scripting vulnerability in status/edit_mon.cgi that allows attackers to inject scripts through\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134446",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134446"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134446"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a weak random password generation vulnerability in generate_random_password() that allows attackers to predict generated account passwords because seed_random() effectively seeds Perl rand() with only time XOR process ID. When the non-default random_password option is\u2026",
+      "title": "Webmin through 2.670 contains a weak random password generation vulnerability in generate_random_password() that allows attackers to\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134447",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134447"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134447"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in postfix/view_mailq.cgi and sendmail/view_mailq.cgi that allows unauthenticated attackers to inject script via unsanitized MIME attachment filenames. Attackers can send a message with a crafted Content-Disposition or\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in postfix/view_mailq.cgi and sendmail/view_mailq.cgi that allows\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134462",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134462"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134462"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.3,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability in mount/nfs_export.cgi that allows malicious NFS servers to inject scripts through unescaped export paths. Attackers controlling or spoofing an NFS server's mountd replies can return crafted export paths that execute JavaScript in\u2026",
+      "title": "Webmin through 2.670 contains a cross-site scripting vulnerability in mount/nfs_export.cgi that allows malicious NFS servers to inject\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134463",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134463"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134463"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in switch_smtp_to_ssl in mailboxes/boxes-lib.pl and status/smtp-monitor.pl, which calls Net::SSLeay::connect without certificate verification or a hostname check. Man-in-the-middle attackers can present any certificate\u2026",
+      "title": "Webmin through 2.670 contains an improper certificate validation vulnerability in switch_smtp_to_ssl in mailboxes/boxes-lib.pl and\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134627",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134627"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134627"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability that allows local users or directory writers to inject script by placing markup in user names, group names or GECOS fields. Attackers can set GECOS via chfn or modify LDAP, NIS or SSSD entries so unescaped values in\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability that allows local users or directory writers to inject script by\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134628",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134628"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134628"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.8,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Disk Quotas module that allows directory administrators to inject markup via NSS user names. Attackers who can create or rename LDAP, NIS or SSSD identities owning blocks on XFS quota filesystems can execute script in\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in the Disk Quotas module that allows directory administrators to\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134629",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134629"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134629"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.3,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability in mysql/index.cgi that renders MySQL connection error text and server version strings without escaping. Malicious MySQL server operators or on-path attackers on plaintext connections can return markup in error packets or version\u2026",
+      "title": "Webmin through 2.670 contains a cross-site scripting vulnerability in mysql/index.cgi that renders MySQL connection error text and server\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134630",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134630"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134630"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a remote code execution vulnerability in the Perl Modules (cpan) module, which downloads CPAN indexes and module archives over plaintext HTTP without checksum or signature verification. On-path network attackers can answer the outbound fetch while an administrator\u2026",
+      "title": "Webmin through 2.670 contains a remote code execution vulnerability in the Perl Modules (cpan) module, which downloads CPAN indexes and\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134631",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134631"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134631"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.8,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-useradmin/edit_user.cgi that allows attackers to inject markup through the LDAP sambaAcctFlags and sambaBadPasswordCount attributes, which are rendered without HTML encoding. Attackers with LDAP write access to these\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in ldap-useradmin/edit_user.cgi that allows attackers to inject\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134632",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134632"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134632"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.0,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to capture credentials because servers/save_serv.cgi skips the selected SSL certificate check. When fast RPC is set to Automatic, attackers intercepting the /fastrpc.cgi probe can\u2026",
+      "title": "Webmin through 2.670 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to capture\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134633",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134633"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134633"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.3,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in init/mass_systemd.cgi that prints unescaped journalctl output when a systemd service fails to start. Attackers can inject script into the journal via logger or sshd invalid user names, executing it in an administrator's\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in init/mass_systemd.cgi that prints unescaped journalctl output\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134634",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134634"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134634"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.0,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in servers/link.cgi that accepts self-signed certificates for linked servers even when certificate checking is enabled. Man-in-the-middle attackers presenting a self-signed certificate with the correct hostname can\u2026",
+      "title": "Webmin through 2.670 contains an improper certificate validation vulnerability in servers/link.cgi that accepts self-signed certificates\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134635",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134635"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134635"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an OS command injection vulnerability in ldap-client/check.cgi that allows LDAP directory writers to execute commands via unquoted uid values. Attackers can create a posixAccount entry with shell metacharacters in its uid, executing commands as root when an\u2026",
+      "title": "Webmin through 2.670 contains an OS command injection vulnerability in ldap-client/check.cgi that allows LDAP directory writers to execute\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134636",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134636"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134636"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a weak randomness vulnerability that allows attackers to predict TOTP two-factor secrets generated by generate_base32_secret() using a time and PID seeded rand(). Attackers who know a user's password and estimate enrollment time can enumerate candidate seeds, reproduce\u2026",
+      "title": "Webmin through 2.670 contains a weak randomness vulnerability that allows attackers to predict TOTP two-factor secrets generated by\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134637",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134637"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134637"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a STARTTLS downgrade vulnerability in send_mail in mailboxes/boxes-lib.pl that continues over plaintext when STARTTLS is rejected. Man-in-the-middle attackers can strip or reject STARTTLS to capture configured SMTP AUTH credentials, crackable CRAM-MD5 exchanges, and\u2026",
+      "title": "Webmin through 2.670 contains a STARTTLS downgrade vulnerability in send_mail in mailboxes/boxes-lib.pl that continues over plaintext when\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134638",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134638"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134638"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a missing integrity verification vulnerability in usermin/upgrade.cgi that downloads Usermin upgrade packages over plaintext HTTP without signature or digest checks. On-path network attackers or DNS spoofers can supply a malicious RPM, Debian, or tar.gz package whose\u2026",
+      "title": "Webmin through 2.670 contains a missing integrity verification vulnerability in usermin/upgrade.cgi that downloads Usermin upgrade packages\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134639",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134639"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134639"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 9.2,
+      "severity": "CRITICAL",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an insecure default configuration in its Windows setup.bat script that provisions an administrator account with the credentials admin/admin and SSL disabled. Unauthenticated network attackers can log in over plain HTTP on port 10000 with these unchanged credentials to\u2026",
+      "title": "Webmin through 2.670 contains an insecure default configuration in its Windows setup.bat script that provisions an administrator account\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134640",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134640"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134640"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in imap_login in mailboxes/folders-lib.pl that skips certificate verification and hostname checks for IMAP SSL connections. Man-in-the-middle attackers can present any certificate to capture IMAP credentials sent by the\u2026",
+      "title": "Webmin through 2.670 contains an improper certificate validation vulnerability in imap_login in mailboxes/folders-lib.pl that skips\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134641",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134641"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134641"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.4,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in minecraft/save_backup.cgi that allows local attackers with write access to the Minecraft server directory to inject script via unescaped world directory names. Attackers can create a world directory containing HTML or\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in minecraft/save_backup.cgi that allows local attackers with\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134642",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134642"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134642"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a missing authentication vulnerability in fastrpc.cgi that allows unauthenticated network peers to connect to tcpwrite and tcpread file-transfer listeners without session checks. Attackers can race to connect to the predictable transfer port during cluster operations\u2026",
+      "title": "Webmin through 2.670 contains a missing authentication vulnerability in fastrpc.cgi that allows unauthenticated network peers to connect to\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134643",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134643"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134643"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains an authentication bypass vulnerability in password_change.cgi that allows unauthenticated attackers to change passwords for accounts with empty stored hashes. When passwd_mode is 2, attackers can POST user, old, new1 and new2 with any old value to set a known password\u2026",
+      "title": "Webmin through 2.670 contains an authentication bypass vulnerability in password_change.cgi that allows unauthenticated attackers to change\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134644",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134644"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134644"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a path traversal vulnerability in minecraft/minecraft-lib.pl that allows unauthenticated game players to overwrite arbitrary files as root via crafted chat messages. Attackers can send chat messages mimicking logged in lines so the root check_playtime_limits cron job\u2026",
+      "title": "Webmin through 2.670 contains a path traversal vulnerability in minecraft/minecraft-lib.pl that allows unauthenticated game players to\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134645",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134645"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134645"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.4,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in proc/trace.cgi that allows local unprivileged OS users to inject markup via unescaped process arguments and system call parameters. Attackers can craft process command lines or file names passed to open so that script\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in proc/trace.cgi that allows local unprivileged OS users to\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134646",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134646"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134646"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.3,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a cleartext transmission vulnerability in the SMTP service monitor that never issues STARTTLS because get_smtp_status tests an undefined $ssl variable. Passive network attackers can capture AUTH PLAIN credentials sent in plaintext each time a STARTTLS-configured\u2026",
+      "title": "Webmin through 2.670 contains a cleartext transmission vulnerability in the SMTP service monitor that never issues STARTTLS because\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134647",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134647"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134647"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 7.7,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a cleartext transmission vulnerability in web-lib-funcs.pl and fastrpc.cgi that sends cluster RPC traffic over raw TCP despite SSL configuration. Network-positioned attackers can read the session ID and remote_eval payloads or alter calls in transit to execute code as\u2026",
+      "title": "Webmin through 2.670 contains a cleartext transmission vulnerability in web-lib-funcs.pl and fastrpc.cgi that sends cluster RPC traffic\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134648",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134648"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134648"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a header directive injection vulnerability in sendmail/autoreply.pl that allows unauthenticated mail senders to inject autoreply directives by placing them in inbound subject, from, date, or body fields. Attackers can inject Reply-Tracking to delete files at chosen\u2026",
+      "title": "Webmin through 2.670 contains a header directive injection vulnerability in sendmail/autoreply.pl that allows unauthenticated mail senders\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134649",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134649"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134649"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 1.0,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in logrotate/force.cgi that prints logrotate -f diagnostic output without HTML escaping. Local OS users can create files with script-laden names in wildcard-rotated log directories, executing script in the Webmin session when\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in logrotate/force.cgi that prints logrotate -f diagnostic output\u2026"
+    },
+    {
+      "affected": "<= 2.670",
+      "aliases": [],
+      "app_reference": "webmin",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-134650",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-134650"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-134650"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 2.0,
+      "severity": "LOW",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in useradmin/edit_user.cgi that displays home directory paths without HTML escaping to users with the autohome ACL. A Webmin user with broader Users and Groups rights can store a home path containing script via save_user.cgi,\u2026",
+      "title": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in useradmin/edit_user.cgi that displays home directory paths\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-135768",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-135768"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-135768"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.8,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the keycloak-services component of Keycloak, which is used for managing authentication and authorization flows. The issue occurs when a client policy is configured to enforce a high-assurance authentication flow requiring OTP. Due to improper validation of existing sessions, a\u2026",
+      "title": "A flaw was found in the keycloak-services component of Keycloak, which is used for managing authentication and authorization flows"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-136451",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136451"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136451"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.8,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the Keycloak Operator. Deterministic hashes derived from Kubernetes Secrets are published in generated StatefulSet metadata and in KeycloakOIDCClient status. A user with read access to those resources may be able to recover a low-entropy credential referenced by a Secret, even\u2026",
+      "title": "A flaw was found in the Keycloak Operator"
+    },
+    {
+      "affected": "< 0.35.0",
+      "aliases": [
+        "GHSA-94F3-J5C2-M8PQ"
+      ],
+      "app_reference": "karakeep",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "0.35.0"
+      ],
+      "fixed_in": "0.35.0",
+      "id": "CVE-2026-136618",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-94F3-J5C2-M8PQ",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136618"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136618",
+          "https://github.com/advisories/GHSA-94F3-J5C2-M8PQ"
+        ],
+        "text": "Upgrade to 0.35.0 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Karakeep before 0.35.0 contains an improper access control vulnerability in ManualList.mergeInto that allows list owners to retain collaborator bookmarks by merging shared lists without ownership checks. Owners invoking the lists.merge tRPC procedure create rows not tied to collaborator membership,\u2026",
+      "title": "Karakeep before 0.35.0 contains an improper access control vulnerability in ManualList.mergeInto that allows list owners to retain\u2026"
+    },
+    {
+      "affected": "< 0.35.0",
+      "aliases": [
+        "GHSA-94F3-J5C2-M8PQ"
+      ],
+      "app_reference": "karakeep",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "0.35.0"
+      ],
+      "fixed_in": "0.35.0",
+      "id": "CVE-2026-136619",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-94F3-J5C2-M8PQ",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136619"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136619",
+          "https://github.com/advisories/GHSA-94F3-J5C2-M8PQ"
+        ],
+        "text": "Upgrade to 0.35.0 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Karakeep before 0.35.0 contains an information disclosure vulnerability that allows shared-list collaborators to learn other users' private favourited and archived bookmark state through filter queries. Viewer or editor collaborators can call bookmarks.getBookmarks on a shared list with favourited\u2026",
+      "title": "Karakeep before 0.35.0 contains an information disclosure vulnerability that allows shared-list collaborators to learn other users' private\u2026"
+    },
+    {
+      "affected": "< 12.78",
+      "aliases": [
+        "GHSA-8885-XRQ4-J47H"
+      ],
+      "app_reference": "wekan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "12.78"
+      ],
+      "fixed_in": "12.78",
+      "id": "CVE-2026-136622",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-8885-XRQ4-J47H",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136622"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136622",
+          "https://github.com/advisories/GHSA-8885-XRQ4-J47H"
+        ],
+        "text": "Upgrade to 12.78 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "WeKan before 12.78 contains an information disclosure vulnerability in Exporter.buildStream() that lets attackers retrieve checklists from other boards by supplying a checklistId export scope. Users able to export any board, or unauthenticated users via a public board, can read private checklists,\u2026",
+      "title": "WeKan before 12.78 contains an information disclosure vulnerability in Exporter.buildStream() that lets attackers retrieve checklists from\u2026"
+    },
+    {
+      "affected": "< 12.78",
+      "aliases": [
+        "GHSA-8885-XRQ4-J47H"
+      ],
+      "app_reference": "wekan",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "12.78"
+      ],
+      "fixed_in": "12.78",
+      "id": "CVE-2026-136623",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-8885-XRQ4-J47H",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136623"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136623",
+          "https://github.com/advisories/GHSA-8885-XRQ4-J47H"
+        ],
+        "text": "Upgrade to 12.78 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "WeKan before 12.78 contains an access control bypass in Exporter.buildCsvStream() that ignores the Disable all export and Anonymize export users settings. Board readers or unauthenticated users of public boards can request the CSV export endpoint to export all cards and reveal real usernames in\u2026",
+      "title": "WeKan before 12.78 contains an access control bypass in Exporter.buildCsvStream() that ignores the Disable all export and Anonymize export\u2026"
+    },
+    {
+      "affected": ">= 4.8.0-alpha.3, < 5.0.0-beta.1",
+      "aliases": [
+        "GHSA-3XJW-GV43-3W62"
+      ],
+      "app_reference": "mastodon",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "5.0.0-beta.1"
+      ],
+      "fixed_in": "5.0.0-beta.1",
+      "id": "CVE-2026-136631",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-3XJW-GV43-3W62",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136631"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136631",
+          "https://github.com/advisories/GHSA-3XJW-GV43-3W62"
+        ],
+        "text": "Upgrade to 5.0.0-beta.1 or later.",
+        "workaround": null
+      },
+      "score": 7.6,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Mastodon 4.7.4 and 4.8.0-alpha.3 before 5.0.0-beta.1 contains an authentication bypass vulnerability in authenticate_with_sign_in_token that allows authenticated local users to rebind pending login attempts to other accounts. Attackers can submit sign_in_token_resend with a victim's user[email]\u2026",
+      "title": "Mastodon 4.7.4 and 4.8.0-alpha.3 before 5.0.0-beta.1 contains an authentication bypass vulnerability in authenticate_with_sign_in_token\u2026"
+    },
+    {
+      "affected": "< 17.9.7",
+      "aliases": [
+        "GHSA-9C69-V342-VQR7"
+      ],
+      "app_reference": "openproject",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "17.5.2",
+        "17.6.0",
+        "17.6.1",
+        "17.7.0",
+        "17.7.3",
+        "17.8.0",
+        "17.8.2",
+        "17.9.0",
+        "17.9.7"
+      ],
+      "fixed_in": "17.9.7",
+      "id": "CVE-2026-136632",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-9C69-V342-VQR7",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136632"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136632",
+          "https://github.com/advisories/GHSA-9C69-V342-VQR7"
+        ],
+        "text": "Upgrade to 17.9.7 or later. Also fixed in 17.5.2, 17.6.0, 17.6.1, 17.7.0, 17.7.3, 17.8.0, 17.8.2, 17.9.0.",
+        "workaround": null
+      },
+      "score": 7.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "OpenProject 17.2.0 before 17.5.2, 17.6.0 before 17.6.1, 17.7.0 before 17.7.3, 17.8.0 before 17.8.2, and 17.9.0 before 17.9.7 contains an externally controlled method selection vulnerability in InplaceEditFieldsController via the unvalidated attribute parameter. Users who can view a project can\u2026",
+      "title": "OpenProject 17.2.0 before 17.5.2, 17.6.0 before 17.6.1, 17.7.0 before 17.7.3, 17.8.0 before 17.8.2, and 17.9.0 before 17.9.7 contains an\u2026"
+    },
+    {
+      "affected": "< 1.3.0",
+      "aliases": [
+        "GHSA-8MP5-4HJR-X3GW"
+      ],
+      "app_reference": "librephotos",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "1.3.0"
+      ],
+      "fixed_in": "1.3.0",
+      "id": "CVE-2026-136697",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-8MP5-4HJR-X3GW",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136697"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136697",
+          "https://github.com/advisories/GHSA-8MP5-4HJR-X3GW"
+        ],
+        "text": "Upgrade to 1.3.0 or later.",
+        "workaround": null
+      },
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw has been found in LibrePhotos up to 1.2.1. Affected by this issue is the function write_metadata of the file apps/backend/api/metadata/writer.py of the component ExifTool Metadata Write-Back. This manipulation of the argument person_name causes argument injection. The attack may be initiated\u2026",
+      "title": "A flaw has been found in LibrePhotos up to 1.2.1"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "keycloak",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-136703",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136703"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136703"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 4.3,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "A flaw was found in the Admin REST API v2 of Keycloak. This component is used by administrators to manage realm configurations, including clients. The issue occurs because the API processes a client update (PUT) request and performs payload validation before verifying if the caller has the required\u2026",
+      "title": "A flaw was found in the Admin REST API v2 of Keycloak"
+    },
+    {
+      "affected": "<= 6.4",
+      "aliases": [
+        "GHSA-78RX-4J6H-3G9J"
+      ],
+      "app_reference": "hortusfox",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-136915",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-78RX-4J6H-3G9J",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136915"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136915",
+          "https://github.com/advisories/GHSA-78RX-4J6H-3G9J"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "HortusFox through 6.4 contains an information exposure vulnerability in BackupModule::start that allows unauthenticated attackers to download workspace backups stored in the public/backup directory. Attackers can enumerate one-second-precision creation timestamps used as filenames to retrieve\u2026",
+      "title": "HortusFox through 6.4 contains an information exposure vulnerability in BackupModule::start that allows unauthenticated attackers to\u2026"
+    },
+    {
+      "affected": "<= 6.4",
+      "aliases": [
+        "GHSA-VM86-2CW8-5MC2"
+      ],
+      "app_reference": "hortusfox",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-136916",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-VM86-2CW8-5MC2",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136916"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136916",
+          "https://github.com/advisories/GHSA-VM86-2CW8-5MC2"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 8.6,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "HortusFox (hortusfox-web) through 6.4 contains a password reset poisoning vulnerability in UserModel::restorePassword that builds reset links from the client-controlled Host header. Unauthenticated attackers can request a reset with a forged Host header to capture the victim's reset token and take\u2026",
+      "title": "HortusFox (hortusfox-web) through 6.4 contains a password reset poisoning vulnerability in UserModel::restorePassword that builds reset\u2026"
+    },
+    {
+      "affected": "< 17.2.4",
+      "aliases": [],
+      "app_reference": "onedev",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "17.2.4"
+      ],
+      "fixed_in": "17.2.4",
+      "id": "CVE-2026-136920",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136920"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136920"
+        ],
+        "text": "Upgrade to 17.2.4 or later.",
+        "workaround": null
+      },
+      "score": 7.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "OneDev before 17.2.4 contains an argument injection vulnerability in commit query handling that allows authenticated attackers to inject git options through branch or tag names. Attackers can push a branch named like --output=<path> and query it via the commits page or REST API to overwrite\u2026",
+      "title": "OneDev before 17.2.4 contains an argument injection vulnerability in commit query handling that allows authenticated attackers to inject\u2026"
+    },
+    {
+      "affected": ">= 3.16.0, < 3.20.256",
+      "aliases": [
+        "GHSA-H6RR-PV45-9PV8"
+      ],
+      "app_reference": "tooljet",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "3.20.256"
+      ],
+      "fixed_in": "3.20.256",
+      "id": "CVE-2026-137059",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-H6RR-PV45-9PV8",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137059"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137059",
+          "https://github.com/advisories/GHSA-H6RR-PV45-9PV8"
+        ],
+        "text": "Upgrade to 3.20.256 or later.",
+        "workaround": null
+      },
+      "score": 8.2,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "ToolJet from 3.16.0 before 3.20.256 contains an improper signature verification vulnerability in StripeWebhookGuard that validates webhooks against a self-generated signature instead of the Stripe-Signature header. Unauthenticated attackers can post forged Stripe events to the POST\u2026",
+      "title": "ToolJet from 3.16.0 before 3.20.256 contains an improper signature verification vulnerability in StripeWebhookGuard that validates webhooks\u2026"
+    },
+    {
+      "affected": "< 5.11.2",
+      "aliases": [],
+      "app_reference": "wallos",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "5.11.2"
+      ],
+      "fixed_in": "5.11.2",
+      "id": "CVE-2026-137061",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137061"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137061"
+        ],
+        "text": "Upgrade to 5.11.2 or later.",
+        "workaround": null
+      },
+      "score": 7.1,
+      "severity": "HIGH",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Wallos before 5.11.2 contains an infinite loop vulnerability that allows authenticated users or API key holders to exhaust server resources by storing subscriptions with a frequency of 0. Attackers can trigger renew.php or get_monthly_cost.php to loop forever on a P0D interval, pinning PHP workers\u2026",
+      "title": "Wallos before 5.11.2 contains an infinite loop vulnerability that allows authenticated users or API key holders to exhaust server resources\u2026"
+    },
+    {
+      "affected": "< 4.20.0",
+      "aliases": [],
+      "app_reference": "chatwoot",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "4.20.0"
+      ],
+      "fixed_in": "4.20.0",
+      "id": "CVE-2026-137064",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137064"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137064"
+        ],
+        "text": "Upgrade to 4.20.0 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Chatwoot before 4.20.0 contains a missing authentication vulnerability in the Bandwidth SMS webhook endpoint POST /webhooks/sms/:phone_number that allows unauthenticated attackers to submit forged SMS events. Attackers who know an inbox phone number can set the 'to' field to inject inbound messages\u2026",
+      "title": "Chatwoot before 4.20.0 contains a missing authentication vulnerability in the Bandwidth SMS webhook endpoint POST\u2026"
+    },
+    {
+      "affected": "< 4.20.0",
+      "aliases": [],
+      "app_reference": "chatwoot",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "4.20.0"
+      ],
+      "fixed_in": "4.20.0",
+      "id": "CVE-2026-137065",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137065"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137065"
+        ],
+        "text": "Upgrade to 4.20.0 or later.",
+        "workaround": null
+      },
+      "score": 5.1,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "Chatwoot before 4.20.0 contains an authorization bypass vulnerability that allows account administrators to attach integration hooks to other accounts' inboxes by supplying a foreign inbox_id. Attackers can create a Dialogflow hook referencing a victim inbox, leaving its new conversations stuck as\u2026",
+      "title": "Chatwoot before 4.20.0 contains an authorization bypass vulnerability that allows account administrators to attach integration hooks to\u2026"
+    },
+    {
+      "affected": ">= 4.12.0, < 4.16.4",
+      "aliases": [],
+      "app_reference": "nodebb",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-25",
+      "fixed_branches": [
+        "4.16.4"
+      ],
+      "fixed_in": "4.16.4",
+      "id": "CVE-2026-137084",
+      "kev": false,
+      "last_seen": "2026-11-25",
+      "latest_release": null,
+      "published": "2026-11-25",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137084"
+      },
+      "remediation": {
+        "action": "upgrade",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137084"
+        ],
+        "text": "Upgrade to 4.16.4 or later.",
+        "workaround": null
+      },
+      "score": 6.9,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "NodeBB 4.12.0 before 4.16.4 contains an execution after redirect vulnerability in the Intents.create controller that allows unauthenticated attackers to trigger ActivityPub note ingestion. Attackers can send GET requests to /intents/create with a remote note URI in the toPid parameter to inject\u2026",
+      "title": "NodeBB 4.12.0 before 4.16.4 contains an execution after redirect vulnerability in the Intents.create controller that allows unauthenticated\u2026"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_budget_hit": false,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "ghsa_next_index": 0,
+    "ghsa_private_skipped": 0,
+    "ghsa_repos_scanned": 0,
+    "kev_entries": 1810,
+    "nvd_file": "nvd-7d.json",
+    "nvd_modified_checked": 0,
+    "nvd_modified_reconciled": 0,
+    "nvd_pulled": 614,
+    "osv_queried": 1148,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 5,
+    "kev_open": 39,
+    "open": 144
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {
+      "text": 70
+    },
+    "kev_new": 0,
+    "name_matches_by_reason": {
+      "blocklist": 868,
+      "hyphen_compound": 9,
+      "passing_mention": 28,
+      "subject_guard": 29
+    },
+    "name_matches_set_aside": 934,
+    "new": 70,
+    "updated": 0
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-11-26T00:00:00Z",
+    "start": "2026-11-25T00:00:00Z"
+  }
+}

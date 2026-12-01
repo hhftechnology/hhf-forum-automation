@@ -1,0 +1,137 @@
+{
+  "archived": [],
+  "date": "2026-11-30",
+  "generated_at": "2026-12-01T16:38:04Z",
+  "inventory": {
+    "apps": 1150,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [],
+    "removed": []
+  },
+  "new": [
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "typo3",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-30",
+      "fixed_branches": null,
+      "fixed_in": null,
+      "id": "CVE-2026-125160",
+      "kev": true,
+      "last_seen": "2026-11-30",
+      "latest_release": null,
+      "published": "2026-11-30",
+      "references": {
+        "ghsa": null,
+        "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "UNKNOWN",
+      "source": "kev",
+      "status": "open",
+      "summary": "Added to CISA KEV 2026-11-30: TYPO3 CMS Information Disclosure Vulnerability",
+      "title": "TYPO3 CMS Information Disclosure Vulnerability"
+    },
+    {
+      "affected": "< 1.0.1-0.20260825140756-847d8325c70b",
+      "aliases": [
+        "CVE-2026-137182",
+        "GHSA-vx8c-f5hh-c8pf"
+      ],
+      "app_reference": "tinyauth",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "repo",
+      "first_seen": "2026-11-30",
+      "fixed_branches": [
+        "1.0.1-0.20260825140756-847d8325c70b"
+      ],
+      "fixed_in": "1.0.1-0.20260825140756-847d8325c70b",
+      "id": "CVE-2026-137182",
+      "kev": false,
+      "last_seen": "2026-11-30",
+      "latest_release": null,
+      "published": "2026-11-30",
+      "references": {
+        "ghsa": "https://github.com/advisories/GHSA-VX8C-F5HH-C8PF",
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137182"
+      },
+      "remediation": {
+        "action": "upgrade_urgent",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-137182",
+          "https://github.com/advisories/GHSA-VX8C-F5HH-C8PF"
+        ],
+        "text": "Upgrade to 1.0.1-0.20260825140756-847d8325c70b or later.",
+        "workaround": null
+      },
+      "score": null,
+      "severity": "CRITICAL",
+      "source": "osv",
+      "status": "open",
+      "summary": "**Summary** Tinyauth's Nginx forward-auth endpoint trusts the client-supplied `X-Original-URL` header when determining which application's access controls to enforce. This allows an attacker to bypass authentication by referencing another application's public path or bypass application-specific\u2026",
+      "title": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header"
+    }
+  ],
+  "schema_version": 1,
+  "sources": {
+    "ghsa_advisories": 0,
+    "ghsa_budget_hit": false,
+    "ghsa_checked": false,
+    "ghsa_error": null,
+    "ghsa_next_index": 0,
+    "ghsa_private_skipped": 0,
+    "ghsa_repos_scanned": 0,
+    "kev_entries": 1810,
+    "nvd_file": "nvd-7d.json",
+    "nvd_modified_checked": 0,
+    "nvd_modified_reconciled": 0,
+    "nvd_pulled": 1629,
+    "osv_queried": 1148,
+    "osv_records_in_window": 1
+  },
+  "state_after": {
+    "archived": 0,
+    "critical_open": 13,
+    "kev_open": 40,
+    "open": 243
+  },
+  "summary": {
+    "archived": 0,
+    "by_confidence": {
+      "repo": 1,
+      "text": 1
+    },
+    "kev_new": 1,
+    "name_matches_by_reason": {
+      "blocklist": 2600,
+      "hyphen_compound": 3,
+      "subject_guard": 1,
+      "term_exclude": 7
+    },
+    "name_matches_set_aside": 2611,
+    "new": 2,
+    "updated": 0
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-12-01T00:00:00Z",
+    "start": "2026-11-30T00:00:00Z"
+  }
+}
