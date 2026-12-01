@@ -15,6 +15,7 @@ security/
   review/name-matches.json     low-confidence candidates for human review
   ignore.json                  [{id, app_reference, reason}] — never output
   osv-map.json                 curated non-Go OSV package mappings ({} now)
+  ghsa-state.json              GHSA scan cursor (next repo index, see below)
   scripts/cve_feed.py          the runner (stdlib + requests + PyYAML)
   README.md                    this file
 .github/workflows/security-cve.yml   the daily workflow
@@ -38,7 +39,10 @@ app added to the forum appears in the next morning's run.
   from `releases.yml` since the previous run. The previous inventory is
   reconstructed from the run-file ledger (union of all `added` keys
   minus all `removed` keys), so **do not delete run files** — they are
-  the inventory ledger as well as the audit trail.
+  the inventory ledger as well as the audit trail. Re-running a date
+  preserves that date's recorded delta: the ledger replay excludes the
+  date being rerun, and the new delta is composed with the old one, so
+  a rerun never erases the recorded additions.
 
 ## Sources
 
@@ -49,8 +53,8 @@ by `--date` (default: yesterday, UTC — the last complete day).
 | --- | --- |
 | **NVD** | CVEs published in the 24 h window. Keyless by default (5 req/30 s); the optional `NVD_API_KEY` env var is honoured when set (50 req/30 s). |
 | **CISA KEV** | The full Known Exploited Vulnerabilities catalogue (one file). Sets the `kev` flag on any advisory whose CVE is listed, and adds KEV-direct advisories for catalogue apps even when the CVE is older than the window. |
-| **OSV** | Batch query for Go packages only — `github.com/{owner}/{repo}`, ecosystem `Go` — plus any curated mapping in `osv-map.json`. Adds structured `fixed_in` (from version ranges), GHSA aliases, and GHSA-only advisories (no CVE) published in the window. Records modified in the window refresh already-open advisories. |
-| **GHSA** | Per-repo `/repos/{owner}/{repo}/security-advisories`. Only runs when `GITHUB_TOKEN` is set (the daily workflow provides it); local runs skip it and note that in the run file. Returns all open advisories for the repo, so it also catches advisories NVD has not enriched yet. |
+| **OSV** | Batch query for Go packages only — `github.com/{owner}/{repo}`, ecosystem `Go` — plus any curated mapping in `osv-map.json`. The batch endpoint returns only id + modified per advisory, so the full record is fetched from `/v1/vulns/{id}` for results modified in the window (that is where the publication date, aliases, version ranges and withdrawal status live); without it no new OSV advisory can enter the feed. Adds structured `fixed_in` (from version ranges), GHSA aliases, and GHSA-only advisories (no CVE) published in the window. Records modified in the window refresh already-open advisories. Per-query pagination (`next_page_token`) is followed. |
+| **GHSA** | Per-repo `/repos/{owner}/{repo}/security-advisories`. Only runs when `GITHUB_TOKEN` is set (the daily workflow provides it); local runs skip it and note that in the run file. Returns all open advisories for the repo, so it also catches advisories NVD has not enriched yet. Pages are followed via the `Link` header's `rel="next"` URL. The Actions token allows 1,000 REST requests/hour and the catalogue has 1,148 repos, so one run cannot cover the whole list: the scan stops at 800 requests and resumes from `security/ghsa-state.json` (an index into the sorted repo list) on the next run, wrapping to 0 once the whole list has been covered. A quota error stops the scan cleanly without advancing past the failing repo. |
 
 ## Confidence
 
@@ -96,7 +100,9 @@ Matching rules (from the v3.6 dry-run matcher, verified on 4,232 CVEs):
   (`haproxy.router.openshift.io`) is part of a domain/annotation.
   Recorded as `dotted_name` review candidates — unless the dotted name
   is the app's own name (`changedetection.io`, `rocket.chat`,
-  `draw.io`, …), in which case the mention is the product.
+  `draw.io`, …), in which case the mention is the product. Dots are
+  normalised to spaces before term matching (like hyphens), so a
+  description naming `draw.io` directly matches at all.
 - **Per-term exclusions** (`TERM_EXCLUDE` in the script): a term is
   skipped when the description contains a marker naming a different
   product or context — `fusion` + VMware/ThemeFusion, `ghost` + Hide My
@@ -164,7 +170,7 @@ Advisory object — every field is always present; `null` when unknown:
 | `source` | `nvd`, `ghsa`, `osv` or `kev` — the source that first found it. |
 | `confidence` | `cpe`, `repo`, `text`, `product` or `ghsa` (see above). |
 | `severity` | `CRITICAL`, `HIGH`, `MEDIUM`, `LOW` or `UNKNOWN`. |
-| `score` | Numeric CVSS base score, or `null` (KEV and OSV-only records carry no score). |
+| `score` | Numeric CVSS base score, or `null` (KEV records carry no score; OSV records carry one when the OSV severity entry has it). NVD severity reads CVSS 4.0, then 3.1, 3.0, then 2.0. |
 | `kev` | `true` when the CVE is in the CISA KEV catalogue. |
 | `title` | One line: first sentence of the description, or the KEV vulnerability name. |
 | `summary` | Short plain text (description truncated to 300 chars). |
@@ -187,10 +193,13 @@ Advisory object — every field is always present; `null` when unknown:
 - NVD descriptions state it as `before X` / `prior to X` (`X` is the
   first fixed version) or explicitly as `fixed in X` / `patched in X` /
   `upgrading to X`. When several branches are named (`before 2.11.62,
-  3.x before 3.7.18`), `fixed_in` is the highest bound — the current
-  line's fix. `through X` / `X and earlier` / `up to X` mean `X` is
-  still vulnerable, so `fixed_in` stays unknown and `affected` is
-  `<= X`.
+  3.x before 3.7.18`, or one `before` introducing a list, `before
+  1.123.96, 2.47.6, 2.48.3, and 3.2.2`), `fixed_in` is the highest bound
+  — the current line's fix. Taking only the first version of a list is
+  unsafe: `Upgrade to 1.123.96 or later` would bless 2.47.5, which
+  predates its branch's fix (2.47.6). `through X` / `X and earlier` /
+  `up to X` mean `X` is still vulnerable, so `fixed_in` stays unknown
+  and `affected` is `<= X`.
 - OSV records give it structurally (version-range `fixed` events);
   GHSA gives `first_patched_version`. When sources disagree, the
   highest fixed version wins.
@@ -223,9 +232,13 @@ An open advisory moves to `archived` when:
 | `app_removed` | The app left `releases.yml`. The whole app entry moves under `removed_apps`; its open advisories are archived with this reason. |
 
 Archiving sets `status`, `archived_at` and `archive_reason` and keeps
-every other field unchanged. An archived advisory that comes back (for
-example, a regression, or an app returning to `releases.yml`) returns
-to `open` with a new `first_seen`; the old archive copy stays.
+every other field unchanged. An archived advisory that comes back with
+a material change (a new fixed version, a severity change, new
+aliases — for example, a regression, or an app returning to
+`releases.yml`) returns to `open` with a new `first_seen`; the old
+archive copy stays. An unchanged archived advisory returned by a
+source is not reopened: it would be archived again on the same run and
+add a duplicate new+archived event to every day's history.
 
 `latest_release` is fetched only for apps with open advisories that
 have a `fixed_in`, and only when a token is available — so
@@ -240,7 +253,7 @@ One file per run. Fields:
 | --- | --- |
 | `schema_version`, `date`, `generated_at` | As in `latest.json`; `date` is the run date. |
 | `window` | `{"start", "end"}` — the UTC day covered (`[date 00:00Z, next day 00:00Z)`). |
-| `sources` | `{"nvd_pulled", "nvd_file", "kev_entries", "osv_queried", "osv_records_in_window", "ghsa_checked", "ghsa_advisories", "ghsa_error"}`. `nvd_file` is the file name of the saved pull used (never a local path), or `null` for a live pull. |
+| `sources` | `{"nvd_pulled", "nvd_file", "kev_entries", "osv_queried", "osv_records_in_window", "ghsa_checked", "ghsa_advisories", "ghsa_error", "ghsa_repos_scanned", "ghsa_next_index", "ghsa_budget_hit"}`. `nvd_file` is the file name of the saved pull used (never a local path), or `null` for a live pull. `ghsa_repos_scanned` / `ghsa_next_index` show where the resumable GHSA scan got to; `ghsa_budget_hit` means it stopped at the 800-request budget and resumes next run. |
 | `inventory` | `{"source": "config/releases.yml", "apps": <entry count>}`. |
 | `inventory_delta` | `{"added": [keys…], "removed": [keys…]}`. The first run lists every key under `added`. |
 | `new` | Advisory objects that entered `open` this run. Each carries an extra `app_reference` field (and `reopened: true` when it returns from the archive). |
@@ -273,7 +286,8 @@ file's `summary.name_matches_set_aside` (with a
 they are dominated by common words (`server`, `core`, `linux`) and
 number in the thousands per week — noise, not reviewable candidates.
 The file is a queue for a human to confirm or add to `ignore.json`,
-not a feed.
+not a feed. Candidates added to `ignore.json` are dropped from the
+queue on the next run, not carried forward.
 
 ## `security/ignore.json` and `security/osv-map.json`
 

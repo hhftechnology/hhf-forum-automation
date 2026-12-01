@@ -1,7 +1,7 @@
 {
   "archived": [],
   "date": "2026-11-25",
-  "generated_at": "2026-12-01T14:53:05Z",
+  "generated_at": "2026-12-01T15:33:31Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -75,8 +75,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 7.0,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Akaunting 3.3.0 contains a stored cross-site scripting vulnerability in the XLSX tax-import workflow. An authenticated Manager can import HTML in a tax name and associate the tax with an item. When an Administrator attempts to disable that tax, Akaunting renders the original stored name in an error\u2026",
@@ -254,7 +254,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -288,8 +288,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.7,
-      "severity": "MEDIUM",
+      "score": 2.3,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in apache/restart.cgi that displays the last five Apache ErrorLog lines without HTML escaping. Unauthenticated attackers can inject script into error_log via malformed requests or denied paths, executing in a Webmin user's\u2026",
@@ -322,7 +322,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -356,8 +356,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 8.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in generic_ldap_connect in ldap-client-lib.pl that accepts any LDAPS or StartTLS server certificate. Man-in-the-middle attackers can impersonate the LDAP server to capture the bind DN password, often the root DN, and\u2026",
@@ -390,7 +390,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -424,7 +424,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.1,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -458,7 +458,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -492,7 +492,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.1,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -526,7 +526,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.2,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -560,8 +560,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.7,
-      "severity": "MEDIUM",
+      "score": 2.3,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability that allows on-path network attackers to inject script by tampering with plaintext HTTP search results rendered unescaped. Attackers who intercept rpmfind.net or Google responses can inject autofocus/onfocus payloads that execute in\u2026",
@@ -594,8 +594,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.6,
-      "severity": "MEDIUM",
+      "score": 2.4,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in lpadmin/list_jobs.cgi that allows local users or network IPP clients to inject script via CUPS print-job titles. Attackers can submit a print job with a crafted title, for example using lp -t, to execute script in a\u2026",
@@ -628,7 +628,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -662,7 +662,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -696,7 +696,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -730,8 +730,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.4,
-      "severity": "MEDIUM",
+      "score": 7.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a Perl code injection vulnerability in cluster-useradmin/sync.cgi that allows attackers to run code by placing single quotes in home directory paths. Attackers with root on one managed host can craft a home path that breaks out of remote_eval() string literals during\u2026",
@@ -764,7 +764,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -798,7 +798,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -832,8 +832,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 8.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a cleartext transmission vulnerability in connect_ldap_db in ldap-server/ldap-server-lib.pl that sends the LDAP root DN password unencrypted when encryption is set to Detect automatically. Passive network attackers observing traffic between Webmin and a remote LDAP\u2026",
@@ -866,8 +866,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.7,
-      "severity": "MEDIUM",
+      "score": 2.3,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability in status/edit_mon.cgi that allows attackers to inject scripts through unescaped monitor status descriptions. Malicious HTTP or FTPS server operators, on-path attackers, or local users creating crafted filenames in\u2026",
@@ -900,7 +900,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.8,
+      "score": 6.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -934,7 +934,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.1,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -968,8 +968,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.7,
-      "severity": "MEDIUM",
+      "score": 2.3,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability in mount/nfs_export.cgi that allows malicious NFS servers to inject scripts through unescaped export paths. Attackers controlling or spoofing an NFS server's mountd replies can return crafted export paths that execute JavaScript in\u2026",
@@ -1002,8 +1002,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 8.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in switch_smtp_to_ssl in mailboxes/boxes-lib.pl and status/smtp-monitor.pl, which calls Net::SSLeay::connect without certificate verification or a hostname check. Man-in-the-middle attackers can present any certificate\u2026",
@@ -1036,7 +1036,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1104,8 +1104,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.7,
-      "severity": "MEDIUM",
+      "score": 2.3,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a cross-site scripting vulnerability in mysql/index.cgi that renders MySQL connection error text and server version strings without escaping. Malicious MySQL server operators or on-path attackers on plaintext connections can return markup in error packets or version\u2026",
@@ -1138,7 +1138,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1206,7 +1206,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.9,
+      "score": 6.0,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1240,8 +1240,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.7,
-      "severity": "MEDIUM",
+      "score": 2.3,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in init/mass_systemd.cgi that prints unescaped journalctl output when a systemd service fails to start. Attackers can inject script into the journal via logger or sshd invalid user names, executing it in an administrator's\u2026",
@@ -1274,7 +1274,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.9,
+      "score": 6.0,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1308,8 +1308,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.4,
-      "severity": "MEDIUM",
+      "score": 7.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains an OS command injection vulnerability in ldap-client/check.cgi that allows LDAP directory writers to execute commands via unquoted uid values. Attackers can create a posixAccount entry with shell metacharacters in its uid, executing commands as root when an\u2026",
@@ -1342,7 +1342,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.8,
+      "score": 6.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1376,8 +1376,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 8.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a STARTTLS downgrade vulnerability in send_mail in mailboxes/boxes-lib.pl that continues over plaintext when STARTTLS is rejected. Man-in-the-middle attackers can strip or reject STARTTLS to capture configured SMTP AUTH credentials, crackable CRAM-MD5 exchanges, and\u2026",
@@ -1410,7 +1410,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1444,8 +1444,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 8.1,
-      "severity": "HIGH",
+      "score": 9.2,
+      "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains an insecure default configuration in its Windows setup.bat script that provisions an administrator account with the credentials admin/admin and SSL disabled. Unauthenticated network attackers can log in over plain HTTP on port 10000 with these unchanged credentials to\u2026",
@@ -1478,8 +1478,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 8.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains an improper certificate validation vulnerability in imap_login in mailboxes/folders-lib.pl that skips certificate verification and hostname checks for IMAP SSL connections. Man-in-the-middle attackers can present any certificate to capture IMAP credentials sent by the\u2026",
@@ -1512,8 +1512,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.6,
-      "severity": "MEDIUM",
+      "score": 2.4,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in minecraft/save_backup.cgi that allows local attackers with write access to the Minecraft server directory to inject script via unescaped world directory names. Attackers can create a world directory containing HTML or\u2026",
@@ -1546,7 +1546,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1580,8 +1580,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 8.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains an authentication bypass vulnerability in password_change.cgi that allows unauthenticated attackers to change passwords for accounts with empty stored hashes. When passwd_mode is 2, attackers can POST user, old, new1 and new2 with any old value to set a known password\u2026",
@@ -1614,7 +1614,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.4,
+      "score": 8.3,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1648,8 +1648,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.6,
-      "severity": "MEDIUM",
+      "score": 2.4,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in proc/trace.cgi that allows local unprivileged OS users to inject markup via unescaped process arguments and system call parameters. Attackers can craft process command lines or file names passed to open so that script\u2026",
@@ -1682,8 +1682,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 8.3,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a cleartext transmission vulnerability in the SMTP service monitor that never issues STARTTLS because get_smtp_status tests an undefined $ssl variable. Passive network attackers can capture AUTH PLAIN credentials sent in plaintext each time a STARTTLS-configured\u2026",
@@ -1716,7 +1716,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1750,7 +1750,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.6,
+      "score": 6.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1784,7 +1784,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 3.9,
+      "score": 1.0,
       "severity": "LOW",
       "source": "nvd",
       "status": "open",
@@ -1818,8 +1818,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.0,
-      "severity": "MEDIUM",
+      "score": 2.0,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "Webmin through 2.670 contains a stored cross-site scripting vulnerability in useradmin/edit_user.cgi that displays home directory paths without HTML escaping to users with the autohome ACL. A Webmin user with broader Users and Groups rights can store a home path containing script via save_user.cgi,\u2026",
@@ -1879,15 +1879,15 @@
         "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-135888"
       },
       "remediation": {
-        "action": "upgrade",
+        "action": "upgrade_urgent",
         "links": [
           "https://nvd.nist.gov/vuln/detail/CVE-2026-135888"
         ],
         "text": "Upgrade to 2026.11.2 or later.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 9.2,
+      "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
       "summary": "Directory traversal vulnerability in the custom-homepage asset endpoint (/__api__/custom/home/) allows remote attackers to read arbitrary files readable by the Package Manager service account via a filesystem path appended to the request URI in Posit Software, PBC Posit Package Manager: * before\u2026",
@@ -1957,7 +1957,7 @@
         "text": "Upgrade to 0.35.0 or later.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1994,7 +1994,7 @@
         "text": "Upgrade to 0.35.0 or later.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2031,7 +2031,7 @@
         "text": "Upgrade to 12.78 or later.",
         "workaround": null
       },
-      "score": 5.3,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2068,7 +2068,7 @@
         "text": "Upgrade to 12.78 or later.",
         "workaround": null
       },
-      "score": 5.3,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2105,8 +2105,8 @@
         "text": "Upgrade to 5.0.0-beta.1 or later.",
         "workaround": null
       },
-      "score": 6.8,
-      "severity": "MEDIUM",
+      "score": 7.6,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Mastodon 4.7.4 and 4.8.0-alpha.3 before 5.0.0-beta.1 contains an authentication bypass vulnerability in authenticate_with_sign_in_token that allows authenticated local users to rebind pending login attempts to other accounts. Attackers can submit sign_in_token_resend with a victim's user[email]\u2026",
@@ -2142,7 +2142,7 @@
         "text": "Upgrade to 17.9.7 or later.",
         "workaround": null
       },
-      "score": 8.3,
+      "score": 7.2,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -2179,7 +2179,7 @@
         "text": "Upgrade to 1.3.0 or later.",
         "workaround": null
       },
-      "score": 6.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2250,8 +2250,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.9,
-      "severity": "MEDIUM",
+      "score": 8.2,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "HortusFox through 6.4 contains an information exposure vulnerability in BackupModule::start that allows unauthenticated attackers to download workspace backups stored in the public/backup directory. Attackers can enumerate one-second-precision creation timestamps used as filenames to retrieve\u2026",
@@ -2287,7 +2287,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 8.1,
+      "score": 8.6,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -2321,7 +2321,7 @@
         "text": "Upgrade to 17.2.4 or later.",
         "workaround": null
       },
-      "score": 8.1,
+      "score": 7.2,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -2358,8 +2358,8 @@
         "text": "Upgrade to 3.20.256 or later.",
         "workaround": null
       },
-      "score": 5.9,
-      "severity": "MEDIUM",
+      "score": 8.2,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "ToolJet from 3.16.0 before 3.20.256 contains an improper signature verification vulnerability in StripeWebhookGuard that validates webhooks against a self-generated signature instead of the Stripe-Signature header. Unauthenticated attackers can post forged Stripe events to the POST\u2026",
@@ -2392,8 +2392,8 @@
         "text": "Upgrade to 5.11.2 or later.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Wallos before 5.11.2 contains an infinite loop vulnerability that allows authenticated users or API key holders to exhaust server resources by storing subscriptions with a frequency of 0. Attackers can trigger renew.php or get_monthly_cost.php to loop forever on a P0D interval, pinning PHP workers\u2026",
@@ -2426,7 +2426,7 @@
         "text": "Upgrade to 4.20.0 or later.",
         "workaround": null
       },
-      "score": 5.3,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2460,8 +2460,8 @@
         "text": "Upgrade to 4.20.0 or later.",
         "workaround": null
       },
-      "score": 3.8,
-      "severity": "LOW",
+      "score": 5.1,
+      "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "Chatwoot before 4.20.0 contains an authorization bypass vulnerability that allows account administrators to attach integration hooks to other accounts' inboxes by supplying a foreign inbox_id. Attackers can create a Dialogflow hook referencing a victim inbox, leaving its new conversations stuck as\u2026",
@@ -2494,7 +2494,7 @@
         "text": "Upgrade to 4.16.4 or later.",
         "workaround": null
       },
-      "score": 6.5,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2505,8 +2505,11 @@
   "schema_version": 1,
   "sources": {
     "ghsa_advisories": 0,
+    "ghsa_budget_hit": false,
     "ghsa_checked": false,
     "ghsa_error": null,
+    "ghsa_next_index": 0,
+    "ghsa_repos_scanned": 0,
     "kev_entries": 1810,
     "nvd_file": "nvd-7d.json",
     "nvd_pulled": 614,
@@ -2515,9 +2518,9 @@
   },
   "state_after": {
     "archived": 0,
-    "critical_open": 1,
+    "critical_open": 6,
     "kev_open": 40,
-    "open": 146
+    "open": 147
   },
   "summary": {
     "archived": 0,

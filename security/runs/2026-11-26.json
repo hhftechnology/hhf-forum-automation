@@ -1,7 +1,7 @@
 {
   "archived": [],
   "date": "2026-11-26",
-  "generated_at": "2026-12-01T14:53:11Z",
+  "generated_at": "2026-12-01T15:33:38Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -112,8 +112,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Friendica through 2026.05-1 contains an incorrect authorization vulnerability in item_edit() that allows authenticated local users to edit other authors' posts by submitting their own stored copy's post_id. Attackers can POST to /item to delete attachments and overwrite the shared body, title and\u2026",
@@ -217,7 +217,7 @@
         "text": "Upgrade to 3.8.11 or later.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -254,7 +254,7 @@
         "text": "Upgrade to 3.8.11 or later.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -291,7 +291,7 @@
         "text": "Upgrade to 3.8.11 or later.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -328,7 +328,7 @@
         "text": "Upgrade to 3.8.11 or later.",
         "workaround": null
       },
-      "score": 8.8,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -357,7 +357,7 @@
         "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137471"
       },
       "remediation": {
-        "action": "upgrade",
+        "action": "upgrade_urgent",
         "links": [
           "https://nvd.nist.gov/vuln/detail/CVE-2026-137471",
           "https://github.com/advisories/GHSA-7258-5HPF-XQ6W"
@@ -365,8 +365,8 @@
         "text": "Upgrade to 3.8.10 or later.",
         "workaround": null
       },
-      "score": 8.3,
-      "severity": "HIGH",
+      "score": 9.0,
+      "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
       "summary": "SiYuan before 3.8.10 contains a cross-site scripting vulnerability where WebDAV sync error formatting skips HTML escaping for certain malformed-response errors, passing raw markup to the Electron notification renderer. A network attacker who alters a cleartext HTTP WebDAV response can inject\u2026",
@@ -402,8 +402,8 @@
         "text": "Upgrade to 3.8.10 or later.",
         "workaround": null
       },
-      "score": 6.8,
-      "severity": "MEDIUM",
+      "score": 8.2,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "SiYuan from 3.6.2 before 3.8.10 contains a path traversal vulnerability that allows admin token holders to read files outside the workspace because the globalCopyFiles and workspaceCopyFiles denylist omits /home, /mnt, /media, and /snap. Attackers can copy other users' SSH authorized_keys, Docker\u2026",
@@ -439,7 +439,7 @@
         "text": "Upgrade to 3.8.10 or later.",
         "workaround": null
       },
-      "score": 5.3,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -476,7 +476,7 @@
         "text": "Upgrade to 3.8.10 or later.",
         "workaround": null
       },
-      "score": 7.1,
+      "score": 8.4,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -484,7 +484,7 @@
       "title": "SiYuan 3.8.8 before 3.8.10 contains an incorrect permission assignment vulnerability that creates workspace directories with mode 0755 and\u2026"
     },
     {
-      "affected": "< 3.7.18",
+      "affected": "< 3.8.0-rc.1",
       "aliases": [
         "GHSA-P956-6GVV-MXQP"
       ],
@@ -493,7 +493,7 @@
       "archived_at": null,
       "confidence": "text",
       "first_seen": "2026-11-26",
-      "fixed_in": "3.7.18",
+      "fixed_in": "3.8.0-rc.1",
       "id": "CVE-2026-137478",
       "kev": false,
       "last_seen": "2026-11-26",
@@ -510,10 +510,10 @@
           "https://nvd.nist.gov/vuln/detail/CVE-2026-137478",
           "https://github.com/advisories/GHSA-P956-6GVV-MXQP"
         ],
-        "text": "Upgrade to 3.7.18 or later.",
+        "text": "Upgrade to 3.8.0-rc.1 or later.",
         "workaround": null
       },
-      "score": 8.7,
+      "score": 7.0,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -550,7 +550,7 @@
         "text": "Upgrade to 3.7.18 or later.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -587,7 +587,7 @@
         "text": "Upgrade to 3.8.0-rc.2 or later.",
         "workaround": null
       },
-      "score": 8.7,
+      "score": 7.0,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -595,7 +595,7 @@
       "title": "Traefik 3.7.15 before 3.7.18 and 3.8.0-rc.1 before 3.8.0-rc.2 contains a client certificate authentication bypass in the Kubernetes Ingress\u2026"
     },
     {
-      "affected": "< 3.7.18",
+      "affected": "< 3.8.0-rc.1",
       "aliases": [
         "GHSA-CP28-5662-543F"
       ],
@@ -604,7 +604,7 @@
       "archived_at": null,
       "confidence": "text",
       "first_seen": "2026-11-26",
-      "fixed_in": "3.7.18",
+      "fixed_in": "3.8.0-rc.1",
       "id": "CVE-2026-137481",
       "kev": false,
       "last_seen": "2026-11-26",
@@ -616,23 +616,23 @@
         "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137481"
       },
       "remediation": {
-        "action": "upgrade_urgent",
+        "action": "upgrade",
         "links": [
           "https://nvd.nist.gov/vuln/detail/CVE-2026-137481",
           "https://github.com/advisories/GHSA-CP28-5662-543F"
         ],
-        "text": "Upgrade to 3.7.18 or later.",
+        "text": "Upgrade to 3.8.0-rc.1 or later.",
         "workaround": null
       },
-      "score": 9.3,
-      "severity": "CRITICAL",
+      "score": 7.8,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option leaves dot-segments carrying path parameters, such as /..;x/, unresolved when matching routers and applying middlewares. Unauthenticated attackers can send requests\u2026",
       "title": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 contain an authorization bypass because the sanitizePath entry point option\u2026"
     },
     {
-      "affected": "< 3.8.0-rc.2",
+      "affected": "< 3.8.0-rc.1",
       "aliases": [
         "GHSA-RR42-H8R2-F28G"
       ],
@@ -641,7 +641,7 @@
       "archived_at": null,
       "confidence": "text",
       "first_seen": "2026-11-26",
-      "fixed_in": "3.8.0-rc.2",
+      "fixed_in": "3.8.0-rc.1",
       "id": "CVE-2026-137482",
       "kev": false,
       "last_seen": "2026-11-26",
@@ -658,11 +658,11 @@
           "https://nvd.nist.gov/vuln/detail/CVE-2026-137482",
           "https://github.com/advisories/GHSA-RR42-H8R2-F28G"
         ],
-        "text": "Upgrade to 3.8.0-rc.2 or later.",
+        "text": "Upgrade to 3.8.0-rc.1 or later.",
         "workaround": null
       },
-      "score": 3.7,
-      "severity": "LOW",
+      "score": 6.3,
+      "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "Traefik before 2.11.62, 3.x before 3.7.18, and 3.8.0-rc.1 before 3.8.0-rc.2 contain a denial of service vulnerability in the BasicAuth middleware, which does not limit password length before MD5-crypt ($apr1$, $1$) hashing. Unauthenticated attackers can send passwords up to the entry point\u2026",
@@ -698,7 +698,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 8.1,
+      "score": 8.6,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -735,7 +735,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 8.8,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -772,7 +772,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 8.1,
+      "score": 8.6,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -801,7 +801,7 @@
         "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137494"
       },
       "remediation": {
-        "action": "upgrade_urgent",
+        "action": "upgrade",
         "links": [
           "https://nvd.nist.gov/vuln/detail/CVE-2026-137494",
           "https://github.com/advisories/GHSA-WR7J-R9V4-6RJH"
@@ -809,8 +809,8 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 9.9,
-      "severity": "CRITICAL",
+      "score": 8.5,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Budibase before 4.0.0 contains a broken object-level authorization vulnerability that allows authenticated users with table write access to reference other tenants' files by supplying arbitrary attachment keys on row save. Attackers can inject a victim app's attachment key into a row, then update\u2026",
@@ -883,7 +883,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 7.6,
+      "score": 7.2,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -920,7 +920,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -957,7 +957,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 10.0,
+      "score": 9.9,
       "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
@@ -994,7 +994,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 9.8,
+      "score": 9.3,
       "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
@@ -1031,7 +1031,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 7.2,
+      "score": 8.6,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1068,8 +1068,8 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Budibase Server before 4.0.0 contains an authorization bypass in its single-row read and attachment endpoints, which fetch rows by ID without enforcing the requesting view's row filter. Authenticated users with read access to a filtered view can request GET /api/:viewId/rows/:rowId or GET\u2026",
@@ -1105,7 +1105,7 @@
         "text": "Upgrade to 4.0.0 or later.",
         "workaround": null
       },
-      "score": 8.1,
+      "score": 7.2,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1142,7 +1142,7 @@
         "text": "Upgrade to 0.24.1 or later.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1179,7 +1179,7 @@
         "text": "Upgrade to 0.24.0 or later.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1216,7 +1216,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 6.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1253,8 +1253,8 @@
         "text": "Upgrade to 3.21.94-beta or later.",
         "workaround": null
       },
-      "score": 6.3,
-      "severity": "MEDIUM",
+      "score": 7.0,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "ToolJet before 3.21.94-beta contains an improper authorization vulnerability that allows Builders with only data source Delete permission to update global data sources via the PUT /api/data-sources endpoint. Attackers can change a REST data source base URL so later query executions send stored\u2026",
@@ -1290,7 +1290,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1327,7 +1327,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 6.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1364,7 +1364,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 5.3,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1401,7 +1401,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 8.8,
+      "score": 8.6,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1438,7 +1438,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 6.5,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1475,8 +1475,8 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows users with TEST_CONNECTION ability to exfiltrate organization secrets by resolving secret placeholders in test-connection options. Attackers can point the host and port at a listener they control and set the\u2026",
@@ -1512,7 +1512,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 8.8,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -1549,7 +1549,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1586,7 +1586,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1623,7 +1623,7 @@
         "text": "Upgrade to 3.21.94-beta or later.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1660,8 +1660,8 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "ToolJet before 3.21.96-LTS contains an authorization bypass vulnerability that allows view-only workspace users to execute queries in restricted environments by supplying an arbitrary environmentId. Attackers can call the data-queries run endpoint for draft app versions to execute queries with\u2026",
@@ -1697,7 +1697,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 3.5,
+      "score": 2.3,
       "severity": "LOW",
       "source": "nvd",
       "status": "open",
@@ -1734,8 +1734,8 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "ToolJet before 3.21.96-LTS contains an information disclosure vulnerability that allows low-privilege app/query viewers to obtain plaintext workspace secrets by running REST queries. Attackers can execute queries via POST /data-queries/:id/run whose URL params or non-redacted headers reference\u2026",
@@ -1771,7 +1771,7 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 6.4,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -1808,7 +1808,7 @@
         "text": "Upgrade to 3.21.94-beta or later.",
         "workaround": null
       },
-      "score": 9.8,
+      "score": 9.3,
       "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
@@ -1882,8 +1882,8 @@
         "text": "Upgrade to 3.21.96-LTS or later.",
         "workaround": null
       },
-      "score": 7.3,
-      "severity": "HIGH",
+      "score": 6.9,
+      "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "ToolJet before 3.21.96-LTS contains an insufficient session expiration vulnerability that allows attackers to reuse expired JWTs because the passport-jwt strategy sets ignoreExpiration to true. Attackers holding a leaked tj_auth_token can keep sessions alive through auto-extended expiry and\u2026",
@@ -1919,8 +1919,8 @@
         "text": "Upgrade to 2.37.3 or later.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Coder 2.9.0 before 2.29.27, 2.30.0 before 2.34.12, 2.35.0 before 2.35.9, 2.36.0 before 2.36.7, and 2.37.0 before 2.37.3 contains a nil pointer dereference in the tailnet coordinator, which reads UpdateSelf.Node fields during authorization without checking that Node is set. An authenticated user or\u2026",
@@ -1956,8 +1956,8 @@
         "text": "Upgrade to 2.39.1 or later.",
         "workaround": null
       },
-      "score": 6.1,
-      "severity": "MEDIUM",
+      "score": 8.4,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Coder 2.29.17 before 2.29.27, 2.32.7 before 2.33.0, 2.33.8 before 2.34.0, 2.34.2 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before 2.38.7, and 2.39.0 before 2.39.1 contains a credential exposure vulnerability that allows malicious template authors to steal session tokens because coder open app\u2026",
@@ -1985,7 +1985,7 @@
         "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-137547"
       },
       "remediation": {
-        "action": "upgrade",
+        "action": "upgrade_urgent",
         "links": [
           "https://nvd.nist.gov/vuln/detail/CVE-2026-137547",
           "https://github.com/advisories/GHSA-W4M3-QHX8-C649"
@@ -1993,8 +1993,8 @@
         "text": "Upgrade to 2.39.1 or later.",
         "workaround": null
       },
-      "score": 8.1,
-      "severity": "HIGH",
+      "score": 9.2,
+      "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
       "summary": "Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before 2.38.7, and 2.39.0 before 2.39.1 returns database connection errors containing a temporary AWS IAM database password in API key middleware responses. During database connection failures, unauthenticated attackers can\u2026",
@@ -2030,7 +2030,7 @@
         "text": "Upgrade to 2.38.7 or later.",
         "workaround": null
       },
-      "score": 4.6,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2067,7 +2067,7 @@
         "text": "Upgrade to 1.0.57 or later.",
         "workaround": null
       },
-      "score": 8.8,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -2101,7 +2101,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2138,7 +2138,7 @@
         "text": "Upgrade to 1.6.1-beta.29 or later.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -2175,7 +2175,7 @@
         "text": "Upgrade to 0.8.9 or later.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -2212,8 +2212,8 @@
         "text": "Upgrade to 0.8.8 or later.",
         "workaround": null
       },
-      "score": 6.5,
-      "severity": "MEDIUM",
+      "score": 7.1,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "LibreChat 0.7.6 before 0.8.8 contains a denial of service vulnerability that allows authenticated users to block the server event loop by uploading a crafted conversation import file to POST /api/convos/import. Attackers can submit many messages with unresolvable parentMessageId values, triggering\u2026",
@@ -2283,7 +2283,7 @@
         "text": "Upgrade to 0.8.9 or later.",
         "workaround": null
       },
-      "score": 3.1,
+      "score": 2.3,
       "severity": "LOW",
       "source": "nvd",
       "status": "open",
@@ -2320,8 +2320,8 @@
         "text": "Upgrade to 0.15.0 or later.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 7.6,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Gogs is an open source self-hosted Git service. Prior to 0.15.0, Gogs does not regenerate the session ID after successful authentication. An attacker who forces a victim to use a known session ID can hijack the session after the victim logs in and take over the account. This issue is fixed in\u2026",
@@ -2331,8 +2331,11 @@
   "schema_version": 1,
   "sources": {
     "ghsa_advisories": 0,
+    "ghsa_budget_hit": false,
     "ghsa_checked": false,
     "ghsa_error": null,
+    "ghsa_next_index": 0,
+    "ghsa_repos_scanned": 0,
     "kev_entries": 1810,
     "nvd_file": "nvd-7d.json",
     "nvd_pulled": 528,
@@ -2341,9 +2344,9 @@
   },
   "state_after": {
     "archived": 0,
-    "critical_open": 6,
+    "critical_open": 11,
     "kev_open": 40,
-    "open": 209
+    "open": 210
   },
   "summary": {
     "archived": 0,

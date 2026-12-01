@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:53:54Z",
+  "generated_at": "2026-12-01T15:34:20Z",
   "matches": [
     {
       "app": "WordPress",
@@ -2353,6 +2353,16 @@
       "term": "wordpress"
     },
     {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-135493",
+      "published": "2026-12-01",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "Customer Reviews Collector for WooCommerce before 4.7.7 contains an authorization bypass vulnerability in its parse_request handler that allows unauthenticated attackers to access and modify review\u2026",
+      "term": "woocommerce"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-135616",
@@ -2903,6 +2913,16 @@
       "term": "coder"
     },
     {
+      "app": "Rocket.Chat",
+      "app_reference": "rocket-chat",
+      "cve": "CVE-2026-136421",
+      "published": "2026-11-24",
+      "reason": "passing_mention",
+      "repo": "rocketchat/rocket.chat",
+      "summary": "rocket.chat Server-Side Request Forgery Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of rocket.chat.\u2026",
+      "term": "rocket chat"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-136459",
@@ -3421,6 +3441,106 @@
       "repo": "stashapp/stash",
       "summary": "In the Linux kernel, the following vulnerability has been resolved: RDMA/rxe: Hold netdev reference for transmit skbs rxe_init_packet() assigns skb->dev from an RCU-protected GID attribute without\u2026",
       "term": "stash"
+    },
+    {
+      "app": "Ghost",
+      "app_reference": "ghost",
+      "cve": "CVE-2026-140398",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "tryghost/ghost",
+      "summary": "Ghost from 5.70.0 before 6.76.0 downloads protocol-relative imported media URLs over plaintext HTTP, allowing network attackers to tamper with fetched files during content import. Attackers\u2026",
+      "term": "ghost"
+    },
+    {
+      "app": "Ghost",
+      "app_reference": "ghost",
+      "cve": "CVE-2026-140399",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "tryghost/ghost",
+      "summary": "Ghost from 5.26.0 before 6.76.0 contains a denial of service vulnerability in the Revue importer that keeps the Ghost process busy when processing crafted export files. Attackers can convince an\u2026",
+      "term": "ghost"
+    },
+    {
+      "app": "Ghost",
+      "app_reference": "ghost",
+      "cve": "CVE-2026-140403",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "tryghost/ghost",
+      "summary": "Ghost before 6.77.0 contains a denial of service vulnerability in its bundled express-hbs theme renderer, where rendering a page containing specific async helper ID text stops the site from\u2026",
+      "term": "ghost"
+    },
+    {
+      "app": "Ghost",
+      "app_reference": "ghost",
+      "cve": "CVE-2026-140404",
+      "published": "2026-12-01",
+      "reason": "hyphen_compound",
+      "repo": "tryghost/ghost",
+      "summary": "Ghost before 6.77.0 contains a brute-force protection bypass vulnerability that allows unauthenticated visitors to guess private site access codes using forged session cookies. Attackers can quickly\u2026",
+      "term": "ghost"
+    },
+    {
+      "app": "Zitadel",
+      "app_reference": "zitadel",
+      "cve": "CVE-2026-140408",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "zitadel/zitadel",
+      "summary": "ZITADEL 4.5.0 before 4.20.3 contains an open redirect vulnerability in Login V2 external identity provider error pages that take the Back to Login destination unvalidated from the link.\u2026",
+      "term": "zitadel"
+    },
+    {
+      "app": "Zitadel",
+      "app_reference": "zitadel",
+      "cve": "CVE-2026-140412",
+      "published": "2026-12-01",
+      "reason": "hyphen_compound",
+      "repo": "zitadel/zitadel",
+      "summary": "ZITADEL 4.0.0 before 4.20.3 completes OIDC and SAML authorization requests without requiring a login client holding session.link to verify the session, allowing completion with unauthenticated\u2026",
+      "term": "zitadel"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-141281",
+      "published": "2026-12-01",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "When publishing to WordPress, Postiz sends the post to the site's REST API with the user name and application password stored for the channel, at a path built from the post type chosen in the editor.\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "Postiz",
+      "app_reference": "postiz",
+      "cve": "CVE-2026-141283",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "gitroomhq/postiz-app",
+      "summary": "When a person signs up with a social provider, Postiz redeems the authorization code with its own client credentials and hands the browser a provider token, which the sign-up form sends back to\u2026",
+      "term": "postiz"
+    },
+    {
+      "app": "Postiz",
+      "app_reference": "postiz",
+      "cve": "CVE-2026-141287",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "gitroomhq/postiz-app",
+      "summary": "A Discord channel in Postiz is a Discord server that the organization added the instance's bot to. When publishing a post or its comments, Postiz sent the message to the channel id stored in the\u2026",
+      "term": "postiz"
+    },
+    {
+      "app": "Postiz",
+      "app_reference": "postiz",
+      "cve": "CVE-2026-141289",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "gitroomhq/postiz-app",
+      "summary": "To preview a post, Postiz converts its content to the plain text that will be published, which strips tags and then decodes encoded angle brackets back into characters. The editor's preview panes\u2026",
+      "term": "postiz"
     },
     {
       "app": "WordPress",

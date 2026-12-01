@@ -12,8 +12,15 @@ Sources (all feed-pull, no per-app scraping):
   KEV   -- CISA Known Exploited Vulnerabilities catalogue (one file).
   OSV   -- batch query for Go packages only (github.com/{owner}/{repo},
            ecosystem Go), plus any curated mapping in security/osv-map.json.
+           The batch endpoint returns only id + modified, so the full
+           record is fetched from /v1/vulns/{id} for results modified
+           in-window (that is where the publication date lives).
   GHSA  -- per-repo /repos/{owner}/{repo}/security-advisories, only when
-           GITHUB_TOKEN is set (the daily workflow provides it).
+           GITHUB_TOKEN is set (the daily workflow provides it). The
+           Actions token allows 1,000 REST requests/hour and the
+           catalogue has 1,148 repos, so the scan resumes from
+           security/ghsa-state.json (an index into the sorted repo
+           list) and wraps once the whole list has been covered.
 
 State model: security/latest.json IS the state. There is no separate seen
 file. A (CVE, app) pair already open in latest.json is not "new" again;
@@ -294,7 +301,9 @@ def score_to_severity(score):
 
 
 def nvd_severity(cve):
-    for key in ("cvssMetricV31", "cvssMetricV30"):
+    # CVSS 4.0 first: NVD now scores some records only under V40, and
+    # dropping it turned a 7.1 HIGH (CVE-2026-125166, TYPO3) into UNKNOWN.
+    for key in ("cvssMetricV40", "cvssMetricV31", "cvssMetricV30"):
         for m in cve.get("metrics", {}).get(key, []) or []:
             d = m.get("cvssData", {})
             sev = d.get("baseSeverity")
@@ -333,22 +342,41 @@ def _highest(versions):
     return best
 
 
+def _collect_versions(pat, desc):
+    """All versions a pattern names, including a comma/and-separated
+    list after one match ("before 1.123.96, 2.47.6, 2.48.3, and 3.2.2").
+    A list continuation is only ever versions directly after a comma,
+    so it cannot pick up unrelated version numbers from the prose."""
+    out = []
+    tail_re = re.compile(r"((?:\s*,\s*(?:and\s+)?" + VERSION_TOKEN + r")*)")
+    for m in pat.finditer(desc):
+        out.append(m.group(1))
+        tail = tail_re.match(desc, m.end())
+        if tail and tail.group(1):
+            out.extend(re.findall(VERSION_TOKEN, tail.group(1)))
+    return out
+
+
 def parse_fixed_affected(desc):
     """Derive (affected, fixed_in) from a free-text description.
 
     fixed_in is the first version NOT affected. NVD/CNA descriptions state
     it as "before X" / "prior to X" (X is the first fixed version) or
     explicitly as "fixed in X". When several branches are named
-    ("before 2.11.62, 3.x before 3.7.18"), fixed_in is the highest bound
-    (the current line's fix); older branches are visible in the summary.
+    ("before 2.11.62, 3.x before 3.7.18", or one "before" introducing a
+    list, "before 1.123.96, 2.47.6, 2.48.3, and 3.2.2"), fixed_in is the
+    highest bound (the current line's fix); older branches are visible in
+    the summary. Taking only the first version of a list is unsafe: the
+    remediation "upgrade to 1.123.96 or later" would bless 2.47.5, which
+    predates its branch's fix (2.47.6).
     "through X" / "X and earlier" mean X is still vulnerable, so fixed_in
     stays unknown. Nothing is invented: no bound, no fixed_in.
     """
     desc = desc or ""
     cands = []
     for pat in FIXED_PATTERNS:
-        cands.extend(m.group(1) for m in pat.finditer(desc))
-    cands.extend(m.group(1) for m in BEFORE_RE.finditer(desc))
+        cands.extend(_collect_versions(pat, desc))
+    cands.extend(_collect_versions(BEFORE_RE, desc))
     fixed = _highest(cands)
     if fixed:
         return f"< {fixed}", fixed
@@ -576,17 +604,55 @@ def fetch_kev():
 
 def query_osv(packages, timeout=120):
     """OSV batch query. packages: list of (repo, ecosystem, package_name).
-    Returns {repo: [vuln, ...]}. A package with no vulns returns []."""
+    Returns {repo: [vuln, ...]}. A package with no vulns returns [].
+    Follows per-query next_page_token pagination: a package with more
+    than 100 vulns is re-queried with its page token until exhausted."""
     out = {}
-    for i in range(0, len(packages), 1000):
-        chunk = packages[i:i + 1000]
-        body = {"queries": [{"package": {"name": name, "ecosystem": eco}}
-                               for _, eco, name in chunk]}
+    pending = [(repo, eco, name, None) for repo, eco, name in packages]
+    while pending:
+        chunk, pending = pending[:1000], pending[1000:]
+        body = {"queries": []}
+        for _, eco, name, tok in chunk:
+            q = {"package": {"name": name, "ecosystem": eco}}
+            if tok:
+                q["page_token"] = tok
+            body["queries"].append(q)
         r = requests.post(OSV_BATCH_URL, json=body, timeout=timeout)
         r.raise_for_status()
-        for (repo, _, _), res in zip(chunk, r.json().get("results", [])):
-            out[repo] = res.get("vulns", []) or []
+        for (repo, eco, name, _), res in zip(chunk,
+                                             r.json().get("results", [])):
+            out.setdefault(repo, []).extend(res.get("vulns", []) or [])
+            nxt = res.get("next_page_token")
+            if nxt:
+                pending.append((repo, eco, name, nxt))
     return out
+
+
+def fetch_osv_vuln(vuln_id, timeout=60):
+    """Full OSV record for one id. The batch endpoint returns only id
+    and modified; the publication date, aliases, ranges and withdrawal
+    status live here. Returns None on any failure (the caller then
+    falls back to the batch record, which cannot admit a new advisory
+    without a publication date)."""
+    try:
+        r = requests.get(f"https://api.osv.dev/v1/vulns/{vuln_id}",
+                         headers=UA, timeout=timeout)
+        if r.status_code != 200:
+            return None
+        return r.json()
+    except Exception:
+        return None
+
+
+# GitHub REST requests made this run (GHSA scan + latest-release checks
+# share the Actions token's 1,000/hour quota). The GHSA scan stops
+# before the budget so the release check still has headroom.
+GH_API_REQUESTS = {"count": 0}
+GHSA_REQUEST_BUDGET = 800
+
+
+def _count_gh_request():
+    GH_API_REQUESTS["count"] += 1
 
 
 def fetch_ghsa(owner, repo, token, timeout=30):
@@ -594,10 +660,15 @@ def fetch_ghsa(owner, repo, token, timeout=30):
 
     404 means the repo has advisories disabled or does not exist: not an
     error, just no data. Any other failure is reported and GHSA is skipped
-    for the rest of the run."""
+    for the rest of the run. Pages are followed via the Link header's
+    rel="next" URL, not an offset page number: offset pagination can skip
+    advisories when the list changes between page fetches. On a
+    pagination failure the partial items are returned WITH the error, so
+    the caller keeps what it got but does not advance past the repo."""
     url = GHSA_URL.format(owner=owner, repo=repo)
     headers = {"Accept": "application/vnd.github+json",
                "Authorization": f"Bearer {token}", "User-Agent": UA["User-Agent"]}
+    _count_gh_request()
     r = requests.get(url, headers=headers, params={"per_page": 100},
                      timeout=timeout)
     if r.status_code == 404:
@@ -606,28 +677,46 @@ def fetch_ghsa(owner, repo, token, timeout=30):
         return [], f"GHSA {r.status_code} for {owner}/{repo}"
     r.raise_for_status()
     items = r.json()
-    page = 2
-    while len(items) % 100 == 0 and items:
-        r = requests.get(url, headers=headers,
-                         params={"per_page": 100, "page": page}, timeout=timeout)
+    next_url = _link_next(r.headers.get("Link"))
+    while next_url:
+        _count_gh_request()
+        r = requests.get(next_url, headers=headers, timeout=timeout)
         if r.status_code != 200:
-            break
+            return items, f"GHSA {r.status_code} for {owner}/{repo} (page)"
         batch = r.json()
         if not batch:
             break
         items.extend(batch)
-        page += 1
+        next_url = _link_next(r.headers.get("Link"))
     return items, None
 
 
-def fetch_latest_release(owner, repo, include_prereleases, token, timeout=30):
-    """Latest release tag (leading 'v' stripped), or None when unknown.
+def _link_next(link_header):
+    """The rel="next" URL from a GitHub Link header, or None."""
+    if not link_header:
+        return None
+    for part in link_header.split(","):
+        m = re.match(r'\s*<([^>]+)>\s*;\s*rel="next"', part)
+        if m:
+            return m.group(1)
+    return None
+
+
+def fetch_latest_release(owner, repo, include_prereleases, token,
+                         tag_prefix=None, timeout=30):
+    """Latest release tag, or None when unknown.
 
     Only used to evaluate fixed_in_latest archiving. Returns None on any
-    failure; the caller then leaves the advisory open (safe fallback)."""
+    failure; the caller then leaves the advisory open (safe fallback).
+    The configured tag_prefix is stripped first (n8n tags its releases
+    "n8n@3.4.1"; leaving the prefix intact made the version comparison
+    reject the tag and kept advisories fixed in 3.2.2 open), then a
+    leading "v". A tag that matches neither is returned as-is and the
+    version comparison rejects it, which is the safe fallback."""
     headers = {"Accept": "application/vnd.github+json",
                "Authorization": f"Bearer {token}", "User-Agent": UA["User-Agent"]}
     try:
+        _count_gh_request()
         if include_prereleases:
             r = requests.get(RELEASES_LIST_URL.format(owner=owner, repo=repo),
                              headers=headers, params={"per_page": 1},
@@ -646,6 +735,8 @@ def fetch_latest_release(owner, repo, include_prereleases, token, timeout=30):
         return None
     if not tag:
         return None
+    if tag_prefix and tag.startswith(tag_prefix):
+        tag = tag[len(tag_prefix):]
     return tag.lstrip("v")
 
 
@@ -741,7 +832,13 @@ def match_nvd(vulns, apps, by_key, terms, run_date, ignore):
             continue
         desc = en_description(cve)
         desc_l = desc.lower()
-        desc_norm = desc_l.replace("-", " ")
+        # Hyphens AND dots become spaces, matching how terms are built
+        # (words() turns "draw.io" into "draw io"). Without the dot, a
+        # description naming draw.io directly never matched the term, so
+        # the dotted-name exception never saw it. Positions stay aligned
+        # (both replacements are one character for one), so the hyphen,
+        # path and dotted guards below still index desc_l correctly.
+        desc_norm = desc_l.replace("-", " ").replace(".", " ")
 
         # CPE product match -> confidence cpe.
         for p in cpe_products(cve):
@@ -847,11 +944,18 @@ def osv_fixed_affected(record, package_name):
 def osv_severity(record):
     sev = (record.get("database_specific", {}) or {}).get("severity")
     if sev and str(sev).upper() in SEV_ORDER:
-        return str(sev).upper()
+        return str(sev).upper(), None
+    # OSV severity entries carry a numeric score; use it. Returning
+    # UNKNOWN for a vector-only entry is right, but dropping a present
+    # score threw away the severity entirely.
     for s in record.get("severity", []) or []:
-        if s.get("type") in ("CVSS_V3", "CVSS_V4"):
-            return "UNKNOWN"  # vector only; no numeric score in OSV
-    return "UNKNOWN"
+        score = s.get("score")
+        if score is not None:
+            try:
+                return score_to_severity(float(score)), float(score)
+            except (TypeError, ValueError):
+                pass
+    return "UNKNOWN", None
 
 
 # -------------------------------------------------------------------- state
@@ -998,9 +1102,10 @@ def osv_to_advisory(rec, adv_id, ghsa_ids, cve_ids, package_name, run_date,
     if kev:
         refs["kev"] = KEV_CATALOG_URL
         links.append(KEV_CATALOG_URL)
+    sev, score = osv_severity(rec)
     return new_advisory(
         adv_id=adv_id, aliases=aliases, source="osv", confidence="repo",
-        severity=osv_severity(rec), score=None, kev=kev,
+        severity=sev, score=score, kev=kev,
         title=rec.get("summary") or adv_id,
         summary=rec.get("details") or rec.get("summary") or "",
         affected=affected, fixed_in=fixed, latest_release=None,
@@ -1047,6 +1152,172 @@ def ghsa_to_advisory(item, run_date, kev_by_id):
         first_seen=run_date, references=refs)
 
 
+def _same_material(a, b):
+    """True when two advisory records agree on every field that would
+    justify reopening an archived advisory. History fields (first_seen,
+    last_seen, status, archived_*, latest_release, references, links)
+    do not count: the archived copy keeps its own."""
+    for f in ("severity", "score", "title", "summary", "fixed_in",
+              "affected", "kev"):
+        if a.get(f) != b.get(f):
+            return False
+    return set(a.get("aliases", []) or []) == set(b.get("aliases", []) or [])
+
+
+def compute_inventory_delta(sec, run_date, cur_keys):
+    """(added, removed) for this run's inventory_delta.
+
+    The previous inventory comes from the run-file ledger: the union of
+    all added keys minus all removed keys across committed run files,
+    EXCLUDING this date's file (it is being rewritten). On a rerun the
+    recorded delta is composed with the old one instead of recomputed
+    from scratch: recomputing would replace the recorded additions with
+    an empty delta (the replay already includes them), and the next run
+    would then report all 1,148 apps as newly added. When the rerun sees
+    no change relative to the inventory the old delta implies, the old
+    delta is preserved exactly."""
+    prev_keys = set()
+    runs_dir = sec / "runs"
+    if runs_dir.is_dir():
+        for f in sorted(runs_dir.glob("????-??-??.json")):
+            if f.name == f"{run_date}.json":
+                continue
+            try:
+                d = json.loads(f.read_text())
+            except Exception:
+                continue
+            delta = d.get("inventory_delta", {}) or {}
+            prev_keys |= set(delta.get("added", []) or [])
+            prev_keys -= set(delta.get("removed", []) or [])
+    old = load_json(sec / "runs" / f"{run_date}.json", None) or {}
+    old_delta = old.get("inventory_delta", {}) or {}
+    old_added = set(old_delta.get("added", []) or [])
+    old_removed = set(old_delta.get("removed", []) or [])
+    if old_added or old_removed:
+        implied = (prev_keys | old_added) - old_removed
+        added = sorted(old_added | (set(cur_keys) - implied))
+        removed = sorted(old_removed | (implied - set(cur_keys)))
+    else:
+        added = sorted(set(cur_keys) - prev_keys)
+        removed = sorted(prev_keys - set(cur_keys))
+    return added, removed
+
+
+def merge_review(prev_matches, review, ignore):
+    """Merge the cumulative review queue, dropping entries the
+    maintainer has since added to ignore.json. Without the drop, a
+    dismissed candidate stays in the queue forever: the merge carries
+    old entries forward and add_review only filters new ones."""
+    merged = {}
+    for m in prev_matches or []:
+        if (m.get("cve"), m.get("app_reference")) in ignore:
+            continue
+        merged[(m.get("cve"), m.get("app_reference"),
+                m.get("reason"))] = m
+    for r in review.values():
+        if r.get("reason") == "blocklist":
+            continue
+        if (r.get("cve"), r.get("app_reference")) in ignore:
+            continue
+        merged.setdefault((r.get("cve"), r.get("app_reference"),
+                           r.get("reason")), r)
+    return sorted(merged.values(),
+                  key=lambda r: (r["cve"], r["app_reference"], r["reason"]))
+
+
+def enrich_osv(results, win_start, win_end):
+    """Fetch full OSV records for batch results modified in-window.
+
+    The batch endpoint returns only id + modified, and the intake needs
+    the publication date (plus aliases, ranges, withdrawal status) to
+    admit a new advisory. Detail requests are deduplicated by id: the
+    same advisory can appear for several packages. Records whose
+    modification is outside the window are not fetched (nothing new
+    about them this run); the caller falls back to the batch record,
+    which cannot admit a new advisory without a publication date."""
+    details = {}
+    for recs in results.values():
+        for rec in recs:
+            vid = rec.get("id")
+            mod = (rec.get("modified") or "")[:10]
+            if not vid or vid in details:
+                continue
+            if win_start.date().isoformat() <= mod < win_end.date().isoformat():
+                full = fetch_osv_vuln(vid)
+                if full:
+                    details[vid] = full
+    return details
+
+
+def ghsa_repos_hash(repos):
+    import hashlib
+    return hashlib.sha256(
+        "\n".join(f"{o}/{s}" for o, s in repos).encode()).hexdigest()[:16]
+
+
+def load_ghsa_state(sec):
+    return load_json(sec / "ghsa-state.json", {}) or {}
+
+
+def save_ghsa_state(sec, state):
+    write_json(sec / "ghsa-state.json", state)
+
+
+def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
+              run_date, start_index, withdrawn_ids):
+    """Scan repos[start_index:] for GHSA advisories, resuming from a
+    saved cursor. Returns (count, error, next_index, repos_scanned,
+    budget_hit).
+
+    The Actions token allows 1,000 REST requests/hour and the catalogue
+    has 1,148 repos, so one run cannot cover the whole list: the scan
+    stops at GHSA_REQUEST_BUDGET requests and the next run resumes from
+    next_index (persisted in security/ghsa-state.json). On a quota error
+    the scan stops cleanly WITHOUT advancing past the failing repo, so
+    the next run retries it. A repo counts as scanned only when
+    fetch_ghsa returns no error; partial items from a failed page are
+    still merged (they are real advisories) but the cursor stays on
+    that repo."""
+    ghsa_count = 0
+    ghsa_error = None
+    budget_hit = False
+    idx = start_index
+    while idx < len(repos):
+        if GH_API_REQUESTS["count"] >= GHSA_REQUEST_BUDGET:
+            budget_hit = True
+            break
+        owner, slug = repos[idx]
+        items, err = fetch_ghsa(owner, slug, token)
+        if err:
+            ghsa_error = err
+            print(f"GHSA stopped: {err}")
+            break
+        ghsa_count += len(items)
+        for item in items:
+            ghsa_id = item.get("ghsa_id")
+            cve_id = item.get("cve_id")
+            adv_id = cve_id or ghsa_id
+            if not adv_id:
+                continue
+            if item.get("withdrawn_at"):
+                withdrawn_ids.add(adv_id)
+                continue
+            ghsa_adv = ghsa_to_advisory(item, run_date, kev_by_id)
+            for a in apps_by_repo.get(f"{owner}/{slug}", []):
+                key = app_key(a)
+                if (adv_id, key) in ignore:
+                    continue
+                if (adv_id, key) in incoming:
+                    merge_into(incoming[(adv_id, key)], ghsa_adv,
+                             run_date)
+                else:
+                    incoming[(adv_id, key)] = ghsa_adv
+        idx += 1
+        if (idx - start_index) % 200 == 0:
+            print(f"  ghsa: {idx}/{len(repos)} repos")
+    return ghsa_count, ghsa_error, idx, idx - start_index, budget_hit
+
+
 # --------------------------------------------------------------------- main
 
 def main() -> int:
@@ -1083,25 +1354,15 @@ def main() -> int:
     print(f"inventory: {len(apps)} entries, {len(by_key_app)} distinct keys")
 
     state = load_state(sec)
-    # Previous inventory keys come from the run-file ledger: the union of
-    # all added keys minus all removed keys across committed run files.
+    # Previous inventory keys come from the run-file ledger (see
+    # compute_inventory_delta): the union of all added keys minus all
+    # removed keys across committed run files, excluding this date's
+    # file, composed with that file's recorded delta on a rerun.
     # latest.json's apps map cannot reconstruct the inventory -- it only
     # holds apps with advisories. (Do not delete run files: they are the
     # inventory ledger as well as the audit trail.)
-    prev_keys = set()
-    runs_dir = sec / "runs"
-    if runs_dir.is_dir():
-        for f in sorted(runs_dir.glob("????-??-??.json")):
-            try:
-                d = json.loads(f.read_text())
-            except Exception:
-                continue
-            delta = d.get("inventory_delta", {}) or {}
-            prev_keys |= set(delta.get("added", []) or [])
-            prev_keys -= set(delta.get("removed", []) or [])
     cur_keys = set(by_key_app)
-    added = sorted(cur_keys - prev_keys)
-    removed = sorted(prev_keys - cur_keys)
+    added, removed = compute_inventory_delta(sec, run_date, cur_keys)
     print(f"inventory delta: +{len(added)} -{len(removed)}")
 
     # Apps that returned after being removed: restore the entry, and
@@ -1263,9 +1524,16 @@ def main() -> int:
         except Exception as exc:
             print(f"OSV query failed ({exc}); continuing without OSV")
             results = {}
+        # The batch endpoint returns only id + modified per advisory;
+        # fetch the full record (published, aliases, ranges, withdrawn)
+        # for results modified in this run's window, deduplicated by id.
+        # Without it, no new OSV advisory can enter the feed: the intake
+        # below needs a publication date to admit one.
+        details = enrich_osv(results, win_start, win_end)
         for repo, recs in results.items():
             keys = {app_key(a) for a in apps_by_repo.get(repo, [])}
             for rec in recs:
+                rec = details.get(rec.get("id"), rec)
                 aliases = rec.get("aliases", []) or []
                 cve_ids = [x for x in aliases if x.startswith("CVE-")]
                 adv_id = cve_ids[0] if cve_ids else rec.get("id")
@@ -1320,41 +1588,39 @@ def main() -> int:
               f"{osv_in_window} records in window")
 
     # ---- GHSA (only with a token) ----
+    # The scan resumes from security/ghsa-state.json: the Actions token
+    # allows 1,000 REST requests/hour and the catalogue has 1,148 repos,
+    # so one run cannot cover the whole list. The cursor (an index into
+    # the sorted repo list) persists across runs and wraps to 0 once the
+    # whole list has been covered; an inventory change resets it.
     token = os.environ.get("GITHUB_TOKEN") or None
     ghsa_checked, ghsa_error, ghsa_count = False, None, 0
+    ghsa_repos_scanned, ghsa_next_index, ghsa_budget_hit = 0, 0, False
     if token and not args.no_ghsa:
         ghsa_checked = True
         repos = sorted({(a["owner"], a["repo_slug"]) for a in apps
                         if a.get("owner") and a.get("repo_slug")})
-        for idx, (owner, slug) in enumerate(repos):
-            items, err = fetch_ghsa(owner, slug, token)
-            if err:
-                ghsa_error = err
-                print(f"GHSA stopped: {err}")
-                break
-            ghsa_count += len(items)
-            for item in items:
-                ghsa_id = item.get("ghsa_id")
-                cve_id = item.get("cve_id")
-                adv_id = cve_id or ghsa_id
-                if not adv_id:
-                    continue
-                if item.get("withdrawn_at"):
-                    withdrawn_ids.add(adv_id)
-                    continue
-                ghsa_adv = ghsa_to_advisory(item, run_date, kev_by_id)
-                for a in apps_by_repo.get(f"{owner}/{slug}", []):
-                    key = app_key(a)
-                    if (adv_id, key) in ignore:
-                        continue
-                    if (adv_id, key) in incoming:
-                        merge_into(incoming[(adv_id, key)], ghsa_adv,
-                                 run_date)
-                    else:
-                        incoming[(adv_id, key)] = ghsa_adv
-            if (idx + 1) % 200 == 0:
-                print(f"  ghsa: {idx + 1}/{len(repos)} repos")
-        print(f"GHSA checked: {len(repos)} repos, {ghsa_count} advisories")
+        state_hash = ghsa_repos_hash(repos)
+        ghsa_state = load_ghsa_state(sec)
+        start_index = (ghsa_state.get("next_index", 0)
+                       if ghsa_state.get("repos_hash") == state_hash else 0)
+        if start_index >= len(repos):
+            start_index = 0
+        (ghsa_count, ghsa_error, ghsa_next_index, ghsa_repos_scanned,
+         ghsa_budget_hit) = scan_ghsa(
+            repos, token, apps_by_repo, ignore, incoming, kev_by_id,
+            run_date, start_index, withdrawn_ids)
+        if ghsa_next_index >= len(repos):
+            ghsa_next_index = 0  # full coverage achieved; wrap next run
+        save_ghsa_state(sec, {"next_index": ghsa_next_index,
+                              "repos_hash": state_hash,
+                              "repos_total": len(repos),
+                              "scanned_at": run_date})
+        print(f"GHSA checked: {ghsa_repos_scanned}/{len(repos)} repos, "
+              f"{ghsa_count} advisories"
+              + (f", next index {ghsa_next_index}" if ghsa_budget_hit
+                 else "") + (f", stopped: {ghsa_error}" if ghsa_error
+                             else ""))
     elif not token:
         print("GHSA skipped: no GITHUB_TOKEN (populated by the first "
               "scheduled run)")
@@ -1378,8 +1644,16 @@ def main() -> int:
                 e["app_reference"] = key
                 updated_entries.append(e)
         else:
-            reopened = any(a["id"] == cid
-                           for a in entry.get("archived", []))
+            archived = next((a for a in entry.get("archived", [])
+                             if a["id"] == cid), None)
+            if archived is not None and _same_material(archived, adv):
+                # Unchanged archived advisory, returned by the source:
+                # reopening it would archive it again on the same run
+                # and add a duplicate new+archived event to every day's
+                # history. It stays archived; only a material change
+                # (new fixed version, severity, aliases) reopens it.
+                continue
+            reopened = archived is not None
             entry.setdefault("open", []).append(dict(adv))
             e = dict(adv)
             e["app_reference"] = key
@@ -1412,7 +1686,7 @@ def main() -> int:
                 continue
             tag = fetch_latest_release(app["owner"], app["repo_slug"],
                                        app.get("include_prereleases", False),
-                                       token)
+                                       token, app.get("tag_prefix"))
             if tag:
                 for adv in state["apps"][key].get("open", []):
                     adv["latest_release"] = tag
@@ -1514,6 +1788,9 @@ def main() -> int:
             "ghsa_checked": ghsa_checked,
             "ghsa_advisories": ghsa_count,
             "ghsa_error": ghsa_error,
+            "ghsa_repos_scanned": ghsa_repos_scanned,
+            "ghsa_next_index": ghsa_next_index,
+            "ghsa_budget_hit": ghsa_budget_hit,
         },
         "inventory": {"source": "config/releases.yml", "apps": len(apps)},
         "inventory_delta": {"added": added, "removed": removed},
@@ -1569,22 +1846,15 @@ def main() -> int:
     # blocklist matches (the words "server", "linux", "core" in CVE
     # text) are counted per day in the run files but not listed:
     # thousands of them are noise, not reviewable candidates.
+    # Candidates the maintainer has since added to ignore.json are
+    # dropped here, not carried forward.
     prev_review = load_json(sec / "review" / "name-matches.json", None) or {}
-    merged_review = {(m.get("cve"), m.get("app_reference"),
-                      m.get("reason")): m
-                     for m in prev_review.get("matches", [])}
-    for r in review.values():
-        if r.get("reason") == "blocklist":
-            continue
-        merged_review.setdefault((r.get("cve"), r.get("app_reference"),
-                                  r.get("reason")), r)
     review_doc = {
         "schema_version": 1,
         "generated_at": stamp,
         "date": run_date,
-        "matches": sorted(merged_review.values(),
-                          key=lambda r: (r["cve"], r["app_reference"],
-                                         r["reason"])),
+        "matches": merge_review(prev_review.get("matches", []), review,
+                                ignore),
     }
 
     write_json(sec / "latest.json", latest_doc)

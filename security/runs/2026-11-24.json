@@ -1,7 +1,7 @@
 {
   "archived": [],
   "date": "2026-11-24",
-  "generated_at": "2026-12-01T14:52:58Z",
+  "generated_at": "2026-12-01T15:33:23Z",
   "inventory": {
     "apps": 1150,
     "source": "config/releases.yml"
@@ -2341,7 +2341,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 6.1,
+      "score": 5.1,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2375,7 +2375,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 8.6,
+      "score": 7.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -2412,8 +2412,8 @@
         "text": "Upgrade to 0.74.7 or later.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 5.3,
+      "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "Binding to an unrestricted IP address in the netstack SOCKS5 proxy of the NetBird client (client/iface/netstack) in NetBird versions before 0.74.7 allows an unauthenticated attacker on the same network as the client to relay traffic through the client into its NetBird overlay network. When the\u2026",
@@ -2449,8 +2449,8 @@
         "text": "Upgrade to 0.75.0 or later.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 6.3,
+      "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "Deserialization of untrusted data in the relay server handshake of NetBird versions 0.29.0 through 0.74.7 allows an unauthenticated remote attacker to reach the Go encoding/gob decoder with attacker-supplied bytes before any credential is checked, which can lead to denial of service of the relay\u2026",
@@ -2486,8 +2486,8 @@
         "text": "Upgrade to 0.74.7 or later.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 2.1,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "A protection mechanism failure in the userspace firewall of the NetBird client (client/firewall/uspfilter) in NetBird versions 0.55.0 through 0.74.6 allows an attacker who controls an enrolled peer to bypass the access control rules of another peer by sending IP-fragmented packets. The packet\u2026",
@@ -2555,8 +2555,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 7.0,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "Akaunting 3.3.0 contains a stored cross-site scripting vulnerability in the company localisation date format. An authenticated Manager can store an arbitrary date format. When another authenticated user opens a recurring invoice, Akaunting formats dates with that value and sends the result to a raw\u2026",
@@ -2624,7 +2624,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.3,
+      "score": 5.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -2732,8 +2732,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 8.4,
+      "severity": "HIGH",
       "source": "nvd",
       "status": "open",
       "summary": "An improper input validation vulnerability in the OpenVPN client configuration import feature of ADM allows authenticated administrative users to execute arbitrary operating system commands via a crafted .ovpn profile. Affected products and versions include: from ADM 4.1.0 through ADM 4.3.3.RY62 as\u2026",
@@ -2806,8 +2806,8 @@
         "text": "Upgrade to 1.12.0 or later.",
         "workaround": null
       },
-      "score": 4.2,
-      "severity": "MEDIUM",
+      "score": 2.3,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "SparkyFitness before 1.12.0 contains a missing ownership check in getNutritionixHeaders that allows authenticated users to use another user's Nutritionix API credentials via the providerId parameter. Attackers who know a victim's provider UUID can call the Nutritionix search, nutrients, item, or\u2026",
@@ -2843,7 +2843,7 @@
         "text": "Upgrade to 1.12.0 or later.",
         "workaround": null
       },
-      "score": 3.1,
+      "score": 2.3,
       "severity": "LOW",
       "source": "nvd",
       "status": "open",
@@ -2877,8 +2877,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.4,
-      "severity": "HIGH",
+      "score": 9.1,
+      "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
       "summary": "Trilium through 0.107.0 contains an sql injection vulnerability in updateNormalEntity() that allows malicious sync partners to inject SQL by supplying crafted entity names and column keys. Attackers can abuse /api/sync/changed or PUT /api/sync/update data to copy sessions, etapi_tokens and\u2026",
@@ -2914,7 +2914,7 @@
         "text": "Upgrade to 3.0.0 or later.",
         "workaround": null
       },
-      "score": 3.1,
+      "score": 2.3,
       "severity": "LOW",
       "source": "nvd",
       "status": "open",
@@ -2951,8 +2951,8 @@
         "text": "Upgrade to 0.75.0 or later.",
         "workaround": null
       },
-      "score": null,
-      "severity": "UNKNOWN",
+      "score": 5.3,
+      "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "Reliance on an untrusted source of the client address in the WebSocket listener of the NetBird relay server (relay/server/listener/ws) in NetBird versions 0.31.1 through 0.74.7 allows an attacker with an enrolled peer to spoof the source address of their relay connection. The listener used the\u2026",
@@ -2985,7 +2985,7 @@
         "text": "Upgrade to 0.33.0 or later.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -3022,7 +3022,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 8.1,
+      "score": 8.6,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -3056,7 +3056,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 7.5,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -3085,7 +3085,7 @@
         "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136132"
       },
       "remediation": {
-        "action": "upgrade",
+        "action": "upgrade_urgent",
         "links": [
           "https://nvd.nist.gov/vuln/detail/CVE-2026-136132",
           "https://github.com/advisories/GHSA-5H3V-3645-78XJ"
@@ -3093,8 +3093,8 @@
         "text": "Upgrade to 1.21.0 or later.",
         "workaround": null
       },
-      "score": 8.6,
-      "severity": "HIGH",
+      "score": 9.2,
+      "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
       "summary": "Pangolin before 1.21.0 contains an authentication bypass vulnerability in isPathAllowed() in server/lib/pathMatch.ts that splits paths on literal slashes without percent-decoding or resolving dot segments. Unauthenticated remote attackers can send paths with encoded slashes and dot segments to\u2026",
@@ -3130,7 +3130,7 @@
         "text": "Upgrade to 2026.10.2 or later.",
         "workaround": null
       },
-      "score": 5.3,
+      "score": 6.9,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -3167,8 +3167,8 @@
         "text": "Upgrade to 3.30.0 or later.",
         "workaround": null
       },
-      "score": 7.3,
-      "severity": "HIGH",
+      "score": 5.5,
+      "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "A flaw has been found in mealie-recipes Mealie up to 3.29.0. Affected is the function get of the file mealie/pkgs/i18n/provider_factory.py of the component I18n Locale Provider. Executing a manipulation of the argument Accept-Language can lead to path traversal. It is possible to launch the attack\u2026",
@@ -3204,8 +3204,8 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 5.4,
-      "severity": "MEDIUM",
+      "score": 2.1,
+      "severity": "LOW",
       "source": "nvd",
       "status": "open",
       "summary": "A vulnerability has been found in louislam uptime-kuma up to e7420f8fa546a8baa7ac4bf9d10a32545d4346e0. Affected by this vulnerability is the function disableAPIKey/enableAPIKey of the file server/socket-handlers/api-key-socket-handler.js of the component API Key Management. The manipulation leads\u2026",
@@ -3381,7 +3381,7 @@
         "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136165"
       },
       "remediation": {
-        "action": "upgrade",
+        "action": "upgrade_urgent",
         "links": [
           "https://nvd.nist.gov/vuln/detail/CVE-2026-136165",
           "https://github.com/advisories/GHSA-MXX8-X4P9-C9C5"
@@ -3389,8 +3389,8 @@
         "text": "Upgrade to 0.40.0 or later.",
         "workaround": null
       },
-      "score": 7.4,
-      "severity": "HIGH",
+      "score": 9.1,
+      "severity": "CRITICAL",
       "source": "nvd",
       "status": "open",
       "summary": "Fider before 0.40.0 contains an account takeover vulnerability that allows unauthenticated attackers to sign in as existing users by linking OAuth identities through unverified email matches. Attackers can use a Google account carrying an unverified copy of a victim's email, including a tenant\u2026",
@@ -3426,7 +3426,7 @@
         "text": "Upgrade to 2.6.16 or later.",
         "workaround": null
       },
-      "score": 5.4,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -3463,7 +3463,7 @@
         "text": "Upgrade to 0.20.0 or later.",
         "workaround": null
       },
-      "score": 4.8,
+      "score": 6.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -3500,12 +3500,46 @@
         "text": "Upgrade to 0.78.0 or later.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
       "summary": "Movary before 0.78.0 contains a server-side request forgery vulnerability that allows authenticated non-admin users to make the server request internal hosts by submitting crafted Jellyfin or Plex server URLs. Attackers can target internal services directly since URL validation is disabled by\u2026",
       "title": "Movary before 0.78.0 contains a server-side request forgery vulnerability that allows authenticated non-admin users to make the server\u2026"
+    },
+    {
+      "affected": null,
+      "aliases": [],
+      "app_reference": "rocket-chat",
+      "archive_reason": null,
+      "archived_at": null,
+      "confidence": "text",
+      "first_seen": "2026-11-24",
+      "fixed_in": null,
+      "id": "CVE-2026-136421",
+      "kev": false,
+      "last_seen": "2026-11-24",
+      "latest_release": null,
+      "published": "2026-11-24",
+      "references": {
+        "ghsa": null,
+        "kev": null,
+        "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-136421"
+      },
+      "remediation": {
+        "action": "monitor",
+        "links": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2026-136421"
+        ],
+        "text": "No fix published yet.",
+        "workaround": null
+      },
+      "score": 6.4,
+      "severity": "MEDIUM",
+      "source": "nvd",
+      "status": "open",
+      "summary": "rocket.chat Server-Side Request Forgery Information Disclosure Vulnerability. This vulnerability allows remote attackers to disclose sensitive information on affected installations of rocket.chat. Authentication is required to exploit this vulnerability. The specific flaw exists within the web\u2026",
+      "title": "rocket.chat Server-Side Request Forgery Information Disclosure Vulnerability"
     },
     {
       "affected": "< 2.4.1",
@@ -3534,7 +3568,7 @@
         "text": "Upgrade to 2.4.1 or later.",
         "workaround": null
       },
-      "score": 8.8,
+      "score": 8.7,
       "severity": "HIGH",
       "source": "nvd",
       "status": "open",
@@ -3743,7 +3777,7 @@
         "text": "No fix published yet.",
         "workaround": null
       },
-      "score": 4.3,
+      "score": 5.3,
       "severity": "MEDIUM",
       "source": "nvd",
       "status": "open",
@@ -3789,8 +3823,11 @@
   "schema_version": 1,
   "sources": {
     "ghsa_advisories": 0,
+    "ghsa_budget_hit": false,
     "ghsa_checked": false,
     "ghsa_error": null,
+    "ghsa_next_index": 0,
+    "ghsa_repos_scanned": 0,
     "kev_entries": 1810,
     "nvd_file": "nvd-7d.json",
     "nvd_pulled": 898,
@@ -3799,26 +3836,26 @@
   },
   "state_after": {
     "archived": 0,
-    "critical_open": 0,
+    "critical_open": 3,
     "kev_open": 40,
-    "open": 74
+    "open": 75
   },
   "summary": {
     "archived": 0,
     "by_confidence": {
       "product": 9,
-      "text": 65
+      "text": 66
     },
     "kev_new": 40,
     "name_matches_by_reason": {
       "blocklist": 1282,
       "hyphen_compound": 6,
-      "passing_mention": 8,
+      "passing_mention": 9,
       "subject_guard": 14,
       "term_exclude": 1
     },
-    "name_matches_set_aside": 1311,
-    "new": 74,
+    "name_matches_set_aside": 1312,
+    "new": 75,
     "updated": 0
   },
   "updated": [],
