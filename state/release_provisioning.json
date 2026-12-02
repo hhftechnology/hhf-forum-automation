@@ -15702,256 +15702,368 @@
       "topic_id": 9139
     },
     {
+      "activated_at": "2026-12-02T08:02:44.967208+00:00",
       "app_reference": "rangarr",
+      "category_id": 1329,
+      "discussion_topic_id": 9143,
       "groups": [
         "releases-rangarr"
       ],
       "include_prereleases": false,
       "name": "Rangarr",
-      "repo": "judochinx/rangarr"
+      "repo": "judochinx/rangarr",
+      "topic_id": 9142
     },
     {
+      "activated_at": "2026-12-02T08:02:50.346018+00:00",
       "app_reference": "rapidforge",
+      "category_id": 1330,
+      "discussion_topic_id": 9146,
       "groups": [
         "releases-rapidforge"
       ],
       "include_prereleases": false,
       "name": "RapidForge",
-      "repo": "rapidforge-io/rapidforge"
+      "repo": "rapidforge-io/rapidforge",
+      "topic_id": 9145
     },
     {
+      "activated_at": "2026-12-02T08:02:55.870852+00:00",
       "app_reference": "redirecterr",
+      "category_id": 1331,
+      "discussion_topic_id": 9149,
       "groups": [
         "releases-redirecterr"
       ],
       "include_prereleases": false,
       "name": "Redirecterr",
-      "repo": "varthe/redirecterr"
+      "repo": "varthe/redirecterr",
+      "topic_id": 9148
     },
     {
+      "activated_at": "2026-12-02T08:03:40.277647+00:00",
       "app_reference": "reiverr",
+      "category_id": 1332,
+      "discussion_topic_id": 9152,
       "groups": [
         "releases-reiverr"
       ],
       "include_prereleases": false,
       "name": "Reiverr",
-      "repo": "aleksilassila/reiverr"
+      "repo": "aleksilassila/reiverr",
+      "topic_id": 9151
     },
     {
+      "activated_at": "2026-12-02T08:03:46.966820+00:00",
       "app_reference": "roundup",
+      "category_id": 1333,
+      "discussion_topic_id": 9155,
       "groups": [
         "releases-roundup"
       ],
       "include_prereleases": false,
       "name": "Roundup",
-      "repo": "roundup-tracker/roundup"
+      "repo": "roundup-tracker/roundup",
+      "topic_id": 9154
     },
     {
+      "activated_at": "2026-12-02T08:03:52.264732+00:00",
       "app_reference": "rss-librarian",
+      "category_id": 1334,
+      "discussion_topic_id": 9158,
       "groups": [
         "releases-rss-librarian"
       ],
       "include_prereleases": false,
       "name": "RSS Librarian",
-      "repo": "thefranke/rss-librarian"
+      "repo": "thefranke/rss-librarian",
+      "topic_id": 9157
     },
     {
+      "activated_at": "2026-12-02T08:03:57.568129+00:00",
       "app_reference": "rustical",
+      "category_id": 1335,
+      "discussion_topic_id": 9161,
       "groups": [
         "releases-rustical"
       ],
       "include_prereleases": false,
       "name": "RustiCal",
-      "repo": "lennart-k/rustical"
+      "repo": "lennart-k/rustical",
+      "topic_id": 9160
     },
     {
+      "activated_at": "2026-12-02T08:04:41.730126+00:00",
       "app_reference": "rustypaste",
+      "category_id": 1336,
+      "discussion_topic_id": 9164,
       "groups": [
         "releases-rustypaste"
       ],
       "include_prereleases": false,
       "name": "Rustypaste",
-      "repo": "orhun/rustypaste"
+      "repo": "orhun/rustypaste",
+      "topic_id": 9163
     },
     {
+      "activated_at": "2026-12-02T08:04:49.540187+00:00",
       "app_reference": "scriberr",
+      "category_id": 1337,
+      "discussion_topic_id": 9167,
       "groups": [
         "releases-scriberr"
       ],
       "include_prereleases": false,
       "name": "Scriberr",
-      "repo": "rishikanthc/scriberr"
+      "repo": "rishikanthc/scriberr",
+      "topic_id": 9166
     },
     {
+      "activated_at": "2026-12-02T08:04:54.961800+00:00",
       "app_reference": "shipshipship",
+      "category_id": 1338,
+      "discussion_topic_id": 9170,
       "groups": [
         "releases-shipshipship"
       ],
       "include_prereleases": false,
       "name": "ShipShipShip",
-      "repo": "gauthiernelkinsky/shipshipship"
+      "repo": "gauthiernelkinsky/shipshipship",
+      "topic_id": 9169
     },
     {
+      "activated_at": "2026-12-02T08:05:01.412551+00:00",
       "app_reference": "silo-media-server",
+      "category_id": 1339,
+      "discussion_topic_id": 9173,
       "groups": [
         "releases-silo-media-server"
       ],
       "include_prereleases": false,
       "name": "Silo Media Server",
-      "repo": "silo-server/silo-server"
+      "repo": "silo-server/silo-server",
+      "topic_id": 9172
     },
     {
+      "activated_at": "2026-12-02T08:05:45.919972+00:00",
       "app_reference": "sup3rS3cretMes5age",
+      "category_id": 1340,
+      "discussion_topic_id": 9176,
       "groups": [
         "releases-sup3rs3cretmes5age"
       ],
       "include_prereleases": false,
       "name": "sup3r S3cret Mes5age",
-      "repo": "algolia/sup3rs3cretmes5age"
+      "repo": "algolia/sup3rs3cretmes5age",
+      "topic_id": 9175
     },
     {
+      "activated_at": "2026-12-02T08:05:52.123590+00:00",
       "app_reference": "superbin",
+      "category_id": 1341,
+      "discussion_topic_id": 9179,
       "groups": [
         "releases-superbin"
       ],
       "include_prereleases": false,
       "name": "SuperBin",
-      "repo": "zhoros/superbin"
+      "repo": "zhoros/superbin",
+      "topic_id": 9178
     },
     {
+      "activated_at": "2026-12-02T08:05:58.117714+00:00",
       "app_reference": "tamari",
+      "category_id": 1342,
+      "discussion_topic_id": 9182,
       "groups": [
         "releases-tamari"
       ],
       "include_prereleases": false,
       "name": "Tamari",
-      "repo": "alexbates/tamari"
+      "repo": "alexbates/tamari",
+      "topic_id": 9181
     },
     {
+      "activated_at": "2026-12-02T08:06:27.846825+00:00",
       "app_reference": "tasks-md",
+      "category_id": 1343,
+      "discussion_topic_id": 9185,
       "groups": [
         "releases-tasks-md"
       ],
       "include_prereleases": false,
       "name": "Tasks.md",
-      "repo": "baldissaramatheus/tasks.md"
+      "repo": "baldissaramatheus/tasks.md",
+      "topic_id": 9184
     },
     {
+      "activated_at": "2026-12-02T08:06:48.425545+00:00",
       "app_reference": "the-one-file",
+      "category_id": 1344,
+      "discussion_topic_id": 9188,
       "groups": [
         "releases-the-one-file"
       ],
       "include_prereleases": false,
       "name": "The One File",
-      "repo": "gelatinescreams/the-one-file"
+      "repo": "gelatinescreams/the-one-file",
+      "topic_id": 9187
     },
     {
+      "activated_at": "2026-12-02T08:06:55.075549+00:00",
       "app_reference": "tootik",
+      "category_id": 1345,
+      "discussion_topic_id": 9191,
       "groups": [
         "releases-tootik"
       ],
       "include_prereleases": false,
       "name": "Tootik",
-      "repo": "dimkr/tootik"
+      "repo": "dimkr/tootik",
+      "topic_id": 9190
     },
     {
+      "activated_at": "2026-12-02T08:07:00.356763+00:00",
       "app_reference": "torrra",
+      "category_id": 1346,
+      "discussion_topic_id": 9194,
       "groups": [
         "releases-torrra"
       ],
       "include_prereleases": false,
       "name": "torrra",
-      "repo": "stabldev/torrra"
+      "repo": "stabldev/torrra",
+      "topic_id": 9193
     },
     {
+      "activated_at": "2026-12-02T08:07:43.198584+00:00",
       "app_reference": "traefik-kop",
+      "category_id": 1347,
+      "discussion_topic_id": 9197,
       "groups": [
         "releases-traefik-kop"
       ],
       "include_prereleases": false,
       "name": "traefik-kop",
-      "repo": "jittering/traefik-kop"
+      "repo": "jittering/traefik-kop",
+      "topic_id": 9196
     },
     {
+      "activated_at": "2026-12-02T08:07:51.002784+00:00",
       "app_reference": "traefik-log-dashboard",
+      "category_id": 1348,
+      "discussion_topic_id": 9200,
       "groups": [
         "releases-traefik-log-dashboard"
       ],
       "include_prereleases": false,
       "name": "Traefik Log Dashboard",
-      "repo": "hhftechnology/traefik-log-dashboard"
+      "repo": "hhftechnology/traefik-log-dashboard",
+      "topic_id": 9199
     },
     {
+      "activated_at": "2026-12-02T08:07:56.807891+00:00",
       "app_reference": "tududi",
+      "category_id": 1349,
+      "discussion_topic_id": 9203,
       "groups": [
         "releases-tududi"
       ],
       "include_prereleases": false,
       "name": "tududi",
-      "repo": "chrisvel/tududi"
+      "repo": "chrisvel/tududi",
+      "topic_id": 9202
     },
     {
+      "activated_at": "2026-12-02T08:08:02.093903+00:00",
       "app_reference": "url-to-png",
+      "category_id": 1350,
+      "discussion_topic_id": 9206,
       "groups": [
         "releases-url-to-png"
       ],
       "include_prereleases": false,
       "name": "URL-to-PNG",
-      "repo": "jasonraimondi/url-to-png"
+      "repo": "jasonraimondi/url-to-png",
+      "topic_id": 9205
     },
     {
+      "activated_at": "2026-12-02T08:08:45.367208+00:00",
       "app_reference": "watchstate",
+      "category_id": 1351,
+      "discussion_topic_id": 9209,
       "groups": [
         "releases-watchstate"
       ],
       "include_prereleases": false,
       "name": "WatchState",
-      "repo": "arabcoders/watchstate"
+      "repo": "arabcoders/watchstate",
+      "topic_id": 9208
     },
     {
+      "activated_at": "2026-12-02T08:08:52.897397+00:00",
       "app_reference": "wetty",
+      "category_id": 1352,
+      "discussion_topic_id": 9212,
       "groups": [
         "releases-wetty"
       ],
       "include_prereleases": false,
       "name": "WeTTY",
-      "repo": "butlerx/wetty"
+      "repo": "butlerx/wetty",
+      "topic_id": 9211
     },
     {
+      "activated_at": "2026-12-02T08:08:59.691490+00:00",
       "app_reference": "wol",
+      "category_id": 1353,
+      "discussion_topic_id": 9215,
       "groups": [
         "releases-wol"
       ],
       "include_prereleases": false,
       "name": "wol",
-      "repo": "trugamr/wol"
+      "repo": "trugamr/wol",
+      "topic_id": 9214
     },
     {
+      "activated_at": "2026-12-02T08:09:05.316472+00:00",
       "app_reference": "workout-challenge",
+      "category_id": 1354,
+      "discussion_topic_id": 9218,
       "groups": [
         "releases-workout-challenge"
       ],
       "include_prereleases": false,
       "name": "Workout Challenge",
-      "repo": "vanalmsick/workout_challenge"
+      "repo": "vanalmsick/workout_challenge",
+      "topic_id": 9217
     },
     {
+      "activated_at": "2026-12-02T08:09:48.749739+00:00",
       "app_reference": "ytdl-sub",
+      "category_id": 1355,
+      "discussion_topic_id": 9221,
       "groups": [
         "releases-ytdl-sub"
       ],
       "include_prereleases": false,
       "name": "ytdl-sub",
-      "repo": "jmbannon/ytdl-sub"
+      "repo": "jmbannon/ytdl-sub",
+      "topic_id": 9220
     },
     {
+      "activated_at": "2026-12-02T08:09:55.313698+00:00",
       "app_reference": "ytptube",
+      "category_id": 1356,
+      "discussion_topic_id": 9224,
       "groups": [
         "releases-ytptube"
       ],
       "include_prereleases": false,
       "name": "YTPTube",
-      "repo": "arabcoders/ytptube"
+      "repo": "arabcoders/ytptube",
+      "topic_id": 9223
     }
   ]
 }

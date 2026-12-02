@@ -12098,6 +12098,286 @@
       "name": "PyMedusa",
       "repo": "pymedusa/medusa",
       "topic_id": 9139
+    },
+    {
+      "category_id": 1329,
+      "discussion_topic_id": 9143,
+      "groups": [
+        "releases-rangarr"
+      ],
+      "name": "Rangarr",
+      "repo": "judochinx/rangarr",
+      "topic_id": 9142
+    },
+    {
+      "category_id": 1330,
+      "discussion_topic_id": 9146,
+      "groups": [
+        "releases-rapidforge"
+      ],
+      "name": "RapidForge",
+      "repo": "rapidforge-io/rapidforge",
+      "topic_id": 9145
+    },
+    {
+      "category_id": 1331,
+      "discussion_topic_id": 9149,
+      "groups": [
+        "releases-redirecterr"
+      ],
+      "name": "Redirecterr",
+      "repo": "varthe/redirecterr",
+      "topic_id": 9148
+    },
+    {
+      "category_id": 1332,
+      "discussion_topic_id": 9152,
+      "groups": [
+        "releases-reiverr"
+      ],
+      "name": "Reiverr",
+      "repo": "aleksilassila/reiverr",
+      "topic_id": 9151
+    },
+    {
+      "category_id": 1333,
+      "discussion_topic_id": 9155,
+      "groups": [
+        "releases-roundup"
+      ],
+      "name": "Roundup",
+      "repo": "roundup-tracker/roundup",
+      "topic_id": 9154
+    },
+    {
+      "category_id": 1334,
+      "discussion_topic_id": 9158,
+      "groups": [
+        "releases-rss-librarian"
+      ],
+      "name": "RSS Librarian",
+      "repo": "thefranke/rss-librarian",
+      "topic_id": 9157
+    },
+    {
+      "category_id": 1335,
+      "discussion_topic_id": 9161,
+      "groups": [
+        "releases-rustical"
+      ],
+      "name": "RustiCal",
+      "repo": "lennart-k/rustical",
+      "topic_id": 9160
+    },
+    {
+      "category_id": 1336,
+      "discussion_topic_id": 9164,
+      "groups": [
+        "releases-rustypaste"
+      ],
+      "name": "Rustypaste",
+      "repo": "orhun/rustypaste",
+      "topic_id": 9163
+    },
+    {
+      "category_id": 1337,
+      "discussion_topic_id": 9167,
+      "groups": [
+        "releases-scriberr"
+      ],
+      "name": "Scriberr",
+      "repo": "rishikanthc/scriberr",
+      "topic_id": 9166
+    },
+    {
+      "category_id": 1338,
+      "discussion_topic_id": 9170,
+      "groups": [
+        "releases-shipshipship"
+      ],
+      "name": "ShipShipShip",
+      "repo": "gauthiernelkinsky/shipshipship",
+      "topic_id": 9169
+    },
+    {
+      "category_id": 1339,
+      "discussion_topic_id": 9173,
+      "groups": [
+        "releases-silo-media-server"
+      ],
+      "name": "Silo Media Server",
+      "repo": "silo-server/silo-server",
+      "topic_id": 9172
+    },
+    {
+      "category_id": 1340,
+      "discussion_topic_id": 9176,
+      "groups": [
+        "releases-sup3rs3cretmes5age"
+      ],
+      "name": "sup3r S3cret Mes5age",
+      "repo": "algolia/sup3rs3cretmes5age",
+      "topic_id": 9175
+    },
+    {
+      "category_id": 1341,
+      "discussion_topic_id": 9179,
+      "groups": [
+        "releases-superbin"
+      ],
+      "name": "SuperBin",
+      "repo": "zhoros/superbin",
+      "topic_id": 9178
+    },
+    {
+      "category_id": 1342,
+      "discussion_topic_id": 9182,
+      "groups": [
+        "releases-tamari"
+      ],
+      "name": "Tamari",
+      "repo": "alexbates/tamari",
+      "topic_id": 9181
+    },
+    {
+      "category_id": 1343,
+      "discussion_topic_id": 9185,
+      "groups": [
+        "releases-tasks-md"
+      ],
+      "name": "Tasks.md",
+      "repo": "baldissaramatheus/tasks.md",
+      "topic_id": 9184
+    },
+    {
+      "category_id": 1344,
+      "discussion_topic_id": 9188,
+      "groups": [
+        "releases-the-one-file"
+      ],
+      "name": "The One File",
+      "repo": "gelatinescreams/the-one-file",
+      "topic_id": 9187
+    },
+    {
+      "category_id": 1345,
+      "discussion_topic_id": 9191,
+      "groups": [
+        "releases-tootik"
+      ],
+      "name": "Tootik",
+      "repo": "dimkr/tootik",
+      "topic_id": 9190
+    },
+    {
+      "category_id": 1346,
+      "discussion_topic_id": 9194,
+      "groups": [
+        "releases-torrra"
+      ],
+      "name": "torrra",
+      "repo": "stabldev/torrra",
+      "topic_id": 9193
+    },
+    {
+      "category_id": 1347,
+      "discussion_topic_id": 9197,
+      "groups": [
+        "releases-traefik-kop"
+      ],
+      "name": "traefik-kop",
+      "repo": "jittering/traefik-kop",
+      "topic_id": 9196
+    },
+    {
+      "category_id": 1348,
+      "discussion_topic_id": 9200,
+      "groups": [
+        "releases-traefik-log-dashboard"
+      ],
+      "name": "Traefik Log Dashboard",
+      "repo": "hhftechnology/traefik-log-dashboard",
+      "topic_id": 9199
+    },
+    {
+      "category_id": 1349,
+      "discussion_topic_id": 9203,
+      "groups": [
+        "releases-tududi"
+      ],
+      "name": "tududi",
+      "repo": "chrisvel/tududi",
+      "topic_id": 9202
+    },
+    {
+      "category_id": 1350,
+      "discussion_topic_id": 9206,
+      "groups": [
+        "releases-url-to-png"
+      ],
+      "name": "URL-to-PNG",
+      "repo": "jasonraimondi/url-to-png",
+      "topic_id": 9205
+    },
+    {
+      "category_id": 1351,
+      "discussion_topic_id": 9209,
+      "groups": [
+        "releases-watchstate"
+      ],
+      "name": "WatchState",
+      "repo": "arabcoders/watchstate",
+      "topic_id": 9208
+    },
+    {
+      "category_id": 1352,
+      "discussion_topic_id": 9212,
+      "groups": [
+        "releases-wetty"
+      ],
+      "name": "WeTTY",
+      "repo": "butlerx/wetty",
+      "topic_id": 9211
+    },
+    {
+      "category_id": 1353,
+      "discussion_topic_id": 9215,
+      "groups": [
+        "releases-wol"
+      ],
+      "name": "wol",
+      "repo": "trugamr/wol",
+      "topic_id": 9214
+    },
+    {
+      "category_id": 1354,
+      "discussion_topic_id": 9218,
+      "groups": [
+        "releases-workout-challenge"
+      ],
+      "name": "Workout Challenge",
+      "repo": "vanalmsick/workout_challenge",
+      "topic_id": 9217
+    },
+    {
+      "category_id": 1355,
+      "discussion_topic_id": 9221,
+      "groups": [
+        "releases-ytdl-sub"
+      ],
+      "name": "ytdl-sub",
+      "repo": "jmbannon/ytdl-sub",
+      "topic_id": 9220
+    },
+    {
+      "category_id": 1356,
+      "discussion_topic_id": 9224,
+      "groups": [
+        "releases-ytptube"
+      ],
+      "name": "YTPTube",
+      "repo": "arabcoders/ytptube",
+      "topic_id": 9223
     }
   ]
 }
