@@ -353,11 +353,16 @@ process.stdout.write(JSON.stringify(result));
     accepted = subprocess.run([node, "-e", harness, json.dumps(good), code], capture_output=True, text=True)
     assert accepted.returncode == 0
     assert json.loads(accepted.stdout) == [{"json": {"body": {k: good[k] for k in ("repo", "tag", "url", "groups")}}}]
+    for other in ({**good, "repo": "codeberg.org/readeck/readeck"}, {**good, "repo": "gitlab.com/group/sub/project"},
+                  {**good, "groups": ["releases-activepieces-community-edition"]}):
+        assert subprocess.run([node, "-e", harness, json.dumps(other), code], capture_output=True, text=True).returncode == 0
     for bad in (
         {**good, "url": "https://evil.example/t/owner-repo-releases/12/3"},
         {**good, "groups": ["release group"]},
         {**good, "groups": ["releases-repo", "releases-repo"]},
         {**good, "kind": "other"},
+        {**good, "repo": "codeberg.org/../etc"},
+        {**good, "repo": "owner"},
     ):
         rejected = subprocess.run([node, "-e", harness, json.dumps(bad), code], capture_output=True, text=True)
         assert rejected.returncode != 0

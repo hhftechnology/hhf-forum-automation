@@ -26,7 +26,8 @@ def release_payload_validator() -> str:
 if (items.length !== 1) throw new Error("Expected one release webhook item");
 var payload = items[0].json && items[0].json.body;
 if (!payload || payload.kind !== "release") throw new Error("Invalid release payload");
-if (typeof payload.repo !== "string" || !/^[A-Za-z0-9-]{1,39}\\/[A-Za-z0-9_.-]{1,100}$/.test(payload.repo)) throw new Error("Invalid repository");
+// GitHub "owner/name", or "<host>/<path>" on a forge the release feed allowlists (sources/releases.py).
+if (typeof payload.repo !== "string" || payload.repo.length > 300 || !/^[A-Za-z0-9][A-Za-z0-9.-]{0,252}(\\/[A-Za-z0-9_.-]{1,100}){1,6}$/.test(payload.repo) || /(^|\\/)\\.{1,2}(\\/|$)/.test(payload.repo)) throw new Error("Invalid repository");
 if (typeof payload.tag !== "string" || payload.tag.length < 1 || payload.tag.length > 200 || /[\\x00-\\x1f\\x7f]/.test(payload.tag)) throw new Error("Invalid release tag");
 var base = "https://forum.hhf.technology";
 if (typeof payload.url !== "string" || payload.url.indexOf(base + "/t/") !== 0) throw new Error("Release link must be forum-local");
@@ -38,7 +39,7 @@ if (parts.length !== 3 || !parts[0] || parts[0].length > 200 || /[\\x00-\\x20\\x
 if (!Array.isArray(payload.groups) || payload.groups.length < 1 || payload.groups.length > 20) throw new Error("Invalid release groups");
 var groups = [];
 payload.groups.forEach(function(group) {
-  if (typeof group !== "string" || !/^[a-z0-9_-]{1,20}$/.test(group) || groups.indexOf(group) !== -1) throw new Error("Invalid release group");
+  if (typeof group !== "string" || !/^[a-z0-9_-]{1,60}$/.test(group) || groups.indexOf(group) !== -1) throw new Error("Invalid release group");
   groups.push(group);
 });
 return [{ json: { body: { repo: payload.repo, tag: payload.tag, url: payload.url, groups: groups } } }];"""
