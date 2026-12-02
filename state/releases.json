@@ -18,8 +18,8 @@
     "aceberg/anyappstart": "0.1.6",
     "aceberg/exercisediary": "0.1.9",
     "aceberg/watchyourlan": "2.1.4",
-    "activepieces/activepieces": "0.94.0",
-    "actualbudget/actual": "v26.11.0",
+    "activepieces/activepieces": "0.94.0-hotfix.1",
+    "actualbudget/actual": "v26.12.0",
     "ad-on-is/rachoon": "v1.3.9",
     "ad3m3r5/scratch-map": "1.2.4",
     "adinhodovic/compass": "0.14.0",
@@ -45,7 +45,7 @@
     "amerkurev/doku": "v1.3.0",
     "amir20/dozzle": "v11.6.0",
     "amnezia-vpn/amnezia-client": "5.1.1.10",
-    "ampache/ampache": "8.4.0",
+    "ampache/ampache": "8.5.0",
     "analogj/scrutiny": "v0.10.0",
     "ancsemi/haven": "v4.31.0",
     "andreasmolnardev/dashwise": "v1.0-rc2",
@@ -87,7 +87,7 @@
     "axllent/mailpit": "v1.34.1",
     "babybuddy/babybuddy": "v2.11.0",
     "backuppc/backuppc": "4.4.0",
-    "bakito/adguardhome-sync": "v0.10.1",
+    "bakito/adguardhome-sync": "v0.10.2",
     "balzack/databag": "v1.1.1021",
     "baptistearno/typebot.io": "v3.19.1",
     "basecamp/fizzy": "fizzy@901e6df",
@@ -98,11 +98,11 @@
     "beryju/gravity": "v0.34.0",
     "bewcloud/bewcloud": "v4.24.0",
     "bifrost0x/webssh": "v3.4.3",
-    "bigbluebutton/bigbluebutton": "v4.0.4",
+    "bigbluebutton/bigbluebutton": "v4.0.5",
     "bigcapitalhq/bigcapital": "v0.25.51",
     "binwiederhier/ntfy": "v2.38.3",
     "biolend83/tubehaus": "app-v2.5.0",
-    "birdnet-team/birdnet-analyzer": "v2.4.0",
+    "birdnet-team/birdnet-analyzer": "v3.0.0",
     "bitmagnet-io/bitmagnet": "v0.10.0",
     "bitwarden/server": "v2026.11.1",
     "bknd-io/bknd": "v0.21.0",
@@ -148,7 +148,7 @@
     "chaphasilor/jellyfin-rewind": "2025.1.1",
     "chartbrew/chartbrew": "v6.0.2",
     "chartdb/chartdb": "v1.21.0",
-    "chattocorp/chatto": "v0.6.0",
+    "chattocorp/chatto": "v0.6.1",
     "chatwoot/chatwoot": "v4.20.2",
     "chevereto/chevereto": "4.5.9",
     "chibisafe/chibisafe": "v6.7.0",
@@ -318,7 +318,7 @@
     "fosrl/badger": "v1.8.0",
     "fosrl/cli": "0.23.0",
     "fosrl/gerbil": "1.6.0",
-    "fosrl/helm-charts": "pangolin-node-0.1.1",
+    "fosrl/helm-charts": "pangolin-cli-0.1.1",
     "fosrl/newt": "1.20.1",
     "fosrl/olm": "1.10.2",
     "fosrl/pangolin": "1.27.2",
@@ -485,7 +485,7 @@
     "karatektus/pl_mail": "v0.4.5",
     "kareadita/kavita": "v0.9.1.4",
     "karimz1/imgcompress": "release_1.0.0",
-    "karlomikus/bar-assistant": "v6.13.1",
+    "karlomikus/bar-assistant": "v6.14.0",
     "kasmtech/kasmvnc": "v1.5.2",
     "kaybi-gh/k7": "v1.19.0",
     "keepassxreboot/keepassxc": "2.8.0",
@@ -649,7 +649,7 @@
     "music-assistant/server": "2.10.14",
     "mxpv/podsync": "v2.8.0",
     "mylarcomics/mylar3": "v0.11.0",
-    "n8n-io/n8n#n8n@": "n8n@2.49.9",
+    "n8n-io/n8n#n8n@": "n8n@3.4.1",
     "nandyalu/trailarr": "v0.14.3",
     "nanocoai/nanoclaw": "v2026.11.0",
     "navidrome/navidrome": "v0.65.0",
@@ -945,7 +945,7 @@
     "technomancer702/nodecast-tv": "v2.2.8",
     "techsquidtv/cliparr": "v3.1.2",
     "tecnativa/docker-socket-proxy": "v0.6.0",
-    "teelur/budget-board": "v3.9.2",
+    "teelur/budget-board": "v3.9.3",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "sdk-v2.12.0",
     "terry90/soulbeet": "v1.0.0-alpha-5",
@@ -1067,7 +1067,8 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "pending": false
+    "next": "clickhouse/clickhouse",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -2802,7 +2803,8 @@
         "91364108",
         "91015093",
         "90111758",
-        "88968827"
+        "88968827",
+        "464752914"
       ]
     },
     "actualbudget/actual": {
@@ -2870,7 +2872,8 @@
         "99808512",
         "99808505",
         "99808488",
-        "99808423"
+        "99808423",
+        "465090302"
       ]
     },
     "ad-aures/castopod": {
@@ -5183,7 +5186,9 @@
         "2254455",
         "1407563",
         "339954",
-        "340001"
+        "340001",
+        "464094807",
+        "464097908"
       ]
     },
     "analogj/scrutiny": {
@@ -8110,7 +8115,8 @@
         "40901866",
         "40729648",
         "40615990",
-        "40602410"
+        "40602410",
+        "465522412"
       ]
     },
     "balzack/databag": {
@@ -10443,7 +10449,8 @@
         "12664351",
         "12440191",
         "12186143",
-        "11824758"
+        "11824758",
+        "464536383"
       ]
     },
     "bigcapitalhq/bigcapital": {
@@ -10868,7 +10875,8 @@
         "172383737",
         "162250625",
         "153321898",
-        "143388887"
+        "143388887",
+        "465503869"
       ]
     },
     "biru-scop/tenzu-back": {
@@ -17923,7 +17931,8 @@
         "314436770",
         "314012166",
         "313991161",
-        "459481523"
+        "459481523",
+        "464648207"
       ]
     },
     "chatwoot/chatwoot": {
@@ -37607,7 +37616,9 @@
         "248708865",
         "247022667",
         "457032953",
-        "457049827"
+        "457049827",
+        "465335752",
+        "465335814"
       ]
     },
     "fosrl/newt": {
@@ -59381,7 +59392,8 @@
         "82833176",
         "82204604",
         "81880196",
-        "459661058"
+        "459661058",
+        "465308699"
       ]
     },
     "kasmtech/kasmvnc": {
@@ -77148,7 +77160,8 @@
         "459077598",
         "459083785",
         "460322893",
-        "463077782"
+        "463077782",
+        "459096686"
       ]
     },
     "nandyalu/trailarr": {
@@ -112661,7 +112674,8 @@
         "171389703",
         "171193294",
         "170744445",
-        "167961182"
+        "167961182",
+        "465771497"
       ]
     },
     "terdia/mqttui": {
