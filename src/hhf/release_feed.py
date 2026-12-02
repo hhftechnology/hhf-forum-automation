@@ -278,6 +278,44 @@ def _rows(entry: dict, fetch) -> list[dict]:
             if r["tag"] and r["tag"].startswith(prefix) and (entry.get("include_prereleases") or not r["prerelease"])]
 
 
+def moment(value) -> datetime | None:
+    """An ISO 8601 time as an aware datetime ("Z", offsets and fractions alike), None if unreadable.
+    Comparing strings would order "…:00Z" after "…:00.15+00:00" within the same second."""
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+
+
+_EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
+
+
+def seed_baselines(entries: list[dict], state: dict, *, fetch=None) -> None:
+    """Record what a newly activated non-GitHub channel already shows, at activation.
+
+    Forgejo reports a release made from an existing tag with the tag's older time, and GitLab lets
+    a release be back-dated, so the first poll's activated_at cut-off would file a release published
+    after activation as history. A snapshot taken now has no such gap. A failed fetch leaves the
+    channel to the time-based baseline of its first poll."""
+    fetch = fetch or releases.latest
+    for e in entries:
+        k = key(e)
+        if releases.forge(e["repo"])[0] == "github" or k in state.get("tracking", {}) or k in state["last"]:
+            continue
+        try:
+            rows = _rows(e, fetch)
+        except releases.ReleaseFetchError as exc:
+            print(f"warning: no activation baseline for {k}: {exc}", file=sys.stderr)
+            continue
+        state.setdefault("tracking", {})[k] = {"seen": [str(row.get("id", row["tag"])) for row in rows]}
+        if rows:
+            state["last"][k] = rows[0]["tag"]
+        print(f"activation baseline {k}: {len(rows)} releases (not posted)")
+
+
 def new_releases(rows: list[dict], last: str) -> list[dict]:
     """Releases newer than ``last``, oldest first."""
     tags = [r["tag"] for r in rows]
@@ -337,8 +375,9 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
             identity = lambda row: str(row.get("id", row["tag"]))
             if tracking is None:
                 if last is None:
-                    activation = e.get("activated_at")
-                    baseline = [row for row in rows if not activation or not row.get("published_at") or row["published_at"] <= activation]
+                    activation = moment(e.get("activated_at"))
+                    baseline = [row for row in rows if not activation or not moment(row.get("published_at"))
+                                or moment(row["published_at"]) <= activation]
                     tracking = state["tracking"][repo] = {"seen": [identity(row) for row in baseline]}
                     if baseline:
                         print(f"baseline {repo}: {baseline[0]['tag']} (not posted)")
@@ -352,8 +391,8 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
             seen = set(tracking["seen"])
             pending = [row for row in rows if identity(row) not in seen]
             pending.reverse()
-            if pending and all(row.get("published_at") for row in pending):
-                pending.sort(key=lambda row: (row["published_at"], identity(row)))
+            if pending and all(moment(row.get("published_at")) for row in pending):
+                pending.sort(key=lambda row: (moment(row["published_at"]) or _EPOCH, identity(row)))
             existing = client.release_urls(e["topic_id"]) if pending and not dry_run and hasattr(client, "release_urls") else set()
         except releases.ReleaseRateLimit:
             deferred = True
@@ -718,6 +757,7 @@ def main(argv: list[str] | None = None) -> int:
     state = load_json(args.state)
     state.setdefault("last", {})
     polls = not args.bootstrap or (args.continue_poll and state.get("polling", {}).get("pending"))
+    activated_before = {key(e) for e in entries if e.get("activated_at")}
     provisioning_error = None
     try:
         bootstrap(entries, client, dry_run=args.dry_run, limit=args.provision_limit,
@@ -730,6 +770,11 @@ def main(argv: list[str] | None = None) -> int:
     finally:
         if not args.dry_run:
             progress()
+    if not args.dry_run:
+        activated = [e for e in entries if e.get("activated_at") and key(e) not in activated_before]
+        if activated:
+            seed_baselines(activated, state)
+            save_json(args.state, state)
     if not polls:
         if provisioning_error:
             raise provisioning_error

@@ -68,7 +68,7 @@ def test_gitlab_pages_skips_upcoming_and_normalises(monkeypatch):
                      ("https://framagit.org/api/v4/projects/g%2Fp/releases", 2)]
     assert [r["tag"] for r in rows] == ["v2", "v1"]
     assert rows[0] == {"repo": "framagit.org/g/p", "tag": "v2", "name": "Two",
-                       "url": "https://framagit.org/g/p/-/releases/v2", "published_at": "2026-11-05T14:20:56Z",
+                       "url": "https://framagit.org/g/p/-/releases/v2", "published_at": "2026-11-05T14:20:56.824000+00:00",
                        "prerelease": False, "body": "notes"}
     assert "id" not in rows[0]  # the tag is the identity
     assert rows[1]["url"] == "https://framagit.org/g/p/-/releases/v1"  # off-host link replaced
@@ -88,7 +88,7 @@ def test_forgejo_skips_drafts_and_stops_on_empty_page(monkeypatch):
     monkeypatch.setattr(releases.httpx, "get", get)
     assert releases.latest("codeberg.org/o/r") == [
         {"repo": "codeberg.org/o/r", "id": 8, "tag": "v1", "name": "v1", "url": "https://codeberg.org/o/r/releases/tag/v1",
-         "published_at": "2026-11-21T16:42:45Z", "prerelease": True, "body": "b"}]
+         "published_at": "2026-11-21T16:42:45.000000+00:00", "prerelease": True, "body": "b"}]
 
 
 def test_forge_failures_and_rate_limits(monkeypatch):
@@ -107,3 +107,57 @@ def test_validate_accepts_forge_entries_and_rejects_unknown_hosts():
     rf.validate([entry])
     with pytest.raises(ValueError, match="invalid release repo"):
         rf.validate([{**entry, "repo": "evil.example/readeck/readeck"}])
+
+
+class Poster:
+    def __init__(self):
+        self.posts = []
+
+    def create_post(self, topic_id, raw):
+        self.posts.append(raw)
+
+
+def row(tag, at, rid=None):
+    r = {"repo": "codeberg.org/o/r", "tag": tag, "name": tag, "url": f"https://codeberg.org/o/r/releases/tag/{tag}",
+         "published_at": at, "prerelease": False, "body": tag}
+    if rid is not None:
+        r["id"] = rid
+    return r
+
+
+FORGE = {"repo": "codeberg.org/o/r", "category_id": 1, "topic_id": 9, "groups": [], "include_prereleases": False}
+
+
+def test_times_compare_as_moments_within_one_second():
+    # Activation at .150 in the same second: .100 is history, .200 is new, whatever the string forms.
+    entry = {**FORGE, "activated_at": "2026-12-02T12:00:00.150000+00:00"}
+    rows = [row("a-v2", "2026-12-02T12:00:00.200000+00:00"), row("z-v3", "2026-12-02T12:00:00Z")]
+    c, state = Poster(), {"last": {}}
+    rf.run([entry], state, c, dry_run=False, fetch=lambda repo, per_page=100: rows)
+    assert len(c.posts) == 1 and "a-v2" in c.posts[0]
+    # Pending releases post in time order, not tag order.
+    rows = [row("a-v5", "2026-12-03T12:00:00.200000+00:00"), row("z-v4", "2026-12-03T12:00:00.100Z")] + rows
+    c.posts.clear()
+    rf.run([entry], state, c, dry_run=False, fetch=lambda repo, per_page=100: rows)
+    assert ["z-v4" in c.posts[0], "a-v5" in c.posts[1]] == [True, True]
+
+
+def test_activation_baseline_catches_a_release_dated_before_activation():
+    # Forgejo dates a release made from an older tag with the tag's time.
+    state = {"last": {}}
+    before = [row("v1", "2026-11-01T00:00:00Z", 1)]
+    entry = {**FORGE, "activated_at": "2026-12-02T00:00:00+00:00"}
+    rf.seed_baselines([entry, {**FORGE, "repo": "o/github"}], state, fetch=lambda repo, per_page=100: before)
+    assert state["tracking"] == {"codeberg.org/o/r": {"seen": ["1"]}} and state["last"] == {"codeberg.org/o/r": "v1"}
+    later = [row("v2", "2026-11-15T00:00:00Z", 2)] + before  # published after activation, tagged before
+    c = Poster()
+    rf.run([entry], state, c, dry_run=False, fetch=lambda repo, per_page=100: later)
+    assert len(c.posts) == 1 and "v2" in c.posts[0]
+
+
+def test_activation_baseline_failure_falls_back_to_first_poll(monkeypatch):
+    def broken(repo, per_page=100):
+        raise releases.ReleaseFetchError("down")
+    state = {"last": {}}
+    rf.seed_baselines([FORGE], state, fetch=broken)
+    assert state == {"last": {}}

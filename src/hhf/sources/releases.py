@@ -91,8 +91,8 @@ def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
 
 
 def _utc(value) -> str | None:
-    """GitHub-style "YYYY-MM-DDTHH:MM:SSZ": GitLab and Forgejo send offsets and fractions, and the
-    feed compares these strings with each other and with activated_at."""
+    """UTC ISO 8601 with microseconds ("...T14:20:56.824000+00:00"): GitLab and Forgejo send other
+    offsets, and the feed compares release times with activated_at (see release_feed.moment)."""
     if not isinstance(value, str) or not value:
         return None
     try:
@@ -101,7 +101,7 @@ def _utc(value) -> str | None:
         return None
     if moment.tzinfo is None:
         moment = moment.replace(tzinfo=timezone.utc)
-    return moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return moment.astimezone(timezone.utc).isoformat(timespec="microseconds")
 
 
 def _list(r: httpx.Response) -> list:
