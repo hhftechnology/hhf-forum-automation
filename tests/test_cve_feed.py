@@ -270,3 +270,43 @@ def test_first_ghsa_scan_files_old_advisories_under_past(monkeypatch, tmp_path):
         "CVE-2026-55462", "GHSA-new"]
     assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
         ("GHSA-old", "historical")]
+
+
+def test_a_known_version_settles_historical_advisories():
+    def hist(adv_id, fixed_in):
+        return {"id": adv_id, "fixed_in": fixed_in, "status": "archived",
+                "archived_at": "2026-12-01", "archive_reason": "historical"}
+
+    other = dict(hist("CVE-old", "1.0.0"), archive_reason="withdrawn")
+    entry = {"open": [], "archived": [
+        hist("GHSA-fixed", "1.5.0"), hist("GHSA-unfixed", "2.0.0"),
+        hist("GHSA-nofix", None), other]}
+    events = cve.settle_historical("app", entry, "1.6.0", "2026-12-03")
+    assert sorted(e["id"] for e in events) == ["GHSA-nofix", "GHSA-unfixed"]
+    assert all(e["reopened"] for e in events)
+    assert sorted(a["id"] for a in entry["open"]) == ["GHSA-nofix",
+                                                     "GHSA-unfixed"]
+    assert all(a["status"] == "open" and a["archive_reason"] is None
+               and a["latest_release"] == "1.6.0" for a in entry["open"])
+    assert [(a["id"], a["archive_reason"], a["archived_at"])
+            for a in entry["archived"]] == [
+        ("GHSA-fixed", "fixed_in_latest", "2026-12-01"),
+        ("CVE-old", "withdrawn", "2026-12-01")]
+    assert not cve.has_historical(entry)
+
+
+def test_historical_advisories_reopen_once_the_app_has_a_version(
+        monkeypatch, tmp_path):
+    import json
+    root = _feed_root(tmp_path, None)
+    latest = root / "security" / "latest.json"
+    state = json.loads(latest.read_text())
+    state["apps"]["snipe-it"]["archived"] = [{
+        **state["apps"]["snipe-it"]["open"][0], "id": "GHSA-hist",
+        "source": "ghsa", "fixed_in": "9.0.0", "status": "archived",
+        "archived_at": "2026-11-30", "archive_reason": "historical"}]
+    latest.write_text(json.dumps(state))
+    entry = _run(monkeypatch, root, lambda *a, **k: ("8.8.3", None))
+    assert [a["id"] for a in entry["open"]] == ["GHSA-hist"]
+    assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
+        ("CVE-2026-55462", "fixed_in_latest")]

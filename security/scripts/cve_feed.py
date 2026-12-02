@@ -346,6 +346,43 @@ def is_historical(adv, key, open_before, fresh_versions, run_date):
     return (today - published).days > HISTORICAL_DAYS
 
 
+def has_historical(entry):
+    return any(a.get("archive_reason") == "historical"
+               for a in entry.get("archived", []))
+
+
+def settle_historical(key, entry, version, run_date):
+    """Decide an app's historical advisories with its fresh version.
+    One fixed in that version keeps its archive date and is relabelled
+    fixed_in_latest; any other one moves back to open (the historical
+    copy is removed, since only the missing version put it there).
+    Returns the reopened advisories as new-entry events."""
+    reopened, kept = [], []
+    open_ids = {a["id"] for a in entry.get("open", [])}
+    for adv in entry.get("archived", []):
+        if adv.get("archive_reason") != "historical":
+            kept.append(adv)
+            continue
+        if adv.get("fixed_in") and version_gte(version,
+                                               adv["fixed_in"]) is True:
+            adv["archive_reason"] = "fixed_in_latest"
+            adv["latest_release"] = version
+            kept.append(adv)
+            continue
+        if adv["id"] not in open_ids:
+            adv = dict(adv, status="open", archived_at=None,
+                       archive_reason=None, latest_release=version,
+                       last_seen=run_date)
+            entry.setdefault("open", []).append(adv)
+            open_ids.add(adv["id"])
+            e = dict(adv)
+            e["app_reference"] = key
+            e["reopened"] = True
+            reopened.append(e)
+    entry["archived"] = kept
+    return reopened
+
+
 def version_gte(a, b):
     """True if a >= b, False if a < b, None if unsure (leave open)."""
     c = version_cmp(a, b)
@@ -2253,7 +2290,8 @@ def main() -> int:
             repos, token, apps_by_repo, ignore, incoming, kev_by_id,
             run_date, start_index, withdrawn_ids,
             lookup_keys=(
-                {k for k, e in state["apps"].items() if e.get("open")}
+                {k for k, e in state["apps"].items()
+                 if e.get("open") or has_historical(e)}
                 | {key for (_, key) in incoming}))
         if ghsa_next_index >= len(repos):
             ghsa_next_index = 0  # full coverage achieved; wrap next run
@@ -2344,8 +2382,10 @@ def main() -> int:
     # today, and an advisory archived on it would not reopen.
     latest_checked, latest_failed, fresh_versions = 0, [], {}
     if token:
+        # Apps with a historical advisory are looked up too: once their
+        # version is known, it decides whether those stay in Past.
         need = sorted(key for key, entry in state["apps"].items()
-                      if entry.get("open"))
+                      if entry.get("open") or has_historical(entry))
         for key in need:
             app = by_key_app.get(key)
             entry = state["apps"][key]
@@ -2389,6 +2429,15 @@ def main() -> int:
     else:
         print("latest_release skipped: no GITHUB_TOKEN (safe fallback: "
               "advisories stay open)")
+
+    # Historical advisories were filed under Past only because the app's
+    # version was unknown. Once a version is known, it decides: fixed
+    # in it becomes fixed_in_latest, anything else reopens.
+    for key, version in fresh_versions.items():
+        entry = state["apps"].get(key)
+        if entry:
+            new_entries.extend(settle_historical(key, entry, version,
+                                                 run_date))
 
     archived_entries = []
     for key in remove_keys:

@@ -275,7 +275,7 @@ An open advisory moves to `archived` when:
 | `fixed_in_latest` | `latest_release >= fixed_in`. Compared semver-style; anything unparseable leaves the advisory open (safe fallback). |
 | `withdrawn` | Rejected/withdrawn upstream (NVD `vulnStatus: Rejected`, an OSV `withdrawn` field, or a GHSA `withdrawn_at`). |
 | `ignored` | The `(id, app_reference)` pair was added to `security/ignore.json`. |
-| `historical` | A GHSA-only advisory first found in this run, published more than 365 days before the run date, for an app whose latest release could not be looked up this run. The GHSA scan returns every advisory a repo has ever published, so this keeps a repo's first scan from opening years of old issues. KEV advisories and advisories already open are never archived this way. |
+| `historical` | A GHSA-only advisory first found in this run, published more than 365 days before the run date, for an app whose latest release could not be looked up this run. The GHSA scan returns every advisory a repo has ever published, so this keeps a repo's first scan from opening years of old issues. KEV advisories and advisories already open are never archived this way. Apps with a historical advisory are included in the latest-release lookup; once a version is known, an advisory fixed in it is relabelled `fixed_in_latest` and any other one reopens. |
 | `app_removed` | The app left `releases.yml`. The whole app entry moves under `removed_apps`; its open advisories are archived with this reason. |
 
 Archiving sets `status`, `archived_at` and `archive_reason` and keeps
