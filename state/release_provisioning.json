@@ -15208,346 +15208,498 @@
       "topic_id": 9005
     },
     {
+      "activated_at": "2026-12-02T06:36:35.917234+00:00",
       "app_reference": "immich-drop",
+      "category_id": 1291,
+      "discussion_topic_id": 9029,
       "groups": [
         "releases-immich-drop"
       ],
       "include_prereleases": false,
       "name": "Immich Drop",
-      "repo": "nasogaa/immich-drop"
+      "repo": "nasogaa/immich-drop",
+      "topic_id": 9028
     },
     {
+      "activated_at": "2026-12-02T06:36:42.536118+00:00",
       "app_reference": "inbucket",
+      "category_id": 1292,
+      "discussion_topic_id": 9032,
       "groups": [
         "releases-inbucket"
       ],
       "include_prereleases": false,
       "name": "Inbucket",
-      "repo": "inbucket/inbucket"
+      "repo": "inbucket/inbucket",
+      "topic_id": 9031
     },
     {
+      "activated_at": "2026-12-02T06:36:49.375305+00:00",
       "app_reference": "isponsorblocktv",
+      "category_id": 1293,
+      "discussion_topic_id": 9035,
       "groups": [
         "releases-isponsorblocktv"
       ],
       "include_prereleases": false,
       "name": "iSponsorBlockTV",
-      "repo": "dmunozv04/isponsorblocktv"
+      "repo": "dmunozv04/isponsorblocktv",
+      "topic_id": 9034
     },
     {
+      "activated_at": "2026-12-02T06:37:31.136821+00:00",
       "app_reference": "its-mytabs",
+      "category_id": 1294,
+      "discussion_topic_id": 9038,
       "groups": [
         "releases-its-mytabs"
       ],
       "include_prereleases": false,
       "name": "It's MyTabs",
-      "repo": "louislam/its-mytabs"
+      "repo": "louislam/its-mytabs",
+      "topic_id": 9037
     },
     {
+      "activated_at": "2026-12-02T06:37:37.911327+00:00",
       "app_reference": "jetlog",
+      "category_id": 1295,
+      "discussion_topic_id": 9041,
       "groups": [
         "releases-jetlog"
       ],
       "include_prereleases": false,
       "name": "Jetlog",
-      "repo": "pbogre/jetlog"
+      "repo": "pbogre/jetlog",
+      "topic_id": 9040
     },
     {
+      "activated_at": "2026-12-02T06:37:44.450373+00:00",
       "app_reference": "kill-the-newsletter",
+      "category_id": 1296,
+      "discussion_topic_id": 9044,
       "groups": [
         "releases-kill-the-newsletter"
       ],
       "include_prereleases": false,
       "name": "Kill-the-Newsletter",
-      "repo": "leafac/kill-the-newsletter"
+      "repo": "leafac/kill-the-newsletter",
+      "topic_id": 9043
     },
     {
+      "activated_at": "2026-12-02T06:37:52.147322+00:00",
       "app_reference": "kriti-images",
+      "category_id": 1297,
+      "discussion_topic_id": 9047,
       "groups": [
         "releases-kriti-images"
       ],
       "include_prereleases": false,
       "name": "Kriti Images",
-      "repo": "kritihq/kriti-images"
+      "repo": "kritihq/kriti-images",
+      "topic_id": 9046
     },
     {
+      "activated_at": "2026-12-02T06:38:33.899013+00:00",
       "app_reference": "lasuite-meet",
+      "category_id": 1298,
+      "discussion_topic_id": 9050,
       "groups": [
         "releases-lasuite-meet"
       ],
       "include_prereleases": false,
       "name": "Meet",
-      "repo": "suitenumerique/meet"
+      "repo": "suitenumerique/meet",
+      "topic_id": 9049
     },
     {
+      "activated_at": "2026-12-02T06:38:40.285261+00:00",
       "app_reference": "leed",
+      "category_id": 1299,
+      "discussion_topic_id": 9053,
       "groups": [
         "releases-leed"
       ],
       "include_prereleases": false,
       "name": "Leed",
-      "repo": "leedrss/leed"
+      "repo": "leedrss/leed",
+      "topic_id": 9052
     },
     {
+      "activated_at": "2026-12-02T06:38:46.657689+00:00",
       "app_reference": "libredesk",
+      "category_id": 1300,
+      "discussion_topic_id": 9056,
       "groups": [
         "releases-libredesk"
       ],
       "include_prereleases": false,
       "name": "Libredesk",
-      "repo": "abhinavxd/libredesk"
+      "repo": "abhinavxd/libredesk",
+      "topic_id": 9055
     },
     {
+      "activated_at": "2026-12-02T06:38:54.387813+00:00",
       "app_reference": "lightweight-music-server",
+      "category_id": 1301,
+      "discussion_topic_id": 9059,
       "groups": [
         "releases-lightweight-music-server"
       ],
       "include_prereleases": false,
       "name": "Lightweight Music Server",
-      "repo": "epoupon/lms"
+      "repo": "epoupon/lms",
+      "topic_id": 9058
     },
     {
+      "activated_at": "2026-12-02T06:39:37.276810+00:00",
       "app_reference": "luna",
+      "category_id": 1302,
+      "discussion_topic_id": 9062,
       "groups": [
         "releases-luna"
       ],
       "include_prereleases": false,
       "name": "Luna",
-      "repo": "opisek/luna"
+      "repo": "opisek/luna",
+      "topic_id": 9061
     },
     {
+      "activated_at": "2026-12-02T06:39:44.236262+00:00",
       "app_reference": "lute",
+      "category_id": 1303,
+      "discussion_topic_id": 9065,
       "groups": [
         "releases-lute"
       ],
       "include_prereleases": false,
       "name": "Lute",
-      "repo": "luteorg/lute-v3"
+      "repo": "luteorg/lute-v3",
+      "topic_id": 9064
     },
     {
+      "activated_at": "2026-12-02T06:39:51.490404+00:00",
       "app_reference": "lychee",
+      "category_id": 1304,
+      "discussion_topic_id": 9068,
       "groups": [
         "releases-lychee"
       ],
       "include_prereleases": false,
       "name": "Lychee",
-      "repo": "lycheeorg/lychee"
+      "repo": "lycheeorg/lychee",
+      "topic_id": 9067
     },
     {
+      "activated_at": "2026-12-02T06:40:32.808836+00:00",
       "app_reference": "managarr",
+      "category_id": 1305,
+      "discussion_topic_id": 9071,
       "groups": [
         "releases-managarr"
       ],
       "include_prereleases": false,
       "name": "Managarr",
-      "repo": "dark-alex-17/managarr"
+      "repo": "dark-alex-17/managarr",
+      "topic_id": 9070
     },
     {
+      "activated_at": "2026-12-02T06:40:39.494046+00:00",
       "app_reference": "mantium",
+      "category_id": 1306,
+      "discussion_topic_id": 9074,
       "groups": [
         "releases-mantium"
       ],
       "include_prereleases": false,
       "name": "Mantium",
-      "repo": "diogovalentte/mantium"
+      "repo": "diogovalentte/mantium",
+      "topic_id": 9073
     },
     {
+      "activated_at": "2026-12-02T06:40:46.186044+00:00",
       "app_reference": "mediacms",
+      "category_id": 1307,
+      "discussion_topic_id": 9077,
       "groups": [
         "releases-mediacms"
       ],
       "include_prereleases": false,
       "name": "MediaCMS",
-      "repo": "mediacms-io/mediacms"
+      "repo": "mediacms-io/mediacms",
+      "topic_id": 9076
     },
     {
+      "activated_at": "2026-12-02T06:40:54.302306+00:00",
       "app_reference": "medialytics",
+      "category_id": 1308,
+      "discussion_topic_id": 9080,
       "groups": [
         "releases-medialytics"
       ],
       "include_prereleases": false,
       "name": "Medialytics",
-      "repo": "drewpeifer/medialytics"
+      "repo": "drewpeifer/medialytics",
+      "topic_id": 9079
     },
     {
+      "activated_at": "2026-12-02T06:41:34.748710+00:00",
       "app_reference": "middleware-manager",
+      "category_id": 1309,
+      "discussion_topic_id": 9083,
       "groups": [
         "releases-middleware-manager"
       ],
       "include_prereleases": false,
       "name": "Middleware Manager",
-      "repo": "hhftechnology/middleware-manager"
+      "repo": "hhftechnology/middleware-manager",
+      "topic_id": 9082
     },
     {
+      "activated_at": "2026-12-02T06:41:41.478196+00:00",
       "app_reference": "monitarr",
+      "category_id": 1310,
+      "discussion_topic_id": 9086,
       "groups": [
         "releases-monitarr"
       ],
       "include_prereleases": false,
       "name": "Monitarr",
-      "repo": "nickshanks347/monitarr"
+      "repo": "nickshanks347/monitarr",
+      "topic_id": 9085
     },
     {
+      "activated_at": "2026-12-02T06:41:48.666861+00:00",
       "app_reference": "monitee",
+      "category_id": 1311,
+      "discussion_topic_id": 9089,
       "groups": [
         "releases-monitee"
       ],
       "include_prereleases": false,
       "name": "Monitee",
-      "repo": "krillsson/monitee-agent"
+      "repo": "krillsson/monitee-agent",
+      "topic_id": 9088
     },
     {
+      "activated_at": "2026-12-02T06:41:56.657211+00:00",
       "app_reference": "mox",
+      "category_id": 1312,
+      "discussion_topic_id": 9092,
       "groups": [
         "releases-mox"
       ],
       "include_prereleases": false,
       "name": "Mox",
-      "repo": "mjl-/mox"
+      "repo": "mjl-/mox",
+      "topic_id": 9091
     },
     {
+      "activated_at": "2026-12-02T06:42:37.891880+00:00",
       "app_reference": "mybibliotecha",
+      "category_id": 1313,
+      "discussion_topic_id": 9095,
       "groups": [
         "releases-mybibliotecha"
       ],
       "include_prereleases": false,
       "name": "MyBibliotheca",
-      "repo": "pickles4evaaaa/mybibliotheca"
+      "repo": "pickles4evaaaa/mybibliotheca",
+      "topic_id": 9094
     },
     {
+      "activated_at": "2026-12-02T06:42:44.884819+00:00",
       "app_reference": "mydia",
+      "category_id": 1314,
+      "discussion_topic_id": 9098,
       "groups": [
         "releases-mydia"
       ],
       "include_prereleases": false,
       "name": "Mydia",
-      "repo": "getmydia/mydia"
+      "repo": "getmydia/mydia",
+      "topic_id": 9097
     },
     {
+      "activated_at": "2026-12-02T06:42:51.776684+00:00",
       "app_reference": "nginx-proxy",
+      "category_id": 1315,
+      "discussion_topic_id": 9101,
       "groups": [
         "releases-nginx-proxy"
       ],
       "include_prereleases": false,
       "name": "nginx-proxy",
-      "repo": "nginx-proxy/nginx-proxy"
+      "repo": "nginx-proxy/nginx-proxy",
+      "topic_id": 9100
     },
     {
+      "activated_at": "2026-12-02T06:42:59.073004+00:00",
       "app_reference": "novus-mail",
+      "category_id": 1316,
+      "discussion_topic_id": 9104,
       "groups": [
         "releases-novus-mail"
       ],
       "include_prereleases": false,
       "name": "Nortix Mail",
-      "repo": "zhoros/nortixmail"
+      "repo": "zhoros/nortixmail",
+      "topic_id": 9103
     },
     {
+      "activated_at": "2026-12-02T06:43:39.740305+00:00",
       "app_reference": "obskurnee",
+      "category_id": 1317,
+      "discussion_topic_id": 9107,
       "groups": [
         "releases-obskurnee"
       ],
       "include_prereleases": false,
       "name": "Obskurnee",
-      "repo": "zblesk/obskurnee"
+      "repo": "zblesk/obskurnee",
+      "topic_id": 9106
     },
     {
+      "activated_at": "2026-12-02T06:43:47.292197+00:00",
       "app_reference": "octo-fiesta",
+      "category_id": 1318,
+      "discussion_topic_id": 9110,
       "groups": [
         "releases-octo-fiesta"
       ],
       "include_prereleases": false,
       "name": "Octo-Fiesta",
-      "repo": "v1ck3s/octo-fiesta"
+      "repo": "v1ck3s/octo-fiesta",
+      "topic_id": 9109
     },
     {
+      "activated_at": "2026-12-02T06:43:53.800910+00:00",
       "app_reference": "omoide",
+      "category_id": 1319,
+      "discussion_topic_id": 9113,
       "groups": [
         "releases-omoide"
       ],
       "include_prereleases": false,
       "name": "Omoide",
-      "repo": "einaeffchen/omoide"
+      "repo": "einaeffchen/omoide",
+      "topic_id": 9112
     },
     {
+      "activated_at": "2026-12-02T06:44:35.157539+00:00",
       "app_reference": "open-web-analytics",
+      "category_id": 1320,
+      "discussion_topic_id": 9116,
       "groups": [
         "releases-open-web-analytics"
       ],
       "include_prereleases": false,
       "name": "Open Web Analytics",
-      "repo": "open-web-analytics/open-web-analytics"
+      "repo": "open-web-analytics/open-web-analytics",
+      "topic_id": 9115
     },
     {
+      "activated_at": "2026-12-02T06:44:42.853334+00:00",
       "app_reference": "pad-ws",
+      "category_id": 1321,
+      "discussion_topic_id": 9119,
       "groups": [
         "releases-pad-ws"
       ],
       "include_prereleases": false,
       "name": "pad.ws",
-      "repo": "coderamp-labs/pad.ws"
+      "repo": "coderamp-labs/pad.ws",
+      "topic_id": 9118
     },
     {
+      "activated_at": "2026-12-02T06:44:49.071949+00:00",
       "app_reference": "patchpanda",
+      "category_id": 1322,
+      "discussion_topic_id": 9122,
       "groups": [
         "releases-patchpanda"
       ],
       "include_prereleases": false,
       "name": "PatchPanda",
-      "repo": "dkorecko/patchpanda"
+      "repo": "dkorecko/patchpanda",
+      "topic_id": 9121
     },
     {
+      "activated_at": "2026-12-02T06:44:55.557633+00:00",
       "app_reference": "pgweb",
+      "category_id": 1323,
+      "discussion_topic_id": 9125,
       "groups": [
         "releases-pgweb"
       ],
       "include_prereleases": false,
       "name": "pgweb",
-      "repo": "sosedoff/pgweb"
+      "repo": "sosedoff/pgweb",
+      "topic_id": 9124
     },
     {
+      "activated_at": "2026-12-02T06:45:36.759607+00:00",
       "app_reference": "polaris-game-streaming",
+      "category_id": 1324,
+      "discussion_topic_id": 9128,
       "groups": [
         "releases-polaris-game-streaming"
       ],
       "include_prereleases": false,
       "name": "Polaris Game Streaming",
-      "repo": "papi-ux/polaris"
+      "repo": "papi-ux/polaris",
+      "topic_id": 9127
     },
     {
+      "activated_at": "2026-12-02T06:45:45.273467+00:00",
       "app_reference": "portall",
+      "category_id": 1325,
+      "discussion_topic_id": 9131,
       "groups": [
         "releases-portall"
       ],
       "include_prereleases": false,
       "name": "Portall",
-      "repo": "need4swede/portall"
+      "repo": "need4swede/portall",
+      "topic_id": 9130
     },
     {
+      "activated_at": "2026-12-02T06:45:51.491341+00:00",
       "app_reference": "portchecker",
+      "category_id": 1326,
+      "discussion_topic_id": 9134,
       "groups": [
         "releases-portchecker"
       ],
       "include_prereleases": false,
       "name": "PortChecker",
-      "repo": "dsgnr/portchecker.io"
+      "repo": "dsgnr/portchecker.io",
+      "topic_id": 9133
     },
     {
+      "activated_at": "2026-12-02T06:46:00.007186+00:00",
       "app_reference": "properdocs",
+      "category_id": 1327,
+      "discussion_topic_id": 9137,
       "groups": [
         "releases-properdocs"
       ],
       "include_prereleases": false,
       "name": "ProperDocs",
-      "repo": "properdocs/properdocs"
+      "repo": "properdocs/properdocs",
+      "topic_id": 9136
     },
     {
+      "activated_at": "2026-12-02T06:46:41.309756+00:00",
       "app_reference": "py-medusa",
+      "category_id": 1328,
+      "discussion_topic_id": 9140,
       "groups": [
         "releases-py-medusa"
       ],
       "include_prereleases": false,
       "name": "PyMedusa",
-      "repo": "pymedusa/medusa"
+      "repo": "pymedusa/medusa",
+      "topic_id": 9139
     },
     {
       "app_reference": "rangarr",
