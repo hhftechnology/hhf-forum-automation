@@ -1,0 +1,109 @@
+"""GitLab and Forgejo/Gitea release sources next to GitHub."""
+import httpx
+import pytest
+
+from hhf import release_feed as rf
+from hhf.sources import releases
+
+
+def response(url, rows, next_page=None):
+    headers = {"link": f'<{url}?page={next_page}>; rel="next"'} if next_page else {}
+    return httpx.Response(200, json=rows, headers=headers, request=httpx.Request("GET", url))
+
+
+@pytest.mark.parametrize("repo,kind", [
+    ("owner/name", "github"),
+    ("codeberg.org/readeck/readeck", "forgejo"),
+    ("lavaforge.org/spotizerr/spotizerr", "forgejo"),
+    ("gitlab.com/rtraceio/web/flink", "gitlab"),
+    ("framagit.org/les/gancio", "gitlab"),
+])
+def test_forge_accepts_allowlisted_hosts(repo, kind):
+    assert releases.forge(repo)[0] == kind
+
+
+@pytest.mark.parametrize("repo", [
+    "evil.example/a/b",             # not allowlisted
+    "codeberg.org/a/b/c",           # Forgejo has no subgroups
+    "gitlab.com/a",                 # no project
+    "framagit.org/../admin",        # traversal
+    "codeberg.org/a/..",
+    "git.sr.ht/~user/repo",         # no releases API
+    None,
+])
+def test_forge_rejects_everything_else(repo):
+    assert not releases.valid_repo(repo)
+
+
+def test_links_follow_the_forge():
+    assert releases.releases_url("o/r") == "https://github.com/o/r/releases"
+    assert releases.releases_url("gitlab.com/g/s/p") == "https://gitlab.com/g/s/p/-/releases"
+    assert releases.releases_url("codeberg.org/o/r") == "https://codeberg.org/o/r/releases"
+    assert "(https://codeberg.org/o/r/releases)" in rf.topic_text("codeberg.org/o/r", [])
+    assert "(https://framagit.org/g/p)" in rf.discussion_text("framagit.org/g/p", [])
+
+
+def test_short_titles_name_the_right_forge():
+    assert rf._title({"repo": "o/r"}) == "o/r releases on GitHub"
+    assert rf._title({"repo": "codeberg.org/o/readeck"}) == "codeberg.org/o/readeck releases"
+
+
+def test_gitlab_pages_skips_upcoming_and_normalises(monkeypatch):
+    calls = []
+
+    def get(url, params=None, **kwargs):
+        calls.append((url, params["page"]))
+        if params["page"] == 1:
+            return response(url, [
+                {"tag_name": "v3", "name": "Soon", "upcoming_release": True, "released_at": "2099-01-01T00:00:00Z"},
+                {"tag_name": "v2", "name": "Two", "description": "notes", "released_at": "2026-11-05T15:20:56.824+01:00",
+                 "_links": {"self": "https://framagit.org/g/p/-/releases/v2"}},
+            ], next_page=2)
+        return response(url, [{"tag_name": "v1", "released_at": "2026-01-01T00:00:00Z",
+                               "_links": {"self": "https://evil.example/x"}}])
+
+    monkeypatch.setattr(releases.httpx, "get", get)
+    rows = releases.latest("framagit.org/g/p")
+    assert calls == [("https://framagit.org/api/v4/projects/g%2Fp/releases", 1),
+                     ("https://framagit.org/api/v4/projects/g%2Fp/releases", 2)]
+    assert [r["tag"] for r in rows] == ["v2", "v1"]
+    assert rows[0] == {"repo": "framagit.org/g/p", "tag": "v2", "name": "Two",
+                       "url": "https://framagit.org/g/p/-/releases/v2", "published_at": "2026-11-05T14:20:56Z",
+                       "prerelease": False, "body": "notes"}
+    assert "id" not in rows[0]  # the tag is the identity
+    assert rows[1]["url"] == "https://framagit.org/g/p/-/releases/v1"  # off-host link replaced
+
+
+def test_forgejo_skips_drafts_and_stops_on_empty_page(monkeypatch):
+    def get(url, params=None, **kwargs):
+        assert url == "https://codeberg.org/api/v1/repos/o/r/releases" and params["limit"] == 50
+        if params["page"] == 1:
+            return response(url, [
+                {"id": 9, "tag_name": "v2", "draft": True},
+                {"id": 8, "tag_name": "v1", "name": "", "prerelease": True, "html_url": "https://codeberg.org/o/r/releases/tag/v1",
+                 "published_at": "2026-11-21T17:42:45+01:00", "body": "b"},
+            ], next_page=2)
+        return response(url, [], next_page=3)
+
+    monkeypatch.setattr(releases.httpx, "get", get)
+    assert releases.latest("codeberg.org/o/r") == [
+        {"repo": "codeberg.org/o/r", "id": 8, "tag": "v1", "name": "v1", "url": "https://codeberg.org/o/r/releases/tag/v1",
+         "published_at": "2026-11-21T16:42:45Z", "prerelease": True, "body": "b"}]
+
+
+def test_forge_failures_and_rate_limits(monkeypatch):
+    monkeypatch.setattr(releases.httpx, "get", lambda url, **kw: httpx.Response(403, request=httpx.Request("GET", url)))
+    with pytest.raises(releases.ReleaseFetchError, match="Codeberg releases unavailable"):
+        releases.latest("codeberg.org/o/r")
+    monkeypatch.setattr(releases.httpx, "get",
+                        lambda url, **kw: httpx.Response(429, headers={"retry-after": "120"}, request=httpx.Request("GET", url)))
+    with pytest.raises(releases.ReleaseRateLimit, match="framagit.org rate limit"):
+        releases.latest("framagit.org/g/p")
+
+
+def test_validate_accepts_forge_entries_and_rejects_unknown_hosts():
+    entry = {"repo": "codeberg.org/readeck/readeck", "name": "Readeck", "groups": ["releases-readeck"],
+             "app_reference": "readeck"}
+    rf.validate([entry])
+    with pytest.raises(ValueError, match="invalid release repo"):
+        rf.validate([{**entry, "repo": "evil.example/readeck/readeck"}])

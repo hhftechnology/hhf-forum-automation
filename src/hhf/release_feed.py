@@ -1,4 +1,5 @@
-"""Post new GitHub releases of watched repos as replies in pinned, closed forum topics.
+"""Post new releases of watched repos (GitHub, or an allowlisted GitLab or Forgejo host; see
+sources/releases.py) as replies in pinned, closed forum topics.
 
 Config: config/releases.yml. State: state/releases.json ({"last": {key: last posted tag}}, see key()).
 Auth for the forum comes from DISCOURSE_URL / DISCOURSE_API_KEY (the key's user must be staff/bot:
@@ -98,12 +99,14 @@ def _parent(e: dict) -> str:
 
 # Discourse refuses a title with fewer distinct characters than title_min_entropy (10 by
 # default): "Title seems unclear, most of the words contain the same letters over and over?".
-# "sonarr/sonarr releases" has 9, so such titles get " on GitHub".
+# "sonarr/sonarr releases" has 9, so such titles get " on GitHub" (or the repo's own forge).
 TITLE_MIN_DISTINCT = 10
 
 
-def _clear(title: str) -> str:
-    return title if len(set(title.strip())) >= TITLE_MIN_DISTINCT else f"{title} on GitHub"
+def _clear(title: str, repo: str | None = None) -> str:
+    if len(set(title.strip())) >= TITLE_MIN_DISTINCT:
+        return title
+    return f"{title} on {releases.forge_name(repo) if repo and releases.valid_repo(repo) else 'GitHub'}"
 
 
 def _channel(e: dict) -> str:
@@ -113,7 +116,7 @@ def _channel(e: dict) -> str:
 
 
 def _title(e: dict) -> str:
-    return _clear(f"{_channel(e)} releases")
+    return _clear(f"{_channel(e)} releases", e.get("repo"))
 
 
 def _plain(text: str) -> str:
@@ -174,7 +177,7 @@ def validate(entries: list[dict], *, require_icon: bool = True) -> None:
     for e in entries:
         if not isinstance(e, dict):
             raise ValueError("release entries must be objects")
-        if not isinstance(e.get("repo"), str) or not re.fullmatch(r"[A-Za-z0-9-]{1,39}/[A-Za-z0-9_.-]{1,100}", e["repo"]):
+        if not releases.valid_repo(e.get("repo")):
             raise ValueError(f"invalid release repo {e.get('repo')!r}")
         if e.get("name") is not None and (not isinstance(e["name"], str) or not e["name"].strip() or len(e["name"]) > 120):
             raise ValueError(f"invalid name in {key(e)}")
@@ -354,7 +357,7 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
             existing = client.release_urls(e["topic_id"]) if pending and not dry_run and hasattr(client, "release_urls") else set()
         except releases.ReleaseRateLimit:
             deferred = True
-            print(f"GitHub rate limit at {repo}; continuing next scheduled run")
+            print(f"{releases.forge_name(e['repo'])} rate limit at {repo}; continuing next scheduled run")
             break
         except DeadlineReached:
             deferred = True  # the cursor stays on this repository
@@ -422,7 +425,7 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
 
 
 def topic_text(repo: str, groups: list[str]) -> str:
-    text = f"New releases of [{repo}](https://github.com/{repo}/releases) are posted here automatically."
+    text = f"New releases of [{repo}]({releases.releases_url(repo)}) are posted here automatically."
     if groups:
         links = " or ".join(f"[@{g}](/g/{g})" for g in groups)
         text += f"\n\nJoin {links} to get a DM and a bell for every release."
@@ -430,14 +433,14 @@ def topic_text(repo: str, groups: list[str]) -> str:
 
 
 def discussion_text(repo: str, groups: list[str]) -> str:
-    text = f"Discuss [{repo}](https://github.com/{repo}) and share how you use it."
+    text = f"Discuss [{repo}]({releases.web_url(repo)}) and share how you use it."
     if groups:
         text += f"\n\nJoin [@{groups[0]}](/g/{groups[0]}) for release notifications."
     return text
 
 
 def discussion_title(entry: dict) -> str:
-    return _clear(f"{_channel(entry)} discussion")
+    return _clear(f"{_channel(entry)} discussion", entry.get("repo"))
 
 
 def _icon_url(url: str, entry_key: str) -> str:
@@ -670,7 +673,7 @@ def _describe(exc: Exception) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Post new GitHub releases to the forum")
+    ap = argparse.ArgumentParser(description="Post new upstream releases to the forum")
     ap.add_argument("--dry-run", action="store_true", help="print planned actions, write nothing")
     ap.add_argument("--bootstrap", action="store_true", help="provision missing channels and exit")
     ap.add_argument("--validate-only", action="store_true", help="validate config and saved mapping without credentials")

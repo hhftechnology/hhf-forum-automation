@@ -1,10 +1,31 @@
-"""GitHub releases of a repo (REST /repos/{repo}/releases). GITHUB_TOKEN is optional."""
+"""Releases of a watched repository, newest first.
+
+A repo is either "owner/name" (GitHub, REST /repos/{repo}/releases, GITHUB_TOKEN optional) or
+"<host>/<path>" on one of the allowlisted GitLab or Forgejo/Gitea hosts below. The host list is
+fixed on purpose: the feed only ever calls forges someone reviewed, never a host taken from data.
+The catalogue plugin's ReleaseRepository keeps the same list.
+"""
 from __future__ import annotations
 
 import os
+import re
 import time
+from datetime import datetime, timezone
+from urllib.parse import quote
 
 import httpx
+
+GITLAB_HOSTS = frozenset({"gitlab.com", "framagit.org"})
+FORGEJO_HOSTS = frozenset({
+    "codeberg.org", "akkoma.dev", "gitea.baerentsen.space", "forgejo.isvery.ninja", "lavaforge.org",
+})
+
+_SEGMENT = r"(?!\.{1,2}(?:/|$))[A-Za-z0-9_.-]{1,100}"
+GITHUB_REPO = re.compile(r"[A-Za-z0-9-]{1,39}/[A-Za-z0-9_.-]{1,100}")
+# GitLab nests groups (gitlab.com/group/subgroup/project); Forgejo is always owner/name.
+GITLAB_PATH = re.compile(rf"{_SEGMENT}(?:/{_SEGMENT}){{1,5}}")
+FORGEJO_PATH = re.compile(rf"{_SEGMENT}/{_SEGMENT}")
+
 
 class ReleaseFetchError(RuntimeError):
     pass
@@ -14,40 +35,156 @@ class ReleaseRateLimit(ReleaseFetchError):
     pass
 
 
-def latest(repo: str, per_page: int = 100) -> list[dict]:
-    """Read all release pages. Failure is distinct from a repository with no releases."""
+def forge(repo: str) -> tuple[str, str, str]:
+    """(kind, host, path) for a valid repo; ValueError otherwise."""
+    if not isinstance(repo, str):
+        raise ValueError("repo must be a string")
+    if GITHUB_REPO.fullmatch(repo):
+        return "github", "github.com", repo
+    host, _, path = repo.partition("/")
+    if host in GITLAB_HOSTS and GITLAB_PATH.fullmatch(path):
+        return "gitlab", host, path
+    if host in FORGEJO_HOSTS and FORGEJO_PATH.fullmatch(path):
+        return "forgejo", host, path
+    raise ValueError(f"unsupported release repo {repo!r}")
+
+
+def valid_repo(repo) -> bool:
+    try:
+        forge(repo)
+        return True
+    except ValueError:
+        return False
+
+
+def web_url(repo: str) -> str:
+    _, host, path = forge(repo)
+    return f"https://{host}/{path}"
+
+
+def releases_url(repo: str) -> str:
+    return web_url(repo) + ("/-/releases" if forge(repo)[0] == "gitlab" else "/releases")
+
+
+def forge_name(repo: str) -> str:
+    """"GitHub", "GitLab", "Codeberg", or the host of another allowlisted forge."""
+    _, host, _ = forge(repo)
+    return {"github.com": "GitHub", "gitlab.com": "GitLab", "codeberg.org": "Codeberg"}.get(host, host)
+
+
+def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
+    for attempt in range(5):
+        r = httpx.get(url, params=params, headers=headers, timeout=20.0)
+        limited = r.status_code == 429 or (r.status_code == 403 and
+                  ("retry-after" in r.headers or r.headers.get("x-ratelimit-remaining") == "0"))
+        if not limited:
+            r.raise_for_status()
+            return r
+        if attempt == 4:
+            break
+        delay = max(float(r.headers.get("retry-after", 2 ** attempt)),
+                    float(r.headers.get("x-ratelimit-reset", 0)) - time.time(), 0)
+        if delay > 60:
+            break
+        time.sleep(delay)
+    raise ReleaseRateLimit(f"{label}; resume later")
+
+
+def _utc(value) -> str | None:
+    """GitHub-style "YYYY-MM-DDTHH:MM:SSZ": GitLab and Forgejo send offsets and fractions, and the
+    feed compares these strings with each other and with activated_at."""
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        moment = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    return moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _list(r: httpx.Response) -> list:
+    rows = r.json()
+    if not isinstance(rows, list):
+        raise ValueError("invalid release list")
+    return rows
+
+
+def _github(repo: str, per_page: int) -> list[dict]:
     headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
-    result = []
-    page = 1
+    result, page = [], 1
+    while True:
+        r = _get(f"https://api.github.com/repos/{repo}/releases", {"per_page": per_page, "page": page},
+                 headers, f"GitHub rate limit for {repo}")
+        result.extend({"repo": repo, "id": x["id"], "tag": x.get("tag_name"),
+                       "name": x.get("name") or x.get("tag_name"), "url": x["html_url"],
+                       "published_at": x.get("published_at"), "prerelease": bool(x.get("prerelease")),
+                       "body": x.get("body") or ""} for x in _list(r) if not x.get("draft"))
+        if not r.links.get("next"):
+            return result
+        page += 1
+
+
+def _gitlab(repo: str, host: str, path: str, per_page: int) -> list[dict]:
+    # GitLab releases carry no id and no pre-release flag: the tag is the identity, and an
+    # "upcoming" release (released_at in the future) is not out yet.
+    url = f"https://{host}/api/v4/projects/{quote(path, safe='')}/releases"
+    result, page = [], 1
+    while True:
+        r = _get(url, {"per_page": min(per_page, 100), "page": page, "order_by": "released_at", "sort": "desc"},
+                 {"Accept": "application/json"}, f"{host} rate limit for {repo}")
+        for x in _list(r):
+            tag = x.get("tag_name")
+            if x.get("upcoming_release") or not tag:
+                continue
+            link = (x.get("_links") or {}).get("self")
+            if not (isinstance(link, str) and link.startswith(f"https://{host}/")):
+                link = f"{releases_url(repo)}/{quote(tag, safe='')}"
+            result.append({"repo": repo, "tag": tag, "name": x.get("name") or tag, "url": link,
+                           "published_at": _utc(x.get("released_at") or x.get("created_at")), "prerelease": False,
+                           "body": x.get("description") or ""})
+        if not r.links.get("next"):
+            return result
+        page += 1
+
+
+def _forgejo(repo: str, host: str, path: str, per_page: int) -> list[dict]:
+    url = f"https://{host}/api/v1/repos/{path}/releases"
+    result, page = [], 1
+    while True:
+        # Codeberg serves at most 50 items a page.
+        r = _get(url, {"limit": min(per_page, 50), "page": page}, {"Accept": "application/json"},
+                 f"{host} rate limit for {repo}")
+        rows = _list(r)
+        for x in rows:
+            tag = x.get("tag_name")
+            if x.get("draft") or not tag:
+                continue
+            link = x.get("html_url")
+            if not (isinstance(link, str) and link.startswith(f"https://{host}/")):
+                link = f"{releases_url(repo)}/tag/{quote(tag, safe='')}"
+            result.append({"repo": repo, "id": x["id"], "tag": tag, "name": x.get("name") or tag, "url": link,
+                           "published_at": _utc(x.get("published_at") or x.get("created_at")),
+                           "prerelease": bool(x.get("prerelease")), "body": x.get("body") or ""})
+        if not rows or not r.links.get("next"):
+            return result
+        page += 1
+
+
+def latest(repo: str, per_page: int = 100) -> list[dict]:
+    """Read all release pages. Failure is distinct from a repository with no releases."""
+    kind, host, path = forge(repo)
     try:
-        while True:
-            for attempt in range(5):
-                r = httpx.get(f"https://api.github.com/repos/{repo}/releases", params={"per_page": per_page, "page": page},
-                              headers=headers, timeout=20.0)
-                limited = r.status_code == 429 or (r.status_code == 403 and
-                          ("retry-after" in r.headers or r.headers.get("x-ratelimit-remaining") == "0"))
-                if not limited:
-                    break
-                if attempt == 4:
-                    raise ReleaseRateLimit(f"GitHub rate limit for {repo}; resume later")
-                delay = max(float(r.headers.get("retry-after", 2 ** attempt)),
-                            float(r.headers.get("x-ratelimit-reset", 0)) - time.time(), 0)
-                if delay > 60:
-                    raise ReleaseRateLimit(f"GitHub rate limit for {repo}; resume later")
-                time.sleep(delay)
-            r.raise_for_status()
-            rows = r.json()
-            if not isinstance(rows, list):
-                raise ValueError("invalid release list")
-            result.extend({"repo": repo, "id": x["id"], "tag": x.get("tag_name"),
-                           "name": x.get("name") or x.get("tag_name"), "url": x["html_url"],
-                           "published_at": x.get("published_at"), "prerelease": bool(x.get("prerelease")),
-                           "body": x.get("body") or ""} for x in rows if not x.get("draft"))
-            if not r.links.get("next"):
-                return result
-            page += 1
+        if kind == "github":
+            return _github(repo, per_page)
+        if kind == "gitlab":
+            return _gitlab(repo, host, path, per_page)
+        return _forgejo(repo, host, path, per_page)
+    except ReleaseRateLimit:
+        raise
     except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
-        raise ReleaseFetchError(f"GitHub releases unavailable for {repo}: {type(exc).__name__}") from None
+        raise ReleaseFetchError(f"{forge_name(repo)} releases unavailable for {repo}: {type(exc).__name__}") from None
