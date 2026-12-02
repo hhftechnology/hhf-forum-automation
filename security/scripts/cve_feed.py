@@ -319,6 +319,33 @@ def version_cmp(a, b):
     return _cmp_pre(prea, preb)
 
 
+# A GHSA advisory first found more than this many days after it was
+# published is history, not news, when the app's version is unknown.
+HISTORICAL_DAYS = 365
+
+
+def is_historical(adv, key, open_before, fresh_versions, run_date):
+    """True for a GitHub advisory that enters the feed this run, was
+    published more than HISTORICAL_DAYS before the run date, and belongs
+    to an app whose latest release could not be looked up this run. The
+    GHSA scan returns every advisory a repo ever published, so the first
+    scan of a repo would otherwise open years of fixed issues. With a
+    version, fixed_in_latest decides instead. Advisories already open,
+    known exploited (KEV) or with no publication date stay open; age
+    alone never archives an advisory that is already in the feed."""
+    if adv.get("source") != "ghsa" or adv.get("kev"):
+        return False
+    if (adv["id"], key) in open_before or fresh_versions.get(key):
+        return False
+    try:
+        published = datetime.strptime(adv.get("published") or "",
+                                      "%Y-%m-%d").date()
+        today = datetime.strptime(run_date, "%Y-%m-%d").date()
+    except ValueError:
+        return False
+    return (today - published).days > HISTORICAL_DAYS
+
+
 def version_gte(a, b):
     """True if a >= b, False if a < b, None if unsure (leave open)."""
     c = version_cmp(a, b)
@@ -2243,6 +2270,11 @@ def main() -> int:
         print("GHSA skipped: no GITHUB_TOKEN (populated by the first "
               "scheduled run)")
 
+    # Pairs open before this run's intake: the historical rule below
+    # applies only to advisories entering the feed for the first time.
+    open_before = {(adv["id"], key) for key, entry in state["apps"].items()
+                   for adv in entry.get("open", [])}
+
     # ---- merge intake into state ----
     new_entries = list(restored_new)
     for (cid, key), adv in sorted(incoming.items()):
@@ -2380,10 +2412,12 @@ def main() -> int:
                 reason = "ignored"
             elif adv["id"] in withdrawn_ids:
                 reason = "withdrawn"
-            elif adv.get("fixed_in") and fresh_versions.get(key):
-                if version_gte(fresh_versions[key],
-                               adv["fixed_in"]) is True:
-                    reason = "fixed_in_latest"
+            elif adv.get("fixed_in") and fresh_versions.get(key) and \
+                    version_gte(fresh_versions[key], adv["fixed_in"]) is True:
+                reason = "fixed_in_latest"
+            elif is_historical(adv, key, open_before, fresh_versions,
+                               run_date):
+                reason = "historical"
             if reason:
                 adv["status"] = "archived"
                 adv["archived_at"] = run_date

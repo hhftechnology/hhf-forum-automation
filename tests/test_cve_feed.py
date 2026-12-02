@@ -211,3 +211,62 @@ def test_ghsa_scan_stops_while_latest_release_lookups_still_fit(monkeypatch):
     left = cve.GH_REQUEST_LIMIT - cve.GH_API_REQUESTS["count"]
     assert left >= cve.LOOKUP_COST * len(lookups)
     assert lookups == {"already-open"} | {f"r{i}" for i in range(scanned)}
+
+
+def _ghsa(published, **kw):
+    return dict({"id": "GHSA-x", "source": "ghsa", "published": published,
+                 "kev": False}, **kw)
+
+
+def test_old_ghsa_found_for_the_first_time_without_a_version_is_historical():
+    run = "2026-12-01"
+    assert cve.is_historical(_ghsa("2024-03-01"), "app", set(), {}, run)
+    # Recent, or known exploited: stays open.
+    assert not cve.is_historical(_ghsa("2026-06-01"), "app", set(), {}, run)
+    assert not cve.is_historical(_ghsa("2024-03-01", kev=True), "app",
+                                 set(), {}, run)
+    # Already open before this run: age alone never archives it.
+    assert not cve.is_historical(_ghsa("2024-03-01"), "app",
+                                 {("GHSA-x", "app")}, {}, run)
+    # A version was found: fixed_in_latest decides instead.
+    assert not cve.is_historical(_ghsa("2024-03-01"), "app", set(),
+                                 {"app": "2.0.0"}, run)
+    # Other sources and missing dates stay open.
+    assert not cve.is_historical(_ghsa("2024-03-01", source="nvd"), "app",
+                                 set(), {}, run)
+    assert not cve.is_historical(_ghsa(""), "app", set(), {}, run)
+
+
+def test_first_ghsa_scan_files_old_advisories_under_past(monkeypatch, tmp_path):
+    import json
+    import sys
+    root = _feed_root(tmp_path, "8.8.3")
+
+    def old(adv_id, published, fixed_in):
+        return cve.new_advisory(
+            adv_id=adv_id, aliases=[], source="ghsa", confidence="ghsa",
+            severity="HIGH", score=7.5, kev=False, title="t", summary="s",
+            affected="<", fixed_in=fixed_in, latest_release=None,
+            workaround=None, links=[], published=published,
+            first_seen="2026-12-01", references={})
+
+    def fake_scan(repos, token, apps_by_repo, ignore, incoming, *a, **k):
+        incoming[("GHSA-old", "snipe-it")] = old("GHSA-old", "2022-05-01", None)
+        incoming[("GHSA-new", "snipe-it")] = old("GHSA-new", "2026-11-20", None)
+        return 2, None, len(repos), len(repos), False, 0
+
+    monkeypatch.setattr(cve, "scan_ghsa", fake_scan)
+    monkeypatch.setenv("GITHUB_TOKEN", "t")
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    monkeypatch.setattr(cve, "fetch_latest_release",
+                        lambda *a, **k: (None, "http_403"))
+    monkeypatch.setattr(sys, "argv", [
+        "cve_feed", "--root", str(root), "--from-file", str(root / "nvd.json"),
+        "--date", "2026-12-01", "--no-kev", "--no-osv"])
+    cve.main()
+    entry = json.loads((root / "security" / "latest.json").read_text())[
+        "apps"]["snipe-it"]
+    assert sorted(a["id"] for a in entry["open"]) == [
+        "CVE-2026-55462", "GHSA-new"]
+    assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
+        ("GHSA-old", "historical")]
