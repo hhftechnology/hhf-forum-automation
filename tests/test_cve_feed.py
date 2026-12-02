@@ -181,3 +181,33 @@ def test_skipped_lookup_records_its_reason_on_the_app(monkeypatch, tmp_path):
     assert entry["latest_release_error"] == "budget"
     assert entry["latest_release"] == "8.8.3"
     assert [a["id"] for a in entry["open"]] == ["CVE-2026-55462"]
+
+
+def test_ghsa_scan_stops_while_latest_release_lookups_still_fit(monkeypatch):
+    # Each repo returns one advisory, so each adds an app to look up.
+    monkeypatch.setitem(cve.GH_API_REQUESTS, "count", 0)
+    monkeypatch.setattr(cve, "GH_REQUEST_LIMIT", 40)
+    monkeypatch.setattr(cve, "GHSA_REQUEST_BUDGET", 1000)
+
+    def fake_ghsa(owner, slug, token):
+        cve.GH_API_REQUESTS["count"] += 1
+        return [{"ghsa_id": f"GHSA-{slug}", "state": "published"}], None
+
+    monkeypatch.setattr(cve, "fetch_ghsa", fake_ghsa)
+    monkeypatch.setattr(cve, "fetch_repo_private",
+                        lambda *a: cve.GH_API_REQUESTS.update(
+                            count=cve.GH_API_REQUESTS["count"] + 1) or False)
+    monkeypatch.setattr(cve, "ghsa_to_advisory", lambda item, *a: dict(item))
+    repos = [("o", f"r{i}") for i in range(20)]
+    apps = {f"o/r{i}": [{"app_reference": f"r{i}"}] for i in range(20)}
+    lookups = {"already-open"}
+    incoming = {}
+    _, _, next_index, scanned, budget_hit, _ = cve.scan_ghsa(
+        repos, "t", apps, set(), incoming, {}, "2026-12-01", 0, set(),
+        lookup_keys=lookups)
+    assert budget_hit is True
+    assert next_index == scanned < len(repos)
+    # What is left covers a lookup for every app with advisories.
+    left = cve.GH_REQUEST_LIMIT - cve.GH_API_REQUESTS["count"]
+    assert left >= cve.LOOKUP_COST * len(lookups)
+    assert lookups == {"already-open"} | {f"r{i}" for i in range(scanned)}

@@ -908,10 +908,16 @@ def fetch_osv_vuln(vuln_id, timeout=60):
 
 
 # GitHub REST requests made this run (GHSA scan + latest-release checks
-# share the Actions token's 1,000/hour quota). The GHSA scan stops
-# before the budget so the release check still has headroom.
+# share the Actions token's 1,000/hour quota). The GHSA scan stops at
+# its own budget, and earlier when the latest-release check would no
+# longer fit: every app with an open advisory needs its version, or a
+# fixed advisory stays open.
 GH_API_REQUESTS = {"count": 0}
 GHSA_REQUEST_BUDGET = 800
+# Requests one latest-release lookup may cost (release, then tags).
+LOOKUP_COST = 2
+# Headroom for one more GHSA repo: advisory pages and a visibility check.
+GHSA_REPO_HEADROOM = 10
 # The Actions token's hourly REST quota. The latest-release check
 # stops one request short of it (a tag fallback costs a second call).
 GH_REQUEST_LIMIT = 1000
@@ -1772,7 +1778,7 @@ def save_ghsa_state(sec, state):
 
 
 def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
-              run_date, start_index, withdrawn_ids):
+              run_date, start_index, withdrawn_ids, lookup_keys=None):
     """Scan repos[start_index:] for GHSA advisories, resuming from a
     saved cursor. Returns (count, error, next_index, repos_scanned,
     budget_hit, private_skipped).
@@ -1797,9 +1803,15 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
     ghsa_error = None
     budget_hit = False
     private_skipped = 0
+    # Apps whose latest release this run must look up after the scan.
+    # The set grows as repos return advisories, and the scan stops while
+    # their lookups still fit under GH_REQUEST_LIMIT.
+    lookup_keys = set() if lookup_keys is None else lookup_keys
     idx = start_index
     while idx < len(repos):
-        if GH_API_REQUESTS["count"] >= GHSA_REQUEST_BUDGET:
+        reserved = LOOKUP_COST * len(lookup_keys) + GHSA_REPO_HEADROOM
+        if (GH_API_REQUESTS["count"] >= GHSA_REQUEST_BUDGET
+                or GH_API_REQUESTS["count"] + reserved >= GH_REQUEST_LIMIT):
             budget_hit = True
             break
         owner, slug = repos[idx]
@@ -1835,6 +1847,7 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
                 key = app_key(a)
                 if (adv_id, key) in ignore:
                     continue
+                lookup_keys.add(key)
                 if (adv_id, key) in incoming:
                     merge_into(incoming[(adv_id, key)], ghsa_adv,
                              run_date)
@@ -2211,7 +2224,10 @@ def main() -> int:
         (ghsa_count, ghsa_error, ghsa_next_index, ghsa_repos_scanned,
          ghsa_budget_hit, ghsa_private_skipped) = scan_ghsa(
             repos, token, apps_by_repo, ignore, incoming, kev_by_id,
-            run_date, start_index, withdrawn_ids)
+            run_date, start_index, withdrawn_ids,
+            lookup_keys=(
+                {k for k, e in state["apps"].items() if e.get("open")}
+                | {key for (_, key) in incoming}))
         if ghsa_next_index >= len(repos):
             ghsa_next_index = 0  # full coverage achieved; wrap next run
         save_ghsa_state(sec, {"next_index": ghsa_next_index,
@@ -2287,8 +2303,9 @@ def main() -> int:
     # Checked for every app with an open advisory, not only those with
     # a fixed_in: the app entry carries it so the forum can show how
     # far the app has moved on since a CVE without a fix was filed.
-    # The GHSA scan stops at its own budget first; this check stops
-    # short of the hourly quota and records the apps it skipped.
+    # The GHSA scan stops early enough for these lookups to fit; this
+    # check still stops short of the hourly quota and records the apps
+    # it skipped.
     # fresh_versions holds only versions looked up successfully THIS
     # run; it alone decides fixed_in_latest. A stored latest_release
     # from an earlier run is display data: it may predate a fix learned
