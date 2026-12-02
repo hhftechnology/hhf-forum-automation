@@ -172,3 +172,12 @@ def test_successful_lookup_archives_a_fixed_cve(monkeypatch, tmp_path):
         ("CVE-2026-55462", "fixed_in_latest")]
     assert entry["latest_release_checked"] == "2026-12-01"
     assert "latest_release_error" not in entry
+
+
+def test_skipped_lookup_records_its_reason_on_the_app(monkeypatch, tmp_path):
+    root = _feed_root(tmp_path, "8.8.3")
+    monkeypatch.setitem(cve.GH_API_REQUESTS, "count", cve.GH_REQUEST_LIMIT)
+    entry = _run(monkeypatch, root, lambda *a, **k: ("9.0.0", None))
+    assert entry["latest_release_error"] == "budget"
+    assert entry["latest_release"] == "8.8.3"
+    assert [a["id"] for a in entry["open"]] == ["CVE-2026-55462"]
