@@ -1063,11 +1063,7 @@ def fetch_latest_release(owner, repo, include_prereleases, token,
                                  tag_prefix, timeout)
         if found:
             return found, None
-        if version:
-            # An unparseable release tag is kept for display; the
-            # version comparison rejects it, so nothing archives.
-            return version, "unparseable_tag"
-        return None, err
+        return None, "unparseable_tag" if version else err
     except requests.HTTPError as e:
         code = e.response.status_code if e.response is not None else "?"
         return None, f"http_{code}"
@@ -2293,7 +2289,11 @@ def main() -> int:
     # far the app has moved on since a CVE without a fix was filed.
     # The GHSA scan stops at its own budget first; this check stops
     # short of the hourly quota and records the apps it skipped.
-    latest_checked, latest_failed = 0, []
+    # fresh_versions holds only versions looked up successfully THIS
+    # run; it alone decides fixed_in_latest. A stored latest_release
+    # from an earlier run is display data: it may predate a fix learned
+    # today, and an advisory archived on it would not reopen.
+    latest_checked, latest_failed, fresh_versions = 0, [], {}
     if token:
         need = sorted(key for key, entry in state["apps"].items()
                       if entry.get("open"))
@@ -2317,12 +2317,15 @@ def main() -> int:
                 app.get("include_prereleases", False), token,
                 app.get("tag_prefix"))
             latest_checked += 1
-            if err:
-                latest_failed.append({"app_reference": key, "error": err})
-                entry["latest_release_error"] = err
+            if err or not tag:
+                # Keep the last good version and its date; a tag that
+                # does not parse is reported, never stored.
+                latest_failed.append({"app_reference": key,
+                                      "error": err or "no_version"})
+                entry["latest_release_error"] = err or "no_version"
             else:
+                fresh_versions[key] = tag
                 entry.pop("latest_release_error", None)
-            if tag:
                 entry["latest_release"] = tag
                 entry["latest_release_checked"] = run_date
                 for adv in entry.get("open", []):
@@ -2358,8 +2361,8 @@ def main() -> int:
                 reason = "ignored"
             elif adv["id"] in withdrawn_ids:
                 reason = "withdrawn"
-            elif adv.get("fixed_in") and adv.get("latest_release"):
-                if version_gte(adv["latest_release"],
+            elif adv.get("fixed_in") and fresh_versions.get(key):
+                if version_gte(fresh_versions[key],
                                adv["fixed_in"]) is True:
                     reason = "fixed_in_latest"
             if reason:

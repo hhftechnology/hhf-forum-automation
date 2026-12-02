@@ -71,13 +71,13 @@ def test_tag_fallback_skips_prereleases_unless_tracked(monkeypatch):
     assert cve.fetch_latest_release("o", "r", True, "t") == ("3.0.0-beta.2", None)
 
 
-def test_unparseable_release_tag_tries_tags_then_keeps_it(monkeypatch):
+def test_unparseable_release_tag_tries_tags_then_fails(monkeypatch):
     route(monkeypatch, {
         "/releases/latest": Resp(200, {"tag_name": "Spring release"}),
         "/tags": Resp(200, [{"name": "latest"}]),
     })
     assert cve.fetch_latest_release("o", "r", False, "t") == (
-        "Spring release", "unparseable_tag")
+        None, "unparseable_tag")
 
 
 def test_failures_return_a_reason(monkeypatch):
@@ -112,3 +112,63 @@ def test_nvd_gives_up_after_the_last_retry(monkeypatch):
     monkeypatch.setattr(cve.requests, "get", lambda *a, **k: Resp(503))
     with pytest.raises(requests.HTTPError):
         cve._nvd_query({"startIndex": 0}, None)
+
+
+def _feed_root(tmp_path, latest_release):
+    """A one-app feed: Snipe-IT with an open CVE fixed in 8.6.2 and a
+    stored latest_release from an earlier run."""
+    import json
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "releases.yml").write_text(
+        "releases:\n- name: Snipe-IT\n  repo: grokability/snipe-it\n"
+        "  app_reference: snipe-it\n  include_prereleases: false\n")
+    sec = tmp_path / "security"
+    (sec / "runs").mkdir(parents=True)
+    (sec / "runs" / "2026-11-30.json").write_text(json.dumps({
+        "schema_version": 1, "date": "2026-11-30",
+        "inventory_delta": {"added": ["snipe-it"], "removed": []},
+        "summary": {"new": 0, "updated": 0, "archived": 0},
+        "state_after": {"open": 1, "kev_open": 0}}))
+    adv = cve.new_advisory(
+        adv_id="CVE-2026-55462", aliases=[], source="nvd", confidence="cpe",
+        severity="MEDIUM", score=5.0, kev=False, title="t", summary="s",
+        affected="< 8.6.2", fixed_in="8.6.2", latest_release=latest_release,
+        workaround=None, links=[], published="2026-11-30",
+        first_seen="2026-11-30", references={})
+    (sec / "latest.json").write_text(json.dumps({"apps": {"snipe-it": {
+        "app_reference": "snipe-it", "name": "Snipe-IT",
+        "repo": "grokability/snipe-it", "open": [adv], "archived": [],
+        "latest_release": latest_release}}, "removed_apps": {}}))
+    (tmp_path / "nvd.json").write_text("[]")
+    return tmp_path
+
+
+def _run(monkeypatch, root, lookup):
+    import json
+    import sys
+    monkeypatch.setenv("GITHUB_TOKEN", "t")
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    monkeypatch.setattr(cve, "fetch_latest_release", lookup)
+    monkeypatch.setattr(sys, "argv", [
+        "cve_feed", "--root", str(root), "--from-file", str(root / "nvd.json"),
+        "--date", "2026-12-01", "--no-kev", "--no-osv", "--no-ghsa"])
+    cve.main()
+    return json.loads((root / "security" / "latest.json").read_text())["apps"]["snipe-it"]
+
+
+def test_failed_lookup_never_archives_on_a_stored_version(monkeypatch, tmp_path):
+    root = _feed_root(tmp_path, "8.8.3")
+    entry = _run(monkeypatch, root, lambda *a, **k: (None, "http_403"))
+    assert [a["id"] for a in entry["open"]] == ["CVE-2026-55462"]
+    assert entry["latest_release"] == "8.8.3"
+    assert entry["latest_release_error"] == "http_403"
+
+
+def test_successful_lookup_archives_a_fixed_cve(monkeypatch, tmp_path):
+    root = _feed_root(tmp_path, None)
+    entry = _run(monkeypatch, root, lambda *a, **k: ("8.8.3", None))
+    assert entry["open"] == []
+    assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
+        ("CVE-2026-55462", "fixed_in_latest")]
+    assert entry["latest_release_checked"] == "2026-12-01"
+    assert "latest_release_error" not in entry

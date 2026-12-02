@@ -298,7 +298,7 @@ back to the highest version among its 100 most recent tags
 Forgejo repos are not looked up (`not_github`). The check stops just
 short of the token's 1,000 requests/hour, after the GHSA scan, and
 the apps it skipped or could not resolve are listed in the run file's
-`sources.latest_release_failed`. Any failure leaves the advisory open.
+`sources.latest_release_failed`. Only a version looked up successfully in the same run can archive an advisory as `fixed_in_latest`; a stored `latest_release` from an earlier run is kept for display but never used to archive, and a failed lookup (including a release tag that is not a version) leaves the stored version and its date as they were. Any failure leaves the advisory open.
 
 A run inside GitHub Actions without `GITHUB_TOKEN` fails instead of
 committing a run that silently skipped GHSA and this check.
