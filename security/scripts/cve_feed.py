@@ -330,7 +330,8 @@ def is_historical(adv, key, open_before, fresh_versions, run_date):
     to an app whose latest release could not be looked up this run. The
     GHSA scan returns every advisory a repo ever published, so the first
     scan of a repo would otherwise open years of fixed issues. With a
-    version, fixed_in_latest decides instead. Advisories already open,
+    version, fixed_in_latest decides instead. Advisories already tracked
+    (open or archived),
     known exploited (KEV) or with no publication date stay open; age
     alone never archives an advisory that is already in the feed."""
     if adv.get("source") != "ghsa" or adv.get("kev"):
@@ -1025,7 +1026,10 @@ def _count_gh_request():
     GH_API_REQUESTS["count"] += 1
 
 
-def fetch_ghsa(owner, repo, token, timeout=30):
+GHSA_PAGE_BUDGET = "page_budget"
+
+
+def fetch_ghsa(owner, repo, token, timeout=30, max_pages=None):
     """Per-repo security advisories. Returns (list, error-or-None).
 
     404 means the repo has advisories disabled or does not exist: not an
@@ -1034,7 +1038,9 @@ def fetch_ghsa(owner, repo, token, timeout=30):
     rel="next" URL, not an offset page number: offset pagination can skip
     advisories when the list changes between page fetches. On a
     pagination failure the partial items are returned WITH the error, so
-    the caller keeps what it got but does not advance past the repo."""
+    the caller keeps what it got but does not advance past the repo.
+    After max_pages pages it stops the same way with GHSA_PAGE_BUDGET,
+    so the caller can keep requests for the latest-release lookups."""
     url = GHSA_URL.format(owner=owner, repo=repo)
     headers = {"Accept": "application/vnd.github+json",
                "Authorization": f"Bearer {token}", "User-Agent": UA["User-Agent"]}
@@ -1048,7 +1054,11 @@ def fetch_ghsa(owner, repo, token, timeout=30):
     r.raise_for_status()
     items = r.json()
     next_url = _link_next(r.headers.get("Link"))
+    pages = 1
     while next_url:
+        if max_pages is not None and pages >= max_pages:
+            return items, GHSA_PAGE_BUDGET
+        pages += 1
         _count_gh_request()
         r = requests.get(next_url, headers=headers, timeout=timeout)
         if r.status_code != 200:
@@ -1913,7 +1923,12 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
             budget_hit = True
             break
         owner, slug = repos[idx]
-        items, err = fetch_ghsa(owner, slug, token)
+        # Pages this repo may use: what is left after the lookups it
+        # could add and its visibility check.
+        repo_keys = {app_key(a) for a in apps_by_repo.get(f"{owner}/{slug}", [])}
+        max_pages = (GH_REQUEST_LIMIT - GH_API_REQUESTS["count"]
+                     - LOOKUP_COST * len(lookup_keys | repo_keys) - 1)
+        items, err = fetch_ghsa(owner, slug, token, max_pages=max_pages)
         if items:
             private = fetch_repo_private(owner, slug, token)
             if private is None:
@@ -1951,6 +1966,10 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
                              run_date)
                 else:
                     incoming[(adv_id, key)] = ghsa_adv
+        if err == GHSA_PAGE_BUDGET:
+            # Out of pages for this run: keep the items, stay on the repo.
+            budget_hit = True
+            break
         if err:
             # The items above are already merged; the error only stops
             # the scan and keeps the cursor on this repo, so the next
@@ -2342,10 +2361,12 @@ def main() -> int:
         print("GHSA skipped: no GITHUB_TOKEN (populated by the first "
               "scheduled run)")
 
-    # Pairs open before this run's intake: the historical rule below
-    # applies only to advisories entering the feed for the first time.
+    # Pairs tracked (open or archived) before this run's intake: the
+    # historical rule below applies only to advisories entering the feed
+    # for the first time. One that returns with a material change stays
+    # open until a version decides it.
     open_before = {(adv["id"], key) for key, entry in state["apps"].items()
-                   for adv in entry.get("open", [])}
+                   for adv in entry.get("open", []) + entry.get("archived", [])}
 
     # ---- merge intake into state ----
     new_entries = list(restored_new)
