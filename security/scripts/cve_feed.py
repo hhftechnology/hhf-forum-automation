@@ -730,15 +730,33 @@ def build_indexes(apps):
 
 # ------------------------------------------------------------------ sources
 
+_NVD_KEY_REJECTED = False
+
+
 def _nvd_query(params, api_key):
     """One NVD query (publication or modification window), paginated.
     Returns the vulnerability items."""
+    global _NVD_KEY_REJECTED
+    if _NVD_KEY_REJECTED:
+        api_key = None
     headers = dict(UA)
     if api_key:
         headers["apiKey"] = api_key
     out = []
     while True:
         r = requests.get(NVD_URL, headers=headers, params=params, timeout=120)
+        if r.status_code == 404 and api_key:
+            # NVD answers 404 (not 401/403) when the apiKey header holds a
+            # key it does not accept: mistyped, revoked, or never
+            # activated from the confirmation email. The key is optional,
+            # so drop it for the rest of the run and continue keyless.
+            print("warning: NVD rejected NVD_API_KEY (HTTP 404); "
+                  "continuing without it. Check or re-create the secret.")
+            _NVD_KEY_REJECTED = True
+            api_key = None
+            headers.pop("apiKey", None)
+            time.sleep(7)
+            continue
         r.raise_for_status()
         data = r.json()
         out.extend(data.get("vulnerabilities", []))
@@ -1872,7 +1890,7 @@ def main() -> int:
     print(f"ignore list: {len(ignore)} entries")
 
     # ---- NVD ----
-    api_key = os.environ.get("NVD_API_KEY") or None
+    api_key = (os.environ.get("NVD_API_KEY") or "").strip() or None
     if args.from_file:
         vulns = json.loads(Path(args.from_file).read_text())
         vulns = [v for v in vulns
@@ -1882,7 +1900,7 @@ def main() -> int:
         print(f"NVD from file: {args.from_file} ({len(vulns)} in window)")
     else:
         vulns = fetch_nvd(win_start, win_end, api_key)
-        print(f"NVD pulled: {len(vulns)} (api key: {'yes' if api_key else 'no'})")
+        print(f"NVD pulled: {len(vulns)} (api key: {'yes' if api_key and not _NVD_KEY_REJECTED else 'no'})")
 
     # ---- KEV ----
     kev_list = [] if args.no_kev else fetch_kev()
