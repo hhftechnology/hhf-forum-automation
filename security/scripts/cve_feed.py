@@ -2307,10 +2307,12 @@ def main() -> int:
                 # the GitHub API cannot answer for it.
                 latest_failed.append({"app_reference": key,
                                       "error": "not_github"})
+                entry["latest_release_error"] = "not_github"
                 continue
             if GH_API_REQUESTS["count"] >= GH_REQUEST_LIMIT - 1:
                 latest_failed.append({"app_reference": key,
                                       "error": "budget"})
+                entry["latest_release_error"] = "budget"
                 continue
             tag, err = fetch_latest_release(
                 app["owner"], app["repo_slug"],
