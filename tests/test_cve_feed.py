@@ -1,0 +1,114 @@
+"""CVE feed: latest-release lookup (tag fallback, failure reasons) and
+NVD retries. The script lives outside the package, so it is loaded by
+path."""
+import importlib.util
+from pathlib import Path
+
+import pytest
+
+requests = pytest.importorskip("requests")
+
+SCRIPT = Path(__file__).resolve().parents[1] / "security" / "scripts" / "cve_feed.py"
+spec = importlib.util.spec_from_file_location("cve_feed", SCRIPT)
+cve = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(cve)
+
+
+class Resp:
+    def __init__(self, status, body=None):
+        self.status_code = status
+        self._body = body
+
+    def json(self):
+        return self._body
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise requests.HTTPError(response=self)
+
+
+def route(monkeypatch, table):
+    """Answer requests.get by URL suffix; record the calls."""
+    calls = []
+
+    def fake_get(url, **kwargs):
+        calls.append(url)
+        for suffix, resp in table.items():
+            if url.endswith(suffix):
+                return resp() if callable(resp) else resp
+        raise AssertionError(f"unexpected GET {url}")
+
+    monkeypatch.setattr(cve.requests, "get", fake_get)
+    return calls
+
+
+def test_latest_release_uses_the_release_tag(monkeypatch):
+    calls = route(monkeypatch, {"/releases/latest": Resp(200, {"tag_name": "v8.8.3"})})
+    assert cve.fetch_latest_release("o", "r", False, "t") == ("8.8.3", None)
+    assert len(calls) == 1
+
+
+def test_latest_release_strips_the_tag_prefix(monkeypatch):
+    route(monkeypatch, {"/releases/latest": Resp(200, {"tag_name": "n8n@3.4.1"})})
+    assert cve.fetch_latest_release("o", "r", False, "t", "n8n@") == ("3.4.1", None)
+
+
+def test_repo_without_releases_falls_back_to_the_highest_tag(monkeypatch):
+    route(monkeypatch, {
+        "/releases/latest": Resp(404),
+        "/tags": Resp(200, [{"name": "v2.10.0-rc.1"}, {"name": "v2.9.1"},
+                            {"name": "nightly"}, {"name": "v2.10.0"},
+                            {"name": "v2.4.0"}]),
+    })
+    assert cve.fetch_latest_release("o", "r", False, "t") == ("2.10.0", None)
+
+
+def test_tag_fallback_skips_prereleases_unless_tracked(monkeypatch):
+    tags = Resp(200, [{"name": "v3.0.0-beta.2"}, {"name": "v2.9.1"}])
+    route(monkeypatch, {"/releases/latest": Resp(404), "/tags": tags})
+    assert cve.fetch_latest_release("o", "r", False, "t") == ("2.9.1", None)
+    route(monkeypatch, {"/releases": Resp(200, []), "/tags": tags})
+    assert cve.fetch_latest_release("o", "r", True, "t") == ("3.0.0-beta.2", None)
+
+
+def test_unparseable_release_tag_tries_tags_then_keeps_it(monkeypatch):
+    route(monkeypatch, {
+        "/releases/latest": Resp(200, {"tag_name": "Spring release"}),
+        "/tags": Resp(200, [{"name": "latest"}]),
+    })
+    assert cve.fetch_latest_release("o", "r", False, "t") == (
+        "Spring release", "unparseable_tag")
+
+
+def test_failures_return_a_reason(monkeypatch):
+    route(monkeypatch, {"/releases/latest": Resp(404), "/tags": Resp(200, [])})
+    assert cve.fetch_latest_release("o", "r", False, "t") == (None, "no_version_tag")
+    route(monkeypatch, {"/releases/latest": Resp(403)})
+    assert cve.fetch_latest_release("o", "r", False, "t") == (None, "http_403")
+
+    def boom():
+        raise requests.ConnectionError("down")
+
+    route(monkeypatch, {"/releases/latest": boom})
+    assert cve.fetch_latest_release("o", "r", False, "t") == (None, "ConnectionError")
+
+
+def test_snipe_it_style_fix_archives_against_the_latest_release():
+    # CVE-2026-55462: fixed in 8.6.2, Snipe-IT is on 8.8.3.
+    assert cve.version_gte("8.8.3", "8.6.2") is True
+
+
+def test_nvd_retries_rate_limits_and_outages(monkeypatch):
+    monkeypatch.setattr(cve.time, "sleep", lambda s: None)
+    answers = [Resp(503), Resp(403), Resp(200, {"vulnerabilities": [{"cve": {}}],
+                                                "totalResults": 1})]
+    monkeypatch.setattr(cve.requests, "get", lambda *a, **k: answers.pop(0))
+    assert cve._nvd_query({"startIndex": 0}, None) == [{"cve": {}}]
+    assert answers == []
+
+
+def test_nvd_gives_up_after_the_last_retry(monkeypatch):
+    monkeypatch.setattr(cve.time, "sleep", lambda s: None)
+    monkeypatch.setattr(cve.requests, "get", lambda *a, **k: Resp(503))
+    with pytest.raises(requests.HTTPError):
+        cve._nvd_query({"startIndex": 0}, None)

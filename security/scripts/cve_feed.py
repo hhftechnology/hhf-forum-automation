@@ -92,6 +92,7 @@ GHSA_URL = "https://api.github.com/repos/{owner}/{repo}/security-advisories"
 REPO_URL = "https://api.github.com/repos/{owner}/{repo}"
 RELEASES_LATEST_URL = "https://api.github.com/repos/{owner}/{repo}/releases/latest"
 RELEASES_LIST_URL = "https://api.github.com/repos/{owner}/{repo}/releases"
+TAGS_URL = "https://api.github.com/repos/{owner}/{repo}/tags"
 
 SEV_ORDER = {"CRITICAL": 4, "HIGH": 3, "MEDIUM": 2, "LOW": 1, "UNKNOWN": 0}
 
@@ -733,6 +734,34 @@ def build_indexes(apps):
 _NVD_KEY_REJECTED = False
 
 
+# NVD answers 403 when the rolling rate limit is hit (5 requests / 30 s
+# keyless), and 429/5xx or a dropped connection when it is overloaded.
+# A daily run that aborts on one of these misses its window, so each
+# request is retried with a backoff before the run gives up.
+NVD_RETRY_STATUS = {403, 429, 500, 502, 503, 504}
+NVD_RETRY_WAITS = (10, 30, 60)
+
+
+def _nvd_get(headers, params):
+    for wait in NVD_RETRY_WAITS + (None,):
+        try:
+            r = requests.get(NVD_URL, headers=headers, params=params,
+                             timeout=120)
+        except (requests.ConnectionError, requests.Timeout) as e:
+            if wait is None:
+                raise
+            print(f"warning: NVD request failed ({type(e).__name__}); "
+                  f"retrying in {wait}s")
+            time.sleep(wait)
+            continue
+        if r.status_code in NVD_RETRY_STATUS and wait is not None:
+            print(f"warning: NVD answered HTTP {r.status_code}; "
+                  f"retrying in {wait}s")
+            time.sleep(wait)
+            continue
+        return r
+
+
 def _nvd_query(params, api_key):
     """One NVD query (publication or modification window), paginated.
     Returns the vulnerability items."""
@@ -744,7 +773,7 @@ def _nvd_query(params, api_key):
         headers["apiKey"] = api_key
     out = []
     while True:
-        r = requests.get(NVD_URL, headers=headers, params=params, timeout=120)
+        r = _nvd_get(headers, params)
         if r.status_code == 404 and api_key:
             # NVD answers 404 (not 401/403) when the apiKey header holds a
             # key it does not accept: mistyped, revoked, or never
@@ -883,6 +912,9 @@ def fetch_osv_vuln(vuln_id, timeout=60):
 # before the budget so the release check still has headroom.
 GH_API_REQUESTS = {"count": 0}
 GHSA_REQUEST_BUDGET = 800
+# The Actions token's hourly REST quota. The latest-release check
+# stops one request short of it (a tag fallback costs a second call).
+GH_REQUEST_LIMIT = 1000
 
 
 def _count_gh_request():
@@ -957,17 +989,54 @@ def _link_next(link_header):
     return None
 
 
+def _release_version(tag, tag_prefix):
+    """A release tag as a comparable version string: the configured
+    tag_prefix stripped first (n8n tags its releases "n8n@3.4.1";
+    leaving the prefix intact made the version comparison reject the
+    tag and kept advisories fixed in 3.2.2 open), then a leading "v"."""
+    if not tag:
+        return None
+    if tag_prefix and tag.startswith(tag_prefix):
+        tag = tag[len(tag_prefix):]
+    return tag.lstrip("vV")
+
+
+def _latest_tag(owner, repo, include_prereleases, headers, tag_prefix,
+                timeout):
+    """Highest parseable version among the repo's most recent 100 tags,
+    for repos that tag versions without publishing GitHub releases.
+    Pre-release tags count only when the app tracks pre-releases.
+    Returns (version, error)."""
+    _count_gh_request()
+    r = requests.get(TAGS_URL.format(owner=owner, repo=repo),
+                     headers=headers, params={"per_page": 100},
+                     timeout=timeout)
+    if r.status_code == 404:
+        return None, "repo_not_found"
+    r.raise_for_status()
+    best = None
+    for item in r.json() or []:
+        name = _release_version(item.get("name"), tag_prefix)
+        parsed = parse_version(name)
+        if parsed is None:
+            continue
+        if parsed[1] is not None and not include_prereleases:
+            continue
+        if best is None or version_cmp(name, best) == 1:
+            best = name
+    return (best, None) if best else (None, "no_version_tag")
+
+
 def fetch_latest_release(owner, repo, include_prereleases, token,
                          tag_prefix=None, timeout=30):
-    """Latest release tag, or None when unknown.
+    """(latest version, error). The version is None when unknown, and
+    error is then a short reason the run file records.
 
-    Only used to evaluate fixed_in_latest archiving. Returns None on any
-    failure; the caller then leaves the advisory open (safe fallback).
-    The configured tag_prefix is stripped first (n8n tags its releases
-    "n8n@3.4.1"; leaving the prefix intact made the version comparison
-    reject the tag and kept advisories fixed in 3.2.2 open), then a
-    leading "v". A tag that matches neither is returned as-is and the
-    version comparison rejects it, which is the safe fallback."""
+    Used for fixed_in_latest archiving and stored on the app entry. The
+    latest GitHub release comes first. A repo with no releases, or
+    whose release tag does not parse as a version, falls back to its
+    highest version tag. Any failure returns None and the caller leaves
+    the advisory open (safe fallback)."""
     headers = {"Accept": "application/vnd.github+json",
                "Authorization": f"Bearer {token}", "User-Agent": UA["User-Agent"]}
     try:
@@ -983,16 +1052,27 @@ def fetch_latest_release(owner, repo, include_prereleases, token,
             r = requests.get(RELEASES_LATEST_URL.format(owner=owner, repo=repo),
                              headers=headers, timeout=timeout)
             if r.status_code == 404:
-                return None
-            r.raise_for_status()
-            tag = r.json().get("tag_name")
-    except Exception:
-        return None
-    if not tag:
-        return None
-    if tag_prefix and tag.startswith(tag_prefix):
-        tag = tag[len(tag_prefix):]
-    return tag.lstrip("v")
+                tag = None
+            else:
+                r.raise_for_status()
+                tag = r.json().get("tag_name")
+        version = _release_version(tag, tag_prefix)
+        if version and parse_version(version) is not None:
+            return version, None
+        found, err = _latest_tag(owner, repo, include_prereleases, headers,
+                                 tag_prefix, timeout)
+        if found:
+            return found, None
+        if version:
+            # An unparseable release tag is kept for display; the
+            # version comparison rejects it, so nothing archives.
+            return version, "unparseable_tag"
+        return None, err
+    except requests.HTTPError as e:
+        code = e.response.status_code if e.response is not None else "?"
+        return None, f"http_{code}"
+    except Exception as e:  # network error, bad JSON
+        return None, type(e).__name__
 
 
 # ------------------------------------------------------------------ matching
@@ -1817,6 +1897,13 @@ def main() -> int:
     ap.add_argument("--no-osv", action="store_true")
     ap.add_argument("--no-ghsa", action="store_true")
     args = ap.parse_args()
+    if os.environ.get("GITHUB_ACTIONS") == "true" and \
+            not os.environ.get("GITHUB_TOKEN"):
+        # Without a token the workflow would skip GHSA and the
+        # latest-release check, so nothing archives as fixed_in_latest.
+        # Fail loudly instead of committing a quietly degraded run.
+        raise SystemExit("GITHUB_TOKEN is not set in the workflow: GHSA "
+                         "and latest_release need it")
 
     root = Path(args.root) if args.root else Path(__file__).resolve().parents[2]
     sec = root / "security"
@@ -2201,20 +2288,50 @@ def main() -> int:
                 updated_entries.append(e)
 
     # ---- latest_release (token only) + archiving ----
+    # Checked for every app with an open advisory, not only those with
+    # a fixed_in: the app entry carries it so the forum can show how
+    # far the app has moved on since a CVE without a fix was filed.
+    # The GHSA scan stops at its own budget first; this check stops
+    # short of the hourly quota and records the apps it skipped.
+    latest_checked, latest_failed = 0, []
     if token:
-        need = [key for key, entry in state["apps"].items()
-                if any(a.get("fixed_in") for a in entry.get("open", []))]
+        need = sorted(key for key, entry in state["apps"].items()
+                      if entry.get("open"))
         for key in need:
             app = by_key_app.get(key)
+            entry = state["apps"][key]
             if not app or not app.get("owner") or not app.get("repo_slug"):
                 continue
-            tag = fetch_latest_release(app["owner"], app["repo_slug"],
-                                       app.get("include_prereleases", False),
-                                       token, app.get("tag_prefix"))
+            if "." in app["owner"] or "/" in app["repo_slug"]:
+                # A GitLab or Forgejo repo (codeberg.org/owner/name):
+                # the GitHub API cannot answer for it.
+                latest_failed.append({"app_reference": key,
+                                      "error": "not_github"})
+                continue
+            if GH_API_REQUESTS["count"] >= GH_REQUEST_LIMIT - 1:
+                latest_failed.append({"app_reference": key,
+                                      "error": "budget"})
+                continue
+            tag, err = fetch_latest_release(
+                app["owner"], app["repo_slug"],
+                app.get("include_prereleases", False), token,
+                app.get("tag_prefix"))
+            latest_checked += 1
+            if err:
+                latest_failed.append({"app_reference": key, "error": err})
+                entry["latest_release_error"] = err
+            else:
+                entry.pop("latest_release_error", None)
             if tag:
-                for adv in state["apps"][key].get("open", []):
+                entry["latest_release"] = tag
+                entry["latest_release_checked"] = run_date
+                for adv in entry.get("open", []):
                     adv["latest_release"] = tag
-        print(f"latest_release fetched for {len(need)} apps")
+        print(f"latest_release checked for {latest_checked} of "
+              f"{len(need)} apps; {len(latest_failed)} unknown"
+              + (": " + ", ".join(f"{f['app_reference']} ({f['error']})"
+                                  for f in latest_failed[:20])
+                 if latest_failed else ""))
     else:
         print("latest_release skipped: no GITHUB_TOKEN (safe fallback: "
               "advisories stay open)")
@@ -2318,6 +2435,8 @@ def main() -> int:
             "ghsa_next_index": ghsa_next_index,
             "ghsa_budget_hit": ghsa_budget_hit,
             "ghsa_private_skipped": ghsa_private_skipped,
+            "latest_release_checked": latest_checked,
+            "latest_release_failed": latest_failed,
         },
         "inventory": {"source": "config/releases.yml", "apps": len(apps)},
         "inventory_delta": {"added": added, "removed": removed},

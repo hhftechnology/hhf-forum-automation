@@ -57,7 +57,7 @@ by `--date` (default: yesterday, UTC — the last complete day).
 
 | Source | What it contributes |
 | --- | --- |
-| **NVD** | CVEs published in the 24 h window. Keyless by default (5 req/30 s); the optional `NVD_API_KEY` env var is honoured when set (50 req/30 s). A second query by `lastMod*` re-reads CVEs changed after their publication day (live runs only, not `--from-file` replays), so a CVE that gains its first CPE, or is rejected upstream, is reconciled on the next run instead of being missed forever. |
+| **NVD** | CVEs published in the 24 h window. Keyless by default (5 req/30 s); the optional `NVD_API_KEY` env var is honoured when set (50 req/30 s). A second query by `lastMod*` re-reads CVEs changed after their publication day (live runs only, not `--from-file` replays), so a CVE that gains its first CPE, or is rejected upstream, is reconciled on the next run instead of being missed forever. A rate-limit or outage answer (HTTP 403, 429 or 5xx, or a dropped connection) is retried after 10, 30 and 60 s before the run gives up; a rejected API key (HTTP 404) switches the run to keyless. |
 | **CISA KEV** | The full Known Exploited Vulnerabilities catalogue (one file). Sets the `kev` flag on any advisory whose CVE is listed, and adds KEV-direct advisories for catalogue apps even when the CVE is older than the window. Only entries added on or before the run date flag advisories: an entry added later is not retroactively applied to earlier run dates (the KEV catalogue is fetched whole on every run, so an unbounded lookup would backdate every later addition). |
 | **OSV** | Batch query for Go packages only — `github.com/{owner}/{repo}`, ecosystem `Go` — plus any curated mapping in `osv-map.json`. The batch endpoint returns only id + modified per advisory, so the full record is fetched from `/v1/vulns/{id}` for results modified on or after the window start (that is where the publication date, aliases, version ranges and withdrawal status live); without it no new OSV advisory can enter the feed. The gate is the window start, not the window: a record OSV publishes late in the day and edits after midnight must still be fetched by the run for its publication date. When a repo is queried under several package identities (the Go lookup plus a curated mapping), the record is evaluated against each package and the one with a fixed version wins, so a curated package's fix is not missed. Adds structured `fixed_in` (from version ranges), GHSA aliases, and GHSA-only advisories (no CVE) published in the window. Records modified in the window refresh already-open advisories. Per-query pagination (`next_page_token`) is followed. |
 | **GHSA** | Per-repo `/repos/{owner}/{repo}/security-advisories`. Only runs when `GITHUB_TOKEN` is set (the daily workflow provides it); local runs skip it and note that in the run file. Returns all open advisories for the repo, so it also catches advisories NVD has not enriched yet. Only advisories in state `published` enter the feed as hits; `withdrawn` items are kept so the withdrawal is recorded, and `draft`/`closed` items are skipped (an unpublished advisory must not reach a public feed). A repo is checked for public visibility first — private repos are skipped and counted in `ghsa_private_skipped`. Pages are followed via the `Link` header's `rel="next"` URL. The Actions token allows 1,000 REST requests/hour and the catalogue has 1,148 repos, so one run cannot cover the whole list: the scan stops at 800 requests and resumes from `security/ghsa-state.json` (an index into the sorted repo list) on the next run, wrapping to 0 once the whole list has been covered. A quota error stops the scan cleanly without advancing past the failing repo. |
@@ -187,6 +187,9 @@ Per-app entry:
 | `max_severity` | Highest severity among open advisories, or `null` when none are open. |
 | `open` | List of advisory objects (below), severity descending, then id. |
 | `archived` | List of advisory objects, most recently archived first. |
+| `latest_release` | The app's latest version from GitHub (see "Archiving"), present once a token run has looked it up. Kept when a later lookup fails. |
+| `latest_release_checked` | Run date of the last successful lookup. |
+| `latest_release_error` | Why the last lookup found no version (`no_version_tag`, `unparseable_tag`, `not_github`, `budget`, `http_403`, …). Absent after a successful lookup. |
 
 Advisory object — every field is always present; `null` when unknown:
 
@@ -286,10 +289,19 @@ archive reason no longer applies (an ignore entry was removed from
 `ignore.json`, or an upstream withdrawal was lifted), in which case it
 reopens.
 
-`latest_release` is fetched only for apps with open advisories that
-have a `fixed_in`, and only when a token is available — so
-`fixed_in_latest` archiving first fires on the first scheduled run.
-Until then the safe fallback keeps those advisories open.
+`latest_release` is looked up for every app with an open advisory,
+only when a token is available. The latest GitHub release comes
+first (its configured `tag_prefix`, then a leading `v`, stripped). A
+repo with no releases, or whose release tag is not a version, falls
+back to the highest version among its 100 most recent tags
+(pre-release tags only when the app tracks pre-releases). GitLab and
+Forgejo repos are not looked up (`not_github`). The check stops just
+short of the token's 1,000 requests/hour, after the GHSA scan, and
+the apps it skipped or could not resolve are listed in the run file's
+`sources.latest_release_failed`. Any failure leaves the advisory open.
+
+A run inside GitHub Actions without `GITHUB_TOKEN` fails instead of
+committing a run that silently skipped GHSA and this check.
 
 ## `security/runs/YYYY-MM-DD.json`
 
@@ -299,7 +311,7 @@ One file per run. Fields:
 | --- | --- |
 | `schema_version`, `date`, `generated_at` | As in `latest.json`; `date` is the run date. |
 | `window` | `{"start", "end"}` — the UTC day covered (`[date 00:00Z, next day 00:00Z)`). |
-| `sources` | `{"nvd_pulled", "nvd_file", "nvd_modified_checked", "nvd_modified_reconciled", "kev_entries", "osv_queried", "osv_records_in_window", "ghsa_checked", "ghsa_advisories", "ghsa_error", "ghsa_repos_scanned", "ghsa_next_index", "ghsa_budget_hit", "ghsa_private_skipped"}`. `nvd_file` is the file name of the saved pull used (never a local path), or `null` for a live pull. `nvd_modified_checked` / `nvd_modified_reconciled` are the post-publication re-read (live runs only). `ghsa_repos_scanned` / `ghsa_next_index` show where the resumable GHSA scan got to; `ghsa_budget_hit` means it stopped at the 800-request budget and resumes next run; `ghsa_private_skipped` counts advisories skipped because their repo is private. |
+| `sources` | `{"nvd_pulled", "nvd_file", "nvd_modified_checked", "nvd_modified_reconciled", "kev_entries", "osv_queried", "osv_records_in_window", "ghsa_checked", "ghsa_advisories", "ghsa_error", "ghsa_repos_scanned", "ghsa_next_index", "ghsa_budget_hit", "ghsa_private_skipped", "latest_release_checked", "latest_release_failed"}`. `nvd_file` is the file name of the saved pull used (never a local path), or `null` for a live pull. `nvd_modified_checked` / `nvd_modified_reconciled` are the post-publication re-read (live runs only). `ghsa_repos_scanned` / `ghsa_next_index` show where the resumable GHSA scan got to; `ghsa_budget_hit` means it stopped at the 800-request budget and resumes next run; `ghsa_private_skipped` counts advisories skipped because their repo is private. `latest_release_checked` is how many apps had their latest version looked up; `latest_release_failed` lists `{app_reference, error}` for each app left without one. |
 | `inventory` | `{"source": "config/releases.yml", "apps": <entry count>}`. |
 | `inventory_delta` | `{"added": [keys…], "removed": [keys…]}`. The first run lists every key under `added`. |
 | `new` | Advisory objects that entered `open` this run. Each carries an extra `app_reference` field (and `reopened: true` when it returns from the archive). |
