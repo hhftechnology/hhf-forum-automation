@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+dev = ["pytest>=8", "requests>=2.31"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/hhf"]
