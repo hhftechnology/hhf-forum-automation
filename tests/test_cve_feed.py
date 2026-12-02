@@ -310,3 +310,38 @@ def test_historical_advisories_reopen_once_the_app_has_a_version(
     assert [a["id"] for a in entry["open"]] == ["GHSA-hist"]
     assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
         ("CVE-2026-55462", "fixed_in_latest")]
+
+
+def test_only_the_current_copy_of_a_historical_advisory_decides():
+    old = {"id": "GHSA-a", "fixed_in": "2.0.0", "status": "archived",
+           "archived_at": "2026-12-01", "last_seen": "2026-12-01",
+           "archive_reason": "historical"}
+    corrected = dict(old, fixed_in="1.5.0", archived_at="2026-12-02",
+                     last_seen="2026-12-02")
+    entry = {"open": [], "archived": [corrected, old]}
+    assert cve.settle_historical("app", entry, "1.6.0", "2026-12-03") == []
+    assert entry["open"] == []
+    assert [(a["fixed_in"], a["archive_reason"]) for a in entry["archived"]] \
+        == [("1.5.0", "fixed_in_latest")]
+    # The other way round: the current copy is not fixed, so it reopens.
+    # (fresh copies: the first call relabelled `corrected` in place)
+    entry = {"open": [], "archived": [
+        dict(old, archived_at="2026-12-02"),
+        dict(old, fixed_in="1.5.0", last_seen="2026-12-02")]}
+    events = cve.settle_historical("app", entry, "1.6.0", "2026-12-03")
+    assert [(e["id"], e["fixed_in"]) for e in events] == [("GHSA-a", "2.0.0")]
+    assert entry["archived"] == []
+
+
+def test_withdrawn_or_ignored_historical_advisories_never_reopen():
+    hist = {"id": "CVE-1", "fixed_in": None, "status": "archived",
+            "archived_at": "2026-12-01", "archive_reason": "historical"}
+    entry = {"open": [], "archived": [hist, dict(hist, id="CVE-2")]}
+    # Day 1: NVD rejects CVE-1 and CVE-2 is ignored, version unknown.
+    cve.relabel_historical("app", entry, {("CVE-2", "app")}, {"CVE-1"})
+    assert [a["archive_reason"] for a in entry["archived"]] == [
+        "withdrawn", "ignored"]
+    # Day 2: a version appears and the withdrawal is out of the window.
+    cve.relabel_historical("app", entry, set(), set())
+    assert cve.settle_historical("app", entry, "1.0.0", "2026-12-02") == []
+    assert entry["open"] == []

@@ -351,18 +351,52 @@ def has_historical(entry):
                for a in entry.get("archived", []))
 
 
+def _current_copies(archived):
+    """id -> index of the copy that speaks for that advisory: the one
+    archived last (then last seen), later list position breaking ties.
+    Older copies of the same id are superseded history."""
+    best = {}
+    for i, adv in enumerate(archived):
+        rank = (adv.get("archived_at") or "", adv.get("last_seen") or "",
+                adv.get("first_seen") or "", i)
+        if adv["id"] not in best or rank > best[adv["id"]][0]:
+            best[adv["id"]] = (rank, i)
+    return {adv_id: i for adv_id, (_, i) in best.items()}
+
+
+def relabel_historical(key, entry, ignore, withdrawn_ids):
+    """A historical advisory that is withdrawn or ignored takes that
+    reason at once, even while the app's version is unknown, so a later
+    version lookup cannot reopen it after the withdrawal has left the
+    daily window."""
+    for adv in entry.get("archived", []):
+        if adv.get("archive_reason") != "historical":
+            continue
+        if (adv["id"], key) in ignore:
+            adv["archive_reason"] = "ignored"
+        elif adv["id"] in withdrawn_ids:
+            adv["archive_reason"] = "withdrawn"
+
+
 def settle_historical(key, entry, version, run_date):
     """Decide an app's historical advisories with its fresh version.
-    One fixed in that version keeps its archive date and is relabelled
-    fixed_in_latest; any other one moves back to open (the historical
-    copy is removed, since only the missing version put it there).
-    Returns the reopened advisories as new-entry events."""
+    Only the current copy of each advisory decides (see
+    _current_copies); superseded historical copies are dropped, since a
+    stale fixed version must never reopen an advisory. A current copy
+    fixed in that version keeps its archive date and is relabelled
+    fixed_in_latest; any other current historical copy moves back to
+    open (and leaves Past, since only the missing version put it
+    there). Returns the reopened advisories as new-entry events."""
+    archived = entry.get("archived", [])
+    current = _current_copies(archived)
     reopened, kept = [], []
     open_ids = {a["id"] for a in entry.get("open", [])}
-    for adv in entry.get("archived", []):
+    for i, adv in enumerate(archived):
         if adv.get("archive_reason") != "historical":
             kept.append(adv)
             continue
+        if current[adv["id"]] != i:
+            continue  # superseded copy
         if adv.get("fixed_in") and version_gte(version,
                                                adv["fixed_in"]) is True:
             adv["archive_reason"] = "fixed_in_latest"
@@ -2433,6 +2467,8 @@ def main() -> int:
     # Historical advisories were filed under Past only because the app's
     # version was unknown. Once a version is known, it decides: fixed
     # in it becomes fixed_in_latest, anything else reopens.
+    for key, entry in state["apps"].items():
+        relabel_historical(key, entry, ignore, withdrawn_ids)
     for key, version in fresh_versions.items():
         entry = state["apps"].get(key)
         if entry:
