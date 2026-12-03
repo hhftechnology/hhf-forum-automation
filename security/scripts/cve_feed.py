@@ -1703,40 +1703,41 @@ def osv_best_advisory(rec, adv_id, ghsa_ids, cve_ids, pkgs, run_date,
     return best
 
 
-_VERSION_TOKEN = re.compile(r"[vV]?\d+(?:\.\d+){0,3}(?:-[0-9A-Za-z.]+)?")
-
-
 def ghsa_patched_versions(vuln):
     """Fixed versions of one GHSA vulnerability entry. The repository
     advisories API gives patched_versions as a string ("1.27.2",
     ">= 1.27.2", or several branches "1.2.3, 2.0.1"); the global API
     gives first_patched_version as a string or {"identifier": ...}.
-    When neither is set, a range with a single upper bound ("< 1.27.2")
-    implies the fix. Only tokens parse_version accepts are returned."""
+    When neither is set, a range whose only upper bound is strict
+    ("< 1.27.2", ">= 1.0, < 1.4") implies the fix; an inclusive bound
+    ("<= 6.4") does not. Every value must parse as a whole version:
+    a commit cutoff ("< 23adbb8") or any other text yields nothing."""
     fpv = vuln.get("first_patched_version")
     if isinstance(fpv, dict):
         fpv = fpv.get("identifier")
     raw = fpv or vuln.get("patched_versions") or ""
-    if not raw:
+    if raw:
+        parts = [re.sub(r"^(?:>=|=)\s*", "", p.strip())
+                 for p in str(raw).split(",")]
+    else:
         rng = (vuln.get("vulnerable_version_range") or "").strip()
-        m = re.fullmatch(r"(?:>=?\s*\S+\s*,\s*)?<\s*(\S+)", rng)
-        raw = m.group(1) if m else ""
-    return [t for t in _VERSION_TOKEN.findall(str(raw))
-            if parse_version(t)]
+        m = re.fullmatch(r"(?:>=?\s*[^,\s]+\s*,\s*)?<\s*([^=\s][^,\s]*)", rng)
+        parts = [m.group(1)] if m else []
+    return [p for p in parts if p and parse_version(p) is not None]
 
 
 def ghsa_to_advisory(item, run_date, kev_by_id):
     ghsa_id = item.get("ghsa_id")
     cve_id = item.get("cve_id")
     adv_id = cve_id or ghsa_id
-    fixed, affected = None, None
+    patched, affected = [], None
     for v in item.get("vulnerabilities", []) or []:
         vr = v.get("vulnerable_version_range")
-        for fpv in ghsa_patched_versions(v):
-            if fixed is None or version_cmp(fpv, fixed) == 1:
-                fixed = fpv
+        patched.extend(ghsa_patched_versions(v))
         if vr and affected is None:
             affected = vr
+    branches = _sort_versions(patched)
+    fixed = branches[-1] if branches else None
     sev = (item.get("severity") or "unknown").upper()
     if sev not in SEV_ORDER:
         sev = "UNKNOWN"
@@ -1759,7 +1760,7 @@ def ghsa_to_advisory(item, run_date, kev_by_id):
         kev=kev, title=item.get("summary") or adv_id,
         summary=item.get("description") or "",
         affected=affected, fixed_in=fixed,
-        fixed_branches=[fixed] if fixed else None,
+        fixed_branches=branches or None,
         latest_release=None,
         workaround=None, links=links,
         published=(item.get("published_at") or "")[:10],

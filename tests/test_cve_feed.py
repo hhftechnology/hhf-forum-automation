@@ -411,20 +411,32 @@ def test_returning_archived_ghsa_is_not_historical(monkeypatch, tmp_path):
 
 
 def test_ghsa_fixed_version_from_the_repository_advisory_api():
-    def fixed(vuln):
+    def adv(vuln):
         item = {"ghsa_id": "GHSA-5fhj-4377-xc89", "vulnerabilities": [vuln]}
-        return cve.ghsa_to_advisory(item, "2026-12-03", {})["fixed_in"]
+        return cve.ghsa_to_advisory(item, "2026-12-03", {})
+
+    def fixed(vuln):
+        return adv(vuln)["fixed_in"]
 
     # Pangolin: the repository API names the fix in patched_versions.
     assert fixed({"vulnerable_version_range": "< 1.27.2",
                   "patched_versions": "1.27.2"}) == "1.27.2"
     assert fixed({"patched_versions": ">= 1.27.2"}) == "1.27.2"
-    assert fixed({"patched_versions": "1.2.3, 2.0.1"}) == "2.0.1"
     assert fixed({"first_patched_version": {"identifier": "3.1.0"}}) == "3.1.0"
     assert fixed({"first_patched_version": "3.1.0"}) == "3.1.0"
-    # No patched version: a single upper bound implies it.
+    # Whole versions only: pre-release and build parts are kept.
+    assert fixed({"patched_versions": "1.3.1-webdav-2"}) == "1.3.1-webdav-2"
+    assert fixed({"patched_versions": "1.2.3+build.7"}) == "1.2.3+build.7"
+    # Several branches: the highest is fixed_in, all are listed.
+    multi = adv({"patched_versions": "1.2.3, 2.0.1"})
+    assert multi["fixed_in"] == "2.0.1"
+    assert multi["fixed_branches"] == ["1.2.3", "2.0.1"]
+    assert "1.2.3" in multi["remediation"]["text"]
+    # No patched version: only a strict upper bound implies it.
     assert fixed({"vulnerable_version_range": "< 1.27.2"}) == "1.27.2"
     assert fixed({"vulnerable_version_range": ">= 1.0.0, < 1.4.0"}) == "1.4.0"
-    # Nothing usable stays unknown.
     assert fixed({"vulnerable_version_range": "<= 1.4.0"}) is None
+    assert fixed({"vulnerable_version_range": "<=6.4"}) is None
+    # Commit cutoffs and text never become versions.
+    assert fixed({"vulnerable_version_range": "< 23adbb8"}) is None
     assert fixed({"patched_versions": "none"}) is None
