@@ -766,3 +766,7 @@ def test_out_of_range_reads_discourse_dev_tags_and_shared_branches():
     # Unknown suffixes and commit cutoffs still fail closed.
     assert not ok(adv("<= 3.5.0.beta5-foo"), "2026.11.0", run)
     assert not ok(adv("beta,tests-passed < 64e00e7"), "2026.11.0", run)
+    # Only known branch names join; other words keep failing closed.
+    assert not ok(adv("all, except 1.0"), "2.0", run)
+    assert not ok(adv("all, except <= 1.0"), "2.0", run)
+    assert not ok(adv("foo,bar <= 1.0"), "2.0", run)
