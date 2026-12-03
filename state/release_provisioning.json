@@ -16392,7 +16392,7 @@
       "include_prereleases": false,
       "name": "Pollaris",
       "provisioning": true,
-      "provisioning_error": "DiscourseError",
+      "provisioning_error": "HTTPStatusError",
       "repo": "framagit.org/pollaris/pollaris"
     },
     {
