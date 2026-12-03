@@ -351,7 +351,8 @@ def above_affected_range(adv, version, run_date):
     cut to its release part (2.8.0.beta6 -> 2.8.0), which is above
     it, so the check stays on the safe side. KEV stays open."""
     if (not version or adv.get("source") != "ghsa" or adv.get("kev")
-            or adv.get("fixed_in") or adv.get("fixed_after")):
+            or adv.get("fixed_in") or adv.get("fixed_after")
+            or adv.get("range_open")):
         return False
     try:
         published = datetime.strptime(adv.get("published") or "",
@@ -774,7 +775,7 @@ def derive_remediation(fixed_in, kev, severity, workaround, links,
 def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
                  kev, title, summary, affected, fixed_in, latest_release,
                  workaround, links, published, first_seen, references,
-                 fixed_branches=None, fixed_after=None):
+                 fixed_branches=None, fixed_after=None, range_open=False):
     adv = {
         "id": adv_id,
         "aliases": sorted(set(aliases or [])),
@@ -807,6 +808,9 @@ def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
     if fixed_after:
         # Only GHSA sets it; other records keep their old shape.
         adv["fixed_after"] = fixed_after
+    if range_open:
+        # GHSA only: a vulnerability row gave no range at all.
+        adv["range_open"] = True
     return adv
 
 
@@ -1713,6 +1717,14 @@ def merge_into(existing, incoming, run_date):
             # range is the one the out-of-range check must judge.
             existing["affected"] = incoming["affected"]
             changed = True
+    if incoming.get("source") == existing.get("source") == "ghsa" and \
+            bool(incoming.get("range_open")) != bool(
+                existing.get("range_open")):
+        if incoming.get("range_open"):
+            existing["range_open"] = True
+        else:
+            existing.pop("range_open", None)
+        changed = True
     if incoming.get("confidence") and _CONF_ORDER.get(
             incoming["confidence"], 0) > _CONF_ORDER.get(
             existing.get("confidence"), 0):
@@ -1898,12 +1910,19 @@ def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
     adv_id = cve_id or ghsa_id
     patched, after, affected = [], [], None
     vulns = _vulns_for_app(item.get("vulnerabilities", []) or [], app)
+    ranges, unbounded = [], False
     for v in vulns:
-        vr = v.get("vulnerable_version_range")
+        vr = (v.get("vulnerable_version_range") or "").strip()
         patched.extend(ghsa_patched_versions(v))
         after.extend(ghsa_patched_after(v))
-        if vr and affected is None:
-            affected = vr
+        if not vr:
+            unbounded = True
+        elif vr not in ranges:
+            ranges.append(vr)
+    # Every row's range is kept ("<= 1.0.0; = 1.5.0"), so the
+    # out-of-range check sees each one; a row with no range makes the
+    # advisory open-ended.
+    affected = "; ".join(ranges) or None
     branches = _sort_versions(patched)
     after = _sort_versions(after)
     fixed = branches[-1] if branches else None
@@ -1931,6 +1950,7 @@ def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
         affected=affected, fixed_in=fixed,
         fixed_branches=branches or None,
         fixed_after=after or None,
+        range_open=unbounded and bool(ranges),
         latest_release=None,
         workaround=None, links=links,
         published=(item.get("published_at") or "")[:10],
@@ -1945,7 +1965,7 @@ def _same_material(a, b):
     count either: stronger evidence for the same advisory is not a
     reason to reopen an archived one."""
     for f in ("severity", "score", "title", "summary", "fixed_in",
-              "affected", "kev"):
+              "affected", "kev", "range_open"):
         if a.get(f) != b.get(f):
             return False
     for f in ("fixed_branches", "fixed_after"):

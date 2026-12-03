@@ -599,3 +599,23 @@ def test_out_of_range_reads_discourse_branch_labels():
               "2026.11.0", "2026-12-03")
     assert ok(adv("stable > 3.1.0 && < 3.1.2; beta/tests-passed "
                   "< 3.2.0.beta2"), "2026.11.0", "2026-12-03")
+
+
+def test_every_ghsa_row_range_counts_for_the_out_of_range_check():
+    def item(*rows):
+        return {"ghsa_id": "GHSA-rows", "published_at": "2025-01-01T00:00:00Z",
+                "vulnerabilities": [dict(r) for r in rows]}
+    run = "2026-12-03"
+    two = cve.ghsa_to_advisory(item(
+        {"vulnerable_version_range": "<= 1.0.0"},
+        {"vulnerable_version_range": "= 1.5.0"}), run, {})
+    assert two["affected"] == "<= 1.0.0; = 1.5.0"
+    assert not cve.above_affected_range(two, "1.5.0", run)
+    assert cve.above_affected_range(two, "1.6.0", run)
+    # A row with no range leaves the advisory open-ended.
+    open_ended = cve.ghsa_to_advisory(item(
+        {"vulnerable_version_range": "<= 1.0.0"}, {}), run, {})
+    assert open_ended["range_open"] is True
+    assert not cve.above_affected_range(open_ended, "9.0.0", run)
+    assert "range_open" not in cve.ghsa_to_advisory(
+        item({"vulnerable_version_range": "<= 1.0.0"}), run, {})
