@@ -697,3 +697,36 @@ def test_completeness_only_follows_the_range_it_describes():
     cve.merge_into(stored, empty, run)
     assert stored["range_open"] is True
     assert not cve.above_affected_range(stored, "2.0.0", run)
+
+
+def test_mixed_source_run_keeps_the_ghsa_range_for_a_complete_record():
+    run = "2026-12-03"
+    stored = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-m", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0"}]},
+        run, {})
+    assert stored["ranges_complete"] is True
+    nvd = {"id": "GHSA-m", "source": "nvd", "kev": False,
+           "fixed_in": None, "affected": "< 9.9", "aliases": [],
+           "references": {}, "remediation": {"links": []}}
+    incoming = {("GHSA-m", "app"): nvd}
+    ghsa = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-m", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0"},
+                             {"vulnerable_version_range": ">= 2.0, <= 3.0"}]},
+        run, {})
+    cve.take_ghsa(incoming, ("GHSA-m", "app"), ghsa, run)
+    combined = incoming[("GHSA-m", "app")]
+    assert combined["source"] == "ghsa"
+    assert combined["affected"] == "<= 1.0; >= 2.0, <= 3.0"
+    cve.merge_into(stored, combined, run)
+    assert stored["affected"] == "<= 1.0; >= 2.0, <= 3.0"
+    assert not cve.above_affected_range(stored, "2.5", run)
+    # A mixed-source run whose GHSA rows lost every range: open-ended.
+    incoming = {("GHSA-m", "app"): dict(nvd)}
+    cve.take_ghsa(incoming, ("GHSA-m", "app"), cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-m", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": []}, run, {}), run)
+    cve.merge_into(stored, incoming[("GHSA-m", "app")], run)
+    assert stored["range_open"] is True
+    assert not cve.above_affected_range(stored, "9.0", run)

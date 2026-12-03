@@ -1917,6 +1917,22 @@ def _vulns_for_app(vulns, app):
     return mine or vulns
 
 
+def take_ghsa(incoming, pair, ghsa_adv, run_date):
+    """Add a GHSA record to this run's intake. When another source
+    already gave the pair, the GHSA record becomes the base and the
+    other is merged into it, so the run keeps GitHub's own range,
+    range_open and ranges_complete together (merge_into never moves a
+    range between sources)."""
+    base = incoming.get(pair)
+    if base is None:
+        incoming[pair] = ghsa_adv
+    elif base.get("source") == "ghsa":
+        merge_into(base, ghsa_adv, run_date)
+    else:
+        merge_into(ghsa_adv, base, run_date)
+        incoming[pair] = ghsa_adv
+
+
 def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
     ghsa_id = item.get("ghsa_id")
     cve_id = item.get("cve_id")
@@ -2190,11 +2206,7 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
                 if (adv_id, key) in ignore:
                     continue
                 lookup_keys.add(key)
-                if (adv_id, key) in incoming:
-                    merge_into(incoming[(adv_id, key)], ghsa_adv,
-                             run_date)
-                else:
-                    incoming[(adv_id, key)] = ghsa_adv
+                take_ghsa(incoming, (adv_id, key), ghsa_adv, run_date)
         if err == GHSA_PAGE_BUDGET:
             # Out of pages for this run: keep the items, stay on the repo.
             budget_hit = True
