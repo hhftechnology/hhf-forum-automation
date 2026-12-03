@@ -264,6 +264,14 @@ Advisory object — every field is always present; `null` when unknown:
 - No bound in the source means `fixed_in` is `null` — even when a fix
   obviously exists somewhere. The advisory then says so (`monitor`).
 
+- A GHSA advisory that names no fix, was published more than 90 days
+  before the run (`OUT_OF_RANGE_DAYS`) and is not KEV archives as
+  `fixed_in_latest` when the app's latest release is above every upper
+  bound of its affected range (`<= 4.6.2`, `< 4.6.2`, a single version,
+  or each line of `stable <= 2.7.8; beta <= 2.8.0.beta6`). A range with
+  no upper bound or a commit cutoff stays open. An unfixed issue
+  usually gets its range widened within weeks, which reopens it.
+
 ### Remediation
 
 Derived from the source data only:

@@ -324,6 +324,55 @@ def version_cmp(a, b):
 HISTORICAL_DAYS = 365
 
 
+# A GHSA advisory with no fixed version, published more than this many
+# days ago, is settled when the latest release is above its affected
+# range: an unfixed issue usually gets its range widened within weeks.
+OUT_OF_RANGE_DAYS = 90
+
+_UPPER_BOUND = re.compile(r"(<=?)\s*(v?\d+(?:\.\d+)*)")
+
+
+def above_affected_range(adv, version, run_date):
+    """True when `version` is above every upper bound of a GHSA
+    advisory's affected range, the advisory names no fix, and it was
+    published more than OUT_OF_RANGE_DAYS before the run. Each part of
+    a multi-line range ("stable <= 2.7.8; beta <= 2.8.0.beta6") must
+    end in a bound or be a single version ("v3.11"); a part without
+    one (">= 1.0", "< commit e87387f") or any
+    unsure comparison keeps the advisory open. A pre-release bound is
+    cut to its release part (2.8.0.beta6 -> 2.8.0), which is above
+    it, so the check stays on the safe side. KEV stays open."""
+    if (not version or adv.get("source") != "ghsa" or adv.get("kev")
+            or adv.get("fixed_in") or adv.get("fixed_after")):
+        return False
+    try:
+        published = datetime.strptime(adv.get("published") or "",
+                                      "%Y-%m-%d").date()
+        today = datetime.strptime(run_date, "%Y-%m-%d").date()
+    except ValueError:
+        return False
+    if (today - published).days <= OUT_OF_RANGE_DAYS:
+        return False
+    parts = [p for p in re.split(r"[;|]", adv.get("affected") or "")
+             if p.strip()]
+    if not parts:
+        return False
+    for part in parts:
+        part = part.replace("\u2264", "<=").strip()
+        bounds = _UPPER_BOUND.findall(part)
+        if bounds:
+            op, bound = bounds[-1]
+        elif re.fullmatch(r"=?\s*v?\d+(?:\.\d+)+", part):
+            # One affected version ("v3.11", "= 4.8.0"): same as <=.
+            op, bound = "<=", part.lstrip("= ")
+        else:
+            return False
+        c = version_cmp(version, bound)
+        if c is None or c < 0 or (c == 0 and op == "<="):
+            return False
+    return True
+
+
 def is_historical(adv, key, open_before, fresh_versions, run_date):
     """True for a GitHub advisory that enters the feed this run, was
     published more than HISTORICAL_DAYS before the run date, and belongs
@@ -398,7 +447,8 @@ def settle_historical(key, entry, version, run_date):
             continue
         if current[adv["id"]] != i:
             continue  # superseded copy
-        if fixed_by(adv, version):
+        if fixed_by(adv, version) or \
+                above_affected_range(adv, version, run_date):
             adv["archive_reason"] = "fixed_in_latest"
             adv["latest_release"] = version
             kept.append(adv)
@@ -2632,7 +2682,9 @@ def main() -> int:
                 reason = "ignored"
             elif adv["id"] in withdrawn_ids:
                 reason = "withdrawn"
-            elif fixed_by(adv, fresh_versions.get(key)):
+            elif fixed_by(adv, fresh_versions.get(key)) or \
+                    above_affected_range(adv, fresh_versions.get(key),
+                                         run_date):
                 reason = "fixed_in_latest"
             elif is_historical(adv, key, open_before, fresh_versions,
                                run_date):

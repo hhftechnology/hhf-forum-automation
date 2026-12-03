@@ -522,3 +522,33 @@ def test_mixed_inclusive_and_exclusive_fixes_use_the_highest_bound():
     assert r["text"] == ("Upgrade to 4.0.4 or later. "
                          "On the 3.0 line, a release after 3.0.41 "
                          "is also fixed.")
+
+
+def test_old_ghsa_above_its_affected_range_is_settled():
+    def adv(affected, published="2025-01-01", **kw):
+        a = {"source": "ghsa", "kev": False, "fixed_in": None,
+             "affected": affected, "published": published}
+        a.update(kw)
+        return a
+    run = "2026-12-03"
+    ok = cve.above_affected_range
+    assert ok(adv("<= 4.6.2"), "5.13.0", run)
+    assert ok(adv("< 4.6.2"), "4.6.2", run)
+    assert not ok(adv("<= 4.6.2"), "4.6.2", run)
+    assert ok(adv("≤ v0.28.8"), "0.31.7", run)
+    assert ok(adv("v3.11"), "5.13.0", run)
+    # Every line must end below the release; pre-release bounds are
+    # cut to their release part.
+    assert ok(adv("stable <= 2.7.8; beta <= 2.8.0.beta6; "
+                  "tests-passed <= 2.8.0.beta6"), "2026.11.0", run)
+    assert not ok(adv("stable <= 2.7.8; tests-passed = ddb4583"),
+                  "2026.11.0", run)
+    # No upper bound, commit cutoffs, unsure versions: stay open.
+    assert not ok(adv(">= 1.0"), "9.0.0", run)
+    assert not ok(adv("< commit e87387f0ebb5"), "9.0.0", run)
+    assert not ok(adv("<= 4.6.2"), None, run)
+    # 90 days or newer, KEV, a named fix, or another source: stay open.
+    assert not ok(adv("<= 4.6.2", published="2026-10-01"), "5.0.0", run)
+    assert not ok(adv("<= 4.6.2", kev=True), "5.0.0", run)
+    assert not ok(adv("<= 4.6.2", fixed_in="4.6.3"), "5.0.0", run)
+    assert not ok(adv("<= 4.6.2", source="nvd"), "5.0.0", run)
