@@ -2236,10 +2236,49 @@
       "archived": [],
       "latest_release": "4.146.0",
       "latest_release_checked": "2026-12-02",
-      "max_severity": null,
+      "max_severity": "HIGH",
       "name": "code-server",
-      "open": [],
-      "open_count": 0,
+      "open": [
+        {
+          "affected": "<= 4.141.0",
+          "aliases": [
+            "GHSA-gcvg-jpfh-4xm8"
+          ],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-111497",
+          "kev": true,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.146.0",
+          "published": "2026-10-28",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-GCVG-JPFH-4XM8",
+            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-111497"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-GCVG-JPFH-4XM8",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-111497",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.1,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "open",
+          "summary": "### Summary This advisory covers code-server's exposure to CVE-2026-111497, an out-of-bounds write in the Brotli decoder bundled with Node.js. The vulnerable code is part of Node.js, not code-server. code-server is affected for two reasons: its standalone releases and Docker images bundle a\u2026",
+          "title": "Unauthenticated remote code execution through the bundled Node.js Brotli decoder (CVE-2026-111497)"
+        }
+      ],
+      "open_count": 1,
       "repo": "coder/code-server"
     },
     "coder": {
@@ -5693,10 +5732,49 @@
       "archived": [],
       "latest_release": "2.15.0",
       "latest_release_checked": "2026-12-02",
-      "max_severity": null,
+      "max_severity": "HIGH",
       "name": "Homarr",
-      "open": [],
-      "open_count": 0,
+      "open": [
+        {
+          "affected": "1.29.0",
+          "aliases": [
+            "GHSA-r44g-gjcw-rvc6"
+          ],
+          "archive_reason": null,
+          "archived_at": null,
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2025-54313",
+          "kev": true,
+          "last_seen": "2026-12-02",
+          "latest_release": "2.15.0",
+          "published": "2025-07-21",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-R44G-GJCW-RVC6",
+            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2025-54313"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-R44G-GJCW-RVC6",
+              "https://nvd.nist.gov/vuln/detail/CVE-2025-54313",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "open",
+          "summary": "### Impact An upstream library has been hijacked and [malware has been injected](https://npmdiff.dev/eslint-config-prettier/10.1.5/10.1.7/package/install.js/) into the library. The malicious actor used a phishing email to gain access to a publishing token and published the malicious version to\u2026",
+          "title": "Hijaked upstream library"
+        }
+      ],
+      "open_count": 1,
       "repo": "homarr-labs/homarr"
     },
     "home-assistant": {
@@ -18204,8 +18282,8 @@
   "summary": {
     "archived": 57,
     "critical_open": 22,
-    "kev_open": 40,
+    "kev_open": 42,
     "new_today": 4449,
-    "open": 340
+    "open": 342
   }
 }
