@@ -522,3 +522,226 @@ def test_mixed_inclusive_and_exclusive_fixes_use_the_highest_bound():
     assert r["text"] == ("Upgrade to 4.0.4 or later. "
                          "On the 3.0 line, a release after 3.0.41 "
                          "is also fixed.")
+
+
+def test_old_ghsa_above_its_affected_range_is_settled():
+    def adv(affected, published="2025-01-01", **kw):
+        a = {"source": "ghsa", "kev": False, "fixed_in": None,
+             "affected": affected, "published": published,
+             "ranges_complete": True}
+        a.update(kw)
+        return a
+    run = "2026-12-03"
+    ok = cve.above_affected_range
+    assert ok(adv("<= 4.6.2"), "5.13.0", run)
+    assert ok(adv("< 4.6.2"), "4.6.2", run)
+    assert not ok(adv("<= 4.6.2"), "4.6.2", run)
+    assert ok(adv("≤ v0.28.8"), "0.31.7", run)
+    assert ok(adv("v3.11"), "5.13.0", run)
+    # Every line must end below the release; pre-release bounds are
+    # cut to their release part.
+    assert ok(adv("stable <= 2.7.8; beta <= 2.8.0.beta6; "
+                  "tests-passed <= 2.8.0.beta6"), "2026.11.0", run)
+    assert not ok(adv("stable <= 2.7.8; tests-passed = ddb4583"),
+                  "2026.11.0", run)
+    # No upper bound, commit cutoffs, unsure versions: stay open.
+    assert not ok(adv(">= 1.0"), "9.0.0", run)
+    assert not ok(adv("< commit e87387f0ebb5"), "9.0.0", run)
+    assert not ok(adv("<= 4.6.2"), None, run)
+    # 90 days or newer, KEV, a named fix, or another source: stay open.
+    assert not ok(adv("<= 4.6.2", published="2026-10-01"), "5.0.0", run)
+    assert not ok(adv("<= 4.6.2", kev=True), "5.0.0", run)
+    assert not ok(adv("<= 4.6.2", fixed_in="4.6.3"), "5.0.0", run)
+    assert not ok(adv("<= 4.6.2", source="nvd"), "5.0.0", run)
+
+
+def test_out_of_range_check_fails_closed_on_commits_and_free_text():
+    def adv(affected):
+        return {"source": "ghsa", "kev": False, "fixed_in": None,
+                "affected": affected, "published": "2025-01-01",
+                "ranges_complete": True}
+    run = "2026-12-03"
+    ok = cve.above_affected_range
+    # Checked-in ranges from latest.json (RSSHub, AzuraCast).
+    assert not ok(adv("< 64e00e7"), "2026.12.3-8811.gc2a37f8", run)
+    assert not ok(adv("<= 0.23.x rolling through 3f9d6ff"), "0.24.1", run)
+    assert not ok(adv("rolling through 3f9d6ff"), "0.24.1", run)
+    # Lower and upper clauses together; two upper bounds are refused.
+    assert ok(adv(">= 0.29.13, <= 0.30.8"), "0.31.7", run)
+    assert not ok(adv(">= 0.29.13, <= 0.31.7"), "0.31.7", run)
+    assert not ok(adv("<= 1.0, <= 2.0"), "3.0", run)
+    # Known pre-release forms only.
+    assert ok(adv("<= 3.1.0beta5"), "3.2.0", run)
+    assert not ok(adv("<= 3.1.0zeta5"), "3.2.0", run)
+
+
+def test_revised_ghsa_range_replaces_the_stored_one():
+    def rec(affected):
+        return {"id": "GHSA-r", "source": "ghsa", "fixed_in": None,
+                "affected": affected, "aliases": [], "references": {},
+                "remediation": {"links": []}, "kev": False}
+    stored = rec("<= 1.0.0")
+    assert cve.merge_into(stored, rec("<= 2.0.0"), "2026-12-03") is True
+    assert stored["affected"] == "<= 2.0.0"
+    stored = rec("<= 2.0.0")
+    cve.merge_into(stored, rec("<= 1.0.0"), "2026-12-03")
+    assert stored["affected"] == "<= 1.0.0"
+    # Another source's wording never replaces a GHSA range.
+    stored = rec("<= 1.0.0")
+    cve.merge_into(stored, dict(rec("< 9.0"), source="osv"), "2026-12-03")
+    assert stored["affected"] == "<= 1.0.0"
+
+
+def test_out_of_range_reads_discourse_branch_labels():
+    def adv(affected):
+        return {"source": "ghsa", "kev": False, "fixed_in": None,
+                "affected": affected, "published": "2025-01-01",
+                "ranges_complete": True}
+    ok = cve.above_affected_range
+    assert ok(adv("stable < 3.1.1; beta/tests-passed < 3.2.0.beta1"),
+              "2026.11.0", "2026-12-03")
+    assert ok(adv("stable > 3.1.0 && < 3.1.2; beta/tests-passed "
+                  "< 3.2.0.beta2"), "2026.11.0", "2026-12-03")
+
+
+def test_every_ghsa_row_range_counts_for_the_out_of_range_check():
+    def item(*rows):
+        return {"ghsa_id": "GHSA-rows", "published_at": "2025-01-01T00:00:00Z",
+                "vulnerabilities": [dict(r) for r in rows]}
+    run = "2026-12-03"
+    two = cve.ghsa_to_advisory(item(
+        {"vulnerable_version_range": "<= 1.0.0"},
+        {"vulnerable_version_range": "= 1.5.0"}), run, {})
+    assert two["affected"] == "<= 1.0.0; = 1.5.0"
+    assert not cve.above_affected_range(two, "1.5.0", run)
+    assert cve.above_affected_range(two, "1.6.0", run)
+    # A row with no range leaves the advisory open-ended.
+    open_ended = cve.ghsa_to_advisory(item(
+        {"vulnerable_version_range": "<= 1.0.0"}, {}), run, {})
+    assert open_ended["range_open"] is True
+    assert not cve.above_affected_range(open_ended, "9.0.0", run)
+    assert "range_open" not in cve.ghsa_to_advisory(
+        item({"vulnerable_version_range": "<= 1.0.0"}), run, {})
+
+
+def test_ghsa_that_drops_every_range_becomes_open_ended():
+    run = "2026-12-03"
+    stored = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-drop", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"}]},
+        run, {})
+    assert cve.above_affected_range(stored, "2.0.0", run)
+    now = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-drop", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{}]}, run, {})
+    assert now["range_open"] is True
+    assert cve.merge_into(stored, now, run) is True
+    assert stored["range_open"] is True
+    assert not cve.above_affected_range(stored, "2.0.0", run)
+
+
+def test_out_of_range_waits_for_a_record_with_every_row_range():
+    # Stored by the older converter (first row only): no settlement
+    # until the GHSA scan refreshes it.
+    old = {"id": "GHSA-old", "source": "ghsa", "kev": False,
+           "fixed_in": None, "affected": "<= 1.0.0",
+           "published": "2025-01-01", "aliases": [], "references": {},
+           "remediation": {"links": []}}
+    assert not cve.above_affected_range(old, "2.0.0", "2026-12-03")
+    fresh = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-old", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"},
+                             {"vulnerable_version_range": "= 1.5.0"}]},
+        "2026-12-03", {})
+    cve.merge_into(old, fresh, "2026-12-03")
+    assert old["ranges_complete"] is True
+    assert old["affected"] == "<= 1.0.0; = 1.5.0"
+    assert not cve.above_affected_range(old, "1.5.0", "2026-12-03")
+    assert cve.above_affected_range(old, "2.0.0", "2026-12-03")
+
+
+def test_ghsa_with_no_vulnerability_rows_is_open_ended():
+    run = "2026-12-03"
+    stored = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-empty", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"}]},
+        run, {})
+    now = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-empty", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": []}, run, {})
+    assert now["range_open"] is True
+    cve.merge_into(stored, now, run)
+    assert not cve.above_affected_range(stored, "2.0.0", run)
+
+
+def test_completeness_only_follows_the_range_it_describes():
+    run = "2026-12-03"
+    fresh = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-c", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"},
+                             {"vulnerable_version_range": "= 1.5.0"}]},
+        run, {})
+    # A run-combined record that kept source "nvd" (and NVD's range).
+    combined = dict(fresh, source="nvd", affected="< 9.9")
+    stored = {"id": "GHSA-c", "source": "ghsa", "kev": False,
+              "fixed_in": None, "affected": "<= 1.0.0",
+              "published": "2025-01-01", "aliases": [], "references": {},
+              "remediation": {"links": []}}
+    cve.merge_into(stored, combined, run)
+    assert "ranges_complete" not in stored
+    assert not cve.above_affected_range(stored, "1.5.0", run)
+    # GitHub returns vulnerabilities null: open-ended, never complete.
+    empty = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-c", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": None}, run, {})
+    cve.merge_into(stored, empty, run)
+    assert stored["range_open"] is True
+    assert not cve.above_affected_range(stored, "2.0.0", run)
+
+
+def test_mixed_source_run_keeps_the_ghsa_range_for_a_complete_record():
+    run = "2026-12-03"
+    stored = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-m", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0"}]},
+        run, {})
+    assert stored["ranges_complete"] is True
+    nvd = {"id": "GHSA-m", "source": "nvd", "kev": False,
+           "fixed_in": None, "affected": "< 9.9", "aliases": [],
+           "references": {}, "remediation": {"links": []}}
+    incoming = {("GHSA-m", "app"): nvd}
+    ghsa = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-m", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0"},
+                             {"vulnerable_version_range": ">= 2.0, <= 3.0"}]},
+        run, {})
+    cve.take_ghsa(incoming, ("GHSA-m", "app"), ghsa, run)
+    combined = incoming[("GHSA-m", "app")]
+    assert combined["source"] == "ghsa"
+    assert combined["affected"] == "<= 1.0; >= 2.0, <= 3.0"
+    cve.merge_into(stored, combined, run)
+    assert stored["affected"] == "<= 1.0; >= 2.0, <= 3.0"
+    assert not cve.above_affected_range(stored, "2.5", run)
+    # A mixed-source run whose GHSA rows lost every range: open-ended.
+    incoming = {("GHSA-m", "app"): dict(nvd)}
+    cve.take_ghsa(incoming, ("GHSA-m", "app"), cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-m", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": []}, run, {}), run)
+    cve.merge_into(stored, incoming[("GHSA-m", "app")], run)
+    assert stored["range_open"] is True
+    assert not cve.above_affected_range(stored, "9.0", run)
+
+
+def test_historical_copy_yields_to_a_reopened_refreshed_record():
+    run = "2026-12-03"
+    hist = {"id": "GHSA-h", "source": "ghsa", "kev": False,
+            "fixed_in": None, "affected": "<= 1.0", "ranges_complete": True,
+            "published": "2025-01-01", "status": "archived",
+            "archive_reason": "historical", "archived_at": "2026-12-02",
+            "first_seen": "2026-12-02", "last_seen": "2026-12-02"}
+    reopened = dict(hist, status="open", archive_reason=None,
+                    archived_at=None, affected="<= 1.0; >= 2.0, <= 3.0")
+    entry = {"open": [reopened], "archived": [hist]}
+    assert cve.settle_historical("app", entry, "2.5", run) == []
+    assert entry["archived"] == []
+    assert entry["open"] == [reopened]

@@ -324,6 +324,78 @@ def version_cmp(a, b):
 HISTORICAL_DAYS = 365
 
 
+# A GHSA advisory with no fixed version, published more than this many
+# days ago, is settled when the latest release is above its affected
+# range: an unfixed issue usually gets its range widened within weeks.
+OUT_OF_RANGE_DAYS = 90
+
+# One version as GitHub writes it in a range: digits and dots, an
+# optional "v", and an optional pre-release from a known list. Anything
+# else (a commit hash, "0.23.x", free text) fails the whole check.
+_RANGE_VERSION = (r"v?\d+(?:\.\d+)*"
+                  r"(?:[.-]?(?:alpha|beta|rc|pre|dev)\.?\d*)?")
+_RANGE_CLAUSE = re.compile(
+    r"(?:[a-z][a-z/-]*\s+)?(>=|>|<=|<|=)?\s*(" + _RANGE_VERSION + r")")
+
+
+def above_affected_range(adv, version, run_date):
+    """True when `version` is above every upper bound of a GHSA
+    advisory's affected range, the advisory names no fix, and it was
+    published more than OUT_OF_RANGE_DAYS before the run. Each part of
+    a multi-line range ("stable <= 2.7.8; beta <= 2.8.0.beta6") must
+    have exactly one upper bound or be a single version ("v3.11").
+    Every clause must parse in full: a part with no upper bound
+    (">= 1.0"), a commit cutoff ("< 64e00e7"), a wildcard or free text
+    ("<= 0.23.x rolling through 3f9d6ff") or any unsure comparison
+    keeps the advisory open. A pre-release bound is
+    cut to its release part (2.8.0.beta6 -> 2.8.0), which is above
+    it, so the check stays on the safe side. KEV stays open."""
+    if (not version or adv.get("source") != "ghsa" or adv.get("kev")
+            or adv.get("fixed_in") or adv.get("fixed_after")
+            or adv.get("range_open") or not adv.get("ranges_complete")):
+        return False
+    try:
+        published = datetime.strptime(adv.get("published") or "",
+                                      "%Y-%m-%d").date()
+        today = datetime.strptime(run_date, "%Y-%m-%d").date()
+    except ValueError:
+        return False
+    if (today - published).days <= OUT_OF_RANGE_DAYS:
+        return False
+    parts = [p for p in re.split(r"[;|]", adv.get("affected") or "")
+             if p.strip()]
+    if not parts:
+        return False
+    for part in parts:
+        part = part.replace("\u2264", "<=").replace("\u2265", ">=")
+        upper = None
+        clauses = [c.strip().lower()
+                   for c in re.split(r",|&&", part)]
+        for clause in clauses:
+            m = _RANGE_CLAUSE.fullmatch(clause)
+            if not m:
+                return False  # commit cutoff, "x" wildcard, free text
+            op, ver = m.group(1), m.group(2)
+            if op in ("<", "<="):
+                if upper:
+                    return False
+                upper = (op, ver)
+            elif op in (None, "=") and len(clauses) == 1:
+                upper = ("<=", ver)  # one affected version
+            elif op not in (">", ">="):
+                return False
+        if not upper:
+            return False
+        op, bound = upper
+        # A pre-release bound is cut to its release part, which is
+        # above it (2.8.0.beta6 -> 2.8.0), so the check stays safe.
+        bound = re.match(r"v?\d+(?:\.\d+)*", bound).group(0)
+        c = version_cmp(version, bound)
+        if c is None or c < 0 or (c == 0 and op == "<="):
+            return False
+    return True
+
+
 def is_historical(adv, key, open_before, fresh_versions, run_date):
     """True for a GitHub advisory that enters the feed this run, was
     published more than HISTORICAL_DAYS before the run date, and belongs
@@ -398,7 +470,13 @@ def settle_historical(key, entry, version, run_date):
             continue
         if current[adv["id"]] != i:
             continue  # superseded copy
-        if fixed_by(adv, version):
+        if adv["id"] in open_ids:
+            # Intake already reopened a refreshed copy (say, a widened
+            # range): the open record decides, and the stale historical
+            # copy must not show in Past as fixed.
+            continue
+        if fixed_by(adv, version) or \
+                above_affected_range(adv, version, run_date):
             adv["archive_reason"] = "fixed_in_latest"
             adv["latest_release"] = version
             kept.append(adv)
@@ -702,7 +780,8 @@ def derive_remediation(fixed_in, kev, severity, workaround, links,
 def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
                  kev, title, summary, affected, fixed_in, latest_release,
                  workaround, links, published, first_seen, references,
-                 fixed_branches=None, fixed_after=None):
+                 fixed_branches=None, fixed_after=None, range_open=False,
+                 ranges_complete=False):
     adv = {
         "id": adv_id,
         "aliases": sorted(set(aliases or [])),
@@ -735,6 +814,14 @@ def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
     if fixed_after:
         # Only GHSA sets it; other records keep their old shape.
         adv["fixed_after"] = fixed_after
+    if range_open:
+        # GHSA only: a vulnerability row gave no range at all.
+        adv["range_open"] = True
+    if ranges_complete:
+        # GHSA only: affected holds every row's range. Records stored by
+        # the older converter kept only the first row, so they lack it
+        # until the scan reaches their repo again.
+        adv["ranges_complete"] = True
     return adv
 
 
@@ -1633,6 +1720,29 @@ def merge_into(existing, incoming, run_date):
                                         f"< {existing['fixed_in']}")
             else:
                 existing["affected"] = f"< {existing['fixed_in']}"
+        elif (incoming.get("source") == existing.get("source") == "ghsa"
+              and not existing.get("fixed_in")
+              and not existing.get("fixed_after")
+              and incoming["affected"] != existing["affected"]):
+            # GitHub revised a range that names no fix: its current
+            # range is the one the out-of-range check must judge.
+            existing["affected"] = incoming["affected"]
+            changed = True
+    if incoming.get("source") == existing.get("source") == "ghsa" and \
+            bool(incoming.get("range_open")) != bool(
+                existing.get("range_open")):
+        if incoming.get("range_open"):
+            existing["range_open"] = True
+        else:
+            existing.pop("range_open", None)
+        changed = True
+    # Completeness belongs to the range actually stored: only a GHSA
+    # record whose range now matches the incoming GHSA range takes it.
+    if (incoming.get("ranges_complete")
+            and not existing.get("ranges_complete")
+            and incoming.get("source") == existing.get("source") == "ghsa"
+            and existing.get("affected") == incoming.get("affected")):
+        existing["ranges_complete"] = True
     if incoming.get("confidence") and _CONF_ORDER.get(
             incoming["confidence"], 0) > _CONF_ORDER.get(
             existing.get("confidence"), 0):
@@ -1812,18 +1922,42 @@ def _vulns_for_app(vulns, app):
     return mine or vulns
 
 
+def take_ghsa(incoming, pair, ghsa_adv, run_date):
+    """Add a GHSA record to this run's intake. When another source
+    already gave the pair, the GHSA record becomes the base and the
+    other is merged into it, so the run keeps GitHub's own range,
+    range_open and ranges_complete together (merge_into never moves a
+    range between sources)."""
+    base = incoming.get(pair)
+    if base is None:
+        incoming[pair] = ghsa_adv
+    elif base.get("source") == "ghsa":
+        merge_into(base, ghsa_adv, run_date)
+    else:
+        merge_into(ghsa_adv, base, run_date)
+        incoming[pair] = ghsa_adv
+
+
 def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
     ghsa_id = item.get("ghsa_id")
     cve_id = item.get("cve_id")
     adv_id = cve_id or ghsa_id
     patched, after, affected = [], [], None
     vulns = _vulns_for_app(item.get("vulnerabilities", []) or [], app)
+    ranges, unbounded = [], False
     for v in vulns:
-        vr = v.get("vulnerable_version_range")
+        vr = (v.get("vulnerable_version_range") or "").strip()
         patched.extend(ghsa_patched_versions(v))
         after.extend(ghsa_patched_after(v))
-        if vr and affected is None:
-            affected = vr
+        if not vr:
+            unbounded = True
+        elif vr not in ranges:
+            ranges.append(vr)
+    # Every row's range is kept ("<= 1.0.0; = 1.5.0"), so the
+    # out-of-range check sees each one; a row with no range (or no row
+    # with one) makes the advisory open-ended, and merge_into carries
+    # that onto a stored record whose old range would otherwise stand.
+    affected = "; ".join(ranges) or None
     branches = _sort_versions(patched)
     after = _sort_versions(after)
     fixed = branches[-1] if branches else None
@@ -1851,6 +1985,8 @@ def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
         affected=affected, fixed_in=fixed,
         fixed_branches=branches or None,
         fixed_after=after or None,
+        range_open=unbounded or not ranges,
+        ranges_complete=True,
         latest_release=None,
         workaround=None, links=links,
         published=(item.get("published_at") or "")[:10],
@@ -1865,7 +2001,7 @@ def _same_material(a, b):
     count either: stronger evidence for the same advisory is not a
     reason to reopen an archived one."""
     for f in ("severity", "score", "title", "summary", "fixed_in",
-              "affected", "kev"):
+              "affected", "kev", "range_open"):
         if a.get(f) != b.get(f):
             return False
     for f in ("fixed_branches", "fixed_after"):
@@ -2075,11 +2211,7 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
                 if (adv_id, key) in ignore:
                     continue
                 lookup_keys.add(key)
-                if (adv_id, key) in incoming:
-                    merge_into(incoming[(adv_id, key)], ghsa_adv,
-                             run_date)
-                else:
-                    incoming[(adv_id, key)] = ghsa_adv
+                take_ghsa(incoming, (adv_id, key), ghsa_adv, run_date)
         if err == GHSA_PAGE_BUDGET:
             # Out of pages for this run: keep the items, stay on the repo.
             budget_hit = True
@@ -2632,7 +2764,9 @@ def main() -> int:
                 reason = "ignored"
             elif adv["id"] in withdrawn_ids:
                 reason = "withdrawn"
-            elif fixed_by(adv, fresh_versions.get(key)):
+            elif fixed_by(adv, fresh_versions.get(key)) or \
+                    above_affected_range(adv, fresh_versions.get(key),
+                                         run_date):
                 reason = "fixed_in_latest"
             elif is_historical(adv, key, open_before, fresh_versions,
                                run_date):
