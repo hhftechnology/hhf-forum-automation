@@ -423,16 +423,28 @@ def version_gte(a, b):
     return None if c is None else c >= 0
 
 
+def fix_threshold(fixed_in, fixed_after):
+    """The current line's fix as (version, exclusive): the highest of
+    fixed_in and the fixed_after bounds. On a tie the exclusive bound
+    wins (a release after X is later than X). None when neither is
+    set."""
+    after = _sort_versions(fixed_after)
+    if after and (not fixed_in or
+                  (version_cmp(after[-1], fixed_in) or 0) >= 0):
+        return after[-1], True
+    return (fixed_in, False) if fixed_in else None
+
+
 def fixed_by(adv, version):
-    """True when release `version` carries the advisory's fix: at or
-    above fixed_in, or strictly above the highest exclusive bound in
-    fixed_after. Unsure comparisons count as not fixed."""
-    if not version:
+    """True when release `version` carries the advisory's current fix:
+    at or above it when inclusive, strictly above it when exclusive.
+    Older branch fixes do not count, and unsure comparisons count as
+    not fixed."""
+    t = fix_threshold(adv.get("fixed_in"), adv.get("fixed_after"))
+    if not version or not t:
         return False
-    if adv.get("fixed_in") and version_gte(version, adv["fixed_in"]) is True:
-        return True
-    after = _sort_versions(adv.get("fixed_after"))
-    return bool(after) and version_cmp(version, after[-1]) == 1
+    c = version_cmp(version, t[0])
+    return c == 1 if t[1] else c in (0, 1)
 
 
 # ---------------------------------------------------------------- severity
@@ -656,17 +668,17 @@ def derive_remediation(fixed_in, kev, severity, workaround, links,
     if fixed_in or fixed_after:
         action = ("upgrade_urgent"
                   if (kev or severity == "CRITICAL") else "upgrade")
-        if fixed_in:
-            text = f"Upgrade to {fixed_in} or later."
-            others = [b for b in (fixed_branches or []) if b != fixed_in]
-            if others:
-                text += f" Also fixed in {', '.join(others)}."
-            if fixed_after:
-                text += (" Also fixed in releases after "
-                         f"{', '.join(fixed_after)}.")
+        top, exclusive = fix_threshold(fixed_in, fixed_after)
+        if exclusive:
+            text = f"Upgrade to a release after {top}."
         else:
-            text = ("Fixed in releases after "
-                    f"{', '.join(fixed_after)}.")
+            text = f"Upgrade to {top} or later."
+        others = [b for b in (fixed_branches or []) if b != top]
+        if others:
+            text += f" Also fixed in {', '.join(others)}."
+        after = [b for b in (fixed_after or []) if b != top or not exclusive]
+        if after:
+            text += f" Also fixed in releases after {', '.join(after)}."
         return {"action": action,
                 "text": text,
                 "workaround": workaround,

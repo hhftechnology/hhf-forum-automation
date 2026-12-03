@@ -207,7 +207,7 @@ Advisory object — every field is always present; `null` when unknown:
 | `affected` | Affected range as stated by the source, e.g. `< 3.7.18`, `<= 6.43.1`, `>= 1.6.0, < 1.6.6`. |
 | `fixed_in` | First version not affected, or `null`. See "Fixed versions" below. |
 | `fixed_branches` | Every branch fix named by the source (e.g. `["1.123.96", "2.47.6", "2.48.3", "3.2.2"]`), ascending; `null` when the source names no fix. `fixed_in` is the highest of these. |
-| `fixed_after` | GHSA only, present when set: exclusive bounds from `patched_versions` (`"> 4.0.3"` gives `["4.0.3"]`). A release strictly above the highest counts as fixed. |
+| `fixed_after` | GHSA only, present when set: exclusive bounds from `patched_versions` (`"> 4.0.3"` gives `["4.0.3"]`). Compared with `fixed_in`: the higher bound decides. |
 | `latest_release` | The repo's latest GitHub release tag (leading `v` stripped), or `null`. Populated only when a token is available; see "Archiving". |
 | `remediation` | `{"action", "text", "workaround", "links"}` — see "Remediation". |
 | `published` | CVE/advisory publication date (`YYYY-MM-DD`). For KEV-direct hits, the date the CVE was added to KEV. |
@@ -254,9 +254,11 @@ Advisory object — every field is always present; `null` when unknown:
   (`< X`) implies `X` when neither is set. When sources disagree, the
   highest fixed version wins.
   An exclusive bound (`> 3.0.41, > 4.0.3`) is not a fix version: it
-  goes in `fixed_after` (GHSA only, absent otherwise), the remediation
-  says "Fixed in releases after ...", and a release counts as fixed
-  only when it is strictly above the highest bound. When a repository
+  goes in `fixed_after` (GHSA only, absent otherwise). The current
+  fix is the highest of `fixed_in` and `fixed_after` (exclusive wins a
+  tie): a release counts as fixed at or above it when inclusive, and
+  only strictly above it when exclusive. Older branch fixes never
+  archive on their own. When a repository
   advisory names several packages (BigBlueButton and ScaleLite), only
   the tracked app's package supplies fixes; if none matches, all do.
 - No bound in the source means `fixed_in` is `null` — even when a fix

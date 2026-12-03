@@ -452,7 +452,9 @@ def test_ghsa_exclusive_patch_bound_is_a_fix_after_that_release():
     assert a["fixed_in"] is None
     assert a["fixed_after"] == ["3.0.41", "4.0.3"]
     assert a["remediation"]["action"] == "upgrade"
-    assert "after 3.0.41, 4.0.3" in a["remediation"]["text"]
+    assert a["remediation"]["text"] == (
+        "Upgrade to a release after 4.0.3. "
+        "Also fixed in releases after 3.0.41.")
     assert cve.fixed_by(a, "4.0.3") is False
     assert cve.fixed_by(a, "4.0.4") is True
     assert cve.fixed_by(a, None) is False
@@ -492,3 +494,30 @@ def test_ghsa_multi_package_advisory_uses_the_tracked_apps_package():
     other = {"repo": "x/y", "repo_slug": "y", "name": "Y"}
     assert cve.ghsa_to_advisory(item, "2026-12-03", {},
                                 other)["fixed_branches"] == ["1.7.0", "3.0.19"]
+
+
+def test_mixed_inclusive_and_exclusive_fixes_use_the_highest_bound():
+    def adv(fixed_in, after):
+        return {"fixed_in": fixed_in, "fixed_after": after}
+    # "3.0.42, > 4.0.3": 4.0.3 is still affected.
+    a = adv("3.0.42", ["4.0.3"])
+    assert cve.fixed_by(a, "4.0.3") is False
+    assert cve.fixed_by(a, "3.0.50") is False
+    assert cve.fixed_by(a, "4.0.4") is True
+    # "> 3.0.41, 4.0.4": 4.0.3 is still affected, 4.0.4 is fixed.
+    b = adv("4.0.4", ["3.0.41"])
+    assert cve.fixed_by(b, "4.0.3") is False
+    assert cve.fixed_by(b, "4.0.4") is True
+    # Tie: "4.0.3, > 4.0.3" needs a release after 4.0.3.
+    c = adv("4.0.3", ["4.0.3"])
+    assert cve.fixed_by(c, "4.0.3") is False
+    assert cve.fixed_by(c, "4.0.4") is True
+    # Remediation leads with the current line's fix either way.
+    r = cve.derive_remediation("3.0.42", False, "HIGH", None, [],
+                               ["3.0.42"], ["4.0.3"])
+    assert r["text"] == ("Upgrade to a release after 4.0.3. "
+                         "Also fixed in 3.0.42.")
+    r = cve.derive_remediation("4.0.4", False, "HIGH", None, [],
+                               ["4.0.4"], ["3.0.41"])
+    assert r["text"] == ("Upgrade to 4.0.4 or later. "
+                         "Also fixed in releases after 3.0.41.")
