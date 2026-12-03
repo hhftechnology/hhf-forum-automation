@@ -398,8 +398,7 @@ def settle_historical(key, entry, version, run_date):
             continue
         if current[adv["id"]] != i:
             continue  # superseded copy
-        if adv.get("fixed_in") and version_gte(version,
-                                               adv["fixed_in"]) is True:
+        if fixed_by(adv, version):
             adv["archive_reason"] = "fixed_in_latest"
             adv["latest_release"] = version
             kept.append(adv)
@@ -422,6 +421,18 @@ def version_gte(a, b):
     """True if a >= b, False if a < b, None if unsure (leave open)."""
     c = version_cmp(a, b)
     return None if c is None else c >= 0
+
+
+def fixed_by(adv, version):
+    """True when release `version` carries the advisory's fix: at or
+    above fixed_in, or strictly above the highest exclusive bound in
+    fixed_after. Unsure comparisons count as not fixed."""
+    if not version:
+        return False
+    if adv.get("fixed_in") and version_gte(version, adv["fixed_in"]) is True:
+        return True
+    after = _sort_versions(adv.get("fixed_after"))
+    return bool(after) and version_cmp(version, after[-1]) == 1
 
 
 # ---------------------------------------------------------------- severity
@@ -635,19 +646,27 @@ def first_sentence(text, limit=140):
 
 
 def derive_remediation(fixed_in, kev, severity, workaround, links,
-                       fixed_branches=None):
+                       fixed_branches=None, fixed_after=None):
     """Remediation comes only from source data. Never invent a fix.
     When several release branches name a fix, the text names each
     branch: "Upgrade to 3.2.2 or later" alone would tell a 2.x user
     to move to 3.2.2 (or wrongly bless 2.47.0, which predates its
-    branch's fix 2.47.6)."""
-    if fixed_in:
+    branch's fix 2.47.6). fixed_after holds exclusive bounds from a
+    GHSA ("> 3.0.41"): the fix is the first release after each."""
+    if fixed_in or fixed_after:
         action = ("upgrade_urgent"
                   if (kev or severity == "CRITICAL") else "upgrade")
-        text = f"Upgrade to {fixed_in} or later."
-        others = [b for b in (fixed_branches or []) if b != fixed_in]
-        if others:
-            text += f" Also fixed in {', '.join(others)}."
+        if fixed_in:
+            text = f"Upgrade to {fixed_in} or later."
+            others = [b for b in (fixed_branches or []) if b != fixed_in]
+            if others:
+                text += f" Also fixed in {', '.join(others)}."
+            if fixed_after:
+                text += (" Also fixed in releases after "
+                         f"{', '.join(fixed_after)}.")
+        else:
+            text = ("Fixed in releases after "
+                    f"{', '.join(fixed_after)}.")
         return {"action": action,
                 "text": text,
                 "workaround": workaround,
@@ -667,8 +686,8 @@ def derive_remediation(fixed_in, kev, severity, workaround, links,
 def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
                  kev, title, summary, affected, fixed_in, latest_release,
                  workaround, links, published, first_seen, references,
-                 fixed_branches=None):
-    return {
+                 fixed_branches=None, fixed_after=None):
+    adv = {
         "id": adv_id,
         "aliases": sorted(set(aliases or [])),
         "source": source,
@@ -683,7 +702,8 @@ def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
         "fixed_branches": fixed_branches,
         "latest_release": latest_release,
         "remediation": derive_remediation(fixed_in, kev, severity,
-                                          workaround, links, fixed_branches),
+                                          workaround, links, fixed_branches,
+                                          fixed_after),
         "published": published,
         "first_seen": first_seen,
         "last_seen": first_seen,
@@ -696,6 +716,10 @@ def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
             "kev": references.get("kev"),
         },
     }
+    if fixed_after:
+        # Only GHSA sets it; other records keep their old shape.
+        adv["fixed_after"] = fixed_after
+    return adv
 
 
 def refresh_remediation(adv):
@@ -703,7 +727,7 @@ def refresh_remediation(adv):
     adv["remediation"] = derive_remediation(
         adv.get("fixed_in"), adv.get("kev"), adv.get("severity"),
         adv.get("remediation", {}).get("workaround"), links,
-        adv.get("fixed_branches"))
+        adv.get("fixed_branches"), adv.get("fixed_after"))
 
 
 def en_description(cve):
@@ -1570,6 +1594,13 @@ def merge_into(existing, incoming, run_date):
         if merged != (existing.get("fixed_branches") or []):
             existing["fixed_branches"] = merged
             changed = True
+    if incoming.get("fixed_after"):
+        merged = _sort_versions(
+            list(existing.get("fixed_after") or []) +
+            list(incoming["fixed_after"]))
+        if merged != (existing.get("fixed_after") or []):
+            existing["fixed_after"] = merged
+            changed = True
     if incoming.get("affected"):
         if not existing.get("affected"):
             existing["affected"] = incoming["affected"]
@@ -1717,6 +1748,8 @@ def ghsa_patched_versions(vuln):
         fpv = fpv.get("identifier")
     raw = fpv or vuln.get("patched_versions") or ""
     if raw:
+        # "> 3.0.41" is an exclusive bound, not a fix version: it stays
+        # unparseable here and ghsa_patched_after picks it up.
         parts = [re.sub(r"^(?:>=|=)\s*", "", p.strip())
                  for p in str(raw).split(",")]
     else:
@@ -1726,17 +1759,57 @@ def ghsa_patched_versions(vuln):
     return [p for p in parts if p and parse_version(p) is not None]
 
 
-def ghsa_to_advisory(item, run_date, kev_by_id):
+def ghsa_patched_after(vuln):
+    """Exclusive bounds in patched_versions ("> 3.0.41, > 4.0.3"): the
+    fix is the first release after each. Kept apart from fixed_in,
+    which is inclusive."""
+    if vuln.get("first_patched_version"):
+        return []
+    out = []
+    for p in str(vuln.get("patched_versions") or "").split(","):
+        m = re.fullmatch(r">\s*([^=\s][^,\s]*)", p.strip())
+        if m and parse_version(m.group(1)) is not None:
+            out.append(m.group(1))
+    return out
+
+
+def _ghsa_package_key(vuln):
+    """Normalised last path part of a GHSA package name, without a Go
+    major suffix: "github.com/fosrl/pangolin/v2" -> "pangolin"."""
+    name = ((vuln.get("package") or {}).get("name") or "").strip()
+    parts = [p for p in re.split(r"[/:]", name.lower()) if p]
+    if len(parts) > 1 and re.fullmatch(r"v\d+", parts[-1]):
+        parts.pop()
+    return norm(parts[-1]) if parts else ""
+
+
+def _vulns_for_app(vulns, app):
+    """A repository advisory can name several products (BigBlueButton
+    and ScaleLite in one GHSA). Keep the entries whose package is the
+    tracked app; when none match, or no app is given, keep them all."""
+    if not app:
+        return vulns
+    names = {norm(x) for x in (app.get("repo_slug"), app.get("name"),
+                               app.get("app_reference")) if x}
+    names.discard("")
+    mine = [v for v in vulns if _ghsa_package_key(v) in names]
+    return mine or vulns
+
+
+def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
     ghsa_id = item.get("ghsa_id")
     cve_id = item.get("cve_id")
     adv_id = cve_id or ghsa_id
-    patched, affected = [], None
-    for v in item.get("vulnerabilities", []) or []:
+    patched, after, affected = [], [], None
+    vulns = _vulns_for_app(item.get("vulnerabilities", []) or [], app)
+    for v in vulns:
         vr = v.get("vulnerable_version_range")
         patched.extend(ghsa_patched_versions(v))
+        after.extend(ghsa_patched_after(v))
         if vr and affected is None:
             affected = vr
     branches = _sort_versions(patched)
+    after = _sort_versions(after)
     fixed = branches[-1] if branches else None
     sev = (item.get("severity") or "unknown").upper()
     if sev not in SEV_ORDER:
@@ -1761,6 +1834,7 @@ def ghsa_to_advisory(item, run_date, kev_by_id):
         summary=item.get("description") or "",
         affected=affected, fixed_in=fixed,
         fixed_branches=branches or None,
+        fixed_after=after or None,
         latest_release=None,
         workaround=None, links=links,
         published=(item.get("published_at") or "")[:10],
@@ -1778,8 +1852,9 @@ def _same_material(a, b):
               "affected", "kev"):
         if a.get(f) != b.get(f):
             return False
-    if (a.get("fixed_branches") or []) != (b.get("fixed_branches") or []):
-        return False
+    for f in ("fixed_branches", "fixed_after"):
+        if (a.get(f) or []) != (b.get(f) or []):
+            return False
     return set(a.get("aliases", []) or []) == set(b.get("aliases", []) or [])
 
 
@@ -1978,8 +2053,8 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
             if item.get("withdrawn_at"):
                 withdrawn_ids.add(adv_id)
                 continue
-            ghsa_adv = ghsa_to_advisory(item, run_date, kev_by_id)
             for a in apps_by_repo.get(f"{owner}/{slug}", []):
+                ghsa_adv = ghsa_to_advisory(item, run_date, kev_by_id, a)
                 key = app_key(a)
                 if (adv_id, key) in ignore:
                     continue
@@ -2541,8 +2616,7 @@ def main() -> int:
                 reason = "ignored"
             elif adv["id"] in withdrawn_ids:
                 reason = "withdrawn"
-            elif adv.get("fixed_in") and fresh_versions.get(key) and \
-                    version_gte(fresh_versions[key], adv["fixed_in"]) is True:
+            elif fixed_by(adv, fresh_versions.get(key)):
                 reason = "fixed_in_latest"
             elif is_historical(adv, key, open_before, fresh_versions,
                                run_date):
