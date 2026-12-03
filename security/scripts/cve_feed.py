@@ -333,7 +333,8 @@ OUT_OF_RANGE_DAYS = 90
 # optional "v", and an optional pre-release from a known list. Anything
 # else (a commit hash, "0.23.x", free text) fails the whole check.
 _RANGE_VERSION = (r"v?\d+(?:\.\d+)*"
-                  r"(?:[.-]?(?:alpha|beta|rc|pre|dev)\.?\d*)?")
+                  r"(?:[.-]?(?:alpha|beta|rc|pre|dev)\.?\d*"
+                  r"(?:-(?:dev|latest))?)?")
 _RANGE_CLAUSE = re.compile(
     r"(?:[a-z][a-z/-]*\s+)?(>=|>|<=|<|=)?\s*(" + _RANGE_VERSION + r")")
 
@@ -369,6 +370,12 @@ def above_affected_range(adv, version, run_date):
     for part in parts:
         part = part.replace("\u2264", "<=").replace("\u2265", ">=")
         upper = None
+        # Discourse names several branches for one cap
+        # ("beta,tests-passed <= 2.8.0.beta8"): join a leading run of
+        # labels before commas split the conditions.
+        part = re.sub(r"^\s*([a-z][a-z/-]*(?:\s*,\s*[a-z][a-z/-]*)+)\s+",
+                      lambda m: re.sub(r"\s*,\s*", "/", m.group(1)) + " ",
+                      part.lower())
         clauses = [c.strip().lower()
                    for c in re.split(r",|&&", part)]
         for clause in clauses:
