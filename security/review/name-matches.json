@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T00:48:48Z",
+  "generated_at": "2026-12-03T07:42:44Z",
   "matches": [
     {
       "app": "WordPress",
@@ -2033,6 +2033,16 @@
       "term": "wordpress"
     },
     {
+      "app": "GitLab",
+      "app_reference": "gitlab",
+      "cve": "CVE-2026-132102",
+      "published": "2026-11-25",
+      "reason": "passing_mention",
+      "repo": "gitlab.com/gitlab-org/gitlab-foss",
+      "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 14.4 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an\u2026",
+      "term": "gitlab"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-132198",
@@ -2141,6 +2151,16 @@
       "repo": "wordpress/wordpress",
       "summary": "The GamiPress \u2013 Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "GitLab",
+      "app_reference": "gitlab",
+      "cve": "CVE-2026-132794",
+      "published": "2026-11-25",
+      "reason": "passing_mention",
+      "repo": "gitlab.com/gitlab-org/gitlab-foss",
+      "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an\u2026",
+      "term": "gitlab"
     },
     {
       "app": "WooCommerce",
@@ -4583,6 +4603,16 @@
       "term": "postiz"
     },
     {
+      "app": "RSS",
+      "app_reference": "rss-danbrown",
+      "cve": "CVE-2026-141289",
+      "published": "2026-12-01",
+      "reason": "passing_mention",
+      "repo": "codeberg.org/danb/rss",
+      "summary": "To preview a post, Postiz converts its content to the plain text that will be published, which strips tags and then decodes encoded angle brackets back into characters. The editor's preview panes\u2026",
+      "term": "rss"
+    },
+    {
       "app": "Melody Auth",
       "app_reference": "melody-auth",
       "cve": "CVE-2026-141334",
@@ -4771,6 +4801,16 @@
       "repo": "wordpress/wordpress",
       "summary": "The Email Deliverability \u2013 SMTP Replacement, Email API Deliverability & Email Log plugin for WordPress is vulnerable to time-based SQL Injection via the 'orderBy' parameter in all versions up to, and\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "GitLab",
+      "app_reference": "gitlab",
+      "cve": "CVE-2026-17194",
+      "published": "2026-11-26",
+      "reason": "passing_mention",
+      "repo": "gitlab.com/gitlab-org/gitlab-foss",
+      "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.7.0 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an\u2026",
+      "term": "gitlab"
     },
     {
       "app": "WordPress",
@@ -5051,6 +5091,16 @@
       "repo": "wordpress/wordpress",
       "summary": "The Warehouse Cargo theme for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 2.7.4 via the warehouse_cargo_install_and_activate_plugin() AJAX handler. The handler\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "GitLab",
+      "app_reference": "gitlab",
+      "cve": "CVE-2026-81336",
+      "published": "2026-11-25",
+      "reason": "passing_mention",
+      "repo": "gitlab.com/gitlab-org/gitlab-foss",
+      "summary": "GitLab has remediated an issue in GitLab CE/EE affecting all versions from 12.8 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that could have allowed an unauthenticated user to execute\u2026",
+      "term": "gitlab"
     },
     {
       "app": "WordPress",
