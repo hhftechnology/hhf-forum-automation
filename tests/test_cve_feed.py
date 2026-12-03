@@ -552,3 +552,50 @@ def test_old_ghsa_above_its_affected_range_is_settled():
     assert not ok(adv("<= 4.6.2", kev=True), "5.0.0", run)
     assert not ok(adv("<= 4.6.2", fixed_in="4.6.3"), "5.0.0", run)
     assert not ok(adv("<= 4.6.2", source="nvd"), "5.0.0", run)
+
+
+def test_out_of_range_check_fails_closed_on_commits_and_free_text():
+    def adv(affected):
+        return {"source": "ghsa", "kev": False, "fixed_in": None,
+                "affected": affected, "published": "2025-01-01"}
+    run = "2026-12-03"
+    ok = cve.above_affected_range
+    # Checked-in ranges from latest.json (RSSHub, AzuraCast).
+    assert not ok(adv("< 64e00e7"), "2026.12.3-8811.gc2a37f8", run)
+    assert not ok(adv("<= 0.23.x rolling through 3f9d6ff"), "0.24.1", run)
+    assert not ok(adv("rolling through 3f9d6ff"), "0.24.1", run)
+    # Lower and upper clauses together; two upper bounds are refused.
+    assert ok(adv(">= 0.29.13, <= 0.30.8"), "0.31.7", run)
+    assert not ok(adv(">= 0.29.13, <= 0.31.7"), "0.31.7", run)
+    assert not ok(adv("<= 1.0, <= 2.0"), "3.0", run)
+    # Known pre-release forms only.
+    assert ok(adv("<= 3.1.0beta5"), "3.2.0", run)
+    assert not ok(adv("<= 3.1.0zeta5"), "3.2.0", run)
+
+
+def test_revised_ghsa_range_replaces_the_stored_one():
+    def rec(affected):
+        return {"id": "GHSA-r", "source": "ghsa", "fixed_in": None,
+                "affected": affected, "aliases": [], "references": {},
+                "remediation": {"links": []}, "kev": False}
+    stored = rec("<= 1.0.0")
+    assert cve.merge_into(stored, rec("<= 2.0.0"), "2026-12-03") is True
+    assert stored["affected"] == "<= 2.0.0"
+    stored = rec("<= 2.0.0")
+    cve.merge_into(stored, rec("<= 1.0.0"), "2026-12-03")
+    assert stored["affected"] == "<= 1.0.0"
+    # Another source's wording never replaces a GHSA range.
+    stored = rec("<= 1.0.0")
+    cve.merge_into(stored, dict(rec("< 9.0"), source="osv"), "2026-12-03")
+    assert stored["affected"] == "<= 1.0.0"
+
+
+def test_out_of_range_reads_discourse_branch_labels():
+    def adv(affected):
+        return {"source": "ghsa", "kev": False, "fixed_in": None,
+                "affected": affected, "published": "2025-01-01"}
+    ok = cve.above_affected_range
+    assert ok(adv("stable < 3.1.1; beta/tests-passed < 3.2.0.beta1"),
+              "2026.11.0", "2026-12-03")
+    assert ok(adv("stable > 3.1.0 && < 3.1.2; beta/tests-passed "
+                  "< 3.2.0.beta2"), "2026.11.0", "2026-12-03")

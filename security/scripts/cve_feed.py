@@ -329,7 +329,13 @@ HISTORICAL_DAYS = 365
 # range: an unfixed issue usually gets its range widened within weeks.
 OUT_OF_RANGE_DAYS = 90
 
-_UPPER_BOUND = re.compile(r"(<=?)\s*(v?\d+(?:\.\d+)*)")
+# One version as GitHub writes it in a range: digits and dots, an
+# optional "v", and an optional pre-release from a known list. Anything
+# else (a commit hash, "0.23.x", free text) fails the whole check.
+_RANGE_VERSION = (r"v?\d+(?:\.\d+)*"
+                  r"(?:[.-]?(?:alpha|beta|rc|pre|dev)\.?\d*)?")
+_RANGE_CLAUSE = re.compile(
+    r"(?:[a-z][a-z/-]*\s+)?(>=|>|<=|<|=)?\s*(" + _RANGE_VERSION + r")")
 
 
 def above_affected_range(adv, version, run_date):
@@ -337,9 +343,11 @@ def above_affected_range(adv, version, run_date):
     advisory's affected range, the advisory names no fix, and it was
     published more than OUT_OF_RANGE_DAYS before the run. Each part of
     a multi-line range ("stable <= 2.7.8; beta <= 2.8.0.beta6") must
-    end in a bound or be a single version ("v3.11"); a part without
-    one (">= 1.0", "< commit e87387f") or any
-    unsure comparison keeps the advisory open. A pre-release bound is
+    have exactly one upper bound or be a single version ("v3.11").
+    Every clause must parse in full: a part with no upper bound
+    (">= 1.0"), a commit cutoff ("< 64e00e7"), a wildcard or free text
+    ("<= 0.23.x rolling through 3f9d6ff") or any unsure comparison
+    keeps the advisory open. A pre-release bound is
     cut to its release part (2.8.0.beta6 -> 2.8.0), which is above
     it, so the check stays on the safe side. KEV stays open."""
     if (not version or adv.get("source") != "ghsa" or adv.get("kev")
@@ -358,15 +366,29 @@ def above_affected_range(adv, version, run_date):
     if not parts:
         return False
     for part in parts:
-        part = part.replace("\u2264", "<=").strip()
-        bounds = _UPPER_BOUND.findall(part)
-        if bounds:
-            op, bound = bounds[-1]
-        elif re.fullmatch(r"=?\s*v?\d+(?:\.\d+)+", part):
-            # One affected version ("v3.11", "= 4.8.0"): same as <=.
-            op, bound = "<=", part.lstrip("= ")
-        else:
+        part = part.replace("\u2264", "<=").replace("\u2265", ">=")
+        upper = None
+        clauses = [c.strip().lower()
+                   for c in re.split(r",|&&", part)]
+        for clause in clauses:
+            m = _RANGE_CLAUSE.fullmatch(clause)
+            if not m:
+                return False  # commit cutoff, "x" wildcard, free text
+            op, ver = m.group(1), m.group(2)
+            if op in ("<", "<="):
+                if upper:
+                    return False
+                upper = (op, ver)
+            elif op in (None, "=") and len(clauses) == 1:
+                upper = ("<=", ver)  # one affected version
+            elif op not in (">", ">="):
+                return False
+        if not upper:
             return False
+        op, bound = upper
+        # A pre-release bound is cut to its release part, which is
+        # above it (2.8.0.beta6 -> 2.8.0), so the check stays safe.
+        bound = re.match(r"v?\d+(?:\.\d+)*", bound).group(0)
         c = version_cmp(version, bound)
         if c is None or c < 0 or (c == 0 and op == "<="):
             return False
@@ -1683,6 +1705,14 @@ def merge_into(existing, incoming, run_date):
                                         f"< {existing['fixed_in']}")
             else:
                 existing["affected"] = f"< {existing['fixed_in']}"
+        elif (incoming.get("source") == existing.get("source") == "ghsa"
+              and not existing.get("fixed_in")
+              and not existing.get("fixed_after")
+              and incoming["affected"] != existing["affected"]):
+            # GitHub revised a range that names no fix: its current
+            # range is the one the out-of-range check must judge.
+            existing["affected"] = incoming["affected"]
+            changed = True
     if incoming.get("confidence") and _CONF_ORDER.get(
             incoming["confidence"], 0) > _CONF_ORDER.get(
             existing.get("confidence"), 0):
