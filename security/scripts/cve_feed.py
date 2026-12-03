@@ -676,9 +676,13 @@ def derive_remediation(fixed_in, kev, severity, workaround, links,
         others = [b for b in (fixed_branches or []) if b != top]
         if others:
             text += f" Also fixed in {', '.join(others)}."
+        # An older exclusive bound only covers its own release line:
+        # "after 3.0.41" must not read as blessing 4.0.3.
         after = [b for b in (fixed_after or []) if b != top or not exclusive]
-        if after:
-            text += f" Also fixed in releases after {', '.join(after)}."
+        for b in after:
+            line = ".".join(re.split(r"[.+-]", b)[:2])
+            text += (f" On the {line} line, a release after {b} "
+                     "is also fixed.")
         return {"action": action,
                 "text": text,
                 "workaround": workaround,

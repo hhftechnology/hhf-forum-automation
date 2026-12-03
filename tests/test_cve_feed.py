@@ -454,7 +454,7 @@ def test_ghsa_exclusive_patch_bound_is_a_fix_after_that_release():
     assert a["remediation"]["action"] == "upgrade"
     assert a["remediation"]["text"] == (
         "Upgrade to a release after 4.0.3. "
-        "Also fixed in releases after 3.0.41.")
+        "On the 3.0 line, a release after 3.0.41 is also fixed.")
     assert cve.fixed_by(a, "4.0.3") is False
     assert cve.fixed_by(a, "4.0.4") is True
     assert cve.fixed_by(a, None) is False
@@ -520,4 +520,5 @@ def test_mixed_inclusive_and_exclusive_fixes_use_the_highest_bound():
     r = cve.derive_remediation("4.0.4", False, "HIGH", None, [],
                                ["4.0.4"], ["3.0.41"])
     assert r["text"] == ("Upgrade to 4.0.4 or later. "
-                         "Also fixed in releases after 3.0.41.")
+                         "On the 3.0 line, a release after 3.0.41 "
+                         "is also fixed.")
