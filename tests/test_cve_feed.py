@@ -527,7 +527,8 @@ def test_mixed_inclusive_and_exclusive_fixes_use_the_highest_bound():
 def test_old_ghsa_above_its_affected_range_is_settled():
     def adv(affected, published="2025-01-01", **kw):
         a = {"source": "ghsa", "kev": False, "fixed_in": None,
-             "affected": affected, "published": published}
+             "affected": affected, "published": published,
+             "ranges_complete": True}
         a.update(kw)
         return a
     run = "2026-12-03"
@@ -557,7 +558,8 @@ def test_old_ghsa_above_its_affected_range_is_settled():
 def test_out_of_range_check_fails_closed_on_commits_and_free_text():
     def adv(affected):
         return {"source": "ghsa", "kev": False, "fixed_in": None,
-                "affected": affected, "published": "2025-01-01"}
+                "affected": affected, "published": "2025-01-01",
+                "ranges_complete": True}
     run = "2026-12-03"
     ok = cve.above_affected_range
     # Checked-in ranges from latest.json (RSSHub, AzuraCast).
@@ -593,7 +595,8 @@ def test_revised_ghsa_range_replaces_the_stored_one():
 def test_out_of_range_reads_discourse_branch_labels():
     def adv(affected):
         return {"source": "ghsa", "kev": False, "fixed_in": None,
-                "affected": affected, "published": "2025-01-01"}
+                "affected": affected, "published": "2025-01-01",
+                "ranges_complete": True}
     ok = cve.above_affected_range
     assert ok(adv("stable < 3.1.1; beta/tests-passed < 3.2.0.beta1"),
               "2026.11.0", "2026-12-03")
@@ -635,3 +638,23 @@ def test_ghsa_that_drops_every_range_becomes_open_ended():
     assert cve.merge_into(stored, now, run) is True
     assert stored["range_open"] is True
     assert not cve.above_affected_range(stored, "2.0.0", run)
+
+
+def test_out_of_range_waits_for_a_record_with_every_row_range():
+    # Stored by the older converter (first row only): no settlement
+    # until the GHSA scan refreshes it.
+    old = {"id": "GHSA-old", "source": "ghsa", "kev": False,
+           "fixed_in": None, "affected": "<= 1.0.0",
+           "published": "2025-01-01", "aliases": [], "references": {},
+           "remediation": {"links": []}}
+    assert not cve.above_affected_range(old, "2.0.0", "2026-12-03")
+    fresh = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-old", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"},
+                             {"vulnerable_version_range": "= 1.5.0"}]},
+        "2026-12-03", {})
+    cve.merge_into(old, fresh, "2026-12-03")
+    assert old["ranges_complete"] is True
+    assert old["affected"] == "<= 1.0.0; = 1.5.0"
+    assert not cve.above_affected_range(old, "1.5.0", "2026-12-03")
+    assert cve.above_affected_range(old, "2.0.0", "2026-12-03")

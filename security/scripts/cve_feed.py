@@ -352,7 +352,7 @@ def above_affected_range(adv, version, run_date):
     it, so the check stays on the safe side. KEV stays open."""
     if (not version or adv.get("source") != "ghsa" or adv.get("kev")
             or adv.get("fixed_in") or adv.get("fixed_after")
-            or adv.get("range_open")):
+            or adv.get("range_open") or not adv.get("ranges_complete")):
         return False
     try:
         published = datetime.strptime(adv.get("published") or "",
@@ -775,7 +775,8 @@ def derive_remediation(fixed_in, kev, severity, workaround, links,
 def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
                  kev, title, summary, affected, fixed_in, latest_release,
                  workaround, links, published, first_seen, references,
-                 fixed_branches=None, fixed_after=None, range_open=False):
+                 fixed_branches=None, fixed_after=None, range_open=False,
+                 ranges_complete=False):
     adv = {
         "id": adv_id,
         "aliases": sorted(set(aliases or [])),
@@ -811,6 +812,11 @@ def new_advisory(*, adv_id, aliases, source, confidence, severity, score,
     if range_open:
         # GHSA only: a vulnerability row gave no range at all.
         adv["range_open"] = True
+    if ranges_complete:
+        # GHSA only: affected holds every row's range. Records stored by
+        # the older converter kept only the first row, so they lack it
+        # until the scan reaches their repo again.
+        adv["ranges_complete"] = True
     return adv
 
 
@@ -1717,6 +1723,9 @@ def merge_into(existing, incoming, run_date):
             # range is the one the out-of-range check must judge.
             existing["affected"] = incoming["affected"]
             changed = True
+    if incoming.get("ranges_complete") and \
+            not existing.get("ranges_complete"):
+        existing["ranges_complete"] = True
     if incoming.get("source") == existing.get("source") == "ghsa" and \
             bool(incoming.get("range_open")) != bool(
                 existing.get("range_open")):
@@ -1952,6 +1961,7 @@ def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
         fixed_branches=branches or None,
         fixed_after=after or None,
         range_open=unbounded,
+        ranges_complete=True,
         latest_release=None,
         workaround=None, links=links,
         published=(item.get("published_at") or "")[:10],

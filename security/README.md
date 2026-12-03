@@ -274,7 +274,9 @@ Advisory object — every field is always present; `null` when unknown:
   GitHub revises a range that names no fix, the new range replaces
   the stored one before this check. Every vulnerability row's range is
   kept (`<= 1.0.0; = 1.5.0`), and a row with no range sets
-  `range_open`, which keeps the advisory open. An unfixed issue
+  `range_open`, which keeps the advisory open. Only records written by this
+  converter (`ranges_complete`) qualify: older stored records kept just
+  the first row's range and wait until the GHSA scan reaches their repo. An unfixed issue
   usually gets its range widened within weeks, which reopens it.
 
 ### Remediation
