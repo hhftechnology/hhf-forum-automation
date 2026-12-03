@@ -408,3 +408,23 @@ def test_returning_archived_ghsa_is_not_historical(monkeypatch, tmp_path):
     entry = json.loads(latest.read_text())["apps"]["snipe-it"]
     assert "GHSA-back" in [a["id"] for a in entry["open"]]
     assert all(a["archive_reason"] != "historical" for a in entry["archived"])
+
+
+def test_ghsa_fixed_version_from_the_repository_advisory_api():
+    def fixed(vuln):
+        item = {"ghsa_id": "GHSA-5fhj-4377-xc89", "vulnerabilities": [vuln]}
+        return cve.ghsa_to_advisory(item, "2026-12-03", {})["fixed_in"]
+
+    # Pangolin: the repository API names the fix in patched_versions.
+    assert fixed({"vulnerable_version_range": "< 1.27.2",
+                  "patched_versions": "1.27.2"}) == "1.27.2"
+    assert fixed({"patched_versions": ">= 1.27.2"}) == "1.27.2"
+    assert fixed({"patched_versions": "1.2.3, 2.0.1"}) == "2.0.1"
+    assert fixed({"first_patched_version": {"identifier": "3.1.0"}}) == "3.1.0"
+    assert fixed({"first_patched_version": "3.1.0"}) == "3.1.0"
+    # No patched version: a single upper bound implies it.
+    assert fixed({"vulnerable_version_range": "< 1.27.2"}) == "1.27.2"
+    assert fixed({"vulnerable_version_range": ">= 1.0.0, < 1.4.0"}) == "1.4.0"
+    # Nothing usable stays unknown.
+    assert fixed({"vulnerable_version_range": "<= 1.4.0"}) is None
+    assert fixed({"patched_versions": "none"}) is None

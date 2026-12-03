@@ -247,7 +247,10 @@ Advisory object — every field is always present; `null` when unknown:
   "3.2.2"]`), so the remediation text can name them all instead of
   blessing one version for every branch.
 - OSV records give it structurally (version-range `fixed` events);
-  GHSA gives `first_patched_version`. When sources disagree, the
+  GHSA repository advisories give `patched_versions` (one version,
+  `>= X`, or several comma-separated branches), the global API gives
+  `first_patched_version`, and a range with a single upper bound
+  (`< X`) implies `X` when neither is set. When sources disagree, the
   highest fixed version wins.
 - No bound in the source means `fixed_in` is `null` — even when a fix
   obviously exists somewhere. The advisory then says so (`monitor`).
