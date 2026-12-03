@@ -16064,6 +16064,468 @@
       "name": "YTPTube",
       "repo": "arabcoders/ytptube",
       "topic_id": 9223
+    },
+    {
+      "app_reference": "akkoma",
+      "groups": [
+        "releases-akkoma"
+      ],
+      "include_prereleases": false,
+      "name": "Akkoma",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "akkoma.dev/akkomagang/akkoma"
+    },
+    {
+      "app_reference": "bookstack",
+      "groups": [
+        "releases-bookstack"
+      ],
+      "include_prereleases": false,
+      "name": "BookStack",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/bookstack/bookstack"
+    },
+    {
+      "app_reference": "bricktracker",
+      "groups": [
+        "releases-bricktracker"
+      ],
+      "include_prereleases": false,
+      "name": "BrickTracker",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitea.baerentsen.space/frederikbaerentsen/bricktracker"
+    },
+    {
+      "app_reference": "cannery",
+      "groups": [
+        "releases-cannery"
+      ],
+      "include_prereleases": false,
+      "name": "Cannery",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/shibaobun/cannery"
+    },
+    {
+      "app_reference": "comentario",
+      "groups": [
+        "releases-comentario"
+      ],
+      "include_prereleases": false,
+      "name": "Comentario",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/comentario/comentario"
+    },
+    {
+      "app_reference": "comicopds",
+      "groups": [
+        "releases-comicopds"
+      ],
+      "include_prereleases": false,
+      "name": "ComicOPDS",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitea.baerentsen.space/frederikbaerentsen/comicopds"
+    },
+    {
+      "app_reference": "crafty-controller",
+      "groups": [
+        "releases-crafty-controller"
+      ],
+      "include_prereleases": false,
+      "name": "Crafty Controller",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/crafty-controller/crafty-4"
+    },
+    {
+      "app_reference": "davical",
+      "groups": [
+        "releases-davical"
+      ],
+      "include_prereleases": false,
+      "name": "DAViCal",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/davical-project/davical"
+    },
+    {
+      "app_reference": "flink",
+      "groups": [
+        "releases-flink"
+      ],
+      "include_prereleases": false,
+      "name": "Flink",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/rtraceio/web/flink"
+    },
+    {
+      "app_reference": "flohmarkt",
+      "groups": [
+        "releases-flohmarkt"
+      ],
+      "include_prereleases": false,
+      "name": "Flohmarkt",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/flohmarkt/flohmarkt"
+    },
+    {
+      "app_reference": "forgejo",
+      "groups": [
+        "releases-forgejo"
+      ],
+      "include_prereleases": false,
+      "name": "Forgejo",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/forgejo/forgejo"
+    },
+    {
+      "app_reference": "gancio",
+      "groups": [
+        "releases-gancio"
+      ],
+      "include_prereleases": false,
+      "name": "Gancio",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "framagit.org/les/gancio"
+    },
+    {
+      "app_reference": "gitlab",
+      "groups": [
+        "releases-gitlab"
+      ],
+      "include_prereleases": false,
+      "name": "GitLab",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/gitlab-org/gitlab-foss"
+    },
+    {
+      "app_reference": "glitchtip",
+      "groups": [
+        "releases-glitchtip"
+      ],
+      "include_prereleases": false,
+      "name": "GlitchTip",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/glitchtip/glitchtip-backend"
+    },
+    {
+      "app_reference": "gotosocial",
+      "groups": [
+        "releases-gotosocial"
+      ],
+      "include_prereleases": false,
+      "name": "GoToSocial",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/superseriousbusiness/gotosocial"
+    },
+    {
+      "app_reference": "hubzilla",
+      "groups": [
+        "releases-hubzilla"
+      ],
+      "include_prereleases": false,
+      "name": "Hubzilla",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "framagit.org/hubzilla/core"
+    },
+    {
+      "app_reference": "inkheart",
+      "groups": [
+        "releases-inkheart"
+      ],
+      "include_prereleases": false,
+      "name": "Inkheart",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/nystik/inkheart"
+    },
+    {
+      "app_reference": "karrot",
+      "groups": [
+        "releases-karrot"
+      ],
+      "include_prereleases": false,
+      "name": "Karrot",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/karrot/karrot-backend"
+    },
+    {
+      "app_reference": "kittygram",
+      "groups": [
+        "releases-kittygram"
+      ],
+      "include_prereleases": false,
+      "name": "Kittygram",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/irelephant/kittygram"
+    },
+    {
+      "app_reference": "lazylibrarian",
+      "groups": [
+        "releases-lazylibrarian"
+      ],
+      "include_prereleases": false,
+      "name": "LazyLibrarian",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/lazylibrarian/lazylibrarian"
+    },
+    {
+      "app_reference": "marpui",
+      "groups": [
+        "releases-marpui"
+      ],
+      "include_prereleases": false,
+      "name": "MarpUI",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/ric_harvey/marp-ui"
+    },
+    {
+      "app_reference": "mayan-edms",
+      "groups": [
+        "releases-mayan-edms"
+      ],
+      "include_prereleases": false,
+      "name": "Mayan EDMS",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/mayan-edms/mayan-edms"
+    },
+    {
+      "app_reference": "mitra",
+      "groups": [
+        "releases-mitra"
+      ],
+      "include_prereleases": false,
+      "name": "Mitra",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/silverpill/mitra"
+    },
+    {
+      "app_reference": "mobilizon",
+      "groups": [
+        "releases-mobilizon"
+      ],
+      "include_prereleases": false,
+      "name": "Mobilizon",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "framagit.org/kaihuri/mobilizon"
+    },
+    {
+      "app_reference": "music-grabber",
+      "groups": [
+        "releases-music-grabber"
+      ],
+      "include_prereleases": false,
+      "name": "Music Grabber",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/g33kphr33k/musicgrabber"
+    },
+    {
+      "app_reference": "pdfding",
+      "groups": [
+        "releases-pdfding"
+      ],
+      "include_prereleases": false,
+      "name": "PdfDing",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/mrmn/pdfding"
+    },
+    {
+      "app_reference": "phylum",
+      "groups": [
+        "releases-phylum"
+      ],
+      "include_prereleases": false,
+      "name": "Phylum",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/shroff/phylum"
+    },
+    {
+      "app_reference": "piefed",
+      "groups": [
+        "releases-piefed"
+      ],
+      "include_prereleases": false,
+      "name": "PieFed",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/rimu/pyfedi"
+    },
+    {
+      "app_reference": "plex-prerolls",
+      "groups": [
+        "releases-plex-prerolls"
+      ],
+      "include_prereleases": false,
+      "name": "Plex Prerolls",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/nwithan8/plex-prerolls"
+    },
+    {
+      "app_reference": "pollaris",
+      "groups": [
+        "releases-pollaris"
+      ],
+      "include_prereleases": false,
+      "name": "Pollaris",
+      "provisioning": true,
+      "provisioning_error": "DiscourseError",
+      "repo": "framagit.org/pollaris/pollaris"
+    },
+    {
+      "app_reference": "readeck",
+      "groups": [
+        "releases-readeck"
+      ],
+      "include_prereleases": false,
+      "name": "Readeck",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/readeck/readeck"
+    },
+    {
+      "app_reference": "richy",
+      "groups": [
+        "releases-richy"
+      ],
+      "include_prereleases": false,
+      "name": "Richy",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/imn1/richy"
+    },
+    {
+      "app_reference": "rimgo",
+      "groups": [
+        "releases-rimgo"
+      ],
+      "include_prereleases": false,
+      "name": "rimgo",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/rimgo/rimgo"
+    },
+    {
+      "app_reference": "rss-danbrown",
+      "groups": [
+        "releases-rss-danbrown"
+      ],
+      "include_prereleases": false,
+      "name": "RSS",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/danb/rss"
+    },
+    {
+      "app_reference": "send-visee",
+      "groups": [
+        "releases-send-visee"
+      ],
+      "include_prereleases": false,
+      "name": "Send",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/timvisee/send"
+    },
+    {
+      "app_reference": "shinobi",
+      "groups": [
+        "releases-shinobi"
+      ],
+      "include_prereleases": false,
+      "name": "Shinobi",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/shinobi-systems/shinobi"
+    },
+    {
+      "app_reference": "socialhome",
+      "groups": [
+        "releases-socialhome"
+      ],
+      "include_prereleases": false,
+      "name": "Socialhome",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "codeberg.org/socialhome/socialhome"
+    },
+    {
+      "app_reference": "spotizerr",
+      "groups": [
+        "releases-spotizerr"
+      ],
+      "include_prereleases": false,
+      "name": "Spotizerr",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "lavaforge.org/spotizerr/spotizerr"
+    },
+    {
+      "app_reference": "storyteller",
+      "groups": [
+        "releases-storyteller"
+      ],
+      "include_prereleases": false,
+      "name": "Storyteller",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "gitlab.com/storyteller-platform/storyteller"
+    },
+    {
+      "app_reference": "xrsh",
+      "groups": [
+        "releases-xrsh"
+      ],
+      "include_prereleases": false,
+      "name": "XRSH",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "forgejo.isvery.ninja/xrsh/xrsh"
+    },
+    {
+      "app_reference": "montscan",
+      "groups": [
+        "releases-montscan"
+      ],
+      "include_prereleases": false,
+      "name": "Montscan",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "sh4den/montscan"
+    },
+    {
+      "app_reference": "sabnzbd",
+      "groups": [
+        "releases-sabnzbd"
+      ],
+      "include_prereleases": false,
+      "name": "SABnzbd",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
+      "repo": "sabnzbd/sabnzbd"
     }
   ]
 }
