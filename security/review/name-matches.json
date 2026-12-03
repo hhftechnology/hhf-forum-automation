@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T16:38:32Z",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-03T00:48:48Z",
   "matches": [
     {
       "app": "WordPress",
@@ -61,6 +61,16 @@
       "repo": "semaphoreui/semaphore",
       "summary": "dns_resolve_cancel_with_name() in subsys/net/lib/dns/resolve.c looks up the pending query to cancel by DNS id plus a hash of the name the caller originally asked for. When a reply contains only a\u2026",
       "term": "semaphore"
+    },
+    {
+      "app": "Ansible",
+      "app_reference": "ansible",
+      "cve": "CVE-2026-103869",
+      "published": "2026-10-07",
+      "reason": "hyphen_compound",
+      "repo": "ansible/ansible",
+      "summary": "A flaw was found in pulp-ansible's bearer-token refresh for collection remotes. The access token is kept in one module-level variable and reused for every token download in that worker. A user who\u2026",
+      "term": "ansible"
     },
     {
       "app": "WordPress",
@@ -205,6 +215,26 @@
     {
       "app": "WooCommerce",
       "app_reference": "woocommerce",
+      "cve": "CVE-2026-109389",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The NextMove Lite - Thank You Page for WooCommerce plugin for WordPress is vulnerable to Insecure Direct Object Reference / Information Exposure in versions up to, and including, 2.24.0 This is due\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-109389",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The NextMove Lite - Thank You Page for WooCommerce plugin for WordPress is vulnerable to Insecure Direct Object Reference / Information Exposure in versions up to, and including, 2.24.0 This is due\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
       "cve": "CVE-2026-109586",
       "published": "2026-11-26",
       "reason": "subject_guard",
@@ -220,6 +250,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The WP STAGING \u2013 Backups & Restore, Migration & Clone Plugin \u2013 Cloud Backups, Scheduled Backups plugin for WordPress is vulnerable to Authorization Bypass in all versions up to, and including, 4.17.0\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-109591",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Ultimate WordPress Auction plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'wdm-image-1' parameter in all versions up to, and including, 4.3.5 due to\u2026",
       "term": "wordpress"
     },
     {
@@ -253,6 +293,16 @@
       "term": "wordpress"
     },
     {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-110709",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Contact Form 7 Connector plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'name / email (any CF7 form field mapped to the MailChimp/MailerLite 'name' or 'email' setting)'\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "WooCommerce",
       "app_reference": "woocommerce",
       "cve": "CVE-2026-111315",
@@ -270,6 +320,36 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Smaily Connect plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 3.24.0 This is due to the smaily_get_edit_user_id() function reading an\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-111319",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The AForms \u2014 Form Builder for Price Calculator & Cost Estimation plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'attrs.<text_attr_id>.name' parameter in all versions up to,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-111591",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The PAYCOMET WooCommerce plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 5.45. The check_paytpv_resquest() handler is registered on the public\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-111591",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The PAYCOMET WooCommerce plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 5.45. The check_paytpv_resquest() handler is registered on the public\u2026",
       "term": "wordpress"
     },
     {
@@ -425,11 +505,41 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-115870",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Event Tickets with Ticket Scanner plugin for WordPress is vulnerable to SQL Injection via the 'search[value]' parameter of the getOptionsHistory DataTables endpoint in versions up to, and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-116494",
       "published": "2026-11-27",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Forminator Forms plugin for WordPress is vulnerable to Account Approval Bypass in all versions up to, and including, 1.58.3 via the forminator_replace_custom_form_data() function. This is due to\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-116526",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Open Links In New Tab plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment_content (href attribute of an <a> tag)' parameter in all versions up to, and including,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-116529",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP Typograph Lite plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.3.5 due to insufficient input sanitization\u2026",
       "term": "wordpress"
     },
     {
@@ -475,12 +585,52 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-118234",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Tangible: Loops & Logic plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'data[data][<field>][]' parameter in all versions up to, and including, 4.3.3 due to insufficient\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-118588",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Subscriptions for WooCommerce with Stripe Recurring Payments plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.5.1. This is due to the plugin not\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-118588",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Subscriptions for WooCommerce with Stripe Recurring Payments plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.5.1. This is due to the plugin not\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-118699",
       "published": "2026-12-01",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The WP Express Checkout (Fast Payments via PayPal & Stripe) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wp_ppdg_payment[payer][name][given_name]' parameter in all\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "Mattermost",
+      "app_reference": "mattermost",
+      "cve": "CVE-2026-118985",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "mattermost/mattermost",
+      "summary": "Mattermost Desktop App versions <=6.3 6.4.2.0 fail to scope the pre-auth and basic-auth challenge modals to the triggering server's own view or limit how often they reopen after rejection, which\u2026",
+      "term": "mattermost"
     },
     {
       "app": "WordPress",
@@ -490,6 +640,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Newsletters plugin for WordPress is vulnerable to time-based blind SQL Injection via the 'instance[lists]' parameter in all versions up to, and including, 4.18.2 due to insufficient escaping on\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-119067",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Uploadcare File Uploader and Adaptive Delivery plugin for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 3.1.0. This is due to missing capability checks on the\u2026",
       "term": "wordpress"
     },
     {
@@ -555,11 +715,61 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-119231",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-119609",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Smush \u2013 Image Optimization, Compression, Lazy Load, WebP & CDN plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-119630",
       "published": "2026-11-26",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Timetics \u2013 Appointment Booking Calendar & Scheduling System plugin for WordPress is vulnerable to unauthorized modification of data and user account creation in versions up to, and including,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-120034",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Ad Inserter \u2013 Ad Manager & AdSense Ads plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ai-global-field-<N>' parameter in all versions up to, and including, 2.8.20 due\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-120036",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Twenty Eleven Theme Extensions plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'custom-css, headline-text (plus action=save & embed-custom-css=on / headline=on)'\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-120080",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Ad Inserter \u2013 Ad Manager & AdSense Ads plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.8.20 due to\u2026",
       "term": "wordpress"
     },
     {
@@ -575,11 +785,31 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-120118",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Email Tracker plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'message / subject' parameter in all versions up to, and including, 5.3.17 due to insufficient input\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-120120",
       "published": "2026-11-26",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The AutomatorWP \u2013 No-Code Workflow Automation, Integration & Webhooks Plugin, now with AI plugin for WordPress is vulnerable to generic SQL Injection via the 'post_field_conditions[0][field]'\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-120476",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Tangible: Loops & Logic plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'data[page]' parameter in all versions up to, and including, 4.3.3 due to insufficient input\u2026",
       "term": "wordpress"
     },
     {
@@ -600,6 +830,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The theme for WordPress is vulnerable to Stored Cross-Site Scripting via the 'metavalue (via wp-admin/post.php add_meta \u2192 post_meta key 'my_field')' parameter in all versions up to, and including,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-120569",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Immersive Shopping and Videos plugin for WordPress is vulnerable to Authentication Bypass in versions 1.15 through 1.16. This is due to missing requester validation in isv_cron_login_admin\u2026",
       "term": "wordpress"
     },
     {
@@ -650,6 +890,26 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Co-Authors, Multiple Authors and Guest Authors in an Author Box with PublishPress Authors plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'nickname' parameter in all\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-121793",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Colissimo shipping methods for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'lpc_pickUpInfo[adresse1]' parameter in all versions up to, and including,\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-121793",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Colissimo shipping methods for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'lpc_pickUpInfo[adresse1]' parameter in all versions up to, and including,\u2026",
       "term": "wordpress"
     },
     {
@@ -795,6 +1055,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-124073",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Featured Image from URL (FIFU) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'title' parameter in all versions up to, and including, 6.1.8 due to insufficient input\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-124211",
       "published": "2026-11-26",
       "reason": "subject_guard",
@@ -853,6 +1123,16 @@
       "term": "wordpress"
     },
     {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-125037",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Zephyr Project Manager plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'attachments[0][attachment_id]' parameter in all versions up to, and including, 3.3.210\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "Keycloak",
       "app_reference": "keycloak",
       "cve": "CVE-2026-125168",
@@ -895,6 +1175,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-125301",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WPFront User Role Editor plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 4.2.5 The vulnerability exists because\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-125896",
       "published": "2026-11-25",
       "reason": "subject_guard",
@@ -910,6 +1200,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Funnelforms Free \u2013 Multi Step Form, Contact Form & Lead Funnel Builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'document.settings.heading' parameter in all\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-126044",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Woostify Pro plugin for WordPress is vulnerable to blind SQL Injection via the 'keyword' parameter in all versions up to, and including, 1.9.5 due to insufficient escaping on the user supplied\u2026",
       "term": "wordpress"
     },
     {
@@ -955,11 +1255,31 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-126712",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Username Changer plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.3.1 The vulnerability exists because `username_changer_process()` overwrites\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-126717",
       "published": "2026-11-27",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Translate WordPress with Weglot 2.0 \u2013 Multilingual AI Translation plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-126756",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserialization of Untrusted Data in all versions up to, and including, 6.4.0 via the\u2026",
       "term": "wordpress"
     },
     {
@@ -1003,6 +1323,16 @@
       "term": "wordpress"
     },
     {
+      "app": "Lightweight Music Server",
+      "app_reference": "lightweight-music-server",
+      "cve": "CVE-2026-127143",
+      "published": "2026-11-18",
+      "reason": "passing_mention",
+      "repo": "epoupon/lms",
+      "summary": "LMS (Lan Management System) is vulnerable to privilege escalation in the lmsd daemon. The daemon loads the libraries listed in the LMS database without checking that they come from a trusted\u2026",
+      "term": "lms"
+    },
+    {
       "app": "Prometheus",
       "app_reference": "prometheus",
       "cve": "CVE-2026-127162",
@@ -1011,6 +1341,26 @@
       "repo": "prometheus/prometheus",
       "summary": "Improper output encoding in Prometheus metrics exposition in Canonical LXD before 5.0.12, 5.21.10, 6.10.2 allows a user controlling a virtual machine to forge host metric labels and break metrics\u2026",
       "term": "prometheus"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-127920",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Flexible Checkout Fields for WooCommerce \u2013 WooCommerce Checkout Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_probe (or any merchant-defined custom\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-127920",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Flexible Checkout Fields for WooCommerce \u2013 WooCommerce Checkout Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_probe (or any merchant-defined custom\u2026",
+      "term": "wordpress"
     },
     {
       "app": "WordPress",
@@ -1040,6 +1390,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Redux Framework plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '{opt_name}[{field_id}][filter][{filter}][value]' parameter in all versions up to, and including, 4.5.18\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-128104",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Integration for Google Sheets and Contact Form 7, WPForms, Elementor, Ninja Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-message (any CF7 field mapped to\u2026",
       "term": "wordpress"
     },
     {
@@ -1151,6 +1511,16 @@
       "repo": "woocommerce/woocommerce",
       "summary": "Missing Authorization vulnerability in WPExperts APIExperts Square for WooCommerce woosquare allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects APIExperts\u2026",
       "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-129188",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The User Profile Builder \u2013 Beautiful User Registration Forms, User Profiles & User Role Editor plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including,\u2026",
+      "term": "wordpress"
     },
     {
       "app": "Bracket",
@@ -1273,6 +1643,26 @@
       "term": "wordpress"
     },
     {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-130052",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Parsigate | \u062f\u0631\u06af\u0627\u0647 \u067e\u0631\u062f\u0627\u062e\u062a \u0648\u0648\u06a9\u0627\u0645\u0631\u0633 \u0648 \u0648\u0631\u062f\u067e\u0631\u0633 plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.2.1. This is due to the plugin not properly verifying\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-130052",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Parsigate | \u062f\u0631\u06af\u0627\u0647 \u067e\u0631\u062f\u0627\u062e\u062a \u0648\u0648\u06a9\u0627\u0645\u0631\u0633 \u0648 \u0648\u0631\u062f\u067e\u0631\u0633 plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.2.1. This is due to the plugin not properly verifying\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-130056",
@@ -1310,6 +1700,26 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The PDF Invoices & Packing Slips for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name / company / address_1 / address_2 / city'\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-130325",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The WPML Multilingual & Multicurrency for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wcml_stripe_currency' parameter in all versions up to, and including,\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-130325",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WPML Multilingual & Multicurrency for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wcml_stripe_currency' parameter in all versions up to, and including,\u2026",
       "term": "wordpress"
     },
     {
@@ -1395,11 +1805,41 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-131583",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 3.5.8. This is due to the plugin not properly\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-131589",
       "published": "2026-11-26",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The AI Engine \u2013 MCP Server & AI Chatbot for WordPress, with Claude, ChatGPT & Gemini plugin for WordPress is vulnerable to Limited Arbitrary File Upload in all versions up to, and including, 3.9.4\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-131591",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The No External Links plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.3.0 due to insufficient input sanitization\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-131612",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Essential Addons for Elementor \u2013 Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'avatar_doc (any image custom profile field name)'\u2026",
       "term": "wordpress"
     },
     {
@@ -1465,6 +1905,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-131805",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Link Library plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'link_description' parameter in all versions up to, and including, 7.10.7 due to insufficient input\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-131806",
       "published": "2026-11-26",
       "reason": "subject_guard",
@@ -1505,6 +1955,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-131841",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Blog Floating Button plugin for WordPress is vulnerable to time-based SQL Injection via the 'data (array keys)' parameter in all versions up to, and including, 1.4.21 due to insufficient escaping\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-131863",
       "published": "2026-11-27",
       "reason": "subject_guard",
@@ -1520,6 +1980,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The GeoDirectory \u2013 WP Business Directory Plugin and Classified Listings Directory plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_content' parameter in all\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-131965",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The ActivityPub WordPress plugin before 9.4.4 does not properly validate the remote media it caches when displaying comments, allowing unauthenticated users to get PHP files stored in the uploads\u2026",
       "term": "wordpress"
     },
     {
@@ -1575,6 +2045,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-132201",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Tooltips for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'author' parameter in all versions up to, and including, 10.9.3 due to insufficient input\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-132206",
       "published": "2026-11-26",
       "reason": "subject_guard",
@@ -1615,6 +2095,36 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-132604",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Better Messages \u2013 Chat Rooms, Group Chat, Private Messages & AI Chat Bots plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'name' parameter in all versions up\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-132612",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Jeg Kit for Elementor \u2013 Powerful Addons for Elementor, Widgets & Templates for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-132616",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Featured Image Pro Post Grid plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'proto_shortcode_description' parameter in all versions up to, and including, 5.15 due to\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-132618",
       "published": "2026-11-26",
       "reason": "subject_guard",
@@ -1630,6 +2140,56 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The GamiPress \u2013 Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-133365",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The WCMultiShipping \u2014 Mondial Relay, Inpost & Chronopost for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wms_pickup_info' parameter in all versions up to,\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-133365",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WCMultiShipping \u2014 Mondial Relay, Inpost & Chronopost for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wms_pickup_info' parameter in all versions up to,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-133368",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Swatchly \u2013 Product Variation Swatches for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.4.18\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-133368",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Swatchly \u2013 Product Variation Swatches for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.4.18\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-133401",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Bit integrations \u2013 Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation plugin for WordPress is vulnerable to generic SQL Injection via the '_wpcf7' parameter in all versions up\u2026",
       "term": "wordpress"
     },
     {
@@ -1670,6 +2230,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Parsigate plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'trackId (Zibal). Equivalent unauthenticated fields for other gateways (e.g. ZarinPal 'Authority', Sep\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-133411",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The SupportCandy \u2013 Helpdesk, Support Ticket System & AI Chatbot plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wpscFileAttachment' parameter in all versions up to, and\u2026",
       "term": "wordpress"
     },
     {
@@ -1733,6 +2303,26 @@
       "term": "wordpress"
     },
     {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-133927",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The WebToffee WooCommerce Product Feeds \u2013 Google Shopping, Pinterest, TikTok Ads, & More plugin for WordPress is vulnerable to Path Traversal in all versions up to, and including, 2.4.4 via the\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-133927",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WebToffee WooCommerce Product Feeds \u2013 Google Shopping, Pinterest, TikTok Ads, & More plugin for WordPress is vulnerable to Path Traversal in all versions up to, and including, 2.4.4 via the\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-133936",
@@ -1770,6 +2360,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Premium Packages - Sell Digital Products Securely plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 7.3.4 This is due to the\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-134064",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Import Eventbrite Events plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.8.4 This is due to the plugin not properly verifying that a user is\u2026",
       "term": "wordpress"
     },
     {
@@ -2333,6 +2933,16 @@
       "term": "wordpress"
     },
     {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-135273",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP Directory Kit plugin for WordPress is vulnerable to SQL Injection via the 'post_id' parameter of the 'map_infowindow' action of the 'wdk_public_action' AJAX handler in versions up to, and\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "WooCommerce",
       "app_reference": "woocommerce",
       "cve": "CVE-2026-135479",
@@ -2381,6 +2991,26 @@
       "repo": "woocommerce/woocommerce",
       "summary": "Customer Reviews Collector for WooCommerce before 4.7.7 contains an authorization bypass vulnerability in its parse_request handler that allows unauthenticated attackers to access and modify review\u2026",
       "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-135495",
+      "published": "2026-12-01",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "Photo Gallery by Ays plugin for WordPress before 6.9.4 contains a missing authorization vulnerability in the ays_gpg_author_user_search AJAX action that allows unauthenticated attackers to enumerate\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-135496",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "VS Event List plugin for WordPress before 20.6 contains a stored cross-site scripting vulnerability in the event-summary post meta that allows authenticated attackers with Author privileges to inject\u2026",
+      "term": "wordpress"
     },
     {
       "app": "WordPress",
@@ -2490,6 +3120,36 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The WP Job Portal \u2013 AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable to Authentication Bypass leading to Account Takeover in all versions up to, and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-135643",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Video Gallery \u2013 Vimeo and YouTube Gallery plugin for WordPress is vulnerable to time-based SQL Injection via the 'HTTP_CLIENT_IP (fallback HTTP_X_FORWARDED_FOR)' parameter in all versions up to,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-135644",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The AliNext \u2013 AliExpress Dropshipping Plugin for WooCommerce (ali2woo-lite) plugin for WordPress is vulnerable to Stored Cross-Site Scripting in versions up to, and including, 3.7.5 via the\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-135644",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The AliNext \u2013 AliExpress Dropshipping Plugin for WooCommerce (ali2woo-lite) plugin for WordPress is vulnerable to Stored Cross-Site Scripting in versions up to, and including, 3.7.5 via the\u2026",
       "term": "wordpress"
     },
     {
@@ -2715,6 +3375,16 @@
     {
       "app": "WooCommerce",
       "app_reference": "woocommerce",
+      "cve": "CVE-2026-136043",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "Incorrect Privilege Assignment vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce allows Privilege Escalation.This issue affects Mobile App for WooCommerce: from n/a\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
       "cve": "CVE-2026-136112",
       "published": "2026-11-27",
       "reason": "subject_guard",
@@ -2895,6 +3565,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-136222",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Zephyr Project Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'slug' parameter in all versions up to, and including, 3.3.210 due to insufficient input\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-136224",
       "published": "2026-11-26",
       "reason": "subject_guard",
@@ -2933,6 +3613,16 @@
       "term": "coder"
     },
     {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136335",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "Joomla / WordPress Extension - acymailing.com - Subscriber account takeover via user synchronization in AcyMailing 6.1.4 - 11.1.2 - When user synchronization is enabled, an AcyMailing subscriber not\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "Rocket.Chat",
       "app_reference": "rocket-chat",
       "cve": "CVE-2026-136421",
@@ -2960,6 +3650,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The GeoDirectory \u2013 WP Business Directory Plugin and Classified Listings Directory plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136486",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Widgetize Pages Light plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sbm_title' parameter in all versions up to, and including, 3.0 due to insufficient input\u2026",
       "term": "wordpress"
     },
     {
@@ -3005,11 +3705,51 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-136521",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Advanced Classifieds & Directory Pro plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'description' parameter in all versions up to, and including, 3.5.3 due to\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-136544",
       "published": "2026-11-26",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The Classified Listing \u2013 AI-Powered Classified ads & Business Directory plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'formData[description]' parameter in all versions up\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136546",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP-HTML-Compression plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'url (comment_author_url) and anchor href inside comment' parameter in all versions up to, and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-136586",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Tilopay plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'description' parameter in all versions up to, and including, 3.1.3 due to insufficient input sanitization and\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136586",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Tilopay plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'description' parameter in all versions up to, and including, 3.1.3 due to insufficient input sanitization and\u2026",
       "term": "wordpress"
     },
     {
@@ -3025,11 +3765,51 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-136589",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The MW WP Form plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_id (selector) \u2192 post_title (payload)' parameter in all versions up to, and including, 5.1.9 due to\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136594",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Quick PayPal Payments: Payment Button & Form plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'reference' parameter in all versions up to, and including, 6.0.6 due to\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-136596",
       "published": "2026-11-26",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The GD bbPress Tools plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'signature' parameter in all versions up to, and including, 4.0.1 due to insufficient input sanitization\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136598",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The External Links plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 6.8.1 due to insufficient input sanitization and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136599",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The CubeWP Framework plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mt_keywords[]' parameter in all versions up to, and including, 1.1.33 due to insufficient\u2026",
       "term": "wordpress"
     },
     {
@@ -3053,6 +3833,16 @@
       "term": "wordpress"
     },
     {
+      "app": "Neko",
+      "app_reference": "neko",
+      "cve": "CVE-2026-136666",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "m1k1o/neko",
+      "summary": "WTW-NEKO provided by Wireless Tsukamoto CO., LTD. uses hard-coded credentials, which may allow an attacker to obtain administrative privileges on the affected product.",
+      "term": "neko"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-136831",
@@ -3060,6 +3850,46 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "A vulnerability was determined in WPExperts New User Approve Plugin up to 3.3 on WordPress. Impacted is the function update_user_role of the file includes/end-points/class-users-api.php of the\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136859",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP Spell Check plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_title' parameter in all versions up to, and including, 12.4.1 due to insufficient input sanitization\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136900",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The EU Withdrawal and Legal Guarantee Compliance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ayudawp_euw_details' parameter in all versions up to, and including, 2.4.2\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-136901",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The PiWeb Cancel order / Refund request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_cancel_reason' parameter in all versions up to, and including,\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136901",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The PiWeb Cancel order / Refund request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_cancel_reason' parameter in all versions up to, and including,\u2026",
       "term": "wordpress"
     },
     {
@@ -3075,11 +3905,41 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-136937",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Transliterator \u2013 Multilingual and Multi-script Text Conversion plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136941",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Appointment Booking Plugin \u2013 LatePoint | Calendar & Scheduling for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer[first_name] (and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-136992",
       "published": "2026-11-27",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The All-in-One Video Gallery \u2013 Video Player & Galleries for YouTube, Vimeo & Self-Hosted Videos plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'embedcode' parameter in all\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-136993",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Download Manager plugin for WordPress is vulnerable to Information Disclosure in versions up to, and including, 3.3.79 via the 'wpdm_media' shortcode. This is due to the shortcode's render\u2026",
       "term": "wordpress"
     },
     {
@@ -3105,11 +3965,51 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-137004",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The MathML Block plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.2.4 due to insufficient input\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-137041",
       "published": "2026-11-27",
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The E2Pdf \u2013 Export Pdf Tool for WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-name (or any CF7 field referenced in the action's error_message/condition)'\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-137042",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The EU Withdrawal Button for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer_name' parameter in all versions up to, and including, 2.2.0 due to\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-137042",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The EU Withdrawal Button for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer_name' parameter in all versions up to, and including, 2.2.0 due to\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-137105",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Simple Colorbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.6.2 due to insufficient input sanitization\u2026",
       "term": "wordpress"
     },
     {
@@ -3153,6 +4053,46 @@
       "term": "wordpress"
     },
     {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-137140",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Customer Reviews for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order.display_name' parameter in all versions up to, and including, 5.129.0 due to\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-137140",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Customer Reviews for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order.display_name' parameter in all versions up to, and including, 5.129.0 due to\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-137141",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-name (any CF7 text field)' parameter in all versions up to,\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-137145",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The BuddyPress Group Email Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ass_admin_notice_subject' parameter in all versions up to, and including, 4.2.4 due\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "Nginx Proxy Manager",
       "app_reference": "nginx-proxy-manager",
       "cve": "CVE-2026-137182",
@@ -3161,6 +4101,46 @@
       "repo": "NginxProxyManager/nginx-proxy-manager",
       "summary": "Tinyauth is an authentication and authorization server. From 5.0.5 until 5.2.0, the /api/auth/nginx endpoint trusts a client-supplied X-Original-URL header when selecting application access controls\u2026",
       "term": "nginx proxy manager"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-137274",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Product Table & List Builder for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 5.7.8 via the\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-137274",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Product Table & List Builder for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 5.7.8 via the\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "Lightweight Music Server",
+      "app_reference": "lightweight-music-server",
+      "cve": "CVE-2026-137279",
+      "published": "2026-12-02",
+      "reason": "qualified_name",
+      "repo": "epoupon/lms",
+      "summary": "The Creator LMS \u2013 WordPress LMS Plugin for Coaches, Cohorts & Course Creators plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 1.2.25 via\u2026",
+      "term": "lms"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-137279",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Creator LMS \u2013 WordPress LMS Plugin for Coaches, Cohorts & Course Creators plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 1.2.25 via\u2026",
+      "term": "wordpress"
     },
     {
       "app": "WordPress",
@@ -3393,6 +4373,16 @@
       "term": "postal"
     },
     {
+      "app": "Convert to it!",
+      "app_reference": "convert-to-it",
+      "cve": "CVE-2026-138249",
+      "published": "2026-12-01",
+      "reason": "hyphen_compound",
+      "repo": "p2r3/convert",
+      "summary": "The console command t3import-export:convert-typoscript was available in the scheduler and wrote its output to any path. A backend administrator could write PHP files with it and thereby gain system\u2026",
+      "term": "convert"
+    },
+    {
       "app": "MeshCentral",
       "app_reference": "meshcentral",
       "cve": "CVE-2026-138308",
@@ -3481,6 +4471,16 @@
       "repo": "stashapp/stash",
       "summary": "In the Linux kernel, the following vulnerability has been resolved: RDMA/rxe: Hold netdev reference for transmit skbs rxe_init_packet() assigns skb->dev from an RCU-protected GID attribute without\u2026",
       "term": "stash"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-139976",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP Spell Check plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via the 'new_words[]' parameter in all versions up to, and including, 12.5 due to insufficient input\u2026",
+      "term": "wordpress"
     },
     {
       "app": "Ghost",
@@ -3595,6 +4595,186 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-141534",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Media Player Addons for Elementor \u2013 Audio and Video Widgets for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "1Panel",
+      "app_reference": "1panel",
+      "cve": "CVE-2026-141982",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "1panel-dev/1panel",
+      "summary": "A security vulnerability has been detected in 1Panel-dev CordysCRM up to 1.9.7. This affects the function resetPassword of the file\u2026",
+      "term": "1panel"
+    },
+    {
+      "app": "1Panel",
+      "app_reference": "1panel",
+      "cve": "CVE-2026-141983",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "1panel-dev/1panel",
+      "summary": "A vulnerability was detected in 1Panel-dev CordysCRM up to 1.9.7. This impacts the function ModuleFieldService.getSourceRefDetail of the file\u2026",
+      "term": "1panel"
+    },
+    {
+      "app": "1Panel",
+      "app_reference": "1panel",
+      "cve": "CVE-2026-141984",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "1panel-dev/1panel",
+      "summary": "A flaw has been found in 1Panel-dev CordysCRM up to 1.9.7. Affected is an unknown function of the file backend/crm/src/main/java/cn/cordys/crm/system/service/RoleService.java of the component Role\u2026",
+      "term": "1panel"
+    },
+    {
+      "app": "n8n",
+      "app_reference": "n8n",
+      "cve": "CVE-2026-142024",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "n8n-io/n8n",
+      "summary": "A vulnerability was detected in n8n-io n8n up to 2.50.5. This issue affects the function handleAction of the file packages/cli/src/modules/agents/integrations/agent-chat-hitl-resume-handler.ts of the\u2026",
+      "term": "n8n"
+    },
+    {
+      "app": "n8n",
+      "app_reference": "n8n",
+      "cve": "CVE-2026-142025",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "n8n-io/n8n",
+      "summary": "A flaw has been found in n8n-io n8n up to 2.50.5. Impacted is the function publish of the file packages/cli/src/workflows/publication/workflow-publication-applier.ts of the component Webhook.\u2026",
+      "term": "n8n"
+    },
+    {
+      "app": "Keycloak",
+      "app_reference": "keycloak",
+      "cve": "CVE-2026-142136",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "keycloak/keycloak",
+      "summary": "A flaw was found in the Keycloak Operator, which is used to manage Keycloak instances on Kubernetes and OpenShift. The issue occurs because the documentation and default behavior encourage users to\u2026",
+      "term": "keycloak"
+    },
+    {
+      "app": "Monica",
+      "app_reference": "monica",
+      "cve": "CVE-2026-142257",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "monicahq/monica",
+      "summary": "Monica 5.0.0-beta.1 through 5.0.0-beta.5 contains a stored cross-site scripting vulnerability that allows authenticated vault editors to inject scripts by storing javascript: URLs as a contact\u2026",
+      "term": "monica"
+    },
+    {
+      "app": "Postal",
+      "app_reference": "postal",
+      "cve": "CVE-2026-142287",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "postalserver/postal",
+      "summary": "Postal through 3.5.0 contains an open redirect vulnerability in the _message_db_pagination partial that allows attackers to control pagination link destinations by injecting host and protocol query\u2026",
+      "term": "postal"
+    },
+    {
+      "app": "Jackett",
+      "app_reference": "jackett",
+      "cve": "CVE-2026-142293",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "jackett/jackett",
+      "summary": "Jackett through 0.25.77 contains a cross-site scripting vulnerability that allows attackers controlling indexer data to inject script by supplying malicious release descriptions rendered in\u2026",
+      "term": "jackett"
+    },
+    {
+      "app": "Mathesar",
+      "app_reference": "mathesar",
+      "cve": "CVE-2026-142295",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "mathesar-foundation/mathesar",
+      "summary": "Mathesar 0.7.0 through 0.12.0 contains an unauthenticated memory exhaustion vulnerability because _get_publicly_shared_form_from_request in mathesar/auth.py caches HttpRequest objects indefinitely.\u2026",
+      "term": "mathesar"
+    },
+    {
+      "app": "Jellyfin",
+      "app_reference": "jellyfin",
+      "cve": "CVE-2026-142299",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "jellyfin/jellyfin",
+      "summary": "Organizr through 2.1.5000 contains an unauthenticated path traversal vulnerability in getHomepageMediaImage that allows remote attackers to read and write .jpg files outside the cache directory.\u2026",
+      "term": "jellyfin"
+    },
+    {
+      "app": "OpenSpeedTest",
+      "app_reference": "openspeedtest",
+      "cve": "CVE-2026-142308",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "openspeedtest/speed-test",
+      "summary": "Speedtest Tracker 1.11.0 through 1.15.3 contains an access control bypass in PrometheusAllowedIpMiddleware that lets unauthenticated IPv6 clients pass IPv6 CIDR allowlist checks. Because\u2026",
+      "term": "speed test"
+    },
+    {
+      "app": "Mastodon",
+      "app_reference": "mastodon",
+      "cve": "CVE-2026-142330",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "mastodon/mastodon",
+      "summary": "Mixpost through 2.6.0 contains a cross-site request forgery vulnerability in the social account OAuth flow because the Mastodon and Meta providers never generate or verify a state parameter.\u2026",
+      "term": "mastodon"
+    },
+    {
+      "app": "HAProxy",
+      "app_reference": "haproxy",
+      "cve": "CVE-2026-142456",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "haproxy/haproxy",
+      "summary": "A flaw was found in netty-codec-haproxy. When processing PROXY v2 header messages containing nested Secure Sockets Layer (SSL) Type-Length-Value (TLV) entries, the encoder incorrectly calculates\u2026",
+      "term": "haproxy"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-142505",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "CyberPanel before 3.0.9 contains a missing authorization vulnerability in the SaveBackupSchedule and AddWPsiteforRemoteBackup handlers that allows authenticated panel users to access other tenants'\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "Bracket",
+      "app_reference": "bracket",
+      "cve": "CVE-2026-142591",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "evroon/bracket",
+      "summary": "Rack is a modular Ruby web server interface. Prior to 2.2.26, 3.1.24, and 3.2.9, Rack::QueryParser uses the quantified DEFAULT_SEP and COMMON_SEP regular expressions when splitting query strings and\u2026",
+      "term": "bracket"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-15400",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Email Deliverability \u2013 SMTP Replacement, Email API Deliverability & Email Log plugin for WordPress is vulnerable to time-based SQL Injection via the 'orderBy' parameter in all versions up to, and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-27431",
       "published": "2026-11-25",
       "reason": "hyphen_compound",
@@ -3610,6 +4790,26 @@
       "reason": "hyphen_compound",
       "repo": "wordpress/wordpress",
       "summary": "Missing Authorization vulnerability in WPTasty AWP Classifieds another-wordpress-classifieds-plugin allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects AWP\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-2816",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP-Reservation booking system plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via multiple parameters in all versions up to, and including, 1.5.4 due to insufficient input\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-3019",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The MyAnalytics plugin for WordPress is vulnerable to Stored Cross-Site Scripting via admin settings in all versions up to, and including, 7.0.1 due to insufficient input sanitization and output\u2026",
       "term": "wordpress"
     },
     {
@@ -3653,6 +4853,16 @@
       "term": "wordpress"
     },
     {
+      "app": "Converse",
+      "app_reference": "converse",
+      "cve": "CVE-2026-59336",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "conversejs/converse.js",
+      "summary": "Applications using spring-ai-bedrock-converse to build multi-modal chat requests for Amazon Bedrock are vulnerable to a Server-Side Request Forgery (SSRF) attack via media URLs. This is due to an\u2026",
+      "term": "converse"
+    },
+    {
       "app": "Bracket",
       "app_reference": "bracket",
       "cve": "CVE-2026-59415",
@@ -3663,6 +4873,176 @@
       "term": "bracket"
     },
     {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66297",
+      "published": "2026-08-05",
+      "reason": "dotted_name",
+      "repo": "livebook-dev/livebook",
+      "summary": "Improper Neutralization of Special Elements used in an OS Command (OS Command Injection) vulnerability in livebook-dev livebook allows command injection into generated deployment setup commands.\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66297",
+      "published": "2026-08-05",
+      "reason": "hyphen_compound",
+      "repo": "livebook-dev/livebook",
+      "summary": "Improper Neutralization of Special Elements used in an OS Command (OS Command Injection) vulnerability in livebook-dev livebook allows command injection into generated deployment setup commands.\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66297",
+      "published": "2026-08-05",
+      "reason": "passing_mention",
+      "repo": "livebook-dev/livebook",
+      "summary": "Improper Neutralization of Special Elements used in an OS Command (OS Command Injection) vulnerability in livebook-dev livebook allows command injection into generated deployment setup commands.\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66298",
+      "published": "2026-08-05",
+      "reason": "hyphen_compound",
+      "repo": "livebook-dev/livebook",
+      "summary": "Origin Validation Error vulnerability in livebook-dev livebook allows untrusted notebook output JavaScript to trigger session-wide keyboard shortcuts, including forced evaluation of all cells and\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66298",
+      "published": "2026-08-05",
+      "reason": "passing_mention",
+      "repo": "livebook-dev/livebook",
+      "summary": "Origin Validation Error vulnerability in livebook-dev livebook allows untrusted notebook output JavaScript to trigger session-wide keyboard shortcuts, including forced evaluation of all cells and\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66881",
+      "published": "2026-08-05",
+      "reason": "dotted_name",
+      "repo": "livebook-dev/livebook",
+      "summary": "Relative Path Traversal vulnerability in livebook-dev livebook allows an attacker-authored notebook to write a file with attacker-controlled content to an arbitrary path. A .livemd notebook can\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66881",
+      "published": "2026-08-05",
+      "reason": "hyphen_compound",
+      "repo": "livebook-dev/livebook",
+      "summary": "Relative Path Traversal vulnerability in livebook-dev livebook allows an attacker-authored notebook to write a file with attacker-controlled content to an arbitrary path. A .livemd notebook can\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66881",
+      "published": "2026-08-05",
+      "reason": "passing_mention",
+      "repo": "livebook-dev/livebook",
+      "summary": "Relative Path Traversal vulnerability in livebook-dev livebook allows an attacker-authored notebook to write a file with attacker-controlled content to an arbitrary path. A .livemd notebook can\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66885",
+      "published": "2026-08-05",
+      "reason": "dotted_name",
+      "repo": "livebook-dev/livebook",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in livebook-dev livebook allows an attacker to authenticate a victim's browser session under the attacker's own Livebook Teams identity. When Livebook\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66885",
+      "published": "2026-08-05",
+      "reason": "hyphen_compound",
+      "repo": "livebook-dev/livebook",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in livebook-dev livebook allows an attacker to authenticate a victim's browser session under the attacker's own Livebook Teams identity. When Livebook\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-66885",
+      "published": "2026-08-05",
+      "reason": "passing_mention",
+      "repo": "livebook-dev/livebook",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in livebook-dev livebook allows an attacker to authenticate a victim's browser session under the attacker's own Livebook Teams identity. When Livebook\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Ties",
+      "app_reference": "ties-link-sharing",
+      "cve": "CVE-2026-66885",
+      "published": "2026-08-05",
+      "reason": "passing_mention",
+      "repo": "raffomania/ties",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in livebook-dev livebook allows an attacker to authenticate a victim's browser session under the attacker's own Livebook Teams identity. When Livebook\u2026",
+      "term": "ties"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-68746",
+      "published": "2026-08-05",
+      "reason": "dotted_name",
+      "repo": "livebook-dev/livebook",
+      "summary": "Not Failing Securely ('Failing Open') vulnerability in livebook-dev livebook allows an unauthenticated network client to obtain full access to a Livebook server that enforces identity through\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-68746",
+      "published": "2026-08-05",
+      "reason": "hyphen_compound",
+      "repo": "livebook-dev/livebook",
+      "summary": "Not Failing Securely ('Failing Open') vulnerability in livebook-dev livebook allows an unauthenticated network client to obtain full access to a Livebook server that enforces identity through\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "Livebook",
+      "app_reference": "livebook",
+      "cve": "CVE-2026-68746",
+      "published": "2026-08-05",
+      "reason": "passing_mention",
+      "repo": "livebook-dev/livebook",
+      "summary": "Not Failing Securely ('Failing Open') vulnerability in livebook-dev livebook allows an unauthenticated network client to obtain full access to a Livebook server that enforces identity through\u2026",
+      "term": "livebook"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-75909",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "The Hippoo Mobile App for WooCommerce plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.11.0. This is due to the plugin not properly verifying that a\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-75909",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Hippoo Mobile App for WooCommerce plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 1.11.0. This is due to the plugin not properly verifying that a\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-76075",
@@ -3671,6 +5051,26 @@
       "repo": "wordpress/wordpress",
       "summary": "The Warehouse Cargo theme for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 2.7.4 via the warehouse_cargo_install_and_activate_plugin() AJAX handler. The handler\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-82966",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Categories Images plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the plugin's 'default' shortcode attribute in all versions up to, and including, 3.3.3 due to insufficient\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "Fusion",
+      "app_reference": "fusion-rss",
+      "cve": "CVE-2026-83355",
+      "published": "2026-09-15",
+      "reason": "passing_mention",
+      "repo": "0x2e/fusion",
+      "summary": "Vulnerability in the Oracle Enterprise Manager for Fusion Middleware product of Oracle Enterprise Manager (component: Metrics). Supported versions that are affected are 13.5 and 24.1. Easily\u2026",
+      "term": "fusion"
     },
     {
       "app": "Ansible",
@@ -3761,6 +5161,36 @@
       "repo": "wordpress/wordpress",
       "summary": "The Easy Social Share Buttons for WordPress plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via the 'design' parameter in all versions up to, and including, 11.6 due to\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-92819",
+      "published": "2026-12-02",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Simple Calendar \u2013 Google Calendar Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '_google_calendar_id' parameter in all versions up to, and including, 4.3.2 due\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "OpenVPN",
+      "app_reference": "openvpn",
+      "cve": "CVE-2026-93359",
+      "published": "2026-12-02",
+      "reason": "passing_mention",
+      "repo": "openvpn/openvpn",
+      "summary": "Advantech WISE-6610 firmware before 1.2.6 contains an OS command injection vulnerability in the OpenVPN settings that allows authenticated users with write access to execute arbitrary commands as\u2026",
+      "term": "openvpn"
+    },
+    {
+      "app": "ARA",
+      "app_reference": "ara-records-ansible",
+      "cve": "CVE-2026-94371",
+      "published": "2026-12-02",
+      "reason": "hyphen_compound",
+      "repo": "ansible-community/ara",
+      "summary": "Missing Authorization vulnerability in Augmency Teknoloji Sanayi Anonim \u015eirketi ARA-Backend Component and Augmency Teknoloji Sanayi Anonim \u015eirketi ARA-Frontend Component allows Forceful Browsing.\u2026",
+      "term": "ara"
     },
     {
       "app": "WordPress",
