@@ -1960,7 +1960,7 @@ def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
         affected=affected, fixed_in=fixed,
         fixed_branches=branches or None,
         fixed_after=after or None,
-        range_open=unbounded,
+        range_open=unbounded or not ranges,
         ranges_complete=True,
         latest_release=None,
         workaround=None, links=links,

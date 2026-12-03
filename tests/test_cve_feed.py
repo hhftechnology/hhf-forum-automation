@@ -658,3 +658,17 @@ def test_out_of_range_waits_for_a_record_with_every_row_range():
     assert old["affected"] == "<= 1.0.0; = 1.5.0"
     assert not cve.above_affected_range(old, "1.5.0", "2026-12-03")
     assert cve.above_affected_range(old, "2.0.0", "2026-12-03")
+
+
+def test_ghsa_with_no_vulnerability_rows_is_open_ended():
+    run = "2026-12-03"
+    stored = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-empty", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"}]},
+        run, {})
+    now = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-empty", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": []}, run, {})
+    assert now["range_open"] is True
+    cve.merge_into(stored, now, run)
+    assert not cve.above_affected_range(stored, "2.0.0", run)
