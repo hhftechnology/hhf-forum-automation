@@ -672,3 +672,28 @@ def test_ghsa_with_no_vulnerability_rows_is_open_ended():
     assert now["range_open"] is True
     cve.merge_into(stored, now, run)
     assert not cve.above_affected_range(stored, "2.0.0", run)
+
+
+def test_completeness_only_follows_the_range_it_describes():
+    run = "2026-12-03"
+    fresh = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-c", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"},
+                             {"vulnerable_version_range": "= 1.5.0"}]},
+        run, {})
+    # A run-combined record that kept source "nvd" (and NVD's range).
+    combined = dict(fresh, source="nvd", affected="< 9.9")
+    stored = {"id": "GHSA-c", "source": "ghsa", "kev": False,
+              "fixed_in": None, "affected": "<= 1.0.0",
+              "published": "2025-01-01", "aliases": [], "references": {},
+              "remediation": {"links": []}}
+    cve.merge_into(stored, combined, run)
+    assert "ranges_complete" not in stored
+    assert not cve.above_affected_range(stored, "1.5.0", run)
+    # GitHub returns vulnerabilities null: open-ended, never complete.
+    empty = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-c", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": None}, run, {})
+    cve.merge_into(stored, empty, run)
+    assert stored["range_open"] is True
+    assert not cve.above_affected_range(stored, "2.0.0", run)

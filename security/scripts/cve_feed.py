@@ -1723,9 +1723,6 @@ def merge_into(existing, incoming, run_date):
             # range is the one the out-of-range check must judge.
             existing["affected"] = incoming["affected"]
             changed = True
-    if incoming.get("ranges_complete") and \
-            not existing.get("ranges_complete"):
-        existing["ranges_complete"] = True
     if incoming.get("source") == existing.get("source") == "ghsa" and \
             bool(incoming.get("range_open")) != bool(
                 existing.get("range_open")):
@@ -1734,6 +1731,13 @@ def merge_into(existing, incoming, run_date):
         else:
             existing.pop("range_open", None)
         changed = True
+    # Completeness belongs to the range actually stored: only a GHSA
+    # record whose range now matches the incoming GHSA range takes it.
+    if (incoming.get("ranges_complete")
+            and not existing.get("ranges_complete")
+            and incoming.get("source") == existing.get("source") == "ghsa"
+            and existing.get("affected") == incoming.get("affected")):
+        existing["ranges_complete"] = True
     if incoming.get("confidence") and _CONF_ORDER.get(
             incoming["confidence"], 0) > _CONF_ORDER.get(
             existing.get("confidence"), 0):
