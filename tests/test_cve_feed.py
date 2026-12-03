@@ -408,3 +408,117 @@ def test_returning_archived_ghsa_is_not_historical(monkeypatch, tmp_path):
     entry = json.loads(latest.read_text())["apps"]["snipe-it"]
     assert "GHSA-back" in [a["id"] for a in entry["open"]]
     assert all(a["archive_reason"] != "historical" for a in entry["archived"])
+
+
+def test_ghsa_fixed_version_from_the_repository_advisory_api():
+    def adv(vuln):
+        item = {"ghsa_id": "GHSA-5fhj-4377-xc89", "vulnerabilities": [vuln]}
+        return cve.ghsa_to_advisory(item, "2026-12-03", {})
+
+    def fixed(vuln):
+        return adv(vuln)["fixed_in"]
+
+    # Pangolin: the repository API names the fix in patched_versions.
+    assert fixed({"vulnerable_version_range": "< 1.27.2",
+                  "patched_versions": "1.27.2"}) == "1.27.2"
+    assert fixed({"patched_versions": ">= 1.27.2"}) == "1.27.2"
+    assert fixed({"first_patched_version": {"identifier": "3.1.0"}}) == "3.1.0"
+    assert fixed({"first_patched_version": "3.1.0"}) == "3.1.0"
+    # Whole versions only: pre-release and build parts are kept.
+    assert fixed({"patched_versions": "1.3.1-webdav-2"}) == "1.3.1-webdav-2"
+    assert fixed({"patched_versions": "1.2.3+build.7"}) == "1.2.3+build.7"
+    # Several branches: the highest is fixed_in, all are listed.
+    multi = adv({"patched_versions": "1.2.3, 2.0.1"})
+    assert multi["fixed_in"] == "2.0.1"
+    assert multi["fixed_branches"] == ["1.2.3", "2.0.1"]
+    assert "1.2.3" in multi["remediation"]["text"]
+    # No patched version: only a strict upper bound implies it.
+    assert fixed({"vulnerable_version_range": "< 1.27.2"}) == "1.27.2"
+    assert fixed({"vulnerable_version_range": ">= 1.0.0, < 1.4.0"}) == "1.4.0"
+    assert fixed({"vulnerable_version_range": "<= 1.4.0"}) is None
+    assert fixed({"vulnerable_version_range": "<=6.4"}) is None
+    # Commit cutoffs and text never become versions.
+    assert fixed({"vulnerable_version_range": "< 23adbb8"}) is None
+    assert fixed({"patched_versions": "none"}) is None
+
+
+def test_ghsa_exclusive_patch_bound_is_a_fix_after_that_release():
+    # BigBlueButton GHSA-cxv9-p5x8-7qrr: patched "> 3.0.41, > 4.0.3".
+    item = {"ghsa_id": "GHSA-cxv9-p5x8-7qrr", "vulnerabilities": [
+        {"vulnerable_version_range": "<= 4.0.3",
+         "patched_versions": "> 3.0.41, > 4.0.3"}]}
+    a = cve.ghsa_to_advisory(item, "2026-12-03", {})
+    # Never read as inclusive: 4.0.3 itself is still vulnerable.
+    assert a["fixed_in"] is None
+    assert a["fixed_after"] == ["3.0.41", "4.0.3"]
+    assert a["remediation"]["action"] == "upgrade"
+    assert a["remediation"]["text"] == (
+        "Upgrade to a release after 4.0.3. "
+        "On the 3.0 line, a release after 3.0.41 is also fixed.")
+    assert cve.fixed_by(a, "4.0.3") is False
+    assert cve.fixed_by(a, "4.0.4") is True
+    assert cve.fixed_by(a, None) is False
+    # A plain advisory keeps its old shape.
+    plain = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-x", "vulnerabilities": [
+            {"patched_versions": "1.2.3"}]}, "2026-12-03", {})
+    assert "fixed_after" not in plain
+
+
+def test_ghsa_multi_package_advisory_uses_the_tracked_apps_package():
+    # GHSA-8vv7-vj94-q2pv names BigBlueButton 3.0.19 and ScaleLite 1.7.0.
+    item = {"ghsa_id": "GHSA-8vv7-vj94-q2pv", "vulnerabilities": [
+        {"package": {"ecosystem": "", "name": "bigbluebutton"},
+         "vulnerable_version_range": "< 3.0.19",
+         "patched_versions": "3.0.19"},
+        {"package": {"ecosystem": "", "name": "scalelite"},
+         "vulnerable_version_range": "< 1.7.0",
+         "patched_versions": "1.7.0"}]}
+    bbb = {"repo": "bigbluebutton/bigbluebutton",
+           "repo_slug": "bigbluebutton", "name": "BigBlueButton"}
+    a = cve.ghsa_to_advisory(item, "2026-12-03", {}, bbb)
+    assert a["fixed_in"] == "3.0.19"
+    assert a["fixed_branches"] == ["3.0.19"]
+    assert a["affected"] == "< 3.0.19"
+    # Go module paths match on their last part, without /vN.
+    go = {"ghsa_id": "GHSA-g", "vulnerabilities": [
+        {"package": {"name": "github.com/fosrl/pangolin/v2"},
+         "patched_versions": "1.27.2"},
+        {"package": {"name": "github.com/fosrl/other"},
+         "patched_versions": "9.0.0"}]}
+    pangolin = {"repo": "fosrl/pangolin", "repo_slug": "pangolin",
+                "name": "Pangolin"}
+    assert cve.ghsa_to_advisory(go, "2026-12-03", {},
+                                pangolin)["fixed_in"] == "1.27.2"
+    # No package matches: every entry is kept, as before.
+    other = {"repo": "x/y", "repo_slug": "y", "name": "Y"}
+    assert cve.ghsa_to_advisory(item, "2026-12-03", {},
+                                other)["fixed_branches"] == ["1.7.0", "3.0.19"]
+
+
+def test_mixed_inclusive_and_exclusive_fixes_use_the_highest_bound():
+    def adv(fixed_in, after):
+        return {"fixed_in": fixed_in, "fixed_after": after}
+    # "3.0.42, > 4.0.3": 4.0.3 is still affected.
+    a = adv("3.0.42", ["4.0.3"])
+    assert cve.fixed_by(a, "4.0.3") is False
+    assert cve.fixed_by(a, "3.0.50") is False
+    assert cve.fixed_by(a, "4.0.4") is True
+    # "> 3.0.41, 4.0.4": 4.0.3 is still affected, 4.0.4 is fixed.
+    b = adv("4.0.4", ["3.0.41"])
+    assert cve.fixed_by(b, "4.0.3") is False
+    assert cve.fixed_by(b, "4.0.4") is True
+    # Tie: "4.0.3, > 4.0.3" needs a release after 4.0.3.
+    c = adv("4.0.3", ["4.0.3"])
+    assert cve.fixed_by(c, "4.0.3") is False
+    assert cve.fixed_by(c, "4.0.4") is True
+    # Remediation leads with the current line's fix either way.
+    r = cve.derive_remediation("3.0.42", False, "HIGH", None, [],
+                               ["3.0.42"], ["4.0.3"])
+    assert r["text"] == ("Upgrade to a release after 4.0.3. "
+                         "Also fixed in 3.0.42.")
+    r = cve.derive_remediation("4.0.4", False, "HIGH", None, [],
+                               ["4.0.4"], ["3.0.41"])
+    assert r["text"] == ("Upgrade to 4.0.4 or later. "
+                         "On the 3.0 line, a release after 3.0.41 "
+                         "is also fixed.")
