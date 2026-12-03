@@ -266,8 +266,8 @@ Advisory object — every field is always present; `null` when unknown:
 
 - A GHSA advisory that names no fix, was published more than 90 days
   before the run (`OUT_OF_RANGE_DAYS`) and is not KEV archives as
-  `fixed_in_latest` when the app's latest release is above every upper
-  bound of its affected range (`<= 4.6.2`, `< 4.6.2`, a single version,
+  `fixed_in_latest` when the app's latest release is clear of every upper
+  bound of its affected range (above `<= X`, or at least `X` for `< X`) (`<= 4.6.2`, `< 4.6.2`, a single version,
   or each line of `stable <= 2.7.8; beta <= 2.8.0.beta6`). Every clause
   must parse in full, so a range with no upper bound, a commit cutoff
   (`< 64e00e7`), a wildcard (`0.23.x`) or free text stays open. When

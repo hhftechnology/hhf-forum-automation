@@ -619,3 +619,19 @@ def test_every_ghsa_row_range_counts_for_the_out_of_range_check():
     assert not cve.above_affected_range(open_ended, "9.0.0", run)
     assert "range_open" not in cve.ghsa_to_advisory(
         item({"vulnerable_version_range": "<= 1.0.0"}), run, {})
+
+
+def test_ghsa_that_drops_every_range_becomes_open_ended():
+    run = "2026-12-03"
+    stored = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-drop", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"}]},
+        run, {})
+    assert cve.above_affected_range(stored, "2.0.0", run)
+    now = cve.ghsa_to_advisory(
+        {"ghsa_id": "GHSA-drop", "published_at": "2025-01-01T00:00:00Z",
+         "vulnerabilities": [{}]}, run, {})
+    assert now["range_open"] is True
+    assert cve.merge_into(stored, now, run) is True
+    assert stored["range_open"] is True
+    assert not cve.above_affected_range(stored, "2.0.0", run)

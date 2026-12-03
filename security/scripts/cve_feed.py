@@ -1920,8 +1920,9 @@ def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
         elif vr not in ranges:
             ranges.append(vr)
     # Every row's range is kept ("<= 1.0.0; = 1.5.0"), so the
-    # out-of-range check sees each one; a row with no range makes the
-    # advisory open-ended.
+    # out-of-range check sees each one; a row with no range (or no row
+    # with one) makes the advisory open-ended, and merge_into carries
+    # that onto a stored record whose old range would otherwise stand.
     affected = "; ".join(ranges) or None
     branches = _sort_versions(patched)
     after = _sort_versions(after)
@@ -1950,7 +1951,7 @@ def ghsa_to_advisory(item, run_date, kev_by_id, app=None):
         affected=affected, fixed_in=fixed,
         fixed_branches=branches or None,
         fixed_after=after or None,
-        range_open=unbounded and bool(ranges),
+        range_open=unbounded,
         latest_release=None,
         workaround=None, links=links,
         published=(item.get("published_at") or "")[:10],
