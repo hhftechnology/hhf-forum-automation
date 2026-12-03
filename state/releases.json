@@ -163,7 +163,7 @@
     "chevereto/chevereto": "4.5.9",
     "chibisafe/chibisafe": "v6.7.0",
     "chnapy/pkvault": "v2.5.3",
-    "chocobozzz/peertube": "v8.3.2",
+    "chocobozzz/peertube": "v9.0.0",
     "chocomeow/vocard": "v2.7.3",
     "chr0nzz/traefik-manager": "v1.16.0",
     "chrisbenincasa/tunarr": "v2026.11.3",
@@ -182,7 +182,7 @@
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.4",
     "cloudflare/cloudflared": "2026.11.2",
     "cloudpanel-io/cloudpanel-ce": "v2.5.4",
-    "clusterzx/paperless-ai": "v4.8.4",
+    "clusterzx/paperless-ai": "v4.9.0",
     "cmintey/wishlist": "v0.69.0",
     "coder/code-server": "v4.146.0",
     "coder/coder": "v2.40.0",
@@ -251,7 +251,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.12.2-8806.g0fc1551",
+    "diygod/rsshub": "v2026.12.3-8811.gc2a37f8",
     "diyhue/diyhue": "2022.8",
     "dkorecko/patchpanda": "v0.11.2",
     "dkorecko/ticky": "v1.15.3",
@@ -578,7 +578,7 @@
     "leomoon-studios/wiki-go": "v1.9.7",
     "leonmuscoden/letterfeed": "0.5.3",
     "lessify/localess": "v4.1.0",
-    "letsrevel/revel-backend": "v3.4.1",
+    "letsrevel/revel-backend": "v3.6.1",
     "libredb/libredb-studio": "1.3.0",
     "librephotos/librephotos": "1.7.0",
     "librespeed/speedtest": "v6.3.1",
@@ -607,7 +607,7 @@
     "lodestone-team/lodestone": "v0.5.1",
     "log-forge/logforge": "V3.0.1",
     "logdyhq/logdy-core": "v0.17.1",
-    "logiclabs-ou/openarchiver": "v0.6.2",
+    "logiclabs-ou/openarchiver": "v0.7.0",
     "logseq/logseq": "2.0.3",
     "logto-io/logto": "v1.46.0",
     "loolzzz/docking-station": "v0.6.1",
@@ -755,11 +755,11 @@
     "oetiker/smokeping": "v2.9.0",
     "offen/docker-volume-backup": "v2.51.0",
     "olalie/tapmap": "v1.14.7",
-    "olivetin/olivetin": "3000.22.0",
+    "olivetin/olivetin": "3000.24.0",
     "olivierlambert/calrs": "v2.0.0",
     "ombi-app/ombi": "v4.53.10",
-    "oneuptime/oneuptime": "18.2.1",
-    "onllm-dev/onwatch": "v2.14.17",
+    "oneuptime/oneuptime": "18.3.0",
+    "onllm-dev/onwatch": "v2.14.18",
     "open-noodle/gallery": "v5.11.1",
     "open-uem/openuem-console": "v0.12.0",
     "open-wanderer/wanderer": "v0.21.2",
@@ -772,16 +772,16 @@
     "openemr/openemr": "v8_5_0",
     "openlistteam/openlist": "v4.2.10",
     "opensignlabs/opensign": "v3.3.0",
-    "openvpn/openvpn": "v2.7.9",
+    "openvpn/openvpn": "v2.7.10",
     "operacle/checkcle": "v1.6.0",
     "operately/operately": "1.11.0",
     "operational-co/operational.co": "v0.4.0",
-    "opf/openproject": "v18.0.0",
+    "opf/openproject": "v18.0.1",
     "opnform/opnform": "v2.8.7",
     "orhun/rustypaste": "v0.18.2",
     "origamivault/origamivault": "v1.0.1",
     "orthdron/subatic": "2.7",
-    "osticket/osticket": "v1.18.4",
+    "osticket/osticket": "v1.18.5",
     "outline/outline": "v1.13.0",
     "overleaf/overleaf": "v0.1.3",
     "ovumcy/ovumcy-web": "v2.3.0",
@@ -831,21 +831,21 @@
     "pixlcore/xyops": "v1.1.20",
     "plankanban/planka": "v2.3.1",
     "plausible/analytics": "v3.2.2",
-    "plutonhq/pluton": "pluton-v0.24.0",
+    "plutonhq/pluton": "pluton-v0.25.0",
     "pocket-id/pocket-id": "v2.19.3",
     "polius/filesync": "v.5.2.0",
     "pommee/goaway": "v0.63.17",
     "portabase/portabase": "1.37.1",
     "portainer/portainer": "2.45.4",
     "postalserver/postal": "3.5.0",
-    "posthog/posthog": "hobby-latest",
+    "posthog/posthog": "agent-v2.4.366",
     "pouzor/homelable": "v3.8.0",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
     "privatecaptcha/privatecaptcha": "v1.47.0",
     "project-zot/zot": "v2.1.23",
     "projectsend/projectsend": "v2.10.0",
-    "prometheus/prometheus": "v3.16.0",
+    "prometheus/prometheus": "v3.13.6",
     "properdocs/properdocs": "v1.6.7",
     "prowlarr/prowlarr": "v3.1.0.5799",
     "psi-4ward/psitransfer": "v2.4.6",
@@ -889,7 +889,7 @@
     "ridafkih/keeper.sh": "v2.34.11",
     "rishikanthc/scriberr": "v1.2.0",
     "rivenmedia/riven": "v0.23.6",
-    "roastslav/quickdrop": "v2.0.2",
+    "roastslav/quickdrop": "v2.1.0",
     "rocketchat/rocket.chat": "9.0.0",
     "roflcoopter/viseron": "v3.7.0",
     "rohitkumbhar/surmai": "v0.6.2",
@@ -913,7 +913,7 @@
     "safebucket/safebucket": "v0.9.1",
     "saihgupr/homeassistanttimemachine": "v2.5.0",
     "samr1/fittrackee": "v1.3.8",
-    "samtv12345/podfetch": "v5.3.2",
+    "samtv12345/podfetch": "v6.0.1",
     "samuelclay/newsblur": "v0.2.2",
     "sanyam-g/airpipe": "v5.1.0",
     "sassanix/warracker": "1.0.8",
@@ -937,7 +937,7 @@
     "sethcottle/littlelink": "v3.11.0",
     "shaarli/shaarli": "v0.16.11",
     "sharkord/sharkord": "v0.0.33",
-    "shellhub-io/shellhub": "v0.32.0",
+    "shellhub-io/shellhub": "v0.32.1",
     "shlinkio/shlink": "v5.1.9",
     "signoz/signoz": "v0.153.0",
     "sigoden/dufs": "v0.47.0",
@@ -947,7 +947,7 @@
     "simonw/datasette": "0.65.6",
     "simonwep/ocular": "v2.4.1",
     "simounet/flox": "2.7.1",
-    "simple-login/app": "v4.83.8",
+    "simple-login/app": "v4.83.9",
     "simplehomelab/deployrr": "v6.0.42",
     "simplex-chat/simplex-chat": "v7.1.5",
     "sinamics/ztnet": "v0.8.8",
@@ -1042,7 +1042,7 @@
     "tiagozip/cap": "capd@4.0.23",
     "tiddlywiki/tiddlywiki5": "v5.4.1",
     "tiehfood/thrifty": "v1.12.1",
-    "timothepoznanski/poznote": "6.162.0",
+    "timothepoznanski/poznote": "6.163.0",
     "timwitzdam/gitsave": "1.4.0",
     "tinyauthapp/tinyauth": "v5.2.0",
     "tirrenotechnologies/tirreno": "v0.10.1",
@@ -1145,7 +1145,7 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "next": "nextcloud/richdocuments",
+    "next": "formsmith746/sketchforge-3d",
     "pending": true
   },
   "tracking": {
@@ -19052,7 +19052,8 @@
         "9239749",
         "9239606",
         "9239481",
-        "9235940"
+        "9235940",
+        "467476361"
       ]
     },
     "chocomeow/vocard": {
@@ -21193,7 +21194,8 @@
         "462355163",
         "464064110",
         "465492202",
-        "465935286"
+        "465935286",
+        "466915343"
       ]
     },
     "cmintey/wishlist": {
@@ -28706,7 +28708,12 @@
         "464646110",
         "464708087",
         "464762938",
-        "466151152"
+        "466151152",
+        "466802671",
+        "467134429",
+        "467143034",
+        "467320596",
+        "467343719"
       ]
     },
     "diyhue/diyhue": {
@@ -67563,7 +67570,10 @@
         "461582039",
         "462637985",
         "463679637",
-        "464456417"
+        "464456417",
+        "466573980",
+        "467556519",
+        "467732041"
       ]
     },
     "librechat-ai/librechat": {
@@ -70143,7 +70153,8 @@
         "244794558",
         "243832026",
         "240914563",
-        "238933777"
+        "238933777",
+        "467937238"
       ]
     },
     "logseq/logseq": {
@@ -87564,7 +87575,9 @@
         "43790769",
         "43529802",
         "43487759",
-        "43181513"
+        "43181513",
+        "466557343",
+        "467638743"
       ]
     },
     "olivierlambert/calrs": {
@@ -89013,7 +89026,8 @@
         "462128416",
         "465316353",
         "465862878",
-        "466196526"
+        "466196526",
+        "467679361"
       ]
     },
     "onllm-dev/onwatch": {
@@ -89125,7 +89139,8 @@
         "284037165",
         "284015761",
         "284015010",
-        "284005069"
+        "284005069",
+        "467806439"
       ]
     },
     "open-noodle/gallery": {
@@ -89976,7 +89991,8 @@
         "141980079",
         "129992265",
         "128917805",
-        "118404934"
+        "118404934",
+        "466886421"
       ]
     },
     "operacle/checkcle": {
@@ -90255,7 +90271,9 @@
         "17979675",
         "17798721",
         "465935433",
-        "465941763"
+        "465941763",
+        "467399974",
+        "467426219"
       ]
     },
     "opisek/luna": {
@@ -90509,7 +90527,9 @@
         "167086",
         "154766",
         "123791",
-        "99836"
+        "99836",
+        "466452500",
+        "466453108"
       ]
     },
     "outline/outline": {
@@ -94559,7 +94579,8 @@
         "274238052",
         "274233193",
         "273762995",
-        "268567480"
+        "268567480",
+        "466653984"
       ]
     },
     "pocket-id/pocket-id": {
@@ -102078,7 +102099,21 @@
         "464190333",
         "464316688",
         "464639006",
-        "464639128"
+        "464639128",
+        "465177431",
+        "465376727",
+        "465579213",
+        "466111698",
+        "466310473",
+        "466448842",
+        "466503196",
+        "466503427",
+        "466542000",
+        "466590507",
+        "467192336",
+        "467206082",
+        "467614901",
+        "467682323"
       ]
     },
     "pouzor/homelable": {
@@ -102691,7 +102726,8 @@
         "1140277",
         "1011896",
         "994989",
-        "979726"
+        "979726",
+        "467437034"
       ]
     },
     "properdocs/properdocs": {
@@ -105910,7 +105946,8 @@
         "207266919",
         "196473258",
         "189593335",
-        "188194339"
+        "188194339",
+        "466429542"
       ]
     },
     "robinkarlberg/transfer.zip-web": {
@@ -108207,7 +108244,9 @@
         "98633101",
         "98623953",
         "98601710",
-        "98584539"
+        "98584539",
+        "466907973",
+        "466925897"
       ]
     },
     "samuelclay/newsblur": {
@@ -109938,7 +109977,8 @@
         "23682580",
         "23621510",
         "23419066",
-        "23266011"
+        "23266011",
+        "467839744"
       ]
     },
     "sheshbabu/zen": {
@@ -111023,7 +111063,8 @@
         "66816271",
         "66706211",
         "66701727",
-        "465053533"
+        "465053533",
+        "467630159"
       ]
     },
     "simplehomelab/deployrr": {
@@ -119579,7 +119620,8 @@
         "460062063",
         "460232821",
         "460312059",
-        "463185687"
+        "463185687",
+        "467371148"
       ]
     },
     "timwitzdam/gitsave": {
