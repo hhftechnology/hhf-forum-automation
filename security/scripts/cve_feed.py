@@ -470,6 +470,11 @@ def settle_historical(key, entry, version, run_date):
             continue
         if current[adv["id"]] != i:
             continue  # superseded copy
+        if adv["id"] in open_ids:
+            # Intake already reopened a refreshed copy (say, a widened
+            # range): the open record decides, and the stale historical
+            # copy must not show in Past as fixed.
+            continue
         if fixed_by(adv, version) or \
                 above_affected_range(adv, version, run_date):
             adv["archive_reason"] = "fixed_in_latest"
