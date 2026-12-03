@@ -319,6 +319,105 @@ def version_cmp(a, b):
     return _cmp_pre(prea, preb)
 
 
+# A GHSA advisory first found more than this many days after it was
+# published is history, not news, when the app's version is unknown.
+HISTORICAL_DAYS = 365
+
+
+def is_historical(adv, key, open_before, fresh_versions, run_date):
+    """True for a GitHub advisory that enters the feed this run, was
+    published more than HISTORICAL_DAYS before the run date, and belongs
+    to an app whose latest release could not be looked up this run. The
+    GHSA scan returns every advisory a repo ever published, so the first
+    scan of a repo would otherwise open years of fixed issues. With a
+    version, fixed_in_latest decides instead. Advisories already tracked
+    (open or archived),
+    known exploited (KEV) or with no publication date stay open; age
+    alone never archives an advisory that is already in the feed."""
+    if adv.get("source") != "ghsa" or adv.get("kev"):
+        return False
+    if (adv["id"], key) in open_before or fresh_versions.get(key):
+        return False
+    try:
+        published = datetime.strptime(adv.get("published") or "",
+                                      "%Y-%m-%d").date()
+        today = datetime.strptime(run_date, "%Y-%m-%d").date()
+    except ValueError:
+        return False
+    return (today - published).days > HISTORICAL_DAYS
+
+
+def has_historical(entry):
+    return any(a.get("archive_reason") == "historical"
+               for a in entry.get("archived", []))
+
+
+def _current_copies(archived):
+    """id -> index of the copy that speaks for that advisory: the one
+    archived last (then last seen), later list position breaking ties.
+    Older copies of the same id are superseded history."""
+    best = {}
+    for i, adv in enumerate(archived):
+        rank = (adv.get("archived_at") or "", adv.get("last_seen") or "",
+                adv.get("first_seen") or "", i)
+        if adv["id"] not in best or rank > best[adv["id"]][0]:
+            best[adv["id"]] = (rank, i)
+    return {adv_id: i for adv_id, (_, i) in best.items()}
+
+
+def relabel_historical(key, entry, ignore, withdrawn_ids):
+    """A historical advisory that is withdrawn or ignored takes that
+    reason at once, even while the app's version is unknown, so a later
+    version lookup cannot reopen it after the withdrawal has left the
+    daily window."""
+    for adv in entry.get("archived", []):
+        if adv.get("archive_reason") != "historical":
+            continue
+        if (adv["id"], key) in ignore:
+            adv["archive_reason"] = "ignored"
+        elif adv["id"] in withdrawn_ids:
+            adv["archive_reason"] = "withdrawn"
+
+
+def settle_historical(key, entry, version, run_date):
+    """Decide an app's historical advisories with its fresh version.
+    Only the current copy of each advisory decides (see
+    _current_copies); superseded historical copies are dropped, since a
+    stale fixed version must never reopen an advisory. A current copy
+    fixed in that version keeps its archive date and is relabelled
+    fixed_in_latest; any other current historical copy moves back to
+    open (and leaves Past, since only the missing version put it
+    there). Returns the reopened advisories as new-entry events."""
+    archived = entry.get("archived", [])
+    current = _current_copies(archived)
+    reopened, kept = [], []
+    open_ids = {a["id"] for a in entry.get("open", [])}
+    for i, adv in enumerate(archived):
+        if adv.get("archive_reason") != "historical":
+            kept.append(adv)
+            continue
+        if current[adv["id"]] != i:
+            continue  # superseded copy
+        if adv.get("fixed_in") and version_gte(version,
+                                               adv["fixed_in"]) is True:
+            adv["archive_reason"] = "fixed_in_latest"
+            adv["latest_release"] = version
+            kept.append(adv)
+            continue
+        if adv["id"] not in open_ids:
+            adv = dict(adv, status="open", archived_at=None,
+                       archive_reason=None, latest_release=version,
+                       last_seen=run_date)
+            entry.setdefault("open", []).append(adv)
+            open_ids.add(adv["id"])
+            e = dict(adv)
+            e["app_reference"] = key
+            e["reopened"] = True
+            reopened.append(e)
+    entry["archived"] = kept
+    return reopened
+
+
 def version_gte(a, b):
     """True if a >= b, False if a < b, None if unsure (leave open)."""
     c = version_cmp(a, b)
@@ -908,10 +1007,16 @@ def fetch_osv_vuln(vuln_id, timeout=60):
 
 
 # GitHub REST requests made this run (GHSA scan + latest-release checks
-# share the Actions token's 1,000/hour quota). The GHSA scan stops
-# before the budget so the release check still has headroom.
+# share the Actions token's 1,000/hour quota). The GHSA scan stops at
+# its own budget, and earlier when the latest-release check would no
+# longer fit: every app with an open advisory needs its version, or a
+# fixed advisory stays open.
 GH_API_REQUESTS = {"count": 0}
 GHSA_REQUEST_BUDGET = 800
+# Requests one latest-release lookup may cost (release, then tags).
+LOOKUP_COST = 2
+# Headroom for one more GHSA repo: advisory pages and a visibility check.
+GHSA_REPO_HEADROOM = 10
 # The Actions token's hourly REST quota. The latest-release check
 # stops one request short of it (a tag fallback costs a second call).
 GH_REQUEST_LIMIT = 1000
@@ -921,7 +1026,10 @@ def _count_gh_request():
     GH_API_REQUESTS["count"] += 1
 
 
-def fetch_ghsa(owner, repo, token, timeout=30):
+GHSA_PAGE_BUDGET = "page_budget"
+
+
+def fetch_ghsa(owner, repo, token, timeout=30, max_pages=None):
     """Per-repo security advisories. Returns (list, error-or-None).
 
     404 means the repo has advisories disabled or does not exist: not an
@@ -930,7 +1038,9 @@ def fetch_ghsa(owner, repo, token, timeout=30):
     rel="next" URL, not an offset page number: offset pagination can skip
     advisories when the list changes between page fetches. On a
     pagination failure the partial items are returned WITH the error, so
-    the caller keeps what it got but does not advance past the repo."""
+    the caller keeps what it got but does not advance past the repo.
+    After max_pages pages it stops the same way with GHSA_PAGE_BUDGET,
+    so the caller can keep requests for the latest-release lookups."""
     url = GHSA_URL.format(owner=owner, repo=repo)
     headers = {"Accept": "application/vnd.github+json",
                "Authorization": f"Bearer {token}", "User-Agent": UA["User-Agent"]}
@@ -944,7 +1054,11 @@ def fetch_ghsa(owner, repo, token, timeout=30):
     r.raise_for_status()
     items = r.json()
     next_url = _link_next(r.headers.get("Link"))
+    pages = 1
     while next_url:
+        if max_pages is not None and pages >= max_pages:
+            return items, GHSA_PAGE_BUDGET
+        pages += 1
         _count_gh_request()
         r = requests.get(next_url, headers=headers, timeout=timeout)
         if r.status_code != 200:
@@ -1772,7 +1886,7 @@ def save_ghsa_state(sec, state):
 
 
 def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
-              run_date, start_index, withdrawn_ids):
+              run_date, start_index, withdrawn_ids, lookup_keys=None):
     """Scan repos[start_index:] for GHSA advisories, resuming from a
     saved cursor. Returns (count, error, next_index, repos_scanned,
     budget_hit, private_skipped).
@@ -1797,13 +1911,24 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
     ghsa_error = None
     budget_hit = False
     private_skipped = 0
+    # Apps whose latest release this run must look up after the scan.
+    # The set grows as repos return advisories, and the scan stops while
+    # their lookups still fit under GH_REQUEST_LIMIT.
+    lookup_keys = set() if lookup_keys is None else lookup_keys
     idx = start_index
     while idx < len(repos):
-        if GH_API_REQUESTS["count"] >= GHSA_REQUEST_BUDGET:
+        reserved = LOOKUP_COST * len(lookup_keys) + GHSA_REPO_HEADROOM
+        if (GH_API_REQUESTS["count"] >= GHSA_REQUEST_BUDGET
+                or GH_API_REQUESTS["count"] + reserved >= GH_REQUEST_LIMIT):
             budget_hit = True
             break
         owner, slug = repos[idx]
-        items, err = fetch_ghsa(owner, slug, token)
+        # Pages this repo may use: what is left after the lookups it
+        # could add and its visibility check.
+        repo_keys = {app_key(a) for a in apps_by_repo.get(f"{owner}/{slug}", [])}
+        max_pages = (GH_REQUEST_LIMIT - GH_API_REQUESTS["count"]
+                     - LOOKUP_COST * len(lookup_keys | repo_keys) - 1)
+        items, err = fetch_ghsa(owner, slug, token, max_pages=max_pages)
         if items:
             private = fetch_repo_private(owner, slug, token)
             if private is None:
@@ -1835,11 +1960,16 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
                 key = app_key(a)
                 if (adv_id, key) in ignore:
                     continue
+                lookup_keys.add(key)
                 if (adv_id, key) in incoming:
                     merge_into(incoming[(adv_id, key)], ghsa_adv,
                              run_date)
                 else:
                     incoming[(adv_id, key)] = ghsa_adv
+        if err == GHSA_PAGE_BUDGET:
+            # Out of pages for this run: keep the items, stay on the repo.
+            budget_hit = True
+            break
         if err:
             # The items above are already merged; the error only stops
             # the scan and keeps the cursor on this repo, so the next
@@ -2211,7 +2341,11 @@ def main() -> int:
         (ghsa_count, ghsa_error, ghsa_next_index, ghsa_repos_scanned,
          ghsa_budget_hit, ghsa_private_skipped) = scan_ghsa(
             repos, token, apps_by_repo, ignore, incoming, kev_by_id,
-            run_date, start_index, withdrawn_ids)
+            run_date, start_index, withdrawn_ids,
+            lookup_keys=(
+                {k for k, e in state["apps"].items()
+                 if e.get("open") or has_historical(e)}
+                | {key for (_, key) in incoming}))
         if ghsa_next_index >= len(repos):
             ghsa_next_index = 0  # full coverage achieved; wrap next run
         save_ghsa_state(sec, {"next_index": ghsa_next_index,
@@ -2226,6 +2360,13 @@ def main() -> int:
     elif not token:
         print("GHSA skipped: no GITHUB_TOKEN (populated by the first "
               "scheduled run)")
+
+    # Pairs tracked (open or archived) before this run's intake: the
+    # historical rule below applies only to advisories entering the feed
+    # for the first time. One that returns with a material change stays
+    # open until a version decides it.
+    open_before = {(adv["id"], key) for key, entry in state["apps"].items()
+                   for adv in entry.get("open", []) + entry.get("archived", [])}
 
     # ---- merge intake into state ----
     new_entries = list(restored_new)
@@ -2287,16 +2428,19 @@ def main() -> int:
     # Checked for every app with an open advisory, not only those with
     # a fixed_in: the app entry carries it so the forum can show how
     # far the app has moved on since a CVE without a fix was filed.
-    # The GHSA scan stops at its own budget first; this check stops
-    # short of the hourly quota and records the apps it skipped.
+    # The GHSA scan stops early enough for these lookups to fit; this
+    # check still stops short of the hourly quota and records the apps
+    # it skipped.
     # fresh_versions holds only versions looked up successfully THIS
     # run; it alone decides fixed_in_latest. A stored latest_release
     # from an earlier run is display data: it may predate a fix learned
     # today, and an advisory archived on it would not reopen.
     latest_checked, latest_failed, fresh_versions = 0, [], {}
     if token:
+        # Apps with a historical advisory are looked up too: once their
+        # version is known, it decides whether those stay in Past.
         need = sorted(key for key, entry in state["apps"].items()
-                      if entry.get("open"))
+                      if entry.get("open") or has_historical(entry))
         for key in need:
             app = by_key_app.get(key)
             entry = state["apps"][key]
@@ -2341,6 +2485,17 @@ def main() -> int:
         print("latest_release skipped: no GITHUB_TOKEN (safe fallback: "
               "advisories stay open)")
 
+    # Historical advisories were filed under Past only because the app's
+    # version was unknown. Once a version is known, it decides: fixed
+    # in it becomes fixed_in_latest, anything else reopens.
+    for key, entry in state["apps"].items():
+        relabel_historical(key, entry, ignore, withdrawn_ids)
+    for key, version in fresh_versions.items():
+        entry = state["apps"].get(key)
+        if entry:
+            new_entries.extend(settle_historical(key, entry, version,
+                                                 run_date))
+
     archived_entries = []
     for key in remove_keys:
         if key in state["apps"]:
@@ -2363,10 +2518,12 @@ def main() -> int:
                 reason = "ignored"
             elif adv["id"] in withdrawn_ids:
                 reason = "withdrawn"
-            elif adv.get("fixed_in") and fresh_versions.get(key):
-                if version_gte(fresh_versions[key],
-                               adv["fixed_in"]) is True:
-                    reason = "fixed_in_latest"
+            elif adv.get("fixed_in") and fresh_versions.get(key) and \
+                    version_gte(fresh_versions[key], adv["fixed_in"]) is True:
+                reason = "fixed_in_latest"
+            elif is_historical(adv, key, open_before, fresh_versions,
+                               run_date):
+                reason = "historical"
             if reason:
                 adv["status"] = "archived"
                 adv["archived_at"] = run_date

@@ -81,8 +81,10 @@ jobs:
             exit 0
           fi
           RUN_DATE=$(date -u -d 'yesterday' +%F)
-          git -c user.name="github-actions[bot]" \
-              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -m "security: daily CVE run $RUN_DATE"
+          # The rebase below rewrites the commit too, so the identity is
+          # set for the repo rather than passed to commit alone.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "security: daily CVE run $RUN_DATE"
           git pull --rebase
           git push
