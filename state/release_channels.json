@@ -12378,6 +12378,386 @@
       "name": "YTPTube",
       "repo": "arabcoders/ytptube",
       "topic_id": 9223
+    },
+    {
+      "category_id": 1357,
+      "discussion_topic_id": 9651,
+      "groups": [
+        "releases-akkoma"
+      ],
+      "name": "Akkoma",
+      "repo": "akkoma.dev/akkomagang/akkoma",
+      "topic_id": 9650
+    },
+    {
+      "category_id": 1358,
+      "discussion_topic_id": 9654,
+      "groups": [
+        "releases-bookstack"
+      ],
+      "name": "BookStack",
+      "repo": "codeberg.org/bookstack/bookstack",
+      "topic_id": 9653
+    },
+    {
+      "category_id": 1359,
+      "discussion_topic_id": 9657,
+      "groups": [
+        "releases-bricktracker"
+      ],
+      "name": "BrickTracker",
+      "repo": "gitea.baerentsen.space/frederikbaerentsen/bricktracker",
+      "topic_id": 9656
+    },
+    {
+      "category_id": 1360,
+      "discussion_topic_id": 9660,
+      "groups": [
+        "releases-cannery"
+      ],
+      "name": "Cannery",
+      "repo": "gitlab.com/shibaobun/cannery",
+      "topic_id": 9659
+    },
+    {
+      "category_id": 1361,
+      "discussion_topic_id": 9663,
+      "groups": [
+        "releases-comentario"
+      ],
+      "name": "Comentario",
+      "repo": "gitlab.com/comentario/comentario",
+      "topic_id": 9662
+    },
+    {
+      "category_id": 1362,
+      "discussion_topic_id": 9666,
+      "groups": [
+        "releases-comicopds"
+      ],
+      "name": "ComicOPDS",
+      "repo": "gitea.baerentsen.space/frederikbaerentsen/comicopds",
+      "topic_id": 9665
+    },
+    {
+      "category_id": 1363,
+      "discussion_topic_id": 9669,
+      "groups": [
+        "releases-crafty-controller"
+      ],
+      "name": "Crafty Controller",
+      "repo": "gitlab.com/crafty-controller/crafty-4",
+      "topic_id": 9668
+    },
+    {
+      "category_id": 1364,
+      "discussion_topic_id": 9672,
+      "groups": [
+        "releases-davical"
+      ],
+      "name": "DAViCal",
+      "repo": "gitlab.com/davical-project/davical",
+      "topic_id": 9671
+    },
+    {
+      "category_id": 1365,
+      "discussion_topic_id": 9675,
+      "groups": [
+        "releases-flink"
+      ],
+      "name": "Flink",
+      "repo": "gitlab.com/rtraceio/web/flink",
+      "topic_id": 9674
+    },
+    {
+      "category_id": 1366,
+      "discussion_topic_id": 9678,
+      "groups": [
+        "releases-flohmarkt"
+      ],
+      "name": "Flohmarkt",
+      "repo": "codeberg.org/flohmarkt/flohmarkt",
+      "topic_id": 9677
+    },
+    {
+      "category_id": 1367,
+      "discussion_topic_id": 9681,
+      "groups": [
+        "releases-forgejo"
+      ],
+      "name": "Forgejo",
+      "repo": "codeberg.org/forgejo/forgejo",
+      "topic_id": 9680
+    },
+    {
+      "category_id": 1368,
+      "discussion_topic_id": 9684,
+      "groups": [
+        "releases-gancio"
+      ],
+      "name": "Gancio",
+      "repo": "framagit.org/les/gancio",
+      "topic_id": 9683
+    },
+    {
+      "category_id": 1369,
+      "discussion_topic_id": 9687,
+      "groups": [
+        "releases-gitlab"
+      ],
+      "name": "GitLab",
+      "repo": "gitlab.com/gitlab-org/gitlab-foss",
+      "topic_id": 9686
+    },
+    {
+      "category_id": 1370,
+      "discussion_topic_id": 9690,
+      "groups": [
+        "releases-glitchtip"
+      ],
+      "name": "GlitchTip",
+      "repo": "gitlab.com/glitchtip/glitchtip-backend",
+      "topic_id": 9689
+    },
+    {
+      "category_id": 1371,
+      "discussion_topic_id": 9693,
+      "groups": [
+        "releases-gotosocial"
+      ],
+      "name": "GoToSocial",
+      "repo": "codeberg.org/superseriousbusiness/gotosocial",
+      "topic_id": 9692
+    },
+    {
+      "category_id": 1372,
+      "discussion_topic_id": 9696,
+      "groups": [
+        "releases-hubzilla"
+      ],
+      "name": "Hubzilla",
+      "repo": "framagit.org/hubzilla/core",
+      "topic_id": 9695
+    },
+    {
+      "category_id": 1373,
+      "discussion_topic_id": 9699,
+      "groups": [
+        "releases-inkheart"
+      ],
+      "name": "Inkheart",
+      "repo": "gitlab.com/nystik/inkheart",
+      "topic_id": 9698
+    },
+    {
+      "category_id": 1374,
+      "discussion_topic_id": 9702,
+      "groups": [
+        "releases-karrot"
+      ],
+      "name": "Karrot",
+      "repo": "codeberg.org/karrot/karrot-backend",
+      "topic_id": 9701
+    },
+    {
+      "category_id": 1375,
+      "discussion_topic_id": 9705,
+      "groups": [
+        "releases-kittygram"
+      ],
+      "name": "Kittygram",
+      "repo": "codeberg.org/irelephant/kittygram",
+      "topic_id": 9704
+    },
+    {
+      "category_id": 1376,
+      "discussion_topic_id": 9708,
+      "groups": [
+        "releases-lazylibrarian"
+      ],
+      "name": "LazyLibrarian",
+      "repo": "gitlab.com/lazylibrarian/lazylibrarian",
+      "topic_id": 9707
+    },
+    {
+      "category_id": 1377,
+      "discussion_topic_id": 9711,
+      "groups": [
+        "releases-marpui"
+      ],
+      "name": "MarpUI",
+      "repo": "codeberg.org/ric_harvey/marp-ui",
+      "topic_id": 9710
+    },
+    {
+      "category_id": 1378,
+      "discussion_topic_id": 9714,
+      "groups": [
+        "releases-mayan-edms"
+      ],
+      "name": "Mayan EDMS",
+      "repo": "gitlab.com/mayan-edms/mayan-edms",
+      "topic_id": 9713
+    },
+    {
+      "category_id": 1379,
+      "discussion_topic_id": 9717,
+      "groups": [
+        "releases-mitra"
+      ],
+      "name": "Mitra",
+      "repo": "codeberg.org/silverpill/mitra",
+      "topic_id": 9716
+    },
+    {
+      "category_id": 1380,
+      "discussion_topic_id": 9720,
+      "groups": [
+        "releases-mobilizon"
+      ],
+      "name": "Mobilizon",
+      "repo": "framagit.org/kaihuri/mobilizon",
+      "topic_id": 9719
+    },
+    {
+      "category_id": 1381,
+      "discussion_topic_id": 9723,
+      "groups": [
+        "releases-music-grabber"
+      ],
+      "name": "Music Grabber",
+      "repo": "gitlab.com/g33kphr33k/musicgrabber",
+      "topic_id": 9722
+    },
+    {
+      "category_id": 1382,
+      "discussion_topic_id": 9726,
+      "groups": [
+        "releases-pdfding"
+      ],
+      "name": "PdfDing",
+      "repo": "codeberg.org/mrmn/pdfding",
+      "topic_id": 9725
+    },
+    {
+      "category_id": 1383,
+      "discussion_topic_id": 9729,
+      "groups": [
+        "releases-phylum"
+      ],
+      "name": "Phylum",
+      "repo": "codeberg.org/shroff/phylum",
+      "topic_id": 9728
+    },
+    {
+      "category_id": 1384,
+      "discussion_topic_id": 9732,
+      "groups": [
+        "releases-piefed"
+      ],
+      "name": "PieFed",
+      "repo": "codeberg.org/rimu/pyfedi",
+      "topic_id": 9731
+    },
+    {
+      "category_id": 1385,
+      "discussion_topic_id": 9735,
+      "groups": [
+        "releases-plex-prerolls"
+      ],
+      "name": "Plex Prerolls",
+      "repo": "codeberg.org/nwithan8/plex-prerolls",
+      "topic_id": 9734
+    },
+    {
+      "category_id": 1386,
+      "discussion_topic_id": 9738,
+      "groups": [
+        "releases-pollaris"
+      ],
+      "name": "Pollaris",
+      "repo": "framagit.org/pollaris/pollaris",
+      "topic_id": 9737
+    },
+    {
+      "category_id": 1387,
+      "discussion_topic_id": 9741,
+      "groups": [
+        "releases-readeck"
+      ],
+      "name": "Readeck",
+      "repo": "codeberg.org/readeck/readeck",
+      "topic_id": 9740
+    },
+    {
+      "category_id": 1388,
+      "discussion_topic_id": 9744,
+      "groups": [
+        "releases-richy"
+      ],
+      "name": "Richy",
+      "repo": "gitlab.com/imn1/richy",
+      "topic_id": 9743
+    },
+    {
+      "category_id": 1389,
+      "discussion_topic_id": 9747,
+      "groups": [
+        "releases-rimgo"
+      ],
+      "name": "rimgo",
+      "repo": "codeberg.org/rimgo/rimgo",
+      "topic_id": 9746
+    },
+    {
+      "category_id": 1390,
+      "discussion_topic_id": 9750,
+      "groups": [
+        "releases-rss-danbrown"
+      ],
+      "name": "RSS",
+      "repo": "codeberg.org/danb/rss",
+      "topic_id": 9749
+    },
+    {
+      "category_id": 1391,
+      "discussion_topic_id": 9753,
+      "groups": [
+        "releases-send-visee"
+      ],
+      "name": "Send",
+      "repo": "gitlab.com/timvisee/send",
+      "topic_id": 9752
+    },
+    {
+      "category_id": 1392,
+      "discussion_topic_id": 9756,
+      "groups": [
+        "releases-shinobi"
+      ],
+      "name": "Shinobi",
+      "repo": "gitlab.com/shinobi-systems/shinobi",
+      "topic_id": 9755
+    },
+    {
+      "category_id": 1393,
+      "discussion_topic_id": 9759,
+      "groups": [
+        "releases-socialhome"
+      ],
+      "name": "Socialhome",
+      "repo": "codeberg.org/socialhome/socialhome",
+      "topic_id": 9758
+    },
+    {
+      "category_id": 1394,
+      "discussion_topic_id": 9762,
+      "groups": [
+        "releases-spotizerr"
+      ],
+      "name": "Spotizerr",
+      "repo": "lavaforge.org/spotizerr/spotizerr",
+      "topic_id": 9761
     }
   ]
 }
