@@ -17300,6 +17300,8 @@
       ],
       "include_prereleases": false,
       "name": "Notificox",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "notificohq/notifico"
     },
     {
