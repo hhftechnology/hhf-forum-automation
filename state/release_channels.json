@@ -12758,6 +12758,46 @@
       "name": "Spotizerr",
       "repo": "lavaforge.org/spotizerr/spotizerr",
       "topic_id": 9761
+    },
+    {
+      "category_id": 1395,
+      "discussion_topic_id": 9770,
+      "groups": [
+        "releases-storyteller"
+      ],
+      "name": "Storyteller",
+      "repo": "gitlab.com/storyteller-platform/storyteller",
+      "topic_id": 9769
+    },
+    {
+      "category_id": 1396,
+      "discussion_topic_id": 9773,
+      "groups": [
+        "releases-xrsh"
+      ],
+      "name": "XRSH",
+      "repo": "forgejo.isvery.ninja/xrsh/xrsh",
+      "topic_id": 9772
+    },
+    {
+      "category_id": 1397,
+      "discussion_topic_id": 9776,
+      "groups": [
+        "releases-montscan"
+      ],
+      "name": "Montscan",
+      "repo": "sh4den/montscan",
+      "topic_id": 9775
+    },
+    {
+      "category_id": 1398,
+      "discussion_topic_id": 9779,
+      "groups": [
+        "releases-sabnzbd"
+      ],
+      "name": "SABnzbd",
+      "repo": "sabnzbd/sabnzbd",
+      "topic_id": 9778
     }
   ]
 }

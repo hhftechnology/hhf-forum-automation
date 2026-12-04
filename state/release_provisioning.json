@@ -16560,48 +16560,56 @@
       "topic_id": 9761
     },
     {
+      "activated_at": "2026-12-04T08:47:58.727235+00:00",
       "app_reference": "storyteller",
+      "category_id": 1395,
+      "discussion_topic_id": 9770,
       "groups": [
         "releases-storyteller"
       ],
       "include_prereleases": false,
       "name": "Storyteller",
-      "provisioning": true,
-      "provisioning_error": "HTTPStatusError",
-      "repo": "gitlab.com/storyteller-platform/storyteller"
+      "repo": "gitlab.com/storyteller-platform/storyteller",
+      "topic_id": 9769
     },
     {
+      "activated_at": "2026-12-04T08:48:05.951543+00:00",
       "app_reference": "xrsh",
+      "category_id": 1396,
+      "discussion_topic_id": 9773,
       "groups": [
         "releases-xrsh"
       ],
       "include_prereleases": false,
       "name": "XRSH",
-      "provisioning": true,
-      "provisioning_error": "HTTPStatusError",
-      "repo": "forgejo.isvery.ninja/xrsh/xrsh"
+      "repo": "forgejo.isvery.ninja/xrsh/xrsh",
+      "topic_id": 9772
     },
     {
+      "activated_at": "2026-12-04T08:48:12.831818+00:00",
       "app_reference": "montscan",
+      "category_id": 1397,
+      "discussion_topic_id": 9776,
       "groups": [
         "releases-montscan"
       ],
       "include_prereleases": false,
       "name": "Montscan",
-      "provisioning": true,
-      "provisioning_error": "HTTPStatusError",
-      "repo": "sh4den/montscan"
+      "repo": "sh4den/montscan",
+      "topic_id": 9775
     },
     {
+      "activated_at": "2026-12-04T08:48:53.580086+00:00",
       "app_reference": "sabnzbd",
+      "category_id": 1398,
+      "discussion_topic_id": 9779,
       "groups": [
         "releases-sabnzbd"
       ],
       "include_prereleases": false,
       "name": "SABnzbd",
-      "provisioning": true,
-      "provisioning_error": "HTTPStatusError",
-      "repo": "sabnzbd/sabnzbd"
+      "repo": "sabnzbd/sabnzbd",
+      "topic_id": 9778
     }
   ]
 }
