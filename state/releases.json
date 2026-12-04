@@ -111,7 +111,7 @@
     "bigbluebutton/bigbluebutton": "v4.0.5",
     "bigcapitalhq/bigcapital": "v0.25.52",
     "binwiederhier/ntfy": "v2.38.3",
-    "biolend83/tubehaus": "v2.6.0",
+    "biolend83/tubehaus": "app-v2.6.0",
     "birdnet-team/birdnet-analyzer": "v3.0.0",
     "bitmagnet-io/bitmagnet": "v0.10.0",
     "bitwarden/server": "v2026.11.1",
@@ -179,7 +179,7 @@
     "cleanuparr/cleanuparr": "v2.11.3",
     "clemcer/loggifly": "v2.2.0",
     "clickhouse/clickhouse": "v26.9.45.22-stable",
-    "clidey/whodb": "0.141.0",
+    "clidey/whodb": "0.142.0",
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.4",
     "cloudflare/cloudflared": "2026.12.0",
     "cloudpanel-io/cloudpanel-ce": "v2.5.4",
@@ -265,7 +265,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.12.4-8814.gf6e5d85",
+    "diygod/rsshub": "v2026.12.4-8816.ge3c798c",
     "diyhue/diyhue": "2022.8",
     "dkorecko/patchpanda": "v0.11.2",
     "dkorecko/ticky": "v2.0.0",
@@ -400,7 +400,7 @@
     "gethomepage/homepage": "v2.9.1",
     "getmaxun/maxun": "v0.1.1",
     "getmydia/mydia": "v0.19.1",
-    "getsentry/sentry": "api@3.16.0",
+    "getsentry/sentry": "scraps@0.9.0",
     "getumbrel/umbrel": "2.0.1",
     "getwud/wud": "9.10.1",
     "ghjj123/brainrotguard": "v1.33.0",
@@ -445,7 +445,7 @@
     "grimmory-tools/grimmory": "v3.5.1",
     "gristlabs/grist-core": "v1.7.23",
     "grocy/grocy": "v4.7.1",
-    "grokability/snipe-it": "v8.8.5",
+    "grokability/snipe-it": "v8.8.6",
     "gtsteffaniak/filebrowser": "v2.2.0-beta",
     "guillevc/yubal": "v0.10.0",
     "gururagavendra/gmail-cleaner": "v1.3.0",
@@ -939,7 +939,7 @@
     "sablierapp/sablier": "v1.22.1",
     "sabre-io/baikal": "0.13.0",
     "sabre-io/dav": "4.7.1",
-    "safebucket/safebucket": "v0.9.1",
+    "safebucket/safebucket": "v0.9.2",
     "saihgupr/homeassistanttimemachine": "v2.5.0",
     "samr1/fittrackee": "v1.3.8",
     "samtv12345/podfetch": "v6.0.1",
@@ -949,7 +949,7 @@
     "sathvik-rao/clipcascade": "v3.5.1",
     "sbondco/watcharr": "v4.4.0",
     "sbrl/pepperminty-wiki": "v0.24",
-    "scanopy/scanopy": "v0.20.1",
+    "scanopy/scanopy": "v0.20.2",
     "schelskedevco/ignidash": "v0.4.0",
     "schlagmichdoch/pairdrop": "v1.11.3",
     "seanmorley15/adventurelog": "v0.14.0",
@@ -966,11 +966,11 @@
     "sethcottle/littlelink": "v3.11.0",
     "shaarli/shaarli": "v0.16.11",
     "sharkord/sharkord": "v0.0.33",
-    "shellhub-io/shellhub": "v0.32.1",
+    "shellhub-io/shellhub": "v0.32.2",
     "shlinkio/shlink": "v5.1.9",
     "signoz/signoz": "v0.153.0",
     "sigoden/dufs": "v0.47.0",
-    "silexlabs/silex": "v3.10.0",
+    "silexlabs/silex": "v3.10.1",
     "silverbulletmd/silverbullet": "3.0.1",
     "simjanos-dev/linguacafe": "v0.14.1",
     "simonw/datasette": "0.65.6",
@@ -1047,7 +1047,7 @@
     "teelur/budget-board": "v3.9.3",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "v26.12.0",
-    "terry90/soulbeet": "v1.0.0-alpha-5",
+    "terry90/soulbeet": "v1.0.0-alpha-6",
     "teslamate-org/teslamate": "v4.5.0",
     "tess1o/geopulse": "v2.5.1",
     "th0th/poeticmetric": "v2.0.0-beta.8",
@@ -1055,7 +1055,7 @@
     "theaxelander/openbudgeteer": "1.11.3",
     "thebadfella/pinchflat-ngx": "2026.11.3",
     "thebigroomxxl/tinyfeed": "v1.5.2",
-    "thecfu/scraparr": "v3.2.0",
+    "thecfu/scraparr": "v3.2.1",
     "thedevs-network/kutt": "v3.2.6",
     "theduffman85/crowdsec-web-ui": "2026.12.1",
     "thefranke/rss-librarian": "VersionTwo",
@@ -1080,20 +1080,20 @@
     "toddsundsted/ktistec": "v3.16.2",
     "toeverything/affine": "v0.27.4",
     "tombursch/kitchenowl": "v0.9.1",
-    "tooljet/tooljet": "v4.0.9-lts",
+    "tooljet/tooljet": "v3.21.101-lts",
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.1",
     "traceapps/nutritrace": "v1.4.0",
-    "tracewayapp/traceway": "cli/v2.1.2",
+    "tracewayapp/traceway": "cli/v2.1.3",
     "traefik/traefik": "v3.8.0",
     "traggo/server": "v0.8.3",
-    "transmute-app/transmute": "v2.2.0",
+    "transmute-app/transmute": "v2.2.1",
     "triliumnext/trilium": "v0.108.0",
     "trugamr/wol": "v0.3.0",
     "tryghost/ghost": "v6.81.0",
     "ttlequals0/minuspod": "v2.103.8",
     "tubearchivist/tubearchivist": "v0.6.1",
-    "twentyhq/twenty": "twenty/v2.66.2",
+    "twentyhq/twenty": "sdk/v2.67.0",
     "twin/gatus": "v5.38.0",
     "tymeslot/tymeslot": "v1.53.0",
     "typemill/typemill": "v2.28.3",
@@ -1103,7 +1103,7 @@
     "umami-software/umami": "v3.5.1",
     "undernightcore/dockerizalo": "v1.7.0",
     "unpackerr/unpackerr": "v1.1.0",
-    "unslothai/unsloth": "v0.1.927-beta",
+    "unslothai/unsloth": "v0.1.929-beta",
     "usekaneo/kaneo": "cli-v0.2.0",
     "usememos/memos": "26.11.3",
     "usertour/usertour": "v0.9.9",
@@ -1121,7 +1121,7 @@
     "voidauth/voidauth": "v1.19.3",
     "volmarg/personal-management-system": "v3.0.0",
     "vrtmrz/obsidian-livesync": "1.0.54",
-    "vuetorrent/vuetorrent": "v2.37.0",
+    "vuetorrent/vuetorrent": "v2.38.0",
     "wallabag/wallabag": "2.6.19",
     "wardpearce/paaster": "v3.6.3",
     "warp-tech/warpgate": "v0.31.1",
@@ -1135,7 +1135,7 @@
     "wgdashboard/wgdashboard": "v4.3.4",
     "wger-project/wger": "2.7",
     "will-be-done/will-be-done": "v0.16.0",
-    "windmill-labs/windmill": "v1.896.0",
+    "windmill-labs/windmill": "v1.897.0",
     "windshiftapp/core": "v0.9.6",
     "wiredoor/wiredoor": "v1.8.1",
     "wizarrrr/wizarr": "v2026.12.0",
@@ -1148,7 +1148,7 @@
     "xibosignage/xibo": "v2026.12.0",
     "xpipe-io/xpipe": "24.14",
     "xwiki/xwiki-platform": "xwiki-platform-18.4.9",
-    "yamlresume/yamlresume": "v0.18.2",
+    "yamlresume/yamlresume": "v0.20.0",
     "ylianst/meshcentral": "1.3.2",
     "yoloyash/overtchat": "mobile-v1.30.0",
     "yooooomi/your_spotify": "1.20.0",
@@ -1174,7 +1174,7 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "next": "diygod/rsshub",
+    "next": "zensical/zensical",
     "pending": true
   },
   "tracking": {
@@ -11521,7 +11521,9 @@
         "463208174",
         "463481748",
         "464878532",
-        "467856234"
+        "467856234",
+        "469190030",
+        "469211321"
       ]
     },
     "birdnet-team/birdnet-analyzer": {
@@ -20931,7 +20933,8 @@
         "172101217",
         "171843226",
         "464782839",
-        "464925782"
+        "464925782",
+        "469290150"
       ]
     },
     "cloud-in-a-bottle/cloud-in-a-bottle": {
@@ -29768,7 +29771,9 @@
         "467343719",
         "467977091",
         "468104451",
-        "468582577"
+        "468582577",
+        "468699310",
+        "468884693"
       ]
     },
     "diyhue/diyhue": {
@@ -46979,7 +46984,10 @@
         "464445994",
         "464883558",
         "465151235",
-        "465197016"
+        "465197016",
+        "466945486",
+        "467017909",
+        "467688733"
       ]
     },
     "getumbrel/umbrel": {
@@ -53450,7 +53458,8 @@
         "835661",
         "682057",
         "632637",
-        "464857194"
+        "464857194",
+        "469030394"
       ]
     },
     "gtsteffaniak/filebrowser": {
@@ -110567,7 +110576,8 @@
         "281789906",
         "272893738",
         "462367272",
-        "465525776"
+        "465525776",
+        "468127261"
       ]
     },
     "saihgupr/homeassistanttimemachine": {
@@ -111167,7 +111177,8 @@
         "252072069",
         "251417297",
         "251234156",
-        "250959303"
+        "250959303",
+        "468326023"
       ]
     },
     "schej-it/timeful": {
@@ -112508,7 +112519,8 @@
         "23621510",
         "23419066",
         "23266011",
-        "467839744"
+        "467839744",
+        "468164114"
       ]
     },
     "sheshbabu/zen": {
@@ -113011,7 +113023,8 @@
         "323691105",
         "280250338",
         "270222291",
-        "251105195"
+        "251105195",
+        "468905784"
       ]
     },
     "silo-server/silo-server": {
@@ -120259,7 +120272,8 @@
         "461095272",
         "461872062",
         "462547151",
-        "463837804"
+        "463837804",
+        "466510584"
       ]
     },
     "teslamate-org/teslamate": {
@@ -120714,7 +120728,8 @@
         "201183499",
         "201142971",
         "200891076",
-        "200153471"
+        "200153471",
+        "468368184"
       ]
     },
     "thedevs-network/kutt": {
@@ -123153,7 +123168,8 @@
         "464985491",
         "466456733",
         "466518592",
-        "467295610"
+        "467295610",
+        "468750385"
       ]
     },
     "towfiqi/serpbear": {
@@ -123506,7 +123522,9 @@
         "463988759",
         "463990492",
         "467348806",
-        "467350257"
+        "467350257",
+        "468683725",
+        "468684771"
       ]
     },
     "traefik/traefik": {
@@ -123909,7 +123927,8 @@
         "294340940",
         "294319511",
         "294282845",
-        "464351077"
+        "464351077",
+        "468666955"
       ]
     },
     "triliumnext/trilium": {
@@ -125391,7 +125410,9 @@
         "460786551",
         "460790285",
         "467595150",
-        "467608851"
+        "467608851",
+        "469057994",
+        "469059011"
       ]
     },
     "twin/gatus": {
@@ -127006,7 +127027,8 @@
         "166262035",
         "160357913",
         "463515712",
-        "468568536"
+        "468568536",
+        "468770575"
       ]
     },
     "usekaneo/kaneo": {
@@ -129266,7 +129288,8 @@
         "31313554",
         "31277814",
         "31272602",
-        "30360779"
+        "30360779",
+        "468895499"
       ]
     },
     "wallabag/wallabag": {
@@ -132589,7 +132612,8 @@
         "464275878",
         "465654322",
         "465949879",
-        "466971762"
+        "466971762",
+        "468883945"
       ]
     },
     "windshiftapp/core": {
@@ -133709,7 +133733,8 @@
         "230763799",
         "226186912",
         "225536774",
-        "464306528"
+        "464306528",
+        "468751323"
       ]
     },
     "ylianst/meshcentral": {

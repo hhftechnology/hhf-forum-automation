@@ -12798,6 +12798,106 @@
       "name": "SABnzbd",
       "repo": "sabnzbd/sabnzbd",
       "topic_id": 9778
+    },
+    {
+      "category_id": 1399,
+      "discussion_topic_id": 9869,
+      "groups": [
+        "releases-codetta"
+      ],
+      "name": "Codetta",
+      "repo": "gavndev/codetta",
+      "topic_id": 9868
+    },
+    {
+      "category_id": 1400,
+      "discussion_topic_id": 9872,
+      "groups": [
+        "releases-ph-intercept"
+      ],
+      "name": "ph-intercept",
+      "repo": "m00grin/ph-intercept",
+      "topic_id": 9871
+    },
+    {
+      "category_id": 1401,
+      "discussion_topic_id": 9875,
+      "groups": [
+        "releases-releasewatcher"
+      ],
+      "name": "ReleaseWatcher",
+      "repo": "rozumek29/releasewatcher",
+      "topic_id": 9874
+    },
+    {
+      "category_id": 1402,
+      "discussion_topic_id": 9878,
+      "groups": [
+        "releases-torsher"
+      ],
+      "name": "Torsher",
+      "repo": "torsher-app/torsher",
+      "topic_id": 9877
+    },
+    {
+      "category_id": 1403,
+      "discussion_topic_id": 9881,
+      "groups": [
+        "releases-opencaptions"
+      ],
+      "name": "OpenCaptions",
+      "repo": "leogaudin/opencaptions",
+      "topic_id": 9880
+    },
+    {
+      "category_id": 1404,
+      "discussion_topic_id": 9884,
+      "groups": [
+        "releases-typestash"
+      ],
+      "name": "Typestash",
+      "repo": "jatinkrmalik/typestash",
+      "topic_id": 9883
+    },
+    {
+      "category_id": 1405,
+      "discussion_topic_id": 9887,
+      "groups": [
+        "releases-amurex"
+      ],
+      "name": "Amurex",
+      "repo": "thepersonalaicompany/amurex",
+      "topic_id": 9886
+    },
+    {
+      "category_id": 1406,
+      "discussion_topic_id": 9890,
+      "groups": [
+        "releases-reubah"
+      ],
+      "name": "Reubah",
+      "repo": "dendianugerah/reubah",
+      "topic_id": 9889
+    },
+    {
+      "category_id": 1407,
+      "discussion_topic_id": 9893,
+      "groups": [
+        "releases-astroluma"
+      ],
+      "name": "Astroluma",
+      "repo": "sanjeet990/astroluma",
+      "topic_id": 9892
+    },
+    {
+      "category_id": 1408,
+      "discussion_topic_id": 9896,
+      "groups": [
+        "releases-soularr"
+      ],
+      "name": "Soularr",
+      "repo": "mrusse/soularr",
+      "topic_id": 9895
     }
   ]
 }
