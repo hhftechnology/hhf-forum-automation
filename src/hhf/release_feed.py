@@ -494,7 +494,18 @@ def _icon_url(url: str, entry_key: str) -> str:
     return url
 
 
+def _forum_referer(client) -> dict:
+    """The forum's origin as Referer for a catalogue icon. Signed icon URLs on r2-gate are only
+    served to the forum (Sec-Fetch-Site same-site, or a forum Referer when that header is absent),
+    so a script fetch with neither header gets a 403. The feed is the forum's own service."""
+    parsed = urlparse(getattr(client, "base_url", "") or "")
+    if parsed.scheme != "https" or not parsed.hostname:
+        return {}
+    return {"Referer": f"https://{parsed.netloc}/"}
+
+
 def _icon_bytes(entry: dict, client) -> tuple[str, bytes] | None:
+    headers: dict = {}
     if entry.get("icon_url"):
         url = entry["icon_url"]
     elif entry.get("app_reference") or entry.get("icon_app"):
@@ -503,10 +514,11 @@ def _icon_bytes(entry: dict, client) -> tuple[str, bytes] | None:
         if not icon_url:
             raise ValueError(f"catalogue app {reference} has no approved icon")
         url = icon_url
+        headers = _forum_referer(client)
     else:
         return None
     _icon_url(url, key(entry))
-    with httpx.stream("GET", url, timeout=15, follow_redirects=False) as response:
+    with httpx.stream("GET", url, headers=headers, timeout=15, follow_redirects=False) as response:
         response.raise_for_status()
         length = response.headers.get("content-length")
         if length and int(length) > MAX_ICON_BYTES:
@@ -702,10 +714,14 @@ def repair_groups(entries: list[dict], client, *, dry_run: bool, deadline: float
 
 def _describe(exc: Exception) -> str:
     """Class, HTTP status, request line and Discourse's validation message, for the run log."""
-    status = getattr(exc, "status", None) or getattr(exc, "status_code", None)
+    response = getattr(exc, "response", None) if isinstance(exc, httpx.HTTPStatusError) else None
+    status = (getattr(exc, "status", None) or getattr(exc, "status_code", None)
+              or getattr(response, "status_code", None))
     text = f"{type(exc).__name__} {status}" if status else type(exc).__name__
     if getattr(exc, "path", None):
         text += f" on {exc.method} {exc.path}"
+    elif response is not None:
+        text += f" on {exc.request.method} {exc.request.url.host}"
     if getattr(exc, "errors", None):
         text += f": {exc.errors}"
     return text

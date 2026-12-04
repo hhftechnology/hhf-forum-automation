@@ -161,3 +161,57 @@ def test_activation_baseline_failure_falls_back_to_first_poll(monkeypatch):
     state = {"last": {}}
     rf.seed_baselines([FORGE], state, fetch=broken)
     assert state == {"last": {}}
+
+
+def test_github_release_list_retries_a_server_error(monkeypatch):
+    calls = []
+
+    def get(url, **kw):
+        calls.append(url)
+        if len(calls) == 1:
+            return httpx.Response(502, request=httpx.Request("GET", url))
+        return response(url, [{"id": 1, "tag_name": "v1", "html_url": "https://github.com/o/r/releases/tag/v1"}])
+
+    monkeypatch.setattr(releases.httpx, "get", get)
+    monkeypatch.setattr(releases.time, "sleep", lambda s: None)
+    assert [r["tag"] for r in releases.latest("o/r")] == ["v1"]
+    assert len(calls) == 2
+
+
+def test_persistent_server_error_names_its_status(monkeypatch):
+    monkeypatch.setattr(releases.httpx, "get", lambda url, **kw: httpx.Response(504, request=httpx.Request("GET", url)))
+    monkeypatch.setattr(releases.time, "sleep", lambda s: None)
+    with pytest.raises(releases.ReleaseFetchError, match="HTTPStatusError 504"):
+        releases.latest("o/r")
+
+
+def test_catalogue_icon_is_fetched_with_the_forum_as_referer(monkeypatch):
+    seen = {}
+
+    class Response:
+        headers = {"content-type": "image/png"}
+
+        def __enter__(self): return self
+        def __exit__(self, *args): pass
+        def raise_for_status(self): pass
+        def iter_bytes(self): yield b"png"
+
+    def stream(method, url, **kwargs):
+        seen.update(url=url, **kwargs)
+        return Response()
+
+    class Client:
+        base_url = "https://forum.example.org"
+
+        def get_app_icon(self, reference):
+            return "https://r2.hhf.technology/v1/icons/sabnzbd.png?sig=x"
+
+    monkeypatch.setattr(rf.httpx, "stream", stream)
+    assert rf._icon_bytes({"repo": "sabnzbd/sabnzbd", "app_reference": "sabnzbd"}, Client())[1] == b"png"
+    assert seen["headers"] == {"Referer": "https://forum.example.org/"}
+
+
+def test_describe_names_the_status_of_an_icon_download():
+    request = httpx.Request("GET", "https://r2.hhf.technology/v1/icons/a.png")
+    exc = httpx.HTTPStatusError("forbidden", request=request, response=httpx.Response(403, request=request))
+    assert rf._describe(exc) == "HTTPStatusError 403 on GET r2.hhf.technology"
