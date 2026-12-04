@@ -332,8 +332,10 @@ OUT_OF_RANGE_DAYS = 90
 # One version as GitHub writes it in a range: digits and dots, an
 # optional "v", and an optional pre-release from a known list. Anything
 # else (a commit hash, "0.23.x", free text) fails the whole check.
+_BRANCH_LABEL = r"(?:stable|beta|tests-passed|main|latest|esr)"
 _RANGE_VERSION = (r"v?\d+(?:\.\d+)*"
-                  r"(?:[.-]?(?:alpha|beta|rc|pre|dev)\.?\d*)?")
+                  r"(?:[.-]?(?:alpha|beta|rc|pre|dev)\.?\d*"
+                  r"(?:-(?:dev|latest))?)?")
 _RANGE_CLAUSE = re.compile(
     r"(?:[a-z][a-z/-]*\s+)?(>=|>|<=|<|=)?\s*(" + _RANGE_VERSION + r")")
 
@@ -369,6 +371,14 @@ def above_affected_range(adv, version, run_date):
     for part in parts:
         part = part.replace("\u2264", "<=").replace("\u2265", ">=")
         upper = None
+        # Discourse names several branches for one cap
+        # ("beta,tests-passed <= 2.8.0.beta8"): join a leading run of
+        # known branch labels before commas split the conditions. Only
+        # those names join, so "all, except 1.0" stays unreadable.
+        part = re.sub(r"^\s*(" + _BRANCH_LABEL + r"(?:\s*,\s*"
+                      + _BRANCH_LABEL + r")+)\s+",
+                      lambda m: re.sub(r"\s*,\s*", "/", m.group(1)) + " ",
+                      part.lower())
         clauses = [c.strip().lower()
                    for c in re.split(r",|&&", part)]
         for clause in clauses:

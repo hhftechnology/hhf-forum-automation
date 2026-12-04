@@ -745,3 +745,28 @@ def test_historical_copy_yields_to_a_reopened_refreshed_record():
     assert cve.settle_historical("app", entry, "2.5", run) == []
     assert entry["archived"] == []
     assert entry["open"] == [reopened]
+
+
+def test_out_of_range_reads_discourse_dev_tags_and_shared_branches():
+    def adv(affected):
+        return {"source": "ghsa", "kev": False, "fixed_in": None,
+                "affected": affected, "published": "2025-01-01",
+                "ranges_complete": True}
+    ok = cve.above_affected_range
+    run = "2026-12-03"
+    assert ok(adv("stable <= 3.4.3; beta <= 3.5.0.beta4; "
+                  "tests-passed <= 3.5.0.beta5-dev"), "2026.11.0", run)
+    assert ok(adv("stable <= 3.3.3; beta <= 3.4.0.beta2-latest"),
+              "2026.11.0", run)
+    assert ok(adv("stable <= 2.7.10; beta,tests-passed <= 2.8.0.beta8;"),
+              "2026.11.0", run)
+    # Ordinary lower and upper bounds still split on the comma.
+    assert ok(adv(">= 0.29.13, <= 0.30.8"), "0.31.7", run)
+    assert not ok(adv(">= 0.29.13, <= 0.30.8"), "0.30.8", run)
+    # Unknown suffixes and commit cutoffs still fail closed.
+    assert not ok(adv("<= 3.5.0.beta5-foo"), "2026.11.0", run)
+    assert not ok(adv("beta,tests-passed < 64e00e7"), "2026.11.0", run)
+    # Only known branch names join; other words keep failing closed.
+    assert not ok(adv("all, except 1.0"), "2.0", run)
+    assert not ok(adv("all, except <= 1.0"), "2.0", run)
+    assert not ok(adv("foo,bar <= 1.0"), "2.0", run)
