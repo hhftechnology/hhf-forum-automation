@@ -74,7 +74,17 @@ def forge_name(repo: str) -> str:
 
 def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
     for attempt in range(5):
-        r = httpx.get(url, params=params, headers=headers, timeout=20.0)
+        try:
+            r = httpx.get(url, params=params, headers=headers, timeout=20.0)
+        except httpx.TransportError:
+            if attempt >= 2:
+                raise
+            time.sleep(2 ** attempt)
+            continue
+        if r.status_code >= 500 and attempt < 2:
+            # GitHub answers a release list with an occasional 502/504; one or two retries pass.
+            time.sleep(2 ** attempt)
+            continue
         limited = r.status_code == 429 or (r.status_code == 403 and
                   ("retry-after" in r.headers or r.headers.get("x-ratelimit-remaining") == "0"))
         if not limited:
@@ -187,4 +197,6 @@ def latest(repo: str, per_page: int = 100) -> list[dict]:
     except ReleaseRateLimit:
         raise
     except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
-        raise ReleaseFetchError(f"{forge_name(repo)} releases unavailable for {repo}: {type(exc).__name__}") from None
+        status = exc.response.status_code if isinstance(exc, httpx.HTTPStatusError) else None
+        detail = f"{type(exc).__name__} {status}" if status else type(exc).__name__
+        raise ReleaseFetchError(f"{forge_name(repo)} releases unavailable for {repo}: {detail}") from None
