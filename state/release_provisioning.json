@@ -17188,6 +17188,8 @@
       ],
       "include_prereleases": false,
       "name": "Auto-VPN",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "g1ibby/auto-vpn"
     },
     {
@@ -17197,6 +17199,8 @@
       ],
       "include_prereleases": false,
       "name": "CityBot2",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "ericrosenberg1/citybot2"
     },
     {
@@ -17206,6 +17210,8 @@
       ],
       "include_prereleases": false,
       "name": "Dynamic Notification System",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "zrougamed/dynamic-notification-system"
     },
     {
@@ -17215,6 +17221,8 @@
       ],
       "include_prereleases": false,
       "name": "DynamiX",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "theimaginear/dynamix"
     },
     {
@@ -17224,6 +17232,8 @@
       ],
       "include_prereleases": false,
       "name": "Gift Goose",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "sewera/gift-goose"
     },
     {
@@ -17233,6 +17243,8 @@
       ],
       "include_prereleases": false,
       "name": "GitHub Stars Semantic Search",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "luisreinoso/github-stars-semantic-search"
     },
     {
@@ -17242,6 +17254,8 @@
       ],
       "include_prereleases": false,
       "name": "Hanabira",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "tristcoil/hanabira.org"
     },
     {
@@ -17251,16 +17265,22 @@
       ],
       "include_prereleases": false,
       "name": "IoT Watering System",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "barqawiz/iot_watering_system"
     },
     {
+      "activated_at": "2026-12-04T17:30:57.864399+00:00",
       "app_reference": "local-content-share",
+      "category_id": 1409,
+      "discussion_topic_id": 9924,
       "groups": [
         "releases-local-content-share"
       ],
       "include_prereleases": false,
       "name": "Local Content Share",
-      "repo": "tanq16/local-content-share"
+      "repo": "tanq16/local-content-share",
+      "topic_id": 9923
     },
     {
       "app_reference": "mealie-extension",
@@ -17269,6 +17289,8 @@
       ],
       "include_prereleases": false,
       "name": "Mealie Extension",
+      "provisioning": true,
+      "provisioning_error": "HTTPStatusError",
       "repo": "sean-on-git/mealie-extension"
     },
     {

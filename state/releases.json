@@ -690,7 +690,7 @@
     "mealie-recipes/mealie": "v3.32.0",
     "meceware/wapy.dev": "v2.2.0",
     "medama-io/medama": "v0.6.2",
-    "mediacms-io/mediacms": "v9.8.8",
+    "mediacms-io/mediacms": "v9.9.1",
     "medusajs/medusa": "v2.23.2",
     "meeb/tubesync": "v0.19.3",
     "meerkatcrm/meerkat-crm": "v1.8.0",
@@ -1155,7 +1155,7 @@
     "yourls/yourls": "1.10.6",
     "yourselfhosted/slash": "v0.5.3",
     "yunohost/yunohost": "debian/13.0.11",
-    "yusing/godoxy": "v0.34.1",
+    "yusing/godoxy": "v0.34.2",
     "yuukanoo/seelf": "v2.4.2",
     "zane-ops/zane-ops": "v1.15.2",
     "zavy86/wikidocs": "2.0.6",
@@ -1174,7 +1174,7 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "next": "zensical/zensical",
+    "next": "codeberg.org/rimu/pyfedi",
     "pending": true
   },
   "tracking": {
@@ -78417,7 +78417,9 @@
         "467751835",
         "467755881",
         "468139392",
-        "468168491"
+        "468168491",
+        "469031649",
+        "469034034"
       ]
     },
     "medusajs/medusa": {
@@ -134461,7 +134463,8 @@
         "147640913",
         "147072682",
         "146966895",
-        "145660211"
+        "145660211",
+        "468903077"
       ]
     },
     "yuukanoo/seelf": {
