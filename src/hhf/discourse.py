@@ -315,6 +315,9 @@ class DiscourseClient:
             data["group[flair_upload_id]"] = flair_upload_id
         return self.request("POST", "/admin/groups.json", data=data)["basic_group"]
 
+    def release_group_page(self, page: int) -> list[dict]:
+        return self.request("GET", "/groups.json", params={"filter": "releases-", "page": page}).get("groups") or []
+
     def list_groups(self, prefix: str, *, deadline: float | None = None) -> list[dict]:
         """Every group whose name starts with ``prefix``, following /groups.json pages.
 

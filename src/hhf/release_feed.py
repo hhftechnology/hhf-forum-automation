@@ -14,9 +14,9 @@ import os
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 import httpx
 import yaml
@@ -41,7 +41,7 @@ MAX_NAME = 120  # upstream release names are untrusted; a heading never needs mo
 MAX_ICON_BYTES = 5_000_000
 ICON_HOSTS = {
     "forum.hhf.technology", "r2.hhf.technology", "raw.githubusercontent.com", "github.com",
-    "cdn.jsdelivr.net", "gitlab.com",
+    "cdn.jsdelivr.net", "gitlab.com", "media.githubusercontent.com",
 }
 
 
@@ -245,12 +245,23 @@ def _load_channels(path: Path) -> list[dict]:
     return document["releases"]
 
 
+def _configured_icon(entry: dict) -> tuple[str, str | None]:
+    if entry.get("icon_url"):
+        return "url", entry["icon_url"]
+    return "catalogue", entry.get("app_reference") or entry.get("icon_app")
+
+
 def _merge_channels(entries: list[dict], channels: list[dict]) -> None:
     by_key = {_channel_key(e): e for e in channels}
     for entry in entries:
         mapped = by_key.get(_channel_key(entry))
         if mapped:
-            for field in ("category_id", "topic_id", "discussion_topic_id", "activated_at", "provisioning_error"):
+            fields = ["category_id", "topic_id", "discussion_topic_id", "activated_at"]
+            # A corrected config must be eligible immediately, but existing resources
+            # still belong to the channel regardless of which icon it now requests.
+            if _configured_icon(entry) == _configured_icon(mapped):
+                fields.extend(("provisioning_error", "provisioning_retry"))
+            for field in fields:
                 if not entry.get(field) and mapped.get(field):
                     entry[field] = mapped[field]
             if not entry.get("groups") and mapped.get("groups"):
@@ -291,6 +302,19 @@ def moment(value) -> datetime | None:
 
 
 _EPOCH = datetime(1970, 1, 1, tzinfo=timezone.utc)
+
+
+def _parked(record, now=None) -> bool:
+    when = moment(record.get("retry_after")) if isinstance(record, dict) else None
+    return bool(when and when > (now or datetime.now(timezone.utc)))
+
+
+def _park(record, reason: str) -> dict:
+    record = record if isinstance(record, dict) else {}
+    failures = min(int(record.get("failures") or 0) + 1, 6)
+    delay = timedelta(hours=min(24, 2 ** (failures + 1)))
+    return {"reason": reason, "failures": failures,
+            "retry_after": (datetime.now(timezone.utc) + delay).isoformat()}
 
 
 def seed_baselines(entries: list[dict], state: dict, *, fetch=None) -> None:
@@ -369,8 +393,13 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
             print(f"skip {repo}: no topic_id (run --bootstrap)")
             continue
         last = state["last"].get(repo)
+        problems = state.get("poll_failures", {})
+        if _parked(problems.get(repo)):
+            continue
         try:
             rows = _rows(e, fetch)
+            if problems.pop(repo, None) and not problems:
+                state.pop("poll_failures", None)
             tracking = state.setdefault("tracking", {}).get(repo)
             identity = lambda row: str(row.get("id", row["tag"]))
             if tracking is None:
@@ -413,6 +442,20 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
                 print(f"polling deferred at {repo}: the forum did not answer for {silent} repositories in a row")
                 break
             continue
+        except releases.ReleaseChannelUnavailable as exc:
+            state.setdefault("poll_failures", {})[repo] = _park(problems.get(repo), exc.reason)
+            print(f"warning: parked release polling for {repo}: {exc.reason}", file=sys.stderr)
+            continue
+        except DiscourseError as exc:
+            if exc.status in {401, 403}:
+                raise
+            if exc.status == 429:
+                deferred = True
+                print(f"polling deferred at {repo} (forum rate limit); continuing next run")
+                break
+            print(f"error: {repo}: {_describe(exc)}", file=sys.stderr)
+            failed.append(repo)
+            continue
         except (releases.ReleaseFetchError, ValueError, RuntimeError) as exc:
             print(f"error: {repo}: {exc}", file=sys.stderr)
             failed.append(repo)
@@ -437,6 +480,12 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
                     print(f"polling deferred inside {repo} (forum rate limit at the deadline); continuing next scheduled run")
                     break
                 except Exception as exc:  # stop this repo (keeps release order), go on with the others
+                    if isinstance(exc, DiscourseError) and exc.status in {401, 403}:
+                        raise
+                    if isinstance(exc, DiscourseError) and exc.status == 429:
+                        deferred = True
+                        print(f"polling deferred inside {repo} (forum rate limit); continuing next run")
+                        break
                     print(f"error: posting {repo} {rel['tag']} failed: {type(exc).__name__}: {exc}", file=sys.stderr)
                     failed.append(repo)
                     answered = not isinstance(exc, ForumUnavailable)
@@ -504,6 +553,29 @@ def _forum_referer(client) -> dict:
     return {"Referer": f"https://{parsed.netloc}/"}
 
 
+class IconUnavailable(ValueError):
+    """A per-channel icon problem; safe to retry later without blocking other channels."""
+
+    def __init__(self, reason: str, description: str | None = None) -> None:
+        super().__init__(description or reason)
+        self.reason = reason
+
+
+def _icon_redirect(source: str, location: str | None, entry_key: str) -> str | None:
+    if not location:
+        return None
+    try:
+        target = _icon_url(urljoin(source, location), entry_key)
+        origin, destination = urlparse(source).hostname, urlparse(target).hostname
+    except ValueError:
+        return None
+    if destination == origin or (origin == "github.com" and destination in {
+        "raw.githubusercontent.com", "media.githubusercontent.com",
+    }):
+        return target
+    return None
+
+
 def _icon_bytes(entry: dict, client) -> tuple[str, bytes] | None:
     headers: dict = {}
     if entry.get("icon_url"):
@@ -512,27 +584,41 @@ def _icon_bytes(entry: dict, client) -> tuple[str, bytes] | None:
         reference = entry.get("app_reference") or entry["icon_app"]
         icon_url = client.get_app_icon(reference)
         if not icon_url:
-            raise ValueError(f"catalogue app {reference} has no approved icon")
+            raise IconUnavailable("approved_icon_missing")
         url = icon_url
         headers = _forum_referer(client)
     else:
         return None
-    _icon_url(url, key(entry))
-    with httpx.stream("GET", url, headers=headers, timeout=15, follow_redirects=False) as response:
-        response.raise_for_status()
-        length = response.headers.get("content-length")
-        if length and int(length) > MAX_ICON_BYTES:
-            raise ValueError(f"icon exceeds {MAX_ICON_BYTES} bytes for {key(entry)}")
-        content_type = response.headers.get("content-type", "").split(";")[0]
-        extensions = {"image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/gif": "gif"}
-        if content_type not in extensions:
-            raise ValueError(f"invalid icon response for {key(entry)}")
-        data = bytearray()
-        for chunk in response.iter_bytes():
-            if len(data) + len(chunk) > MAX_ICON_BYTES:
-                raise ValueError(f"icon exceeds {MAX_ICON_BYTES} bytes for {key(entry)}")
-            data.extend(chunk)
-    return f"{_group(entry)}.{extensions[content_type]}", bytes(data)
+    try:
+        _icon_url(url, key(entry))
+    except ValueError as exc:
+        raise IconUnavailable("icon_origin_invalid") from exc
+    for hop in range(3):
+        with httpx.stream("GET", url, headers=headers, timeout=15, follow_redirects=False) as response:
+            if response.status_code in {301, 302, 303, 307, 308}:
+                next_url = _icon_redirect(url, response.headers.get("location"), key(entry))
+                if next_url is None or hop == 2:
+                    raise IconUnavailable("icon_redirect_blocked")
+                if urlparse(next_url).hostname != urlparse(url).hostname:
+                    headers = {}  # no forum Referer or credentials on a cross-host public CDN hop
+                url = next_url
+                continue
+            if response.status_code in {400, 403, 404, 410, 422}:
+                raise IconUnavailable(f"icon_http_{response.status_code}")
+            response.raise_for_status()
+            length = response.headers.get("content-length")
+            if length and int(length) > MAX_ICON_BYTES:
+                raise IconUnavailable("icon_too_large", f"icon exceeds {MAX_ICON_BYTES} bytes")
+            content_type = response.headers.get("content-type", "").split(";")[0]
+            extensions = {"image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/gif": "gif"}
+            if content_type not in extensions:
+                raise IconUnavailable("icon_invalid_type")
+            data = bytearray()
+            for chunk in response.iter_bytes():
+                if len(data) + len(chunk) > MAX_ICON_BYTES:
+                    raise IconUnavailable("icon_too_large", f"icon exceeds {MAX_ICON_BYTES} bytes")
+                data.extend(chunk)
+            return f"{_group(entry)}.{extensions[content_type]}", bytes(data)
 
 
 # The job times out after 15 minutes and a timed-out job commits no state, so provisioning, group
@@ -545,13 +631,22 @@ PROVISION_SHARE = 360
 REPAIR_UNTIL = 480
 
 
-def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, progress=None, budget: float = 600) -> None:
+class ProvisioningFailed(RuntimeError):
+    def __init__(self, channels: list[str], *, deferred: bool = False) -> None:
+        super().__init__(f"release provisioning failed for: {', '.join(channels)}")
+        self.deferred = deferred
+
+
+def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, progress=None,
+              budget: float = 600) -> bool | None:
     """Idempotently provision incomplete channels and print IDs for review.
 
     New release categories are muted by default; joining a channel group turns on Watching.
     In dry-run, ``client`` is not used (may be None).
     """
-    entries = [e for e in entries if not (e.get("category_id") and e.get("topic_id") and not e.get("provisioning"))][:limit]
+    now = datetime.now(timezone.utc)
+    entries = [e for e in entries if not _parked(e.get("provisioning_retry"), now) and
+               not (e.get("category_id") and e.get("topic_id") and not e.get("provisioning"))][:limit]
     deadline = time.monotonic() + budget
     # shortcut: deadline is checked between channels; add per-request deadlines if a channel exceeds the workflow budget.
     if not entries:
@@ -638,17 +733,42 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
             for g in groups:
                 client.watch_category_for_group(g, cat_id)
             e.pop("provisioning_error", None)
+            e.pop("provisioning_retry", None)
             e.pop("provisioning", None)
             e.setdefault("activated_at", datetime.now(timezone.utc).isoformat())
             if progress:
                 progress()
             print(f"{key(e)}: category_id: {cat_id}  topic_id: {topic_id}")
-        except DeadlineReached:
-            e["provisioning"] = True  # resumed next run; not a failure of this channel
+        except IconUnavailable as exc:
+            e["provisioning"] = True
+            e["provisioning_error"] = exc.reason
+            e["provisioning_retry"] = _park(e.get("provisioning_retry"), exc.reason)
             if progress:
                 progress()
-            print(f"provisioning deferred at {key(e)}; continuing next run")
-            break
+            print(f"warning: parked provisioning {key(e)}: {exc}", file=sys.stderr)
+        except DiscourseError as exc:
+            e["provisioning"] = True
+            if isinstance(exc, DeadlineReached) or exc.status == 429:
+                if progress:
+                    progress()
+                print(f"provisioning deferred at {key(e)}; continuing next run")
+                if failed:
+                    raise ProvisioningFailed(failed, deferred=True) from exc
+                return True
+            if exc.status in {401, 403}:
+                raise  # systemic authentication/configuration failure
+            if exc.status == 422:
+                e["provisioning_error"] = "forum_validation"
+                e["provisioning_retry"] = _park(e.get("provisioning_retry"), "forum_validation")
+                if progress:
+                    progress()
+                print(f"warning: parked provisioning {key(e)}: forum_validation", file=sys.stderr)
+                continue
+            e["provisioning_error"] = type(exc).__name__
+            failed.append(key(e))
+            if progress:
+                progress()
+            print(f"error: provisioning {key(e)}: {_describe(exc)}", file=sys.stderr)
         except Exception as exc:
             e["provisioning"] = True
             e["provisioning_error"] = type(exc).__name__
@@ -657,17 +777,58 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
                 progress()
             print(f"error: provisioning {key(e)}: {_describe(exc)}", file=sys.stderr)
     if failed:
-        raise RuntimeError(f"release provisioning failed for: {", ".join(failed)}")
+        raise ProvisioningFailed(failed)
+    return None
 
 
-def repair_groups(entries: list[dict], client, *, dry_run: bool, deadline: float | None = None) -> list[str]:
+GROUP_REPAIR_PAGES = 3
+
+
+def repair_groups(entries: list[dict], client, *, dry_run: bool, deadline: float | None = None,
+                  pagination: dict | None = None) -> list[str]:
     """Give every provisioned release group its app name, admin messaging (for the release DM) and,
     when it has none, its app icon.
 
     Groups made before the naming fix were titled "<owner/repo> releases" and the oldest ones have no
     flair. This lists the groups once (a few paged requests) and only writes the ones that differ, so it
     is cheap enough to run on every full release run. Returns the groups it could not repair."""
-    groups = {g["name"]: g for g in client.list_groups("releases-", deadline=deadline)}
+    if pagination is None or not hasattr(client, "release_group_page"):
+        groups = {g["name"]: g for g in client.list_groups("releases-", deadline=deadline)}
+        return _repair_group_rows(entries, client, groups, dry_run=dry_run, deadline=deadline)
+
+    failed = []
+    # Keep rate-limit sleep within the repair allocation, not the whole job's deadline.
+    old_deadline = client.deadline
+    if deadline is not None:
+        client.deadline = min(old_deadline or deadline, deadline)
+    try:
+        for _ in range(GROUP_REPAIR_PAGES):
+            if deadline is not None and time.monotonic() >= deadline:
+                break
+            page = pagination.get("next_page", 0)
+            try:
+                rows = client.release_group_page(page)
+            except DiscourseError as exc:
+                if isinstance(exc, DeadlineReached) or exc.status == 429:
+                    raise DeadlineReached(exc.status, "GET", "/groups.json", "group repair throttled") from None
+                raise
+            groups = {g["name"]: g for g in rows if g.get("name", "").startswith("releases-")}
+            names = sorted(g["name"] for g in rows if g.get("name"))
+            page_id = hashlib.sha256("\0".join(names).encode()).hexdigest()
+            if not names or page_id == pagination.get("page_id"):
+                pagination.clear()  # done or origin repeated its last page
+                break
+            failed.extend(_repair_group_rows(entries, client, groups, dry_run=dry_run, deadline=deadline))
+            if deadline is not None and time.monotonic() >= deadline:
+                break  # replay this page next run; already-applied repairs are idempotent
+            pagination.update({"next_page": page + 1, "page_id": page_id})
+    finally:
+        client.deadline = old_deadline
+    return failed
+
+
+def _repair_group_rows(entries: list[dict], client, groups: dict, *, dry_run: bool,
+                       deadline: float | None = None) -> list[str]:
     failed = []
     icons: dict[str, tuple[str, bytes] | None] = {}
     for e in entries:
@@ -700,11 +861,24 @@ def repair_groups(entries: list[dict], client, *, dry_run: bool, deadline: float
                         if icon:
                             changes["flair_upload_id"] = client.upload_file(icon[0], icon[1], upload_type="group_flair")["id"]
                     except Exception as exc:  # the name and messaging fixes still go through
+                        if isinstance(exc, DiscourseError) and (
+                            isinstance(exc, (DeadlineReached, ForumUnavailable)) or
+                            exc.status in {401, 403, 429} or exc.status >= 500
+                        ):
+                            raise  # keep the page checkpoint and expose systemic failures
                         failed.append(g)
                         print(f"error: icon for group {g}: {_describe(exc)}", file=sys.stderr)
                 if changes:
                     client.update_group(group["id"], **changes)
                     print(f"repaired group {g}: {', '.join(changes)}")
+            except DiscourseError as exc:
+                if isinstance(exc, DeadlineReached) or exc.status == 429:
+                    raise DeadlineReached(exc.status, exc.method, exc.path, "group repair throttled") from None
+                if exc.status in {401, 403} or exc.status >= 500 or isinstance(exc, ForumUnavailable):
+                    raise
+                if g not in failed:
+                    failed.append(g)
+                print(f"error: repairing group {g}: {_describe(exc)}", file=sys.stderr)
             except Exception as exc:  # one bad group must not stop the other repairs
                 if g not in failed:
                     failed.append(g)
@@ -758,29 +932,46 @@ def main(argv: list[str] | None = None) -> int:
         print(f"validated {len(entries)} release channels")
         return 0
     client = None if args.dry_run else DiscourseClient()
-    if args.repair_groups:
-        if args.dry_run:
-            print("dry run: group repair needs the forum; nothing done")
-            return 0
-        failed = repair_groups(entries, client, dry_run=False)
-        return 1 if failed else 0
-    def progress():
-        save_json(progress_path, {"releases": entries})
-        _save_channels(args.channels, [entry for entry in entries if not entry.get("provisioning")])
     started = time.monotonic()
     if client is not None:
         client.deadline = started + JOB_BUDGET
     state = load_json(args.state)
     state.setdefault("last", {})
+    if args.repair_groups:
+        if args.dry_run:
+            print("dry run: group repair needs the forum; nothing done")
+            return 0
+        pagination = state.setdefault("group_repair", {})
+        try:
+            failed = repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+                                   pagination=pagination)
+        except DeadlineReached:
+            print("group repair deferred at the forum's rate limit; rerun to resume")
+            return 0
+        finally:
+            save_json(args.state, state)
+        if pagination:
+            print(f"group repair paused after a bounded scan; rerun from page {pagination['next_page']}")
+        else:
+            print("group repair scan complete")
+        return 1 if failed else 0
+    def progress():
+        save_json(progress_path, {"releases": entries})
+        _save_channels(args.channels, [entry for entry in entries if not entry.get("provisioning")])
     polls = not args.bootstrap or (args.continue_poll and state.get("polling", {}).get("pending"))
     activated_before = {key(e) for e in entries if e.get("activated_at")}
     provisioning_error = None
+    provisioning_deferred = False
     try:
-        bootstrap(entries, client, dry_run=args.dry_run, limit=args.provision_limit,
+        provisioning_deferred = bootstrap(entries, client, dry_run=args.dry_run, limit=args.provision_limit,
                   progress=None if args.dry_run else progress,
                   budget=PROVISION_SHARE if polls else 600)
     except DeadlineReached:  # e.g. during category discovery: nothing failed, the next run resumes
         print("provisioning deferred: forum rate limit at the run deadline; continuing next run")
+        provisioning_deferred = True
+    except ProvisioningFailed as exc:
+        provisioning_error = exc
+        provisioning_deferred = exc.deferred
     except RuntimeError as exc:
         provisioning_error = exc
     finally:
@@ -791,6 +982,14 @@ def main(argv: list[str] | None = None) -> int:
         if activated:
             seed_baselines(activated, state)
             save_json(args.state, state)
+    if isinstance(provisioning_error, DiscourseError) and provisioning_error.status in {401, 403}:
+        raise provisioning_error
+    if provisioning_deferred and polls and not args.dry_run:
+        state.setdefault("polling", {})["pending"] = True
+        save_json(args.state, state)
+        if provisioning_error:
+            raise provisioning_error
+        return 0
     if not polls:
         if provisioning_error:
             raise provisioning_error
@@ -798,7 +997,18 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         # Full runs keep group names and icons right; a failure is logged and retried next run.
         try:
-            repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL)
+            repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+                          pagination=state.setdefault("group_repair", {}))
+        except DeadlineReached:
+            # Repair has its own shorter deadline and preserves its page cursor.
+            # Let polling use the remainder of the job budget independently.
+            print("group repair deferred at the forum's rate limit; proceeding to release polling")
+            save_json(args.state, state)
+        except DiscourseError as exc:
+            save_json(args.state, state)
+            if exc.status in {401, 403} or exc.status >= 500 or isinstance(exc, ForumUnavailable):
+                raise
+            print(f"error: repairing release groups: {_describe(exc)}", file=sys.stderr)
         except Exception as exc:
             print(f"error: repairing release groups: {_describe(exc)}", file=sys.stderr)
     try:

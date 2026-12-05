@@ -189,6 +189,7 @@ def test_catalogue_icon_is_fetched_with_the_forum_as_referer(monkeypatch):
     seen = {}
 
     class Response:
+        status_code = 200
         headers = {"content-type": "image/png"}
 
         def __enter__(self): return self
