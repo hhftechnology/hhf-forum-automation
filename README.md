@@ -40,6 +40,16 @@ Every 6 hours the feed provisions missing release channels, then posts new relea
 
 Each entry may set `parent` (parent category name, default "Project Releases"), `name` (subcategory name, default the repo basename) and `tag_prefix` (only tags starting with it are posted, so one repo can feed several subcategories, e.g. `ios-` / `mac-`, or skip moving tags like `stable`). State is keyed by the repo, or `repo#tag_prefix` when a prefix is set. Group names must be 1-60 characters of `a-z0-9_-` (the forum's `max_username_length`, 36 since 2026-11-26, is the real cap). Catalogue channels use `releases-<app reference>` handles (`group_handle`, mirrored by the plugin). New child categories give their release group `create_post` permission so members can reply in the separate open discussion topic; everyone remains read-only and the release feed topic is pinned and closed.
 
+Provisioning keeps partial category/topic progress. A missing or unusable approved icon, or a
+channel-specific validation error, stays pending with its reason and a bounded retry time in
+`state/release_provisioning.json`; unrelated channels can progress on the next run. Resolved
+providers may redirect GitHub releases to GitHub's canonical API or icons to its known public
+image CDN. These redirects are checked explicitly; no API credential goes to another origin.
+Permanent provider errors on established channels are recorded in `state/releases.json` without
+marking any release seen. Group repair continues from its saved page and yields when the forum
+throttles it. Authentication or server failures still make the run fail where applicable.
+
+
 Subscribing: releases are muted for everyone by default, so they stay out of Latest. A member joins the repo's public group (for example `releases-traefik`) to get the subcategory on Watching and a DM for every release. To unsubscribe, leave the group (stops the DMs) and set the subcategory's bell back to Normal: Discourse does not reset notification levels when a member leaves a group.
 
 Setup (the API user must be an admin, see above):

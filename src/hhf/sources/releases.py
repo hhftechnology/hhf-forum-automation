@@ -11,7 +11,7 @@ import os
 import re
 import time
 from datetime import datetime, timezone
-from urllib.parse import quote
+from urllib.parse import quote, urljoin, urlsplit, urlunsplit
 
 import httpx
 
@@ -33,6 +33,14 @@ class ReleaseFetchError(RuntimeError):
 
 class ReleaseRateLimit(ReleaseFetchError):
     pass
+
+
+class ReleaseChannelUnavailable(ReleaseFetchError):
+    """A stable per-channel upstream status, without including an untrusted URL or body."""
+
+    def __init__(self, reason: str, description: str | None = None):
+        super().__init__(description or reason)
+        self.reason = reason
 
 
 def forge(repo: str) -> tuple[str, str, str]:
@@ -72,10 +80,35 @@ def forge_name(repo: str) -> str:
     return {"github.com": "GitHub", "gitlab.com": "GitLab", "codeberg.org": "Codeberg"}.get(host, host)
 
 
+def _github_redirect(url: str, location: str | None) -> str | None:
+    if not location or urlsplit(url).hostname != "api.github.com":
+        return None
+    try:
+        target = urlsplit(urljoin(url, location))
+        if (target.scheme != "https" or target.hostname != "api.github.com" or
+                target.port not in (None, 443) or target.username or target.password or target.fragment):
+            return None
+    except ValueError:
+        return None
+    if not (re.fullmatch(r"/repositories/[1-9][0-9]*/releases", target.path) or
+            target.path.startswith("/repos/") and target.path.endswith("/releases") and
+            GITHUB_REPO.fullmatch(target.path[len("/repos/"):-len("/releases")])):
+        return None
+    # Only the original pagination parameters are authoritative, not the redirect query.
+    return urlunsplit(("https", "api.github.com", target.path, "", ""))
+
+
 def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
     for attempt in range(5):
         try:
-            r = httpx.get(url, params=params, headers=headers, timeout=20.0)
+            for hop in range(3):
+                r = httpx.get(url, params=params, headers=headers, timeout=20.0, follow_redirects=False)
+                if not r.is_redirect:
+                    break
+                target = _github_redirect(url, r.headers.get("location"))
+                if target is None or hop == 2:
+                    raise ReleaseChannelUnavailable("upstream_redirect_blocked")
+                url = target
         except httpx.TransportError:
             if attempt >= 2:
                 raise
@@ -88,6 +121,8 @@ def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
         limited = r.status_code == 429 or (r.status_code == 403 and
                   ("retry-after" in r.headers or r.headers.get("x-ratelimit-remaining") == "0"))
         if not limited:
+            if r.status_code in {403, 404, 410, 451}:
+                raise ReleaseChannelUnavailable(f"upstream_http_{r.status_code}")
             r.raise_for_status()
             return r
         if attempt == 4:
@@ -196,6 +231,8 @@ def latest(repo: str, per_page: int = 100) -> list[dict]:
         return _forgejo(repo, host, path, per_page)
     except ReleaseRateLimit:
         raise
+    except ReleaseChannelUnavailable as exc:
+        raise ReleaseChannelUnavailable(exc.reason, f"{forge_name(repo)} releases unavailable for {repo}: {exc.reason}") from None
     except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
         status = exc.response.status_code if isinstance(exc, httpx.HTTPStatusError) else None
         detail = f"{type(exc).__name__} {status}" if status else type(exc).__name__

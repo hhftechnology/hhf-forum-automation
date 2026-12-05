@@ -287,9 +287,11 @@ def test_category_left_by_a_timed_out_run_is_found_and_reused(monkeypatch):
     entry = {"repo": "example/app", "app_reference": "app", "provisioning": True}
     rf.bootstrap([entry], Client(), dry_run=False)
     assert entry["category_id"] == 2 and entry["topic_id"] and entry["discussion_topic_id"]
-    other = {"repo": "example/gone", "app_reference": "gone"}  # a real 422 with nothing to reuse still fails
-    with pytest.raises(RuntimeError, match="example/gone"):
-        rf.bootstrap([other], Client(), dry_run=False)
+    other = {"repo": "example/gone", "app_reference": "gone"}
+    rf.bootstrap([other], Client(), dry_run=False)
+    assert other.get("category_id") is None
+    assert other["provisioning_error"] == "forum_validation"
+    assert other["provisioning_retry"]["retry_after"]
     assert entry["category_id"] == 2 and entry.get("topic_id") and "provisioning" not in entry
 
 

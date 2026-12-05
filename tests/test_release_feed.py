@@ -505,6 +505,7 @@ def test_icon_download_is_streamed_and_capped(monkeypatch):
     seen = {}
 
     class Response:
+        status_code = 200
         headers = {"content-type": "image/png"}
 
         def __enter__(self): return self
@@ -589,10 +590,20 @@ def test_new_channel_creates_group_with_flair_and_open_discussion(monkeypatch):
             self.calls.append(("group", name, flair_upload_id))
         def watch_category_for_group(self, group, cat_id): self.calls.append(("watch", group, cat_id))
 
-    monkeypatch.setattr(rf, "_icon_bytes", lambda entry, client: ("sample.png", b"png"))
+    def icon(entry, client):
+        if entry["repo"] == "o/bad":
+            raise rf.IconUnavailable("approved_icon_missing")
+        return "sample.png", b"png"
+
+    monkeypatch.setattr(rf, "_icon_bytes", icon)
     c = Provisioner()
+    bad = {"repo": "o/bad", "app_reference": "bad-app"}
     entry = {"repo": "o/r", "app_reference": "sample-app"}
-    rf.bootstrap([entry], c, dry_run=False)
+    rf.bootstrap([bad, entry], c, dry_run=False, limit=1)
+    assert bad["provisioning_error"] == "approved_icon_missing"
+    assert bad["provisioning_retry"]["retry_after"]
+    assert not entry.get("category_id")
+    rf.bootstrap([bad, entry], c, dry_run=False, limit=1)
     assert entry["groups"] == ["releases-r"]
     assert entry["discussion_topic_id"] is not None
     assert ("group", "releases-r", 99) in c.calls
