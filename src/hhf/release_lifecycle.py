@@ -45,7 +45,7 @@ def _stamp(value):
     return value.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
 
 
-def _validate(data, entries, now):
+def _validate(data, entries, now, *, held_keys=()):
     if not isinstance(data, dict) or type(data.get("version")) is not int or data["version"] != 1:
         raise ValueError("invalid release lifecycle version")
     revision, enforcement, rows = (data.get(key) for key in ("revision", "enforcement", "channels"))
@@ -53,7 +53,7 @@ def _validate(data, entries, now):
             type(enforcement) is not bool or not isinstance(rows, list) or len(rows) > MAX_CHANNELS):
         raise ValueError("invalid release lifecycle policy")
 
-    known = {channel(row) for row in entries}
+    known = {_key(channel(row)) for row in entries} | set(held_keys)
     result = {}
     seen = set()
     for row in rows:
@@ -67,7 +67,8 @@ def _validate(data, entries, now):
         if pair in seen:
             raise ValueError("duplicate release lifecycle channel")
         seen.add(pair)
-        if pair not in known:
+        key = _key(pair)
+        if key not in known:
             # Never publish the private catalogue's unmapped inputs into the automation checkpoint.
             continue
         safe = {"hibernating": row["hibernating"]}
@@ -78,7 +79,7 @@ def _validate(data, entries, now):
                 if date is None or date > now:
                     raise ValueError("invalid release lifecycle timestamp")
                 safe[name] = _stamp(date)
-        result[_key(pair)] = safe
+        result[key] = safe
     return {"revision": revision, "enforcement": enforcement, "channels": result}
 
 
@@ -89,9 +90,11 @@ def refresh(client, entries, state, *, dry_run=False, now=None):
     previous = lifecycle.get("policy")
     if dry_run or client is None:
         return lifecycle
+    old_channels = previous.get("channels", {}) if previous else {}
+    held_keys = {name for name, row in old_channels.items() if row["hibernating"]}
     try:
         data = client.request("GET", POLICY, follow_redirects=False)
-        policy = _validate(data, entries, now)
+        policy = _validate(data, entries, now, held_keys=held_keys)
     except (DiscourseError, ValueError) as error:
         if previous is None:
             if isinstance(error, DiscourseError) and error.status == 404:
@@ -100,7 +103,6 @@ def refresh(client, entries, state, *, dry_run=False, now=None):
         print("warning: release lifecycle policy unavailable; keeping the last accepted policy", file=sys.stderr)
         return lifecycle
 
-    old_channels = previous.get("channels", {}) if previous else {}
     new_channels = policy["channels"]
     known = {_key(channel(row)) for row in entries}
     if policy["enforcement"]:
@@ -108,7 +110,7 @@ def refresh(client, entries, state, *, dry_run=False, now=None):
             if row["hibernating"] and name not in new_channels:
                 new_channels[name] = row
     floors = lifecycle.setdefault("resume_floors", {})
-    for name in known | {name for name, row in old_channels.items() if row["hibernating"]}:
+    for name in known | held_keys:
         old = old_channels.get(name, {})
         row = new_channels.get(name, {})
         was_asleep = bool(previous and previous["enforcement"] and old.get("hibernating"))

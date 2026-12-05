@@ -210,3 +210,49 @@ def test_gitlab_publication_evidence_uses_creation_for_backdated_release(monkeyp
     row = releases.latest("gitlab.com/org/project", evidence=True)[0]
     assert lifecycle.moment(row["verified_published_at"]) == NOW + timedelta(hours=1)
     assert lifecycle.moment(row["published_at"]) < NOW
+
+
+def test_explicit_wake_is_processed_while_previously_held_channel_is_absent():
+    client = Mock()
+    state = {}
+    wake_at = NOW + timedelta(hours=1)
+    unknown = {**ASLEEP, "repo": "org/never-configured"}
+    client.request.return_value = policy((ASLEEP, True))
+    lifecycle.refresh(client, [ASLEEP], state, now=NOW)
+    client.request.return_value = policy(
+        ({**ASLEEP, "resume_since": stamp(wake_at)}, False),
+        ({**unknown, "resume_since": stamp(wake_at)}, False),
+        revision=2,
+    )
+    result = lifecycle.refresh(client, [], state, now=wake_at + timedelta(minutes=10))
+    assert not lifecycle.sleeping(ASLEEP, result)
+    assert lifecycle.resume_floor(ASLEEP, result) == wake_at
+    assert lifecycle.resume_floor(unknown, result) is None
+
+    client.request.return_value = policy(revision=3)
+    result = lifecycle.refresh(client, [ASLEEP], state, now=wake_at + timedelta(hours=1))
+    assert not lifecycle.sleeping(ASLEEP, result)
+    assert lifecycle.resume_floor(ASLEEP, result) == wake_at
+
+
+def test_first_poll_after_wake_honors_later_activation_time(monkeypatch):
+    client = Mock()
+    client.release_urls.return_value = set()
+    monkeypatch.setattr(feed, "configured", lambda kind: False)
+    entry = {**ASLEEP, "activated_at": stamp(NOW + timedelta(minutes=15))}
+    state = {"last": {}}
+    client.request.return_value = policy((entry, True))
+    lifecycle.refresh(client, [entry], state, now=NOW - timedelta(hours=1))
+    client.request.return_value = policy((entry, False))
+    resumed = lifecycle.refresh(client, [entry], state, now=NOW)
+    before = release("old-v1", 1, published=NOW + timedelta(minutes=10))
+    after = release("old-v2", 2, published=NOW + timedelta(minutes=20))
+    fetch = Mock(return_value=[after, before])
+    assert feed.run([entry], state, client, dry_run=False, fetch=fetch, lifecycle=resumed) == 1
+    assert client.create_post.call_count == 1
+    assert "old-v2" in client.create_post.call_args.args[1]
+    assert state["tracking"][feed.key(entry)]["seen"] == ["1", "2"]
+
+    historical = release("old-preactivation", 3, published=NOW + timedelta(minutes=12))
+    fetch.return_value = [after, historical, before]
+    assert feed.run([entry], state, client, dry_run=False, fetch=fetch, lifecycle=resumed) == 0

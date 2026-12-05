@@ -413,6 +413,8 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
         try:
             rows = _rows(e, canonical_fetch)
             floor = release_lifecycle.resume_floor(e, lifecycle)
+            if floor is not None:
+                floor = max(floor, moment(e.get("activated_at")) or floor)
             forge = releases.forge(e["repo"])[0] if floor is not None else None
             if forge == "github":
                 published = lambda row: moment(row.get("published_at"))
