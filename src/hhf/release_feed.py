@@ -245,13 +245,23 @@ def _load_channels(path: Path) -> list[dict]:
     return document["releases"]
 
 
+def _configured_icon(entry: dict) -> tuple[str, str | None]:
+    if entry.get("icon_url"):
+        return "url", entry["icon_url"]
+    return "catalogue", entry.get("app_reference") or entry.get("icon_app")
+
+
 def _merge_channels(entries: list[dict], channels: list[dict]) -> None:
     by_key = {_channel_key(e): e for e in channels}
     for entry in entries:
         mapped = by_key.get(_channel_key(entry))
         if mapped:
-            for field in ("category_id", "topic_id", "discussion_topic_id", "activated_at",
-                          "provisioning_error", "provisioning_retry"):
+            fields = ["category_id", "topic_id", "discussion_topic_id", "activated_at"]
+            # A corrected config must be eligible immediately, but existing resources
+            # still belong to the channel regardless of which icon it now requests.
+            if _configured_icon(entry) == _configured_icon(mapped):
+                fields.extend(("provisioning_error", "provisioning_retry"))
+            for field in fields:
                 if not entry.get(field) and mapped.get(field):
                     entry[field] = mapped[field]
             if not entry.get("groups") and mapped.get("groups"):
@@ -842,6 +852,11 @@ def _repair_group_rows(entries: list[dict], client, groups: dict, *, dry_run: bo
                         if icon:
                             changes["flair_upload_id"] = client.upload_file(icon[0], icon[1], upload_type="group_flair")["id"]
                     except Exception as exc:  # the name and messaging fixes still go through
+                        if isinstance(exc, DiscourseError) and (
+                            isinstance(exc, (DeadlineReached, ForumUnavailable)) or
+                            exc.status in {401, 403, 429} or exc.status >= 500
+                        ):
+                            raise  # keep the page checkpoint and expose systemic failures
                         failed.append(g)
                         print(f"error: icon for group {g}: {_describe(exc)}", file=sys.stderr)
                 if changes:
@@ -963,12 +978,10 @@ def main(argv: list[str] | None = None) -> int:
             repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                           pagination=state.setdefault("group_repair", {}))
         except DeadlineReached:
-            print("group repair deferred at the forum's rate limit; continuing next run")
-            state.setdefault("polling", {})["pending"] = True
+            # Repair has its own shorter deadline and preserves its page cursor.
+            # Let polling use the remainder of the job budget independently.
+            print("group repair deferred at the forum's rate limit; proceeding to release polling")
             save_json(args.state, state)
-            if provisioning_error:
-                raise provisioning_error
-            return 0
         except DiscourseError as exc:
             save_json(args.state, state)
             if exc.status in {401, 403} or exc.status >= 500 or isinstance(exc, ForumUnavailable):

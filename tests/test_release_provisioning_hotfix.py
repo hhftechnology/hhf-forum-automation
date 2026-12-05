@@ -115,3 +115,59 @@ def test_forum_authentication_failure_is_not_parked_as_one_bad_channel(monkeypat
     assert error.value.status == 401
     assert state["tracking"]["o/r"]["seen"] == []
     assert "poll_failures" not in state
+
+
+def test_polling_uses_remaining_budget_when_group_repair_throttles(tmp_path, monkeypatch):
+    config = tmp_path / "releases.yml"
+    state = tmp_path / "state.json"
+    channels = tmp_path / "channels.json"
+    config.write_text("releases:\n- {repo: o/r, category_id: 1, topic_id: 42}\n")
+    state.write_text('{"group_repair":{"next_page":2},"polling":{"next":"o/r","pending":true}}')
+    client = Mock(deadline=None)
+    clock = [1000.0]
+    monkeypatch.setattr(feed.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(feed, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(feed, "bootstrap", lambda *args, **kwargs: None)
+
+    def repair(*args, **kwargs):
+        clock[0] += feed.REPAIR_UNTIL
+        raise DeadlineReached(429, "GET", "/groups.json", "group repair throttled")
+
+    poll = Mock()
+    monkeypatch.setattr(feed, "repair_groups", repair)
+    monkeypatch.setattr(feed, "run", poll)
+    assert feed.main(["--bootstrap", "--continue-poll", "--config", str(config),
+                      "--state", str(state), "--channels", str(channels)]) == 0
+    poll.assert_called_once()
+    assert poll.call_args.kwargs["budget"] == feed.JOB_BUDGET - feed.REPAIR_UNTIL
+    assert feed.load_json(state)["group_repair"] == {"next_page": 2}
+
+
+@pytest.mark.parametrize("source_key", ["icon_url", "app_reference"])
+def test_corrected_icon_discards_retry_without_losing_resource_ids(source_key):
+    unchanged = {"repo": "o/r", source_key: "old"}
+    corrected = {"repo": "o/r", source_key: "new"}
+    saved = {
+        **unchanged, "category_id": 12, "topic_id": 34, "provisioning_error": "icon_http_404",
+        "provisioning_retry": {"retry_after": "2099-01-01T00:00:00+00:00"},
+    }
+    feed._merge_channels([unchanged], [saved])
+    feed._merge_channels([corrected], [saved])
+    assert "provisioning_retry" in unchanged
+    assert "provisioning_retry" not in corrected and "provisioning_error" not in corrected
+    assert (corrected["category_id"], corrected["topic_id"]) == (12, 34)
+
+
+@pytest.mark.parametrize("status", [429, 401, 503])
+def test_repair_does_not_advance_page_when_flair_upload_is_deferred_or_systemic(monkeypatch, status):
+    client = Mock(deadline=None)
+    group = {"id": 4, "name": "releases-r", "full_name": "r releases", "messageable_level": 1}
+    client.release_group_page.return_value = [group]
+    client.upload_file.side_effect = DiscourseError(status, "POST", "/uploads.json")
+    monkeypatch.setattr(feed, "_icon_bytes", lambda *args: ("r.png", b"fixture"))
+    pagination = {"next_page": 2, "page_id": "previous"}
+    entry = {"repo": "o/r", "topic_id": 5, "app_reference": "r", "groups": [group["name"]]}
+    with pytest.raises(DeadlineReached if status == 429 else DiscourseError):
+        feed.repair_groups([entry], client, dry_run=False, pagination=pagination)
+    assert pagination == {"next_page": 2, "page_id": "previous"}
+    client.update_group.assert_not_called()
