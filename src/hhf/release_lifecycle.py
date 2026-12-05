@@ -105,10 +105,10 @@ def refresh(client, entries, state, *, dry_run=False, now=None):
     known = {_key(channel(row)) for row in entries}
     if policy["enforcement"]:
         for name, row in old_channels.items():
-            if name in known and row["hibernating"] and name not in new_channels:
+            if row["hibernating"] and name not in new_channels:
                 new_channels[name] = row
     floors = lifecycle.setdefault("resume_floors", {})
-    for name in known:
+    for name in known | {name for name, row in old_channels.items() if row["hibernating"]}:
         old = old_channels.get(name, {})
         row = new_channels.get(name, {})
         was_asleep = bool(previous and previous["enforcement"] and old.get("hibernating"))

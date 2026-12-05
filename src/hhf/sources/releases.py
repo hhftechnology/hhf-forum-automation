@@ -188,7 +188,7 @@ def _github(repo: str, per_page: int, *, max_pages: int | None = None,
         page += 1
 
 
-def _gitlab(repo: str, host: str, path: str, per_page: int) -> list[dict]:
+def _gitlab(repo: str, host: str, path: str, per_page: int, *, evidence: bool = False) -> list[dict]:
     # GitLab releases carry no id and no pre-release flag: the tag is the identity, and an
     # "upcoming" release (released_at in the future) is not out yet.
     url = f"https://{host}/api/v4/projects/{quote(path, safe='')}/releases"
@@ -203,8 +203,13 @@ def _gitlab(repo: str, host: str, path: str, per_page: int) -> list[dict]:
             link = (x.get("_links") or {}).get("self")
             if not (isinstance(link, str) and link.startswith(f"https://{host}/")):
                 link = f"{releases_url(repo)}/{quote(tag, safe='')}"
+            created_at = _utc(x.get("created_at"))
+            released_at = _utc(x.get("released_at"))
+            # A release cannot have been public before creation, even when backdated.
+            verified_at = max(created_at, released_at or created_at) if created_at else None
             result.append({"repo": repo, "tag": tag, "name": x.get("name") or tag, "url": link,
-                           "published_at": _utc(x.get("released_at") or x.get("created_at")), "prerelease": False,
+                           "published_at": released_at or created_at, "prerelease": False,
+                           **({"verified_published_at": verified_at} if evidence else {}),
                            "body": x.get("description") or ""})
         if not r.links.get("next"):
             return result
@@ -243,7 +248,7 @@ def latest(repo: str, per_page: int = 100, *, evidence: bool = False) -> list[di
         if kind == "github":
             return _github(repo, per_page, evidence=evidence)
         if kind == "gitlab":
-            return _gitlab(repo, host, path, per_page)
+            return _gitlab(repo, host, path, per_page, evidence=evidence)
         return _forgejo(repo, host, path, per_page, evidence=evidence)
     except ReleaseRateLimit:
         raise

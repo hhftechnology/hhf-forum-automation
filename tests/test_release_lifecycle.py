@@ -151,3 +151,62 @@ def test_discovery_stops_after_one_github_page(monkeypatch):
     evidence = releases.discovery("org/project")[0]["verified_published_at"]
     assert lifecycle.moment(evidence) == NOW.replace(hour=0)
     assert get.call_count == 1
+
+
+def test_removing_configured_channel_does_not_clear_hold_or_accept_new_unmapped_rows():
+    client = Mock()
+    unknown = {**ASLEEP, "repo": "org/not-configured"}
+    state = {}
+    client.request.return_value = policy((ASLEEP, True))
+    lifecycle.refresh(client, [ASLEEP], state, now=NOW)
+    client.request.return_value = policy((unknown, True), revision=2)
+    result = lifecycle.refresh(client, [], state, now=NOW)
+    assert lifecycle.sleeping(ASLEEP, result)
+    assert not lifecycle.sleeping(unknown, result)
+    client.request.return_value = policy(revision=3)
+    result = lifecycle.refresh(client, [ASLEEP], state, now=NOW)
+    assert lifecycle.sleeping(ASLEEP, result)
+    client.request.return_value = policy((ASLEEP, False), revision=4)
+    result = lifecycle.refresh(client, [ASLEEP], state, now=NOW)
+    assert not lifecycle.sleeping(ASLEEP, result)
+    assert lifecycle.resume_floor(ASLEEP, result) == NOW
+
+
+@pytest.mark.parametrize("repo", ["codeberg.org/org/project", "gitlab.com/org/project"])
+def test_resume_snapshots_ambiguous_history_once_and_posts_late_backdated_identity(repo, monkeypatch):
+    entry = {**ASLEEP, "repo": repo}
+    client = Mock()
+    client.release_urls.return_value = set()
+    monkeypatch.setattr(feed, "configured", lambda kind: False)
+    state = {"last": {}, "tracking": {feed.key(entry): {"seen": []}}}
+    client.request.return_value = policy((entry, True))
+    lifecycle.refresh(client, [entry], state, now=NOW)
+    client.request.return_value = policy((entry, False))
+    resumed = lifecycle.refresh(client, [entry], state, now=NOW)
+    old = {**release("old-v1", 1), "repo": repo, "verified_published_at": None}
+    late = {**release("old-v2", 2), "repo": repo, "verified_published_at": None}
+    definitely_historical = {**release("old-v3", 3), "repo": repo}
+    if repo.startswith("gitlab"):
+        for row in (old, late, definitely_historical):
+            row.pop("id")
+    fetch = Mock(return_value=[old])
+    assert feed.run([entry], state, client, dry_run=False, fetch=fetch, lifecycle=resumed) == 0
+    client.create_post.assert_not_called()
+    fetch.return_value = [late, definitely_historical, old]
+    assert feed.run([entry], state, client, dry_run=False, fetch=fetch, lifecycle=resumed) == 1
+    assert client.create_post.call_count == 1
+    assert "old-v2" in client.create_post.call_args.args[1]
+    assert feed.run([entry], state, client, dry_run=False, fetch=fetch, lifecycle=resumed) == 0
+
+
+def test_gitlab_publication_evidence_uses_creation_for_backdated_release(monkeypatch):
+    import httpx
+
+    monkeypatch.setattr(releases, "_get", Mock(return_value=httpx.Response(200, json=[{
+        "tag_name": "v1",
+        "created_at": "2026-12-05T13:00:00Z",
+        "released_at": "2026-12-01T00:00:00Z",
+    }])))
+    row = releases.latest("gitlab.com/org/project", evidence=True)[0]
+    assert lifecycle.moment(row["verified_published_at"]) == NOW + timedelta(hours=1)
+    assert lifecycle.moment(row["published_at"]) < NOW

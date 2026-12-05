@@ -413,6 +413,11 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
         try:
             rows = _rows(e, canonical_fetch)
             floor = release_lifecycle.resume_floor(e, lifecycle)
+            forge = releases.forge(e["repo"])[0] if floor is not None else None
+            if forge == "github":
+                published = lambda row: moment(row.get("published_at"))
+            else:
+                published = lambda row: moment(row.get("verified_published_at"))
             if problems.pop(repo, None) and not problems:
                 state.pop("poll_failures", None)
             tracking = state.setdefault("tracking", {}).get(repo)
@@ -420,10 +425,10 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
             if tracking is None:
                 if last is None:
                     activation = moment(e.get("activated_at"))
-                    if floor is not None:
-                        activation = max(activation or _EPOCH, floor)
-                    baseline = [row for row in rows if not activation or not moment(row.get("published_at"))
-                                or moment(row["published_at"]) <= activation]
+                    baseline = [] if floor is not None else [
+                        row for row in rows if not activation or not moment(row.get("published_at"))
+                        or moment(row["published_at"]) <= activation
+                    ]
                     tracking = state["tracking"][repo] = {"seen": [identity(row) for row in baseline]}
                     if baseline:
                         print(f"baseline {repo}: {baseline[0]['tag']} (not posted)")
@@ -437,9 +442,17 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
                     tracking = state["tracking"][repo] = {"seen": [identity(row) for row in rows if identity(row) not in pending_ids]}
             seen = set(tracking["seen"])
             if floor is not None:
-                baseline_ids = [identity(row) for row in rows if identity(row) not in seen and
-                                (not moment(row.get("published_at")) or moment(row["published_at"]) <= floor)]
-                if baseline_ids:
+                # The first successful fetch baselines ambiguous existing identities. On later
+                # polls a new identity without a reliable date must not be suppressed forever.
+                snapshot_needed = tracking.get("resume_snapshot_for") != floor.isoformat()
+                baseline_ids = []
+                for row in rows:
+                    if identity(row) not in seen:
+                        timestamp = published(row)
+                        if (snapshot_needed if timestamp is None else timestamp <= floor):
+                            baseline_ids.append(identity(row))
+                if baseline_ids or snapshot_needed:
+                    tracking["resume_snapshot_for"] = floor.isoformat()
                     tracking["seen"].extend(baseline_ids)
                     seen.update(baseline_ids)
                     if checkpoint and not dry_run:
@@ -1059,9 +1072,14 @@ def main(argv: list[str] | None = None) -> int:
     mixed_repos = active_repos & {entry["repo"].lower() for entry in entries
                                   if release_lifecycle.sleeping(entry, lifecycle)}
 
+    resumed_repos = {
+        entry["repo"].lower() for entry in active_entries
+        if releases.forge(entry["repo"])[0] != "github" and release_lifecycle.resume_floor(entry, lifecycle)
+    }
+
     @lru_cache(maxsize=24)
     def active_fetch(repo, per_page):
-        if repo in mixed_repos:
+        if repo in mixed_repos or repo in resumed_repos:
             return releases.latest(repo, per_page=per_page, evidence=True)
         return releases.latest(repo, per_page=per_page)
 

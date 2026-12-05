@@ -69,9 +69,11 @@ existing adapter; those channels stay asleep until verified commit evidence or a
 release identity becomes available. Failed discovery retries in later runs without advancing
 normal publication checkpoints.
 
-After catalogue-confirmed resumption, fetched releases at or before the wake watermark are
-checkpointed silently; only newer releases can post. Missing policy never reopens a held
-channel. For rollout rollback, disable enforcement in the catalogue and let the compatible
+After catalogue-confirmed resumption, releases with a trustworthy publication time at or before
+the wake watermark are checkpointed silently. For releases without a reliable publication time, the
+first successful post-wake fetch silently checkpoints the identities it finds; subsequent unseen
+identities can post even when the provider reports an older tag date. Missing policy never reopens
+a held channel, even if the channel was temporarily removed from release configuration. For rollout rollback, disable enforcement in the catalogue and let the compatible
 reader accept that policy first, preserving its silent resume watermarks. Do not roll back to a
 binary with no policy support while the catalogue still imposes holds. No data reset is needed.
 
