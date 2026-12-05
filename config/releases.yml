@@ -7512,3 +7512,7803 @@ releases:
   - releases-ytptube
   app_reference: ytptube
   include_prereleases: false
+- name: Akkoma
+  repo: akkoma.dev/akkomagang/akkoma
+  groups:
+  - releases-akkoma
+  app_reference: akkoma
+  include_prereleases: false
+- name: BookStack
+  repo: codeberg.org/bookstack/bookstack
+  groups:
+  - releases-bookstack
+  app_reference: bookstack
+  include_prereleases: false
+- name: BrickTracker
+  repo: gitea.baerentsen.space/frederikbaerentsen/bricktracker
+  groups:
+  - releases-bricktracker
+  app_reference: bricktracker
+  include_prereleases: false
+- name: Cannery
+  repo: gitlab.com/shibaobun/cannery
+  groups:
+  - releases-cannery
+  app_reference: cannery
+  include_prereleases: false
+- name: Comentario
+  repo: gitlab.com/comentario/comentario
+  groups:
+  - releases-comentario
+  app_reference: comentario
+  include_prereleases: false
+- name: ComicOPDS
+  repo: gitea.baerentsen.space/frederikbaerentsen/comicopds
+  groups:
+  - releases-comicopds
+  app_reference: comicopds
+  include_prereleases: false
+- name: Crafty Controller
+  repo: gitlab.com/crafty-controller/crafty-4
+  groups:
+  - releases-crafty-controller
+  app_reference: crafty-controller
+  include_prereleases: false
+- name: DAViCal
+  repo: gitlab.com/davical-project/davical
+  groups:
+  - releases-davical
+  app_reference: davical
+  include_prereleases: false
+- name: Flink
+  repo: gitlab.com/rtraceio/web/flink
+  groups:
+  - releases-flink
+  app_reference: flink
+  include_prereleases: false
+- name: Flohmarkt
+  repo: codeberg.org/flohmarkt/flohmarkt
+  groups:
+  - releases-flohmarkt
+  app_reference: flohmarkt
+  include_prereleases: false
+- name: Forgejo
+  repo: codeberg.org/forgejo/forgejo
+  groups:
+  - releases-forgejo
+  app_reference: forgejo
+  include_prereleases: false
+- name: Gancio
+  repo: framagit.org/les/gancio
+  groups:
+  - releases-gancio
+  app_reference: gancio
+  include_prereleases: false
+- name: GitLab
+  repo: gitlab.com/gitlab-org/gitlab-foss
+  groups:
+  - releases-gitlab
+  app_reference: gitlab
+  include_prereleases: false
+- name: GlitchTip
+  repo: gitlab.com/glitchtip/glitchtip-backend
+  groups:
+  - releases-glitchtip
+  app_reference: glitchtip
+  include_prereleases: false
+- name: GoToSocial
+  repo: codeberg.org/superseriousbusiness/gotosocial
+  groups:
+  - releases-gotosocial
+  app_reference: gotosocial
+  include_prereleases: false
+- name: Hubzilla
+  repo: framagit.org/hubzilla/core
+  groups:
+  - releases-hubzilla
+  app_reference: hubzilla
+  include_prereleases: false
+- name: Inkheart
+  repo: gitlab.com/nystik/inkheart
+  groups:
+  - releases-inkheart
+  app_reference: inkheart
+  include_prereleases: false
+- name: Karrot
+  repo: codeberg.org/karrot/karrot-backend
+  groups:
+  - releases-karrot
+  app_reference: karrot
+  include_prereleases: false
+- name: Kittygram
+  repo: codeberg.org/irelephant/kittygram
+  groups:
+  - releases-kittygram
+  app_reference: kittygram
+  include_prereleases: false
+- name: LazyLibrarian
+  repo: gitlab.com/lazylibrarian/lazylibrarian
+  groups:
+  - releases-lazylibrarian
+  app_reference: lazylibrarian
+  include_prereleases: false
+- name: MarpUI
+  repo: codeberg.org/ric_harvey/marp-ui
+  groups:
+  - releases-marpui
+  app_reference: marpui
+  include_prereleases: false
+- name: Mayan EDMS
+  repo: gitlab.com/mayan-edms/mayan-edms
+  groups:
+  - releases-mayan-edms
+  app_reference: mayan-edms
+  include_prereleases: false
+- name: Mitra
+  repo: codeberg.org/silverpill/mitra
+  groups:
+  - releases-mitra
+  app_reference: mitra
+  include_prereleases: false
+- name: Mobilizon
+  repo: framagit.org/kaihuri/mobilizon
+  groups:
+  - releases-mobilizon
+  app_reference: mobilizon
+  include_prereleases: false
+- name: Music Grabber
+  repo: gitlab.com/g33kphr33k/musicgrabber
+  groups:
+  - releases-music-grabber
+  app_reference: music-grabber
+  include_prereleases: false
+- name: PdfDing
+  repo: codeberg.org/mrmn/pdfding
+  groups:
+  - releases-pdfding
+  app_reference: pdfding
+  include_prereleases: false
+- name: Phylum
+  repo: codeberg.org/shroff/phylum
+  groups:
+  - releases-phylum
+  app_reference: phylum
+  include_prereleases: false
+- name: PieFed
+  repo: codeberg.org/rimu/pyfedi
+  groups:
+  - releases-piefed
+  app_reference: piefed
+  include_prereleases: false
+- name: Plex Prerolls
+  repo: codeberg.org/nwithan8/plex-prerolls
+  groups:
+  - releases-plex-prerolls
+  app_reference: plex-prerolls
+  include_prereleases: false
+- name: Pollaris
+  repo: framagit.org/pollaris/pollaris
+  groups:
+  - releases-pollaris
+  app_reference: pollaris
+  include_prereleases: false
+- name: Readeck
+  repo: codeberg.org/readeck/readeck
+  groups:
+  - releases-readeck
+  app_reference: readeck
+  include_prereleases: false
+- name: Richy
+  repo: gitlab.com/imn1/richy
+  groups:
+  - releases-richy
+  app_reference: richy
+  include_prereleases: false
+- name: rimgo
+  repo: codeberg.org/rimgo/rimgo
+  groups:
+  - releases-rimgo
+  app_reference: rimgo
+  include_prereleases: false
+- name: RSS
+  repo: codeberg.org/danb/rss
+  groups:
+  - releases-rss-danbrown
+  app_reference: rss-danbrown
+  include_prereleases: false
+- name: Send
+  repo: gitlab.com/timvisee/send
+  groups:
+  - releases-send-visee
+  app_reference: send-visee
+  include_prereleases: false
+- name: Shinobi
+  repo: gitlab.com/shinobi-systems/shinobi
+  groups:
+  - releases-shinobi
+  app_reference: shinobi
+  include_prereleases: false
+- name: Socialhome
+  repo: codeberg.org/socialhome/socialhome
+  groups:
+  - releases-socialhome
+  app_reference: socialhome
+  include_prereleases: false
+- name: Spotizerr
+  repo: lavaforge.org/spotizerr/spotizerr
+  groups:
+  - releases-spotizerr
+  app_reference: spotizerr
+  include_prereleases: false
+- name: Storyteller
+  repo: gitlab.com/storyteller-platform/storyteller
+  groups:
+  - releases-storyteller
+  app_reference: storyteller
+  include_prereleases: false
+- name: XRSH
+  repo: forgejo.isvery.ninja/xrsh/xrsh
+  groups:
+  - releases-xrsh
+  app_reference: xrsh
+  include_prereleases: false
+- name: Montscan
+  repo: sh4den/montscan
+  groups:
+  - releases-montscan
+  app_reference: montscan
+  include_prereleases: false
+- name: SABnzbd
+  repo: sabnzbd/sabnzbd
+  groups:
+  - releases-sabnzbd
+  app_reference: sabnzbd
+  include_prereleases: false
+- name: Bondery
+  repo: usebondery/bondery
+  groups:
+  - releases-bondery
+  app_reference: bondery
+  include_prereleases: false
+- name: Codetta
+  repo: gavndev/codetta
+  groups:
+  - releases-codetta
+  app_reference: codetta
+  include_prereleases: false
+- name: Couchwave
+  repo: hoyle95/couchwave
+  groups:
+  - releases-couchwave
+  app_reference: couchwave
+  include_prereleases: false
+- name: form.md
+  repo: nodemode-dev/form.md
+  groups:
+  - releases-form-md
+  app_reference: form-md
+  include_prereleases: false
+- name: h6082
+  repo: manihindrich/h6082
+  groups:
+  - releases-h6082
+  app_reference: h6082
+  include_prereleases: false
+- name: Ianua
+  repo: ianuaidp/ianua
+  groups:
+  - releases-ianua
+  app_reference: ianua
+  include_prereleases: false
+- name: Inbuxa
+  repo: inbuxa/inbuxa-server
+  groups:
+  - releases-inbuxa
+  app_reference: inbuxa
+  include_prereleases: false
+- name: Library Doctor
+  repo: spikey1965/library-doctor
+  groups:
+  - releases-library-doctor
+  app_reference: library-doctor
+  include_prereleases: false
+- name: Minecraft Server Manager
+  repo: anefzaoui/minecraft-server-manager
+  groups:
+  - releases-minecraft-server-manager
+  app_reference: minecraft-server-manager
+  include_prereleases: false
+- name: mish
+  repo: roobyx/mish
+  groups:
+  - releases-mish
+  app_reference: mish
+  include_prereleases: false
+- name: Natel
+  repo: kewindousse/natel
+  groups:
+  - releases-natel
+  app_reference: natel
+  include_prereleases: false
+- name: OdoDash
+  repo: moshiur-hridoy/ododash
+  groups:
+  - releases-ododash
+  app_reference: ododash
+  include_prereleases: false
+- name: ph-intercept
+  repo: m00grin/ph-intercept
+  groups:
+  - releases-ph-intercept
+  app_reference: ph-intercept
+  include_prereleases: false
+- name: Placard
+  repo: placard-app/core
+  groups:
+  - releases-placard
+  app_reference: placard
+  include_prereleases: false
+- name: Playroom
+  repo: hexguardsec/playroom-selfhosted
+  groups:
+  - releases-playroom
+  app_reference: playroom
+  include_prereleases: false
+- name: Postfalcon
+  repo: postfalcon/postfalcon
+  groups:
+  - releases-postfalcon
+  app_reference: postfalcon
+  include_prereleases: false
+- name: ReleaseWatcher
+  repo: rozumek29/releasewatcher
+  groups:
+  - releases-releasewatcher
+  app_reference: releasewatcher
+  include_prereleases: false
+- name: Soliloquy
+  repo: skorokithakis/soliloquy
+  groups:
+  - releases-soliloquy
+  app_reference: soliloquy
+  include_prereleases: false
+- name: Torsher
+  repo: torsher-app/torsher
+  groups:
+  - releases-torsher
+  app_reference: torsher
+  include_prereleases: false
+- name: favicons.page
+  repo: peleda-app/favicons
+  groups:
+  - releases-favicons-page
+  app_reference: favicons-page
+  include_prereleases: false
+- name: Flyprint
+  repo: billpwchan/flyprint
+  groups:
+  - releases-flyprint
+  app_reference: flyprint
+  include_prereleases: false
+- name: LORE
+  repo: jatin-roopchandani/lore
+  groups:
+  - releases-lore
+  app_reference: lore
+  include_prereleases: false
+- name: Minnelux
+  repo: ricardocabral/minnelux
+  groups:
+  - releases-minnelux
+  app_reference: minnelux
+  include_prereleases: false
+- name: OpenCaptions
+  repo: leogaudin/opencaptions
+  groups:
+  - releases-opencaptions
+  app_reference: opencaptions
+  include_prereleases: false
+- name: PlateShelf
+  repo: schnuecks/plateshelf
+  groups:
+  - releases-plateshelf
+  app_reference: plateshelf
+  include_prereleases: false
+- name: Pley
+  repo: pley-media-server/pley
+  groups:
+  - releases-pley
+  app_reference: pley
+  include_prereleases: false
+- name: Roost
+  repo: msrbuilds/roost
+  groups:
+  - releases-roost
+  app_reference: roost
+  include_prereleases: false
+- name: Simple Photo Gallery
+  repo: simplephotogallery/core
+  groups:
+  - releases-simple-photo-gallery
+  app_reference: simple-photo-gallery
+  include_prereleases: false
+- name: Staaash
+  repo: itsmeares/staaash
+  groups:
+  - releases-staaash
+  app_reference: staaash
+  include_prereleases: false
+- name: Starboard
+  repo: themightytrex/starboard
+  groups:
+  - releases-starboard
+  app_reference: starboard
+  include_prereleases: false
+- name: Typestash
+  repo: jatinkrmalik/typestash
+  groups:
+  - releases-typestash
+  app_reference: typestash
+  include_prereleases: false
+- name: WhatsApp Backup Tools
+  repo: auanasgheps/whatsapp-backup-tools
+  groups:
+  - releases-whatsapp-backup-tools
+  app_reference: whatsapp-backup-tools
+  include_prereleases: false
+- name: Wikindie
+  repo: dexgamedev/wikindie
+  groups:
+  - releases-wikindie
+  app_reference: wikindie
+  include_prereleases: false
+- name: Amurex
+  repo: thepersonalaicompany/amurex
+  groups:
+  - releases-amurex
+  app_reference: amurex
+  include_prereleases: false
+- name: Bookmark Manager
+  repo: da-vinci-noob/bookmark-manager
+  groups:
+  - releases-bookmark-manager
+  app_reference: bookmark-manager
+  include_prereleases: false
+- name: FlareSync
+  repo: battermanz/flaresync
+  groups:
+  - releases-flaresync
+  app_reference: flaresync
+  include_prereleases: false
+- name: Jellyfin Featured Content Bar
+  repo: tedhinklater/jellyfin-featured-content-bar
+  groups:
+  - releases-jellyfin-featured-cont-1bd2
+  app_reference: jellyfin-featured-content-bar
+  include_prereleases: false
+- name: JP-DIT
+  repo: elmeunick9/jp-dit
+  groups:
+  - releases-jp-dit
+  app_reference: jp-dit
+  include_prereleases: false
+- name: lurker
+  repo: oppiliappan/lurker
+  groups:
+  - releases-lurker
+  app_reference: lurker
+  include_prereleases: false
+- name: Reubah
+  repo: dendianugerah/reubah
+  groups:
+  - releases-reubah
+  app_reference: reubah
+  include_prereleases: false
+- name: runr.sh
+  repo: theemeryverse/runr.sh
+  groups:
+  - releases-runr-sh
+  app_reference: runr-sh
+  include_prereleases: false
+- name: Astroluma
+  repo: sanjeet990/astroluma
+  groups:
+  - releases-astroluma
+  app_reference: astroluma
+  include_prereleases: false
+- name: Biblioteca
+  repo: biblioverse/biblioteca
+  groups:
+  - releases-biblioteca
+  app_reference: biblioteca
+  include_prereleases: false
+- name: Fast Music Remover
+  repo: omeryusufyagci/fast-music-remover
+  groups:
+  - releases-fast-music-remover
+  app_reference: fast-music-remover
+  include_prereleases: false
+- name: Infinite OS
+  repo: goinfinite/os
+  groups:
+  - releases-infinite-os
+  app_reference: infinite-os
+  include_prereleases: false
+- name: PaperPiAI
+  repo: dylski/paperpiai
+  groups:
+  - releases-paperpiai
+  app_reference: paperpiai
+  include_prereleases: false
+- name: QuestLog
+  repo: hussaino03/questlog
+  groups:
+  - releases-questlog
+  app_reference: questlog
+  include_prereleases: false
+- name: RabbitScount
+  repo: ralve-org/rabbitscout
+  groups:
+  - releases-rabbitscount
+  app_reference: rabbitscount
+  include_prereleases: false
+- name: Rate My Ride
+  repo: d3v0ps-cloud/ratemyride
+  groups:
+  - releases-rate-my-ride
+  app_reference: rate-my-ride
+  include_prereleases: false
+- name: Soularr
+  repo: mrusse/soularr
+  groups:
+  - releases-soularr
+  app_reference: soularr
+  include_prereleases: false
+- name: Auto-VPN
+  repo: g1ibby/auto-vpn
+  groups:
+  - releases-auto-vpn
+  app_reference: auto-vpn
+  include_prereleases: false
+- name: CityBot2
+  repo: ericrosenberg1/citybot2
+  groups:
+  - releases-citybot2
+  app_reference: citybot2
+  include_prereleases: false
+- name: Dynamic Notification System
+  repo: zrougamed/dynamic-notification-system
+  groups:
+  - releases-dynamic-notification-system
+  app_reference: dynamic-notification-system
+  include_prereleases: false
+- name: DynamiX
+  repo: theimaginear/dynamix
+  groups:
+  - releases-dynamix
+  app_reference: dynamix
+  include_prereleases: false
+- name: Gift Goose
+  repo: sewera/gift-goose
+  groups:
+  - releases-gift-goose
+  app_reference: gift-goose
+  include_prereleases: false
+- name: GitHub Stars Semantic Search
+  repo: luisreinoso/github-stars-semantic-search
+  groups:
+  - releases-github-stars-semantic-9e3f
+  app_reference: github-stars-semantic-search
+  include_prereleases: false
+- name: Hanabira
+  repo: tristcoil/hanabira.org
+  groups:
+  - releases-hanabira
+  app_reference: hanabira
+  include_prereleases: false
+- name: IoT Watering System
+  repo: barqawiz/iot_watering_system
+  groups:
+  - releases-iot-watering-system
+  app_reference: iot-watering-system
+  include_prereleases: false
+- name: Local Content Share
+  repo: tanq16/local-content-share
+  groups:
+  - releases-local-content-share
+  app_reference: local-content-share
+  include_prereleases: false
+- name: Mealie Extension
+  repo: sean-on-git/mealie-extension
+  groups:
+  - releases-mealie-extension
+  app_reference: mealie-extension
+  include_prereleases: false
+- name: Notificox
+  repo: notificohq/notifico
+  groups:
+  - releases-notificox
+  app_reference: notificox
+  include_prereleases: false
+- name: PipeGate
+  repo: janbjorge/pipegate
+  groups:
+  - releases-pipegate
+  app_reference: pipegate
+  include_prereleases: false
+- name: PortsInfo
+  repo: mfat/ports-info
+  groups:
+  - releases-portsinfo
+  app_reference: portsinfo
+  include_prereleases: false
+- name: Server Manager
+  repo: jaypyles/dashboard
+  groups:
+  - releases-server-manager
+  app_reference: server-manager
+  include_prereleases: false
+- name: Testflight Watcher
+  repo: maximiliangt500/testflight-watcher
+  groups:
+  - releases-testflight-watcher
+  app_reference: testflight-watcher
+  include_prereleases: false
+- name: Trakt Year in Review
+  repo: navilg/trakt-year-in-review
+  groups:
+  - releases-trakt-year-in-review
+  app_reference: trakt-year-in-review
+  include_prereleases: false
+- name: Call-Me
+  repo: miroslavpejic85/call-me
+  groups:
+  - releases-call-me
+  app_reference: call-me
+  include_prereleases: false
+- name: epub-tts
+  repo: rafael1mc/epub-tts
+  groups:
+  - releases-epub-tts
+  app_reference: epub-tts
+  include_prereleases: false
+- name: Hassarr
+  repo: tegridytate/hassarr
+  groups:
+  - releases-hassarr
+  app_reference: hassarr
+  include_prereleases: false
+- name: Isley
+  repo: dwot/isley
+  groups:
+  - releases-isley
+  app_reference: isley
+  include_prereleases: false
+- name: Media-Maid
+  repo: jaysea20/media-maid
+  groups:
+  - releases-media-maid
+  app_reference: media-maid
+  include_prereleases: false
+- name: NetLock RMM
+  repo: 0x101-cyber-security/netlock-rmm
+  groups:
+  - releases-netlock-rmm
+  app_reference: netlock-rmm
+  include_prereleases: false
+- name: Receipt Harvester
+  repo: sgtwtf/receiptharvester
+  groups:
+  - releases-receipt-harvester
+  app_reference: receipt-harvester
+  include_prereleases: false
+- name: SealNotes
+  repo: harshsbhat/sealnotes
+  groups:
+  - releases-sealnotes
+  app_reference: sealnotes
+  include_prereleases: false
+- name: SimpleDash
+  repo: securemindorg/simpledash
+  groups:
+  - releases-simpledash
+  app_reference: simpledash
+  include_prereleases: false
+- name: Telegram Files
+  repo: jarvis2f/telegram-files
+  groups:
+  - releases-telegram-files
+  app_reference: telegram-files
+  include_prereleases: false
+- name: ARK
+  repo: zerschranzer/linux-asa-server-manager
+  groups:
+  - releases-ark
+  app_reference: ark
+  include_prereleases: false
+- name: qbt-resumer
+  repo: sonaryr/qbt-resumer
+  groups:
+  - releases-qbt-resumer
+  app_reference: qbt-resumer
+  include_prereleases: false
+- name: Quantum
+  repo: rodyherrera/quantum
+  groups:
+  - releases-quantum
+  app_reference: quantum
+  include_prereleases: false
+- name: RosterHash
+  repo: codeberg.org/edfig/rosterhash
+  groups:
+  - releases-rosterhash
+  app_reference: rosterhash
+  include_prereleases: false
+- name: Chorizard
+  repo: codeberg.org/tony4dev/chorizard
+  groups:
+  - releases-chorizard
+  app_reference: chorizard
+  include_prereleases: false
+- name: InfraCanvas
+  repo: bytestrix/infracanvas
+  groups:
+  - releases-infracanvas
+  app_reference: infracanvas
+  include_prereleases: false
+- name: lifeGLANCE
+  repo: krelltunez/lifeglance
+  groups:
+  - releases-lifeglance
+  app_reference: lifeglance
+  include_prereleases: false
+- name: Lyftr
+  repo: cawlumm/lyftr
+  groups:
+  - releases-lyftr
+  app_reference: lyftr
+  include_prereleases: false
+- name: Mainplate
+  repo: flaggz/mainplate
+  groups:
+  - releases-mainplate
+  app_reference: mainplate
+  include_prereleases: false
+- name: Nodyx
+  repo: pokled/nodyx
+  groups:
+  - releases-nodyx
+  app_reference: nodyx
+  include_prereleases: false
+- name: Omnibus
+  repo: hankscafe/omnibus
+  groups:
+  - releases-omnibus
+  app_reference: omnibus
+  include_prereleases: false
+- name: Sintoniza
+  repo: manualdousuario/sintoniza
+  groups:
+  - releases-sintoniza
+  app_reference: sintoniza
+  include_prereleases: false
+- name: TravStats
+  repo: abrechen2/travstats
+  groups:
+  - releases-travstats
+  app_reference: travstats
+  include_prereleases: false
+- name: Wardrowbe
+  repo: anyesh/wardrowbe
+  groups:
+  - releases-wardrowbe
+  app_reference: wardrowbe
+  include_prereleases: false
+- name: Arkeep
+  repo: arkeep-io/arkeep
+  groups:
+  - releases-arkeep
+  app_reference: arkeep
+  include_prereleases: false
+- name: Codexa
+  repo: thehijacker/codexa
+  groups:
+  - releases-codexa
+  app_reference: codexa
+  include_prereleases: false
+- name: CoupleCards
+  repo: qiaeru/couplecards
+  groups:
+  - releases-couplecards
+  app_reference: couplecards
+  include_prereleases: false
+- name: Galley
+  repo: a-rbsn/galley
+  groups:
+  - releases-galley
+  app_reference: galley
+  include_prereleases: false
+- name: Hostiqo
+  repo: hymns/hostiqo
+  groups:
+  - releases-hostiqo
+  app_reference: hostiqo
+  include_prereleases: false
+- name: Hound
+  repo: hound-media-server/hound
+  groups:
+  - releases-hound
+  app_reference: hound
+  include_prereleases: false
+- name: LocaLetter
+  repo: koknidevloper/localetter
+  groups:
+  - releases-localetter
+  app_reference: localetter
+  include_prereleases: false
+- name: Matcha
+  repo: floatpane/matcha
+  groups:
+  - releases-matcha
+  app_reference: matcha
+  include_prereleases: false
+- name: ScreenTinker
+  repo: screentinker/screentinker
+  groups:
+  - releases-screentinker
+  app_reference: screentinker
+  include_prereleases: false
+- name: Sharely
+  repo: christianoooooo/sharely
+  groups:
+  - releases-sharely
+  app_reference: sharely
+  include_prereleases: false
+- name: StashCast
+  repo: jonocodes/stashcast
+  groups:
+  - releases-stashcast
+  app_reference: stashcast
+  include_prereleases: false
+- name: Sympli RSS Fusion
+  repo: greeneffect/sympli-rss-fusion
+  groups:
+  - releases-sympli-rss-fusion
+  app_reference: sympli-rss-fusion
+  include_prereleases: false
+- name: AppShots
+  repo: oyeolamilekan/appshots
+  groups:
+  - releases-appshots
+  app_reference: appshots
+  include_prereleases: false
+- name: CatalogIT
+  repo: jonymaster/catalogit
+  groups:
+  - releases-catalogit
+  app_reference: catalogit
+  include_prereleases: false
+- name: Compote
+  repo: aicrafted/compote
+  groups:
+  - releases-compote
+  app_reference: compote
+  include_prereleases: false
+- name: Email Signature Generator
+  repo: clarkemedia/email-signature-generator
+  groups:
+  - releases-email-signature-generator
+  app_reference: email-signature-generator
+  include_prereleases: false
+- name: EverShelf
+  repo: dadaloop82/evershelf
+  groups:
+  - releases-evershelf
+  app_reference: evershelf
+  include_prereleases: false
+- name: FamilyNido
+  repo: pablitofernandez/familynido
+  groups:
+  - releases-familynido
+  app_reference: familynido
+  include_prereleases: false
+- name: Solyto
+  repo: solyto/solyto
+  groups:
+  - releases-solyto
+  app_reference: solyto
+  include_prereleases: false
+- name: TrailKeepr
+  repo: theofabien/trailkeepr
+  groups:
+  - releases-trailkeepr
+  app_reference: trailkeepr
+  include_prereleases: false
+- name: UnTube
+  repo: tomfriart/untube
+  groups:
+  - releases-untube
+  app_reference: untube
+  include_prereleases: false
+- name: VolumeVault
+  repo: darkdragon14/volumevault
+  groups:
+  - releases-volumevault
+  app_reference: volumevault
+  include_prereleases: false
+- name: AvoCook
+  repo: logarex/avocook
+  groups:
+  - releases-avocook
+  app_reference: avocook
+  include_prereleases: false
+- name: BookOrbit
+  repo: bookorbit/bookorbit
+  groups:
+  - releases-bookorbit
+  app_reference: bookorbit
+  include_prereleases: false
+- name: Caddy Proxy Manager
+  repo: tomaszmek/cpm
+  groups:
+  - releases-caddy-proxy-manager
+  app_reference: caddy-proxy-manager
+  include_prereleases: false
+- name: CondenseIt
+  repo: wildlifechorus/condenseit
+  groups:
+  - releases-condenseit
+  app_reference: condenseit
+  include_prereleases: false
+- name: Dawarich Atlas
+  repo: dawarich-app/atlas
+  groups:
+  - releases-dawarich-atlas
+  app_reference: dawarich-atlas
+  include_prereleases: false
+- name: FormTo
+  repo: lumizone/formto
+  groups:
+  - releases-formto
+  app_reference: formto
+  include_prereleases: false
+- name: Gatekeeper HA
+  repo: rusty4444/gatekeeper-ha
+  groups:
+  - releases-gatekeeper-ha
+  app_reference: gatekeeper-ha
+  include_prereleases: false
+- name: Gisia
+  repo: gisiahq/gisia
+  groups:
+  - releases-gisia
+  app_reference: gisia
+  include_prereleases: false
+- name: Lumina Finance
+  repo: lumina-finance/lumina-finance
+  groups:
+  - releases-lumina-finance
+  app_reference: lumina-finance
+  include_prereleases: false
+- name: Mealie Planner
+  repo: hawkinslabdev/mealie-planner
+  groups:
+  - releases-mealie-planner
+  app_reference: mealie-planner
+  include_prereleases: false
+- name: MissedRun
+  repo: missedrun/missedrun-selfhosted
+  groups:
+  - releases-missedrun
+  app_reference: missedrun
+  include_prereleases: false
+- name: Replibook
+  repo: alexrosbach/replibook
+  groups:
+  - releases-replibook
+  app_reference: replibook
+  include_prereleases: false
+- name: Stationarr
+  repo: rroy676/stationarr
+  groups:
+  - releases-stationarr
+  app_reference: stationarr
+  include_prereleases: false
+- name: Tower Dashboard
+  repo: brettkinny/tower-dashboard
+  groups:
+  - releases-tower-dashboard
+  app_reference: tower-dashboard
+  include_prereleases: false
+- name: Unwatched
+  repo: nrcom/unwatched
+  groups:
+  - releases-unwatched
+  app_reference: unwatched
+  include_prereleases: false
+- name: Linearr
+  repo: gillberg1111/linearr
+  groups:
+  - releases-linearr
+  app_reference: linearr
+  include_prereleases: false
+- name: SayNoMore
+  repo: leproide/saynomore
+  groups:
+  - releases-saynomore
+  app_reference: saynomore
+  include_prereleases: false
+- name: Skiff
+  repo: priyanshu-1622/skiff
+  groups:
+  - releases-skiff
+  app_reference: skiff
+  include_prereleases: false
+- name: Slopsoil
+  repo: dev-topsoil/slopsoil
+  groups:
+  - releases-slopsoil
+  app_reference: slopsoil
+  include_prereleases: false
+- name: Trevi
+  repo: dan6erbond/trevi
+  groups:
+  - releases-trevi
+  app_reference: trevi
+  include_prereleases: false
+- name: TryPost
+  repo: trypostit/trypost
+  groups:
+  - releases-trypost
+  app_reference: trypost
+  include_prereleases: false
+- name: Athenaeum
+  repo: bothari/athenaeum
+  groups:
+  - releases-athenaeum
+  app_reference: athenaeum
+  include_prereleases: false
+- name: Better-PaaS
+  repo: sumon-ohid/better-paas
+  groups:
+  - releases-better-paas
+  app_reference: better-paas
+  include_prereleases: false
+- name: Billa-Gates
+  repo: yash91sharma/billa-gates
+  groups:
+  - releases-billa-gates
+  app_reference: billa-gates
+  include_prereleases: false
+- name: PikoCI
+  repo: pikoci/pikoci
+  groups:
+  - releases-pikoci
+  app_reference: pikoci
+  include_prereleases: false
+- name: Reeve
+  repo: joshuashunk/reeve
+  groups:
+  - releases-reeve
+  app_reference: reeve
+  include_prereleases: false
+- name: RefearnApp
+  repo: zak123dsfdf/refearnapp
+  groups:
+  - releases-refearnapp
+  app_reference: refearnapp
+  include_prereleases: false
+- name: Bloom
+  repo: jpizquierdo/bloom
+  groups:
+  - releases-bloom
+  app_reference: bloom
+  include_prereleases: false
+- name: Cairn
+  repo: morgankryze/cairn
+  groups:
+  - releases-cairn
+  app_reference: cairn
+  include_prereleases: false
+- name: Car Costs
+  repo: colfin22/car-costs
+  groups:
+  - releases-car-costs
+  app_reference: car-costs
+  include_prereleases: false
+- name: Foyer
+  repo: shuricksumy/foyer
+  groups:
+  - releases-foyer
+  app_reference: foyer
+  include_prereleases: false
+- name: HyCanvas
+  repo: hyscaler/hycanvas
+  groups:
+  - releases-hycanvas
+  app_reference: hycanvas
+  include_prereleases: false
+- name: Kherad
+  repo: mohammadmaso/kherad
+  groups:
+  - releases-kherad
+  app_reference: kherad
+  include_prereleases: false
+- name: Podspine
+  repo: schubydoo/podspine
+  groups:
+  - releases-podspine
+  app_reference: podspine
+  include_prereleases: false
+- name: ShelfDroid
+  repo: 100nandoo/shelfdroid
+  groups:
+  - releases-shelfdroid
+  app_reference: shelfdroid
+  include_prereleases: false
+- name: Selfstack
+  repo: larsbeckdev/selfstack
+  groups:
+  - releases-selfstack
+  app_reference: selfstack
+  include_prereleases: false
+- name: Wilik
+  repo: joostvanopdorp/wilik
+  groups:
+  - releases-wilik
+  app_reference: wilik
+  include_prereleases: false
+- name: Bisibility
+  repo: corgicorner/bisibility
+  groups:
+  - releases-bisibility
+  app_reference: bisibility
+  include_prereleases: false
+- name: elm.chat
+  repo: shawnbure/elm-chat
+  groups:
+  - releases-elm-chat
+  app_reference: elm-chat
+  include_prereleases: false
+- name: Halcyon Video
+  repo: halcyon-video/halcyon-video
+  groups:
+  - releases-halcyon-video
+  app_reference: halcyon-video
+  include_prereleases: false
+- name: JellyDash
+  repo: themartz90/jellydash
+  groups:
+  - releases-jellydash
+  app_reference: jellydash
+  include_prereleases: false
+- name: joe-links
+  repo: joestump/joe-links
+  groups:
+  - releases-joe-links
+  app_reference: joe-links
+  include_prereleases: false
+- name: MarpCollab
+  repo: alex289/marp-collab
+  groups:
+  - releases-marpcollab
+  app_reference: marpcollab
+  include_prereleases: false
+- name: n-dashboard
+  repo: devapro/n-dashboard
+  groups:
+  - releases-n-dashboard
+  app_reference: n-dashboard
+  include_prereleases: false
+- name: nextDash
+  repo: jordibrouwer/nextdash
+  groups:
+  - releases-nextdash
+  app_reference: nextdash
+  include_prereleases: false
+- name: Pronto
+  repo: sgrappelli/pronto
+  groups:
+  - releases-pronto
+  app_reference: pronto
+  include_prereleases: false
+- name: qbit-ops
+  repo: lecoqq/qbit-ops
+  groups:
+  - releases-qbit-ops
+  app_reference: qbit-ops
+  include_prereleases: false
+- name: qnop
+  repo: qnophq/qnop
+  groups:
+  - releases-qnop
+  app_reference: qnop
+  include_prereleases: false
+- name: JumpKey
+  repo: desirevolution/jump-key
+  groups:
+  - releases-jumpkey
+  app_reference: jumpkey
+  include_prereleases: false
+- name: n8meter
+  repo: bekkooazar/n8meter
+  groups:
+  - releases-n8meter
+  app_reference: n8meter
+  include_prereleases: false
+- name: FeedLog
+  repo: linkcraftstudio/feedlog
+  groups:
+  - releases-feedlog
+  app_reference: feedlog
+  include_prereleases: false
+- name: Fermata
+  repo: sirged/fermata
+  groups:
+  - releases-fermata
+  app_reference: fermata
+  include_prereleases: false
+- name: HAProxy Cluster Manager
+  repo: avandeputte/haproxy-manager
+  groups:
+  - releases-haproxy-cluster-manager
+  app_reference: haproxy-cluster-manager
+  include_prereleases: false
+- name: LokalBoards
+  repo: florian-strasser/lokalboards
+  groups:
+  - releases-lokalboards
+  app_reference: lokalboards
+  include_prereleases: false
+- name: Musicload
+  repo: kingdaniel4747/musicload
+  groups:
+  - releases-musicload
+  app_reference: musicload
+  include_prereleases: false
+- name: ScratchPad
+  repo: nwoodsman/scratchpad
+  groups:
+  - releases-scratchpad
+  app_reference: scratchpad
+  include_prereleases: false
+- name: Zoneless
+  repo: zonelessdev/zoneless
+  groups:
+  - releases-zoneless
+  app_reference: zoneless
+  include_prereleases: false
+- name: Airwave
+  repo: quixomatic/airwave
+  groups:
+  - releases-airwave-quixomatic
+  app_reference: airwave-quixomatic
+  include_prereleases: false
+- name: altero
+  repo: eseifert/altero
+  groups:
+  - releases-altero
+  app_reference: altero
+  include_prereleases: false
+- name: Billy
+  repo: robin994/billy
+  groups:
+  - releases-billy
+  app_reference: billy
+  include_prereleases: false
+- name: Lantern
+  repo: manasvinyadav/lantern
+  groups:
+  - releases-lantern-manasvinyadav
+  app_reference: lantern-manasvinyadav
+  include_prereleases: false
+- name: MTL Explorer
+  repo: mindalyze-com/mtl-explorer
+  groups:
+  - releases-mtl-explorer
+  app_reference: mtl-explorer
+  include_prereleases: false
+- name: Pretty Please Print
+  repo: danileau/prettypleaseprint
+  groups:
+  - releases-pretty-please-print
+  app_reference: pretty-please-print
+  include_prereleases: false
+- name: Proval
+  repo: seoes/proval
+  groups:
+  - releases-proval
+  app_reference: proval
+  include_prereleases: false
+- name: Star-BookOrbit
+  repo: star-trowa/starbookorbit
+  groups:
+  - releases-star-bookorbit
+  app_reference: star-bookorbit
+  include_prereleases: false
+- name: Tally
+  repo: spillebulle/tally
+  groups:
+  - releases-tally
+  app_reference: tally
+  include_prereleases: false
+- name: TexLite
+  repo: swufe-db-group/texlite
+  groups:
+  - releases-texlite
+  app_reference: texlite
+  include_prereleases: false
+- name: Unback
+  repo: davidebriscese/unback
+  groups:
+  - releases-unback
+  app_reference: unback
+  include_prereleases: false
+- name: AccessFlow
+  repo: pantanet96/accessflow
+  groups:
+  - releases-accessflow
+  app_reference: accessflow
+  include_prereleases: false
+- name: Bookhoarder
+  repo: bookhoard/bookhoarder
+  groups:
+  - releases-bookhoarder
+  app_reference: bookhoarder
+  include_prereleases: false
+- name: Syncle
+  repo: osmanahmadxai/syncle
+  groups:
+  - releases-syncle
+  app_reference: syncle
+  include_prereleases: false
+- name: Timeline
+  repo: besstiolle/timeline
+  groups:
+  - releases-timeline
+  app_reference: timeline
+  include_prereleases: false
+- name: Attic
+  repo: lmmendes/attic
+  groups:
+  - releases-attic
+  app_reference: attic
+  include_prereleases: false
+- name: Ferry
+  repo: max1874/ferry
+  groups:
+  - releases-ferry
+  app_reference: ferry
+  include_prereleases: false
+- name: Free Games Claimer
+  repo: p-adamiec/free-games-claimer-remaster
+  groups:
+  - releases-free-games-claimer
+  app_reference: free-games-claimer
+  include_prereleases: false
+- name: Gigboy
+  repo: blindpassasjer/gigboy
+  groups:
+  - releases-gigboy
+  app_reference: gigboy
+  include_prereleases: false
+- name: Homedex
+  repo: harshshah0203/homedex
+  groups:
+  - releases-homedex
+  app_reference: homedex
+  include_prereleases: false
+- name: Peanut Split
+  repo: peanutprotocol/peanutsplit
+  groups:
+  - releases-peanut-split
+  app_reference: peanut-split
+  include_prereleases: false
+- name: Pipe Bomb
+  repo: pipe-bomb/server
+  groups:
+  - releases-pipe-bomb
+  app_reference: pipe-bomb
+  include_prereleases: false
+- name: Libre Wedding Planner
+  repo: codeberg.org/libreweddingplanner/libre-wedding-planner-backend
+  groups:
+  - releases-libre-wedding-planner
+  app_reference: libre-wedding-planner
+  include_prereleases: false
+- name: Paperwise
+  repo: zellux/paperwise
+  groups:
+  - releases-paperwise
+  app_reference: paperwise
+  include_prereleases: false
+- name: Sense Hive
+  repo: 855princekumar/sense-hive
+  groups:
+  - releases-sense-hive
+  app_reference: sense-hive
+  include_prereleases: false
+- name: VCompose
+  repo: zbrave/vcompose
+  groups:
+  - releases-vcompose
+  app_reference: vcompose
+  include_prereleases: false
+- name: Absorb
+  repo: pounat/absorb
+  groups:
+  - releases-absorb
+  app_reference: absorb
+  include_prereleases: false
+- name: Discographic
+  repo: simonblancoe/discographic
+  groups:
+  - releases-discographic
+  app_reference: discographic
+  include_prereleases: false
+- name: EinVault
+  repo: davefatkin/einvault
+  groups:
+  - releases-einvault
+  app_reference: einvault
+  include_prereleases: false
+- name: Feedarium
+  repo: kodorama/feedarium
+  groups:
+  - releases-feedarium
+  app_reference: feedarium
+  include_prereleases: false
+- name: Invenicum
+  repo: lopiv2/invenicum
+  groups:
+  - releases-invenicum
+  app_reference: invenicum
+  include_prereleases: false
+- name: LanLens
+  repo: alexrosbach/lanlens
+  groups:
+  - releases-lanlens
+  app_reference: lanlens
+  include_prereleases: false
+- name: Obscura (Browser)
+  repo: h4ckf0r0day/obscura
+  groups:
+  - releases-obscura-browser
+  app_reference: obscura-browser
+  include_prereleases: false
+- name: Reclaimerr
+  repo: jessielw/reclaimerr
+  groups:
+  - releases-reclaimerr
+  app_reference: reclaimerr
+  include_prereleases: false
+- name: Reisenotiz
+  repo: mrmodest/reisenotiz
+  groups:
+  - releases-reisenotiz
+  app_reference: reisenotiz
+  include_prereleases: false
+- name: ShareTab
+  repo: sw-carlos-cristobal/sharetab
+  groups:
+  - releases-sharetab
+  app_reference: sharetab
+  include_prereleases: false
+- name: Blackbox
+  repo: maxjb-xyz/blackbox
+  groups:
+  - releases-blackbox
+  app_reference: blackbox
+  include_prereleases: false
+- name: Flightjar
+  repo: mrsuttonmann/flightjar
+  groups:
+  - releases-flightjar
+  app_reference: flightjar
+  include_prereleases: false
+- name: Fulgurite
+  repo: araneite/fulgurite
+  groups:
+  - releases-fulgurite
+  app_reference: fulgurite
+  include_prereleases: false
+- name: Garage UI
+  repo: noooste/garage-ui
+  groups:
+  - releases-garage-ui
+  app_reference: garage-ui
+  include_prereleases: false
+- name: GyroidVault
+  repo: teecodedev/gyroidvault
+  groups:
+  - releases-gyroidvault
+  app_reference: gyroidvault
+  include_prereleases: false
+- name: Homeio
+  repo: doctor-io/homeio
+  groups:
+  - releases-homeio
+  app_reference: homeio
+  include_prereleases: false
+- name: JellyCC
+  repo: parkejunior/jellycc-cli
+  groups:
+  - releases-jellycc
+  app_reference: jellycc
+  include_prereleases: false
+- name: MacroTrackr
+  repo: arogan178/macrotrackr
+  groups:
+  - releases-macrotrackr
+  app_reference: macrotrackr
+  include_prereleases: false
+- name: MotoMate
+  repo: hawkinslabdev/motomate
+  groups:
+  - releases-motomate
+  app_reference: motomate
+  include_prereleases: false
+- name: pia-tun
+  repo: x0lie/pia-tun
+  groups:
+  - releases-pia-tun
+  app_reference: pia-tun
+  include_prereleases: false
+- name: RedSignal
+  repo: ivucicev/redsignal
+  groups:
+  - releases-redsignal
+  app_reference: redsignal
+  include_prereleases: false
+- name: SMS Gateway
+  repo: mattboston/sms-gateway
+  groups:
+  - releases-sms-gateway
+  app_reference: sms-gateway
+  include_prereleases: false
+- name: BPM Tagger
+  repo: paulojf/bpm-tagger
+  groups:
+  - releases-bpm-tagger
+  app_reference: bpm-tagger
+  include_prereleases: false
+- name: ClipboardWire
+  repo: davefx/clipboardwire
+  groups:
+  - releases-clipboardwire
+  app_reference: clipboardwire
+  include_prereleases: false
+- name: Darkroom Log
+  repo: jaapjan14/darkroom-log
+  groups:
+  - releases-darkroom-log
+  app_reference: darkroom-log
+  include_prereleases: false
+- name: docker-updater
+  repo: liquidguru/docker-updater
+  groups:
+  - releases-docker-updater
+  app_reference: docker-updater
+  include_prereleases: false
+- name: Football Sweepstake
+  repo: vanalmsick/sweepstake
+  groups:
+  - releases-football-sweepstake
+  app_reference: football-sweepstake
+  include_prereleases: false
+- name: GigLedger
+  repo: cyber-dioxide/gigledger
+  groups:
+  - releases-gigledger
+  app_reference: gigledger
+  include_prereleases: false
+- name: H4W
+  repo: evert/h4w
+  groups:
+  - releases-h4w
+  app_reference: h4w
+  include_prereleases: false
+- name: Hush
+  repo: hushhq/hush
+  groups:
+  - releases-hush
+  app_reference: hush
+  include_prereleases: false
+- name: KellerLog
+  repo: krapfalat/kellerlog
+  groups:
+  - releases-kellerlog
+  app_reference: kellerlog
+  include_prereleases: false
+- name: BoxBox
+  repo: jr4dh3y/boxbox
+  groups:
+  - releases-boxbox
+  app_reference: boxbox
+  include_prereleases: false
+- name: Homelab Monitor
+  repo: sikamikanikobg/homelab-monitor
+  groups:
+  - releases-homelab-monitor
+  app_reference: homelab-monitor
+  include_prereleases: false
+- name: Labitat
+  repo: doomedramen/labitat
+  groups:
+  - releases-labitat
+  app_reference: labitat
+  include_prereleases: false
+- name: LibrisLog
+  repo: codebude/librislog
+  groups:
+  - releases-librislog
+  app_reference: librislog
+  include_prereleases: false
+- name: NoteControl
+  repo: slqdk/notecontrol
+  groups:
+  - releases-notecontrol
+  app_reference: notecontrol
+  include_prereleases: false
+- name: UltraViolet
+  repo: yakushstanislav/ultraviolet
+  groups:
+  - releases-ultraviolet
+  app_reference: ultraviolet
+  include_prereleases: false
+- name: Bock Media
+  repo: andystumpf/bock-media
+  groups:
+  - releases-bock-media
+  app_reference: bock-media
+  include_prereleases: false
+- name: freshdock
+  repo: turbootzz/freshdock
+  groups:
+  - releases-freshdock
+  app_reference: freshdock
+  include_prereleases: false
+- name: Immich Memories Notify
+  repo: ismaildakrory/immich-memories-notify
+  groups:
+  - releases-immich-memories-notify
+  app_reference: immich-memories-notify
+  include_prereleases: false
+- name: Knitting Library
+  repo: zeetlex/knitting-library
+  groups:
+  - releases-knitting-library
+  app_reference: knitting-library
+  include_prereleases: false
+- name: Lime
+  repo: sumanbasuli/lime
+  groups:
+  - releases-lime
+  app_reference: lime
+  include_prereleases: false
+- name: Liveboat
+  repo: exaroth/liveboat
+  groups:
+  - releases-liveboat
+  app_reference: liveboat
+  include_prereleases: false
+- name: Nimblist
+  repo: tmnrtn/nimblist-selfhost
+  groups:
+  - releases-nimblist
+  app_reference: nimblist
+  include_prereleases: false
+- name: Ratelog
+  repo: golmenero/ratelog
+  groups:
+  - releases-ratelog
+  app_reference: ratelog
+  include_prereleases: false
+- name: RemotePower
+  repo: tyxak/remotepower
+  groups:
+  - releases-remotepower
+  app_reference: remotepower
+  include_prereleases: false
+- name: Serect
+  repo: unix/secret
+  groups:
+  - releases-serect
+  app_reference: serect
+  include_prereleases: false
+- name: Servedash
+  repo: destinyjazz/servedash
+  groups:
+  - releases-servedash
+  app_reference: servedash
+  include_prereleases: false
+- name: Chimedeck
+  repo: chimedeck/chimedeck
+  groups:
+  - releases-chimedeck
+  app_reference: chimedeck
+  include_prereleases: false
+- name: ClovaLink
+  repo: clovalink/clovalink
+  groups:
+  - releases-clovalink
+  app_reference: clovalink
+  include_prereleases: false
+- name: Curator
+  repo: snippet-curator/curator
+  groups:
+  - releases-curator
+  app_reference: curator
+  include_prereleases: false
+- name: Databasement
+  repo: david-crty/databasement
+  groups:
+  - releases-databasement
+  app_reference: databasement
+  include_prereleases: false
+- name: Emby Telegram Notifier
+  repo: yoas1/emby-telegram-notifier-
+  groups:
+  - releases-emby-telegram-notifier
+  app_reference: emby-telegram-notifier
+  include_prereleases: false
+- name: ExpiryGuard
+  repo: sanjayselvaraj/expiryguard
+  groups:
+  - releases-expiryguard
+  app_reference: expiryguard
+  include_prereleases: false
+- name: Gotigram
+  repo: tiagura/gotigram
+  groups:
+  - releases-gotigram
+  app_reference: gotigram
+  include_prereleases: false
+- name: Hypermind
+  repo: lklynet/hypermind
+  groups:
+  - releases-hypermind
+  app_reference: hypermind
+  include_prereleases: false
+- name: Jellyfin Wireless Remote
+  repo: jnunez2301/jellyfin-wireless-remote
+  groups:
+  - releases-jellyfin-wireless-remote
+  app_reference: jellyfin-wireless-remote
+  include_prereleases: false
+- name: OpenWA
+  repo: rmyndharis/openwa
+  groups:
+  - releases-openwa
+  app_reference: openwa
+  include_prereleases: false
+- name: Photo Clean-Up
+  repo: amal97/photo-clean-up
+  groups:
+  - releases-photo-clean-up
+  app_reference: photo-clean-up
+  include_prereleases: false
+- name: Plumio
+  repo: albertasaftei/plumio
+  groups:
+  - releases-plumio
+  app_reference: plumio
+  include_prereleases: false
+- name: ReceiptHero
+  repo: smashah/receipthero-ng
+  groups:
+  - releases-receipthero
+  app_reference: receipthero
+  include_prereleases: false
+- name: ReMemory
+  repo: eljojo/rememory
+  groups:
+  - releases-rememory
+  app_reference: rememory
+  include_prereleases: false
+- name: Riffle
+  repo: sheshbabu/riffle
+  groups:
+  - releases-riffle
+  app_reference: riffle
+  include_prereleases: false
+- name: Shop Mode
+  repo: rochteja/shopmode
+  groups:
+  - releases-shop-mode
+  app_reference: shop-mode
+  include_prereleases: false
+- name: Simple Clip Uploader
+  repo: phazejeff/clip-upload-site
+  groups:
+  - releases-simple-clip-uploader
+  app_reference: simple-clip-uploader
+  include_prereleases: false
+- name: SimpleTrack
+  repo: poisonarp/simpletrack
+  groups:
+  - releases-simpletrack
+  app_reference: simpletrack
+  include_prereleases: false
+- name: SixPath
+  repo: deepblue597/sixpath
+  groups:
+  - releases-sixpath
+  app_reference: sixpath
+  include_prereleases: false
+- name: TrackWatch
+  repo: emlopezr/trackwatch
+  groups:
+  - releases-trackwatch
+  app_reference: trackwatch
+  include_prereleases: false
+- name: Veritas Kanban
+  repo: bradgroux/veritas-kanban
+  groups:
+  - releases-veritas-kanban
+  app_reference: veritas-kanban
+  include_prereleases: false
+- name: aMuTorrent
+  repo: got3nks/amutorrent
+  groups:
+  - releases-amutorrent
+  app_reference: amutorrent
+  include_prereleases: false
+- name: Backslash
+  repo: manan-santoki/backslash
+  groups:
+  - releases-backslash
+  app_reference: backslash
+  include_prereleases: false
+- name: Cute Magick
+  repo: pinkhairs/cutemagick
+  groups:
+  - releases-cute-magick
+  app_reference: cute-magick
+  include_prereleases: false
+- name: Dispatch
+  repo: nkasco/dispatchtodoapp
+  groups:
+  - releases-dispatch
+  app_reference: dispatch
+  include_prereleases: false
+- name: DoesTheDogWatchPlex
+  repo: justkorix/doesthedogwatchplex
+  groups:
+  - releases-doesthedogwatchplex
+  app_reference: doesthedogwatchplex
+  include_prereleases: false
+- name: drydock
+  repo: codeswhat/drydock
+  groups:
+  - releases-drydock
+  app_reference: drydock
+  include_prereleases: false
+- name: SoundTime
+  repo: ciccada-corp/soundtime
+  groups:
+  - releases-soundtime
+  app_reference: soundtime
+  include_prereleases: false
+- name: Stratum
+  repo: yedasavg/stratum
+  groups:
+  - releases-stratum
+  app_reference: stratum
+  include_prereleases: false
+- name: Transactions
+  repo: sufyan-motala/transactions
+  groups:
+  - releases-transactions
+  app_reference: transactions
+  include_prereleases: false
+- name: Aeterna
+  repo: alpyxn/aeterna
+  groups:
+  - releases-aeterna
+  app_reference: aeterna
+  include_prereleases: false
+- name: ArrMatey
+  repo: owenlejeune/arrmatey
+  groups:
+  - releases-arrmatey
+  app_reference: arrmatey
+  include_prereleases: false
+- name: Caderno
+  repo: jezzlucena/caderno
+  groups:
+  - releases-caderno
+  app_reference: caderno
+  include_prereleases: false
+- name: DOCSight
+  repo: itsdnns/docsight
+  groups:
+  - releases-docsight
+  app_reference: docsight
+  include_prereleases: false
+- name: Gluetun WebUI
+  repo: sir-scuzza/gluetun-webui
+  groups:
+  - releases-gluetun-webui
+  app_reference: gluetun-webui
+  include_prereleases: false
+- name: Gryt
+  repo: gryt-chat/gryt
+  groups:
+  - releases-gryt
+  app_reference: gryt
+  include_prereleases: false
+- name: HAPass
+  repo: rohithkadaveru/ha-pass
+  groups:
+  - releases-hapass
+  app_reference: hapass
+  include_prereleases: false
+- name: Instbyte
+  repo: mohitgauniyal/instbyte
+  groups:
+  - releases-instbyte
+  app_reference: instbyte
+  include_prereleases: false
+- name: Laterfeed
+  repo: orellazri/laterfeed
+  groups:
+  - releases-laterfeed
+  app_reference: laterfeed
+  include_prereleases: false
+- name: Leet Container Dashboard
+  repo: swindex/leet-container-dashboard
+  groups:
+  - releases-leet-container-dashboard
+  app_reference: leet-container-dashboard
+  include_prereleases: false
+- name: Linux Update Dashboard
+  repo: theduffman85/linux-update-dashboard
+  groups:
+  - releases-linux-update-dashboard
+  app_reference: linux-update-dashboard
+  include_prereleases: false
+- name: Homebranch
+  repo: oghamark/homebranch
+  groups:
+  - releases-homebranch
+  app_reference: homebranch
+  include_prereleases: false
+- name: moneystill
+  repo: krisauseu/moneystill
+  groups:
+  - releases-moneystill
+  app_reference: moneystill
+  include_prereleases: false
+- name: Nodebyte
+  repo: dot-billy/nodebyte
+  groups:
+  - releases-nodebyte
+  app_reference: nodebyte
+  include_prereleases: false
+- name: Omni
+  repo: getomnico/omni
+  groups:
+  - releases-omni
+  app_reference: omni
+  include_prereleases: false
+- name: PVE NoteBuddy
+  repo: jangajones/pve-notebuddy
+  groups:
+  - releases-pve-notebuddy
+  app_reference: pve-notebuddy
+  include_prereleases: false
+- name: Sunwet
+  repo: andrewbaxter/sunwet
+  groups:
+  - releases-sunwet
+  app_reference: sunwet
+  include_prereleases: false
+- name: TABlog
+  repo: tropical-algae/tablog
+  groups:
+  - releases-tablog
+  app_reference: tablog
+  include_prereleases: false
+- name: yoink
+  repo: flyinpancake/yoink
+  groups:
+  - releases-yoink
+  app_reference: yoink
+  include_prereleases: false
+- name: Catalogrr
+  repo: texx2818/catalogrr
+  groups:
+  - releases-catalogrr
+  app_reference: catalogrr
+  include_prereleases: false
+- name: Immich Upload Optimizer
+  repo: miguelangel-nubla/immich-upload-optimizer
+  groups:
+  - releases-immich-upload-optimizer
+  app_reference: immich-upload-optimizer
+  include_prereleases: false
+- name: Kubestatus
+  repo: soub4i/kubestatus-operator
+  groups:
+  - releases-kubestatus
+  app_reference: kubestatus
+  include_prereleases: false
+- name: LitKeeper
+  repo: redwoodstory/litkeeper
+  groups:
+  - releases-litkeeper
+  app_reference: litkeeper
+  include_prereleases: false
+- name: Nimletter
+  repo: thomastjdev/nimletter
+  groups:
+  - releases-nimletter
+  app_reference: nimletter
+  include_prereleases: false
+- name: Rain.Wave Discord Bot
+  repo: clockwinder/rainwavediscordbot
+  groups:
+  - releases-rain-wave-discord-bot
+  app_reference: rain-wave-discord-bot
+  include_prereleases: false
+- name: SaveHere
+  repo: gudarzi/savehere
+  groups:
+  - releases-savehere
+  app_reference: savehere
+  include_prereleases: false
+- name: SimpleLink
+  repo: waveringana/simplelink
+  groups:
+  - releases-simplelink
+  app_reference: simplelink
+  include_prereleases: false
+- name: Subsyncarr
+  repo: johnpc/subsyncarr
+  groups:
+  - releases-subsyncarr
+  app_reference: subsyncarr
+  include_prereleases: false
+- name: TubeTube
+  repo: mattblackonly/tubetube
+  groups:
+  - releases-tubetube
+  app_reference: tubetube
+  include_prereleases: false
+- name: VFD
+  repo: kiinami/vfd
+  groups:
+  - releases-vfd
+  app_reference: vfd
+  include_prereleases: false
+- name: APT Repository Previewer
+  repo: heymeco/webapt
+  groups:
+  - releases-apt-repository-previewer
+  app_reference: apt-repository-previewer
+  include_prereleases: false
+- name: Auntie PDF
+  repo: btahir/auntie-pdf
+  groups:
+  - releases-auntie-pdf
+  app_reference: auntie-pdf
+  include_prereleases: false
+- name: Calibre-Web Companion
+  repo: doen1el/calibre-web-companion
+  groups:
+  - releases-calibre-web-companion
+  app_reference: calibre-web-companion
+  include_prereleases: false
+- name: Docker Cron
+  repo: 11notes/docker-cron
+  groups:
+  - releases-docker-cron
+  app_reference: docker-cron
+  include_prereleases: false
+- name: GoAdBlock
+  repo: vivek-pk/goadblock
+  groups:
+  - releases-goadblock
+  app_reference: goadblock
+  include_prereleases: false
+- name: iFrame Widget for Nextcloud
+  repo: it-baer/nc-iframewidget
+  groups:
+  - releases-iframe-widget-for-nextcloud
+  app_reference: iframe-widget-for-nextcloud
+  include_prereleases: false
+- name: iPlayarr
+  repo: nikorag/iplayarr
+  groups:
+  - releases-iplayarr
+  app_reference: iplayarr
+  include_prereleases: false
+- name: Jellying Custom JavaScript Plugin
+  repo: johnpc/jellyfin-plugin-custom-javascript
+  groups:
+  - releases-jellying-custom-javasc-7851
+  app_reference: jellying-custom-javascript-plugin
+  include_prereleases: false
+- name: LibreSail
+  repo: eodowd/libresail
+  groups:
+  - releases-libresail
+  app_reference: libresail
+  include_prereleases: false
+- name: Reddit Terminal
+  repo: mrpbennett/reddit_terminal
+  groups:
+  - releases-reddit-terminal
+  app_reference: reddit-terminal
+  include_prereleases: false
+- name: RestoPOS
+  repo: faizaldevs/restopos
+  groups:
+  - releases-restopos
+  app_reference: restopos
+  include_prereleases: false
+- name: SnapYour.Codes
+  repo: devkkxingh/snapyour.codes
+  groups:
+  - releases-snapyour-codes
+  app_reference: snapyour-codes
+  include_prereleases: false
+- name: uci-linkding-bookmarks
+  repo: ucommandit/uci-linkding-bookmarks
+  groups:
+  - releases-uci-linkding-bookmarks
+  app_reference: uci-linkding-bookmarks
+  include_prereleases: false
+- name: Beeper Desktop Web
+  repo: zachatrocity/docker-beeper
+  groups:
+  - releases-beeper-desktop-web
+  app_reference: beeper-desktop-web
+  include_prereleases: false
+- name: OpenRegex
+  repo: sunnev/openregex
+  groups:
+  - releases-openregex
+  app_reference: openregex
+  include_prereleases: false
+- name: MultiNotify
+  repo: ethanocurtis/multinotify
+  groups:
+  - releases-multinotify
+  app_reference: multinotify
+  include_prereleases: false
+- name: Netwatcher
+  repo: coolcat1575/netwatcher
+  groups:
+  - releases-netwatcher
+  app_reference: netwatcher
+  include_prereleases: false
+- name: Nextt
+  repo: whiskeycoder/nextt
+  groups:
+  - releases-nextt
+  app_reference: nextt
+  include_prereleases: false
+- name: Octoplex
+  repo: rfwatson/octoplex
+  groups:
+  - releases-octoplex
+  app_reference: octoplex
+  include_prereleases: false
+- name: rMeta
+  repo: kitquietdev/rmeta
+  groups:
+  - releases-rmeta
+  app_reference: rmeta
+  include_prereleases: false
+- name: SonosControl
+  repo: darkatek7/sonoscontrol
+  groups:
+  - releases-sonoscontrol
+  app_reference: sonoscontrol
+  include_prereleases: false
+- name: YouTubeTLDR
+  repo: milkshiift/youtubetldr
+  groups:
+  - releases-youtubetldr
+  app_reference: youtubetldr
+  include_prereleases: false
+- name: Jellyseerr WhatsApp Requester
+  repo: drlovesan/jellyseerrwhatsapprequester
+  groups:
+  - releases-jellyseerr-whatsapp-re-3044
+  app_reference: jellyseerr-whatsapp-requester
+  include_prereleases: false
+- name: Keyper
+  repo: pinkpixel-dev/keyper
+  groups:
+  - releases-keyper
+  app_reference: keyper
+  include_prereleases: false
+- name: Labtime
+  repo: aire-one/labtime
+  groups:
+  - releases-labtime
+  app_reference: labtime
+  include_prereleases: false
+- name: Liquor Locker
+  repo: nguyenjessev/liquor-locker
+  groups:
+  - releases-liquor-locker
+  app_reference: liquor-locker
+  include_prereleases: false
+- name: Newsletterr
+  repo: jma1ice/newsletterr
+  groups:
+  - releases-newsletterr
+  app_reference: newsletterr
+  include_prereleases: false
+- name: Nightlio
+  repo: shirsakm/nightlio
+  groups:
+  - releases-nightlio
+  app_reference: nightlio
+  include_prereleases: false
+- name: Pango for Pangolin
+  repo: masys/pango-ios
+  groups:
+  - releases-pango-for-pangolin
+  app_reference: pango-for-pangolin
+  include_prereleases: false
+- name: Portway
+  repo: melosso/portway
+  groups:
+  - releases-portway
+  app_reference: portway
+  include_prereleases: false
+- name: Pulse for Umami
+  repo: ericknamukolo/pulse
+  groups:
+  - releases-pulse-for-umami
+  app_reference: pulse-for-umami
+  include_prereleases: false
+- name: Cruise
+  repo: nucleofusion/cruise
+  groups:
+  - releases-cruise
+  app_reference: cruise
+  include_prereleases: false
+- name: Eternal Vows
+  repo: jacoknapp/eternalvows
+  groups:
+  - releases-eternal-vows
+  app_reference: eternal-vows
+  include_prereleases: false
+- name: Ethernet Cable Connection Manager
+  repo: bijomaru78/eccm
+  groups:
+  - releases-ethernet-cable-connect-dc57
+  app_reference: ethernet-cable-connection-manager
+  include_prereleases: false
+- name: LazySSH
+  repo: adembc/lazyssh
+  groups:
+  - releases-lazyssh
+  app_reference: lazyssh
+  include_prereleases: false
+- name: msgscript
+  repo: numkem/msgscript
+  groups:
+  - releases-msgscript
+  app_reference: msgscript
+  include_prereleases: false
+- name: Noton
+  repo: bartvantuijn/noton
+  groups:
+  - releases-noton
+  app_reference: noton
+  include_prereleases: false
+- name: OurSchool
+  repo: dgazr/ourschool
+  groups:
+  - releases-ourschool
+  app_reference: ourschool
+  include_prereleases: false
+- name: PHPIndex
+  repo: danmed/phpindex
+  groups:
+  - releases-phpindex
+  app_reference: phpindex
+  include_prereleases: false
+- name: PHPing
+  repo: danmed/phping
+  groups:
+  - releases-phping
+  app_reference: phping
+  include_prereleases: false
+- name: LinkStash
+  repo: ahmadfarhan1981/linkstash
+  groups:
+  - releases-linkstash
+  app_reference: linkstash
+  include_prereleases: false
+- name: PawTunes
+  repo: jackysi/pawtunes
+  groups:
+  - releases-pawtunes
+  app_reference: pawtunes
+  include_prereleases: false
+- name: Pi-DNStack
+  repo: igladi/pi-dnstack
+  groups:
+  - releases-pi-dnstack
+  app_reference: pi-dnstack
+  include_prereleases: false
+- name: Plexy
+  repo: ricoloic/plexy
+  groups:
+  - releases-plexy
+  app_reference: plexy
+  include_prereleases: false
+- name: SSH Tunnel Manager
+  repo: oaklight/autossh-tunnel-dockerized
+  groups:
+  - releases-ssh-tunnel-manager
+  app_reference: ssh-tunnel-manager
+  include_prereleases: false
+- name: Wembat
+  repo: lmarschall/wembat
+  groups:
+  - releases-wembat
+  app_reference: wembat
+  include_prereleases: false
+- name: World Arcade
+  repo: dweam-team/world-arcade
+  groups:
+  - releases-world-arcade
+  app_reference: world-arcade
+  include_prereleases: false
+- name: BanBan
+  repo: m0g/banban
+  groups:
+  - releases-banban
+  app_reference: banban
+  include_prereleases: false
+- name: CaddyGen
+  repo: deanward/caddygen
+  groups:
+  - releases-caddygen
+  app_reference: caddygen
+  include_prereleases: false
+- name: DeepSubX
+  repo: garanda21/deepsubx
+  groups:
+  - releases-deepsubx
+  app_reference: deepsubx
+  include_prereleases: false
+- name: docker-dashboard
+  repo: brandonleegit/docker-dashboard
+  groups:
+  - releases-docker-dashboard
+  app_reference: docker-dashboard
+  include_prereleases: false
+- name: Epigram
+  repo: panda-sandeep/epigram
+  groups:
+  - releases-epigram
+  app_reference: epigram
+  include_prereleases: false
+- name: Fork Recipes
+  repo: mikebgrep/fork.recipes
+  groups:
+  - releases-fork-recipes
+  app_reference: fork-recipes
+  include_prereleases: false
+- name: Game Folder Renamer
+  repo: reggio-digital/game-folder-renamer
+  groups:
+  - releases-game-folder-renamer
+  app_reference: game-folder-renamer
+  include_prereleases: false
+- name: Paperless GPT
+  repo: icereed/paperless-gpt
+  groups:
+  - releases-paperless-gpt
+  app_reference: paperless-gpt
+  include_prereleases: false
+- name: pfSense Docker Alias
+  repo: toddawhittaker/pfsense-docker-alias
+  groups:
+  - releases-pfsense-docker-alias
+  app_reference: pfsense-docker-alias
+  include_prereleases: false
+- name: icloudpd-web
+  repo: airswitchasa/icloudpd-web
+  groups:
+  - releases-icloudpd-web
+  app_reference: icloudpd-web
+  include_prereleases: false
+- name: LFX Forum Software
+  repo: lakefox/lfx
+  groups:
+  - releases-lfx-forum-software
+  app_reference: lfx-forum-software
+  include_prereleases: false
+- name: Rowfill
+  repo: harishdeivanayagam/rowfill
+  groups:
+  - releases-rowfill
+  app_reference: rowfill
+  include_prereleases: false
+- name: stack-back
+  repo: lawndoc/stack-back
+  groups:
+  - releases-stack-back
+  app_reference: stack-back
+  include_prereleases: false
+- name: Tellor
+  repo: voldrix/tellor
+  groups:
+  - releases-tellor
+  app_reference: tellor
+  include_prereleases: false
+- name: Caddy Defender
+  repo: jasonlovesdoggo/caddy-defender
+  groups:
+  - releases-caddy-defender
+  app_reference: caddy-defender
+  include_prereleases: false
+- name: GoobyDesk
+  repo: goobyfrs/goobydesk
+  groups:
+  - releases-goobydesk
+  app_reference: goobydesk
+  include_prereleases: false
+- name: Home-DMS
+  repo: rndusername/home-dms
+  groups:
+  - releases-home-dms
+  app_reference: home-dms
+  include_prereleases: false
+- name: LogoAI
+  repo: arindam200/logo-ai
+  groups:
+  - releases-logoai
+  app_reference: logoai
+  include_prereleases: false
+- name: Nextflux
+  repo: electh/nextflux
+  groups:
+  - releases-nextflux
+  app_reference: nextflux
+  include_prereleases: false
+- name: ParadeDB
+  repo: paradedb/paradedb
+  groups:
+  - releases-paradedb
+  app_reference: paradedb
+  include_prereleases: false
+- name: Smart Home API
+  repo: mateuszbaranczyk/smart-home-api
+  groups:
+  - releases-smart-home-api
+  app_reference: smart-home-api
+  include_prereleases: false
+- name: Tok-DL
+  repo: sweepies/tok-dl
+  groups:
+  - releases-tok-dl
+  app_reference: tok-dl
+  include_prereleases: false
+- name: Bookmarks to Linkding
+  repo: starx/bookmarks-to-linkding
+  groups:
+  - releases-bookmarks-to-linkding
+  app_reference: bookmarks-to-linkding
+  include_prereleases: false
+- name: docker-rss
+  repo: thebigbone/docker-rss
+  groups:
+  - releases-docker-rss
+  app_reference: docker-rss
+  include_prereleases: false
+- name: Ghostboard
+  repo: jon6fingrs/ghostboard
+  groups:
+  - releases-ghostboard
+  app_reference: ghostboard
+  include_prereleases: false
+- name: Actual Prometheus Exporter
+  repo: sakowicz/actual-budget-prometheus-exporter
+  groups:
+  - releases-actual-prometheus-exporter
+  app_reference: actual-prometheus-exporter
+  include_prereleases: false
+- name: BackHub
+  repo: tanq16/backhub
+  groups:
+  - releases-backhub
+  app_reference: backhub
+  include_prereleases: false
+- name: CLIX
+  repo: jeremehancock/clix
+  groups:
+  - releases-clix
+  app_reference: clix
+  include_prereleases: false
+- name: FluentFin
+  repo: insomniachi/fluentfin
+  groups:
+  - releases-fluentfin
+  app_reference: fluentfin
+  include_prereleases: false
+- name: Hercules
+  repo: test-zeus-ai/testzeus-hercules
+  groups:
+  - releases-hercules
+  app_reference: hercules
+  include_prereleases: false
+- name: Immich-Go GUI
+  repo: shitan198u/immich-go-gui
+  groups:
+  - releases-immich-go-gui
+  app_reference: immich-go-gui
+  include_prereleases: false
+- name: Imply
+  repo: tri2820/imply
+  groups:
+  - releases-imply
+  app_reference: imply
+  include_prereleases: false
+- name: Kindly RSS Reader
+  repo: nicoan/kindly-rss-reader
+  groups:
+  - releases-kindly-rss-reader
+  app_reference: kindly-rss-reader
+  include_prereleases: false
+- name: Ghost MCP
+  repo: mfydev/ghost-mcp
+  groups:
+  - releases-ghost-mcp
+  app_reference: ghost-mcp
+  include_prereleases: false
+- name: Invoice Collector
+  repo: invoice-collector/invoice-collector
+  groups:
+  - releases-invoice-collector
+  app_reference: invoice-collector
+  include_prereleases: false
+- name: lan-to-wg
+  repo: kitsune0n/lan-to-wg
+  groups:
+  - releases-lan-to-wg
+  app_reference: lan-to-wg
+  include_prereleases: false
+- name: MeepleStats
+  repo: tommythehuman/meeplestats
+  groups:
+  - releases-meeplestats
+  app_reference: meeplestats
+  include_prereleases: false
+- name: MyBackSQL
+  repo: danmed/mybacksql
+  groups:
+  - releases-mybacksql
+  app_reference: mybacksql
+  include_prereleases: false
+- name: Switchseerr
+  repo: polonx/switchseerr
+  groups:
+  - releases-switchseerr
+  app_reference: switchseerr
+  include_prereleases: false
+- name: Tool Tracker
+  repo: d-kholin/tooltracker
+  groups:
+  - releases-tool-tracker
+  app_reference: tool-tracker
+  include_prereleases: false
+- name: ArrQueueCleaner
+  repo: thelegendtubaguy/arrqueuecleaner
+  groups:
+  - releases-arrqueuecleaner
+  app_reference: arrqueuecleaner
+  include_prereleases: false
+- name: LRCLib Fetcher
+  repo: leshicodes/lrclib-fetcher-ts
+  groups:
+  - releases-lrclib-fetcher
+  app_reference: lrclib-fetcher
+  include_prereleases: false
+- name: Markdown to ePub Converter
+  repo: dakoller/markdown-epub-converter
+  groups:
+  - releases-markdown-to-epub-converter
+  app_reference: markdown-to-epub-converter
+  include_prereleases: false
+- name: MatchExec
+  repo: slamanna212/matchexec
+  groups:
+  - releases-matchexec
+  app_reference: matchexec
+  include_prereleases: false
+- name: Mediqux
+  repo: dmjoh/mediqux
+  groups:
+  - releases-mediqux
+  app_reference: mediqux
+  include_prereleases: false
+- name: GiftFlow
+  repo: garnajee/giftflow
+  groups:
+  - releases-giftflow
+  app_reference: giftflow
+  include_prereleases: false
+- name: Homepage-lite
+  repo: jkerdreux-imt/homepage-lite
+  groups:
+  - releases-homepage-lite
+  app_reference: homepage-lite
+  include_prereleases: false
+- name: Jellarr
+  repo: venkyr77/jellarr
+  groups:
+  - releases-jellarr
+  app_reference: jellarr
+  include_prereleases: false
+- name: Kaunta
+  repo: seuros/kaunta
+  groups:
+  - releases-kaunta
+  app_reference: kaunta
+  include_prereleases: false
+- name: LibraryDownloadarr
+  repo: kikootwo/librarydownloadarr
+  groups:
+  - releases-librarydownloadarr
+  app_reference: librarydownloadarr
+  include_prereleases: false
+- name: SecretAPI
+  repo: smallwat3r/secretapi
+  groups:
+  - releases-secretapi
+  app_reference: secretapi
+  include_prereleases: false
+- name: Secret Santa
+  repo: richard1912/secretsanta
+  groups:
+  - releases-secret-santa
+  app_reference: secret-santa
+  include_prereleases: false
+- name: stegodon
+  repo: deemkeen/stegodon
+  groups:
+  - releases-stegodon
+  app_reference: stegodon
+  include_prereleases: false
+- name: abackend
+  repo: nreexy/abackend
+  groups:
+  - releases-abackend
+  app_reference: abackend
+  include_prereleases: false
+- name: Automn
+  repo: automnexus/automn
+  groups:
+  - releases-automn
+  app_reference: automn
+  include_prereleases: false
+- name: Dynos
+  repo: honklam/dynos
+  groups:
+  - releases-dynos
+  app_reference: dynos
+  include_prereleases: false
+- name: go-notes
+  repo: thefozid/go-notes
+  groups:
+  - releases-go-notes
+  app_reference: go-notes
+  include_prereleases: false
+- name: LocalNVR
+  repo: feriman22/localnvr
+  groups:
+  - releases-localnvr
+  app_reference: localnvr
+  include_prereleases: false
+- name: Podcast Ad Removal Server
+  repo: hemant6488/podcast-server
+  groups:
+  - releases-podcast-ad-removal-server
+  app_reference: podcast-ad-removal-server
+  include_prereleases: false
+- name: Robinson
+  repo: ryanmccartney/robinson
+  groups:
+  - releases-robinson
+  app_reference: robinson
+  include_prereleases: false
+- name: Scatola Magica
+  repo: fccview/scatola-magica
+  groups:
+  - releases-scatola-magica
+  app_reference: scatola-magica
+  include_prereleases: false
+- name: SelfDB-mini
+  repo: selfdb-io/selfdb-mini
+  groups:
+  - releases-selfdb-mini
+  app_reference: selfdb-mini
+  include_prereleases: false
+- name: Single-File PHP AI Chat
+  repo: mariorazo97/single-file-php-ai
+  groups:
+  - releases-single-file-php-ai-chat
+  app_reference: single-file-php-ai-chat
+  include_prereleases: false
+- name: Video Download to NAS
+  repo: sruinz/video-download-to-nas
+  groups:
+  - releases-video-download-to-nas
+  app_reference: video-download-to-nas
+  include_prereleases: false
+- name: AtSameAge
+  repo: thekampany/atsameage
+  groups:
+  - releases-atsameage
+  app_reference: atsameage
+  include_prereleases: false
+- name: Auto3T
+  repo: auto3t/auto3t
+  groups:
+  - releases-auto3t
+  app_reference: auto3t
+  include_prereleases: false
+- name: AutoRedact
+  repo: karant-dev/autoredact
+  groups:
+  - releases-autoredact
+  app_reference: autoredact
+  include_prereleases: false
+- name: clbre
+  repo: grimthorpe/clbre
+  groups:
+  - releases-clbre
+  app_reference: clbre
+  include_prereleases: false
+- name: DeQ
+  repo: deqrocks/deq
+  groups:
+  - releases-deq
+  app_reference: deq
+  include_prereleases: false
+- name: Homebox Companion
+  repo: duelion/homebox-companion
+  groups:
+  - releases-homebox-companion
+  app_reference: homebox-companion
+  include_prereleases: false
+- name: ImageMagick WebGUI
+  repo: przemekskw/imagemagick-webui
+  groups:
+  - releases-imagemagick-webgui
+  app_reference: imagemagick-webgui
+  include_prereleases: false
+- name: Soundbored
+  repo: christomitov/soundbored
+  groups:
+  - releases-soundbored
+  app_reference: soundbored
+  include_prereleases: false
+- name: Streak Calendar
+  repo: ilyaizen/streak-calendar
+  groups:
+  - releases-streak-calendar
+  app_reference: streak-calendar
+  include_prereleases: false
+- name: Airbroke
+  repo: icoretech/airbroke
+  groups:
+  - releases-airbroke
+  app_reference: airbroke
+  include_prereleases: false
+- name: asr2clip
+  repo: oaklight/asr2clip
+  groups:
+  - releases-asr2clip
+  app_reference: asr2clip
+  include_prereleases: false
+- name: Bifrost
+  repo: chrivers/bifrost
+  groups:
+  - releases-bifrost
+  app_reference: bifrost
+  include_prereleases: false
+- name: OmniPoly
+  repo: kweglinski/omnipoly
+  groups:
+  - releases-omnipoly
+  app_reference: omnipoly
+  include_prereleases: false
+- name: Penify
+  repo: scrumbuiss/penify
+  groups:
+  - releases-penify
+  app_reference: penify
+  include_prereleases: false
+- name: Reddit-Fetch
+  repo: akashpandey/reddit-fetch
+  groups:
+  - releases-reddit-fetch
+  app_reference: reddit-fetch
+  include_prereleases: false
+- name: ScrapeServ
+  repo: goodreasonai/scrapeserv
+  groups:
+  - releases-scrapeserv
+  app_reference: scrapeserv
+  include_prereleases: false
+- name: DollarDollar Bill Y'all
+  repo: harung1993/dollardollar
+  groups:
+  - releases-dollardollar-bill-y-all
+  app_reference: dollardollar-bill-y-all
+  include_prereleases: false
+- name: EmBoxd
+  repo: computer-geek64/emboxd
+  groups:
+  - releases-emboxd
+  app_reference: emboxd
+  include_prereleases: false
+- name: File Sentry
+  repo: bettjesse/filesentry
+  groups:
+  - releases-file-sentry
+  app_reference: file-sentry
+  include_prereleases: false
+- name: Jellyfin Smart Collections
+  repo: johnpc/jellyfin-plugin-smart-collections
+  groups:
+  - releases-jellyfin-smart-collections
+  app_reference: jellyfin-smart-collections
+  include_prereleases: false
+- name: Kanely
+  repo: wgelyjr/kanely
+  groups:
+  - releases-kanely
+  app_reference: kanely
+  include_prereleases: false
+- name: Kokori Web
+  repo: eduardolat/kokoro-web
+  groups:
+  - releases-kokori-web
+  app_reference: kokori-web
+  include_prereleases: false
+- name: Komga Comic Ratings Sync
+  repo: wrecks-code/komga-sync-comic-ratings
+  groups:
+  - releases-komga-comic-ratings-sync
+  app_reference: komga-comic-ratings-sync
+  include_prereleases: false
+- name: KOmpanion
+  repo: vanadium23/kompanion
+  groups:
+  - releases-kompanion
+  app_reference: kompanion
+  include_prereleases: false
+- name: krtk.ee
+  repo: ajarmoszuk/krtk
+  groups:
+  - releases-krtk-ee
+  app_reference: krtk-ee
+  include_prereleases: false
+- name: Boxento
+  repo: sushaantu/boxento
+  groups:
+  - releases-boxento
+  app_reference: boxento
+  include_prereleases: false
+- name: Git Mirror
+  repo: jonasrosland/gitmirror
+  groups:
+  - releases-git-mirror
+  app_reference: git-mirror
+  include_prereleases: false
+- name: Jellyfin Top Ten
+  repo: johnpc/jellyfin-plugin-top-ten
+  groups:
+  - releases-jellyfin-top-ten
+  app_reference: jellyfin-top-ten
+  include_prereleases: false
+- name: Minimalytics
+  repo: nafey/minimalytics
+  groups:
+  - releases-minimalytics
+  app_reference: minimalytics
+  include_prereleases: false
+- name: my-yt
+  repo: christian-fei/my-yt
+  groups:
+  - releases-my-yt
+  app_reference: my-yt
+  include_prereleases: false
+- name: Notemod
+  repo: orayemre/notemod
+  groups:
+  - releases-notemod
+  app_reference: notemod
+  include_prereleases: false
+- name: Personal Drive
+  repo: gyaaniguy/personal-drive
+  groups:
+  - releases-personal-drive
+  app_reference: personal-drive
+  include_prereleases: false
+- name: qB-Queue Meta
+  repo: adamwhy2k/qb-queuemeta
+  groups:
+  - releases-qb-queue-meta
+  app_reference: qb-queue-meta
+  include_prereleases: false
+- name: Wake on HTTP
+  repo: raddevon/wake-on-http
+  groups:
+  - releases-wake-on-http
+  app_reference: wake-on-http
+  include_prereleases: false
+- name: WireGuard Helper Script
+  repo: seabee33/wireguard_helper
+  groups:
+  - releases-wireguard-helper-script
+  app_reference: wireguard-helper-script
+  include_prereleases: false
+- name: BitPlay
+  repo: aculix/bitplay
+  groups:
+  - releases-bitplay
+  app_reference: bitplay
+  include_prereleases: false
+- name: CarCare
+  repo: rene98c/carcareco
+  groups:
+  - releases-carcare
+  app_reference: carcare
+  include_prereleases: false
+- name: Composr
+  repo: vansmak/composr
+  groups:
+  - releases-composr
+  app_reference: composr
+  include_prereleases: false
+- name: Biscuittin
+  repo: jamesread/biscuittin
+  groups:
+  - releases-biscuittin
+  app_reference: biscuittin
+  include_prereleases: false
+- name: Brainitive
+  repo: armendzekjiri/brainitive
+  groups:
+  - releases-brainitive
+  app_reference: brainitive
+  include_prereleases: false
+- name: CaptureFlow
+  repo: sardorml/captureflow
+  groups:
+  - releases-captureflow
+  app_reference: captureflow
+  include_prereleases: false
+- name: Clipboard Bridge
+  repo: mattboxx/clipboard-bridge
+  groups:
+  - releases-clipboard-bridge
+  app_reference: clipboard-bridge
+  include_prereleases: false
+- name: DockNest
+  repo: dahanitamar/docknest
+  groups:
+  - releases-docknest
+  app_reference: docknest
+  include_prereleases: false
+- name: Eigenshare
+  repo: yousefalfoqaha/eigenshare
+  groups:
+  - releases-eigenshare
+  app_reference: eigenshare
+  include_prereleases: false
+- name: Engram
+  repo: bestnite/engram
+  groups:
+  - releases-engram
+  app_reference: engram
+  include_prereleases: false
+- name: Excaliself
+  repo: maciekzygmunt/excaliself
+  groups:
+  - releases-excaliself
+  app_reference: excaliself
+  include_prereleases: false
+- name: Flowplan
+  repo: yannicschuller/flowplan
+  groups:
+  - releases-flowplan
+  app_reference: flowplan
+  include_prereleases: false
+- name: GradeShelf
+  repo: 14flavius/gradeshelf
+  groups:
+  - releases-gradeshelf
+  app_reference: gradeshelf
+  include_prereleases: false
+- name: Vacuula
+  repo: vacuula/vacuula
+  groups:
+  - releases-vacuula
+  app_reference: vacuula
+  include_prereleases: false
+- name: Valet
+  repo: askvalet/valet
+  groups:
+  - releases-valet
+  app_reference: valet
+  include_prereleases: false
+- name: pooml
+  repo: n0rdy/pooml
+  groups:
+  - releases-pooml
+  app_reference: pooml
+  include_prereleases: false
+- name: Ironpad
+  repo: olaproeis/ironpad
+  groups:
+  - releases-ironpad
+  app_reference: ironpad
+  include_prereleases: false
+- name: May
+  repo: dannymcc/may
+  groups:
+  - releases-may
+  app_reference: may
+  include_prereleases: false
+- name: MerMark Editor
+  repo: vesperino/mermarkeditor
+  groups:
+  - releases-mermark-editor
+  app_reference: mermark-editor
+  include_prereleases: false
+- name: Neohabit
+  repo: vsein/neohabit
+  groups:
+  - releases-neohabit
+  app_reference: neohabit
+  include_prereleases: false
+- name: FrankMD
+  repo: akitaonrails/frankmd
+  groups:
+  - releases-frankmd
+  app_reference: frankmd
+  include_prereleases: false
+- name: Help Motivate Me
+  repo: topswagcode/help-motivate-me
+  groups:
+  - releases-help-motivate-me
+  app_reference: help-motivate-me
+  include_prereleases: false
+- name: Issued
+  repo: metalogico/issued
+  groups:
+  - releases-issued
+  app_reference: issued
+  include_prereleases: false
+- name: Kumiho
+  repo: aha-hyeong/kumiho
+  groups:
+  - releases-kumiho
+  app_reference: kumiho
+  include_prereleases: false
+- name: OpenChat
+  repo: porthorian/openchat-client
+  groups:
+  - releases-openchat
+  app_reference: openchat
+  include_prereleases: false
+- name: Plexsonic
+  repo: classicoldsong/plexsonic
+  groups:
+  - releases-plexsonic
+  app_reference: plexsonic
+  include_prereleases: false
+- name: Sanity
+  repo: zhengjiawen44/tatsu
+  groups:
+  - releases-sanity
+  app_reference: sanity
+  include_prereleases: false
+- name: SlotPoll
+  repo: gezuka77/slotpoll
+  groups:
+  - releases-slotpoll
+  app_reference: slotpoll
+  include_prereleases: false
+- name: SlowedLab
+  repo: anasfik/slowedlab
+  groups:
+  - releases-slowedlab
+  app_reference: slowedlab
+  include_prereleases: false
+- name: Git Sweaty
+  repo: aspain/git-sweaty
+  groups:
+  - releases-git-sweaty
+  app_reference: git-sweaty
+  include_prereleases: false
+- name: Goop2
+  repo: petervdpas/goop2
+  groups:
+  - releases-goop2
+  app_reference: goop2
+  include_prereleases: false
+- name: GoSpeak
+  repo: nicolashaas/gospeak
+  groups:
+  - releases-gospeak
+  app_reference: gospeak
+  include_prereleases: false
+- name: HS5
+  repo: uroni/hs5
+  groups:
+  - releases-hs5
+  app_reference: hs5
+  include_prereleases: false
+- name: Itsyhome
+  repo: nickustinov/itsyhome-macos
+  groups:
+  - releases-itsyhome
+  app_reference: itsyhome
+  include_prereleases: false
+- name: Kiroshi
+  repo: bartmoss22/kiroshi
+  groups:
+  - releases-kiroshi
+  app_reference: kiroshi
+  include_prereleases: false
+- name: Launcharr
+  repo: mickygx/launcharr
+  groups:
+  - releases-launcharr
+  app_reference: launcharr
+  include_prereleases: false
+- name: Onyka
+  repo: karl-cta/onyka
+  groups:
+  - releases-onyka
+  app_reference: onyka
+  include_prereleases: false
+- name: Sunburn
+  repo: sunburnco/sunburn
+  groups:
+  - releases-sunburn
+  app_reference: sunburn
+  include_prereleases: false
+- name: TuneBoss
+  repo: pacificsky/tuneboss
+  groups:
+  - releases-tuneboss
+  app_reference: tuneboss
+  include_prereleases: false
+- name: WooTTY
+  repo: icoretech/wootty
+  groups:
+  - releases-wootty
+  app_reference: wootty
+  include_prereleases: false
+- name: Yarnl
+  repo: titandrive/yarnl
+  groups:
+  - releases-yarnl
+  app_reference: yarnl
+  include_prereleases: false
+- name: Bindery
+  repo: jarynclouatre/bindery
+  groups:
+  - releases-bindery
+  app_reference: bindery
+  include_prereleases: false
+- name: Crikket
+  repo: redpangilinan/crikket
+  groups:
+  - releases-crikket
+  app_reference: crikket
+  include_prereleases: false
+- name: DashCord
+  repo: nextgearslab/dashcord
+  groups:
+  - releases-dashcord
+  app_reference: dashcord
+  include_prereleases: false
+- name: daylog
+  repo: artifacts-oss/daylog
+  groups:
+  - releases-daylog
+  app_reference: daylog
+  include_prereleases: false
+- name: DropMind
+  repo: oldany/dropmind
+  groups:
+  - releases-dropmind
+  app_reference: dropmind
+  include_prereleases: false
+- name: File Hunter
+  repo: zen-logic/file-hunter
+  groups:
+  - releases-file-hunter
+  app_reference: file-hunter
+  include_prereleases: false
+- name: Garage Admin Console
+  repo: eyebrowkang/garage-admin-console
+  groups:
+  - releases-garage-admin-console
+  app_reference: garage-admin-console
+  include_prereleases: false
+- name: DropSync
+  repo: ivucicev/dropsync
+  groups:
+  - releases-dropsync
+  app_reference: dropsync
+  include_prereleases: false
+- name: EasyPodcast
+  repo: educollado/easypodcast
+  groups:
+  - releases-easypodcast
+  app_reference: easypodcast
+  include_prereleases: false
+- name: F1 Replay Timing
+  repo: adn8naiagent/f1replaytiming
+  groups:
+  - releases-f1-replay-timing
+  app_reference: f1-replay-timing
+  include_prereleases: false
+- name: Fetcharr
+  repo: egg82/fetcharr
+  groups:
+  - releases-fetcharr
+  app_reference: fetcharr
+  include_prereleases: false
+- name: Oksskolten
+  repo: babarot/oksskolten
+  groups:
+  - releases-oksskolten
+  app_reference: oksskolten
+  include_prereleases: false
+- name: OpenSEO
+  repo: every-app/open-seo
+  groups:
+  - releases-openseo
+  app_reference: openseo
+  include_prereleases: false
+- name: Ritual
+  repo: tangent-labs-dev/ritual
+  groups:
+  - releases-ritual
+  app_reference: ritual
+  include_prereleases: false
+- name: Sake
+  repo: sudashiii/sake
+  groups:
+  - releases-sake
+  app_reference: sake
+  include_prereleases: false
+- name: ShelfHaven
+  repo: bohemtucsok/shelfhaven
+  groups:
+  - releases-shelfhaven
+  app_reference: shelfhaven
+  include_prereleases: false
+- name: Strix
+  repo: eduard256/strix
+  groups:
+  - releases-strix
+  app_reference: strix
+  include_prereleases: false
+- name: Tracker Tracker
+  repo: jordanlambrecht/tracker-tracker
+  groups:
+  - releases-tracker-tracker
+  app_reference: tracker-tracker
+  include_prereleases: false
+- name: X(P)FeRD
+  repo: tiehfood/xpferd
+  groups:
+  - releases-x-p-ferd
+  app_reference: x-p-ferd
+  include_prereleases: false
+- name: Claude Code Matrix Integration
+  repo: metalchef1/claude-connect-matrix-integration
+  groups:
+  - releases-claude-code-matrix-int-0842
+  app_reference: claude-code-matrix-integration
+  include_prereleases: false
+- name: Caddy WAF
+  repo: fabriziosalmi/caddy-waf
+  groups:
+  - releases-caddy-waf
+  app_reference: caddy-waf
+  include_prereleases: false
+- name: Cloud Storage Manager
+  repo: rohitg00/s3-file-share-for-free
+  groups:
+  - releases-cloud-storage-manager
+  app_reference: cloud-storage-manager
+  include_prereleases: false
+- name: ExerciseMinimilism
+  repo: bmtwl/exerciseminimilism
+  groups:
+  - releases-exerciseminimilism
+  app_reference: exerciseminimilism
+  include_prereleases: false
+- name: Habit Tracker Wheel
+  repo: anshulmittal712/habit-tracker
+  groups:
+  - releases-habit-tracker-wheel
+  app_reference: habit-tracker-wheel
+  include_prereleases: false
+- name: Quacklytics
+  repo: xz3dev/quacklytics
+  groups:
+  - releases-quacklytics
+  app_reference: quacklytics
+  include_prereleases: false
+- name: Socket-Proxy
+  repo: 11notes/docker-socket-proxy
+  groups:
+  - releases-socket-proxy
+  app_reference: socket-proxy
+  include_prereleases: false
+- name: Subra
+  repo: hamzasaleem2/subra-local
+  groups:
+  - releases-subra
+  app_reference: subra
+  include_prereleases: false
+- name: Text to Tracks
+  repo: tebwritescode/subwaysurfers-text-multi
+  groups:
+  - releases-text-to-tracks
+  app_reference: text-to-tracks
+  include_prereleases: false
+- name: Cardyo
+  repo: kyaustad/cardyo
+  groups:
+  - releases-cardyo
+  app_reference: cardyo
+  include_prereleases: false
+- name: DloadBox
+  repo: azolfagharj/dloadbox
+  groups:
+  - releases-dloadbox
+  app_reference: dloadbox
+  include_prereleases: false
+- name: Frames
+  repo: eleven-am/frames
+  groups:
+  - releases-frames
+  app_reference: frames
+  include_prereleases: false
+- name: Immich Selfie Timelapse Tool
+  repo: arnaudcrl/immich-automated-selfie-timelapse
+  groups:
+  - releases-immich-selfie-timelaps-a4e3
+  app_reference: immich-selfie-timelapse-tool
+  include_prereleases: false
+- name: Kleinanzeigen Ads Renewer
+  repo: tutorialwork/kleinanzeigen-ads-renewer
+  groups:
+  - releases-kleinanzeigen-ads-renewer
+  app_reference: kleinanzeigen-ads-renewer
+  include_prereleases: false
+- name: LocalPics
+  repo: tuxx/localpics
+  groups:
+  - releases-localpics
+  app_reference: localpics
+  include_prereleases: false
+- name: Museum Visitor Guestbook
+  repo: tmdinosaurcenter/kiosk-guestbook
+  groups:
+  - releases-museum-visitor-guestbook
+  app_reference: museum-visitor-guestbook
+  include_prereleases: false
+- name: Night Routine Scheduler
+  repo: belphemur/night-routine
+  groups:
+  - releases-night-routine-scheduler
+  app_reference: night-routine-scheduler
+  include_prereleases: false
+- name: AutoSubSync
+  repo: denizsafak/autosubsync
+  groups:
+  - releases-autosubsync
+  app_reference: autosubsync
+  include_prereleases: false
+- name: Calendarr
+  repo: jordanlambrecht/calendarr
+  groups:
+  - releases-calendarr
+  app_reference: calendarr
+  include_prereleases: false
+- name: Deceptifeed
+  repo: r-smith/deceptifeed
+  groups:
+  - releases-deceptifeed
+  app_reference: deceptifeed
+  include_prereleases: false
+- name: Dex
+  repo: symkat/dex
+  groups:
+  - releases-dex
+  app_reference: dex
+  include_prereleases: false
+- name: dockerfmt
+  repo: reteps/dockerfmt
+  groups:
+  - releases-dockerfmt
+  app_reference: dockerfmt
+  include_prereleases: false
+- name: MyBangs
+  repo: kilianjpo/mybangs
+  groups:
+  - releases-mybangs
+  app_reference: mybangs
+  include_prereleases: false
+- name: ReNamed
+  repo: panonim/renamed
+  groups:
+  - releases-renamed
+  app_reference: renamed
+  include_prereleases: false
+- name: Tailscale Healthcheck
+  repo: laitco/tailscale-healthcheck
+  groups:
+  - releases-tailscale-healthcheck
+  app_reference: tailscale-healthcheck
+  include_prereleases: false
+- name: VersionVault
+  repo: gezuka77/versionvault
+  groups:
+  - releases-versionvault
+  app_reference: versionvault
+  include_prereleases: false
+- name: Vigilant
+  repo: govigilant/vigilant
+  groups:
+  - releases-vigilant
+  app_reference: vigilant
+  include_prereleases: false
+- name: Audiforge
+  repo: nirmata-1/audiforge
+  groups:
+  - releases-audiforge
+  app_reference: audiforge
+  include_prereleases: false
+- name: Dead Man Hand
+  repo: bkupidura/dead-man-hand
+  groups:
+  - releases-dead-man-hand
+  app_reference: dead-man-hand
+  include_prereleases: false
+- name: Docker Port Viewer
+  repo: hollowpnt92/docker-port-viewer
+  groups:
+  - releases-docker-port-viewer
+  app_reference: docker-port-viewer
+  include_prereleases: false
+- name: One Time Information
+  repo: oguzhankrcb/oti
+  groups:
+  - releases-one-time-information
+  app_reference: one-time-information
+  include_prereleases: false
+- name: OPNsense Gateway Healthcheck
+  repo: laitco/opnsense-gateway-healthcheck
+  groups:
+  - releases-opnsense-gateway-healt-bec2
+  app_reference: opnsense-gateway-healthcheck
+  include_prereleases: false
+- name: Kostos
+  repo: shynewt/kostos
+  groups:
+  - releases-kostos
+  app_reference: kostos
+  include_prereleases: false
+- name: Notice Screen
+  repo: hollowpnt92/notice-screen
+  groups:
+  - releases-notice-screen
+  app_reference: notice-screen
+  include_prereleases: false
+- name: OPDShelf
+  repo: danielpereod/opdshelf
+  groups:
+  - releases-opdshelf
+  app_reference: opdshelf
+  include_prereleases: false
+- name: OpenLeaf
+  repo: aashishrichhariya/openleaf
+  groups:
+  - releases-openleaf
+  app_reference: openleaf
+  include_prereleases: false
+- name: Plex TV Logo Updater
+  repo: jl94x4/clearlogo-updater
+  groups:
+  - releases-plex-tv-logo-updater
+  app_reference: plex-tv-logo-updater
+  include_prereleases: false
+- name: PrivateGlue
+  repo: marcmylemans/privateglue-public
+  groups:
+  - releases-privateglue
+  app_reference: privateglue
+  include_prereleases: false
+- name: Self-Hosted Instance Checker
+  repo: kenwetech/self-hosted-instance-checker
+  groups:
+  - releases-self-hosted-instance-c-ad6b
+  app_reference: self-hosted-instance-checker
+  include_prereleases: false
+- name: VIDVA
+  repo: vanshady/vidva
+  groups:
+  - releases-vidva
+  app_reference: vidva
+  include_prereleases: false
+- name: Abogen
+  repo: denizsafak/abogen
+  groups:
+  - releases-abogen
+  app_reference: abogen
+  include_prereleases: false
+- name: AgentKraft
+  repo: valighita/agentkraft
+  groups:
+  - releases-agentkraft
+  app_reference: agentkraft
+  include_prereleases: false
+- name: Valum
+  repo: vali-98/valum-server
+  groups:
+  - releases-valum
+  app_reference: valum
+  include_prereleases: false
+- name: OutPin
+  repo: maxlerebourg/outpin
+  groups:
+  - releases-outpin
+  app_reference: outpin
+  include_prereleases: false
+- name: Palmr
+  repo: kyantech/palmr
+  groups:
+  - releases-palmr
+  app_reference: palmr
+  include_prereleases: false
+- name: Photo Organizer
+  repo: supporterino/photo-organizer
+  groups:
+  - releases-photo-organizer
+  app_reference: photo-organizer
+  include_prereleases: false
+- name: Quickdash
+  repo: solarsistim/quickdash
+  groups:
+  - releases-quickdash
+  app_reference: quickdash
+  include_prereleases: false
+- name: RedditToRss
+  repo: vestrainteractive/reddittorss
+  groups:
+  - releases-reddittorss
+  app_reference: reddittorss
+  include_prereleases: false
+- name: Newt Tailscale Failover Gateway
+  repo: hhftechnology/failover-newt-tc
+  groups:
+  - releases-newt-tailscale-failove-b745
+  app_reference: newt-tailscale-failover-gateway
+  include_prereleases: false
+- name: ProKZee
+  repo: al-sultani/prokzee
+  groups:
+  - releases-prokzee
+  app_reference: prokzee
+  include_prereleases: false
+- name: Punchcard
+  repo: jmaliksi/punchcard
+  groups:
+  - releases-punchcard
+  app_reference: punchcard
+  include_prereleases: false
+- name: QuickRetro
+  repo: vijeeshr/quickretro
+  groups:
+  - releases-quickretro
+  app_reference: quickretro
+  include_prereleases: false
+- name: RSSAlchemy
+  repo: egor3f/rssalchemy
+  groups:
+  - releases-rssalchemy
+  app_reference: rssalchemy
+  include_prereleases: false
+- name: StaticPress-Docker
+  repo: nityam2007/staticpress-docker
+  groups:
+  - releases-staticpress-docker
+  app_reference: staticpress-docker
+  include_prereleases: false
+- name: Statistarr
+  repo: lostb053/statistarr
+  groups:
+  - releases-statistarr
+  app_reference: statistarr
+  include_prereleases: false
+- name: uSentry
+  repo: tcb13/usentry
+  groups:
+  - releases-usentry
+  app_reference: usentry
+  include_prereleases: false
+- name: wovenet
+  repo: kungze/wovenet
+  groups:
+  - releases-wovenet
+  app_reference: wovenet
+  include_prereleases: false
+- name: MinVid
+  repo: ludvigaman/minvid
+  groups:
+  - releases-minvid
+  app_reference: minvid
+  include_prereleases: false
+- name: PII Guard
+  repo: rpgeeganage/pii-guard
+  groups:
+  - releases-pii-guard
+  app_reference: pii-guard
+  include_prereleases: false
+- name: Sherpa-DNS
+  repo: stedrow/sherpa-dns
+  groups:
+  - releases-sherpa-dns
+  app_reference: sherpa-dns
+  include_prereleases: false
+- name: shrtn
+  repo: cordlesswool/shrtn
+  groups:
+  - releases-shrtn
+  app_reference: shrtn
+  include_prereleases: false
+- name: TerraSTL
+  repo: aligundogdu/terrastl
+  groups:
+  - releases-terrastl
+  app_reference: terrastl
+  include_prereleases: false
+- name: Zakaty
+  repo: cybrarist/zakaty
+  groups:
+  - releases-zakaty
+  app_reference: zakaty
+  include_prereleases: false
+- name: Airstation
+  repo: cheatsnake/airstation
+  groups:
+  - releases-airstation
+  app_reference: airstation
+  include_prereleases: false
+- name: bitvoker
+  repo: rmfatemi/bitvoker
+  groups:
+  - releases-bitvoker
+  app_reference: bitvoker
+  include_prereleases: false
+- name: Cloudflare Tailscale Monitor
+  repo: ashishjullia/cloudflare-worker-tailscale-monitor
+  groups:
+  - releases-cloudflare-tailscale-m-c7de
+  app_reference: cloudflare-tailscale-monitor
+  include_prereleases: false
+- name: Kath
+  repo: sinandredemption/kath
+  groups:
+  - releases-kath
+  app_reference: kath
+  include_prereleases: false
+- name: LetterSpace
+  repo: dcodesdev/letterspace
+  groups:
+  - releases-letterspace
+  app_reference: letterspace
+  include_prereleases: false
+- name: Maestro
+  repo: murtaza-nasir/maestro
+  groups:
+  - releases-maestro
+  app_reference: maestro
+  include_prereleases: false
+- name: Peersuite
+  repo: openconstruct/peersuite
+  groups:
+  - releases-peersuite
+  app_reference: peersuite
+  include_prereleases: false
+- name: PlainBudget
+  repo: galvez/plainbudget
+  groups:
+  - releases-plainbudget
+  app_reference: plainbudget
+  include_prereleases: false
+- name: PortNot
+  repo: crocofied/portnote
+  groups:
+  - releases-portnot
+  app_reference: portnot
+  include_prereleases: false
+- name: Rektube
+  repo: andomeder/rektube
+  groups:
+  - releases-rektube
+  app_reference: rektube
+  include_prereleases: false
+- name: RSS to Telegram Bot
+  repo: daquino94/rss-telegram
+  groups:
+  - releases-rss-to-telegram-bot
+  app_reference: rss-to-telegram-bot
+  include_prereleases: false
+- name: Summit
+  repo: kugie-app/summit
+  groups:
+  - releases-summit
+  app_reference: summit
+  include_prereleases: false
+- name: WebPass
+  repo: rrbarrero/pass-web
+  groups:
+  - releases-webpass
+  app_reference: webpass
+  include_prereleases: false
+- name: Sherlog Canvas
+  repo: getsherlog/canvas
+  groups:
+  - releases-sherlog-canvas
+  app_reference: sherlog-canvas
+  include_prereleases: false
+- name: Shinar
+  repo: chivo-systems/shinar
+  groups:
+  - releases-shinar
+  app_reference: shinar
+  include_prereleases: false
+- name: Torranor
+  repo: zhoros/torranor
+  groups:
+  - releases-torranor
+  app_reference: torranor
+  include_prereleases: false
+- name: Arcadia
+  repo: arcadia-solutions/arcadia
+  groups:
+  - releases-arcadia
+  app_reference: arcadia
+  include_prereleases: false
+- name: ArchivedV
+  repo: jasonyang-ee/archivedv
+  groups:
+  - releases-archivedv
+  app_reference: archivedv
+  include_prereleases: false
+- name: Asset Lookup
+  repo: thokzz/asset-lookup
+  groups:
+  - releases-asset-lookup
+  app_reference: asset-lookup
+  include_prereleases: false
+- name: AudioMuse-AI
+  repo: neptunehub/audiomuse-ai
+  groups:
+  - releases-audiomuse-ai
+  app_reference: audiomuse-ai
+  include_prereleases: false
+- name: BudgetBoss
+  repo: maranguapo/budgetboss
+  groups:
+  - releases-budgetboss
+  app_reference: budgetboss
+  include_prereleases: false
+- name: Docker Switchboard
+  repo: cfstcyr/docker-switchboard
+  groups:
+  - releases-docker-switchboard
+  app_reference: docker-switchboard
+  include_prereleases: false
+- name: YouTube Summarizer
+  repo: jaye773/youtube-summarizer
+  groups:
+  - releases-youtube-summarizer
+  app_reference: youtube-summarizer
+  include_prereleases: false
+- name: Zendown
+  repo: rishikanthc/zendown
+  groups:
+  - releases-zendown
+  app_reference: zendown
+  include_prereleases: false
+- name: Ciara
+  repo: andresribeiro/ciara
+  groups:
+  - releases-ciara
+  app_reference: ciara
+  include_prereleases: false
+- name: clarionCRM
+  repo: fhy40/clarioncrm
+  groups:
+  - releases-clarioncrm
+  app_reference: clarioncrm
+  include_prereleases: false
+- name: ComposeToolbox
+  repo: bluegoosemedia/composetoolbox
+  groups:
+  - releases-composetoolbox
+  app_reference: composetoolbox
+  include_prereleases: false
+- name: Containery
+  repo: danylo829/containery
+  groups:
+  - releases-containery
+  app_reference: containery
+  include_prereleases: false
+- name: Dashuni
+  repo: sottey/dashuni
+  groups:
+  - releases-dashuni
+  app_reference: dashuni
+  include_prereleases: false
+- name: Desto
+  repo: kalfasyan/desto
+  groups:
+  - releases-desto
+  app_reference: desto
+  include_prereleases: false
+- name: HomeDockOS
+  repo: bansheetech/homedockos
+  groups:
+  - releases-homedockos
+  app_reference: homedockos
+  include_prereleases: false
+- name: Hub Helper
+  repo: theinfamoustoto/hub-helper
+  groups:
+  - releases-hub-helper
+  app_reference: hub-helper
+  include_prereleases: false
+- name: Sound Monitor
+  repo: drewthomasson/sound-monitor
+  groups:
+  - releases-sound-monitor
+  app_reference: sound-monitor
+  include_prereleases: false
+- name: Personal Finance Dashboard
+  repo: dotnetfactory/personal-financial-dashboard
+  groups:
+  - releases-personal-finance-dashboard
+  app_reference: personal-finance-dashboard
+  include_prereleases: false
+- name: QuickStack
+  repo: biersoeckli/quickstack
+  groups:
+  - releases-quickstack
+  app_reference: quickstack
+  include_prereleases: false
+- name: Samba Monitor
+  repo: milindpatel63/samba-monitor
+  groups:
+  - releases-samba-monitor
+  app_reference: samba-monitor
+  include_prereleases: false
+- name: Seafile Custom Colors
+  repo: server-camp/seafile-custom-css-theme-generator
+  groups:
+  - releases-seafile-custom-colors
+  app_reference: seafile-custom-colors
+  include_prereleases: false
+- name: sm²
+  repo: nware-lab/sm2
+  groups:
+  - releases-sm
+  app_reference: sm
+  include_prereleases: false
+- name: social-to-mealie
+  repo: gerardpollorebozado/social-to-mealie
+  groups:
+  - releases-social-to-mealie
+  app_reference: social-to-mealie
+  include_prereleases: false
+- name: SSH Commander
+  repo: athenanetworks/ssh_commander
+  groups:
+  - releases-ssh-commander
+  app_reference: ssh-commander
+  include_prereleases: false
+- name: TapNote
+  repo: vorniches/tapnote
+  groups:
+  - releases-tapnote
+  app_reference: tapnote
+  include_prereleases: false
+- name: Docmote
+  repo: bandundu/docmote
+  groups:
+  - releases-docmote
+  app_reference: docmote
+  include_prereleases: false
+- name: Hardcover Bookclub
+  repo: tsparr/hardcover_bookclub
+  groups:
+  - releases-hardcover-bookclub
+  app_reference: hardcover-bookclub
+  include_prereleases: false
+- name: Memento Mori
+  repo: greg-randall/memento-mori
+  groups:
+  - releases-memento-mori
+  app_reference: memento-mori
+  include_prereleases: false
+- name: Mkfd
+  repo: tbosak/mkfd
+  groups:
+  - releases-mkfd
+  app_reference: mkfd
+  include_prereleases: false
+- name: Raidash
+  repo: kyaustad/raidash
+  groups:
+  - releases-raidash
+  app_reference: raidash
+  include_prereleases: false
+- name: BambuCAM
+  repo: bangertech/bambucam
+  groups:
+  - releases-bambucam
+  app_reference: bambucam
+  include_prereleases: false
+- name: Clash of Apps
+  repo: ntgussoni/clashofapps
+  groups:
+  - releases-clash-of-apps
+  app_reference: clash-of-apps
+  include_prereleases: false
+- name: Discarr
+  repo: jugbot/discarr
+  groups:
+  - releases-discarr
+  app_reference: discarr
+  include_prereleases: false
+- name: Dish
+  repo: thevxn/dish
+  groups:
+  - releases-dish
+  app_reference: dish
+  include_prereleases: false
+- name: Plex XML to Jellyfin NFO
+  repo: 2dee11/plexxmltojellyfinnfo
+  groups:
+  - releases-plex-xml-to-jellyfin-nfo
+  app_reference: plex-xml-to-jellyfin-nfo
+  include_prereleases: false
+- name: RawPair
+  repo: rawpair/rawpair
+  groups:
+  - releases-rawpair
+  app_reference: rawpair
+  include_prereleases: false
+- name: silentsheet
+  repo: hamzasaleem2/silentsheet
+  groups:
+  - releases-silentsheet
+  app_reference: silentsheet
+  include_prereleases: false
+- name: TeleGraphite
+  repo: hamodywe/telegram-scraper-telegraphite
+  groups:
+  - releases-telegraphite
+  app_reference: telegraphite
+  include_prereleases: false
+- name: GhostHub
+  repo: bleedingxiko/ghosthub
+  groups:
+  - releases-ghosthub
+  app_reference: ghosthub
+  include_prereleases: false
+- name: Jellyfin HW Setup
+  repo: wargio/jellyfin-hw-setup
+  groups:
+  - releases-jellyfin-hw-setup
+  app_reference: jellyfin-hw-setup
+  include_prereleases: false
+- name: Analytics
+  repo: ritiksharmarj/analytics.ritiksharma.me
+  groups:
+  - releases-analytics
+  app_reference: analytics
+  include_prereleases: false
+- name: Discorss
+  repo: mergd/discorss
+  groups:
+  - releases-discorss
+  app_reference: discorss
+  include_prereleases: false
+- name: diun-boost
+  repo: harshhome/diun-boost
+  groups:
+  - releases-diun-boost
+  app_reference: diun-boost
+  include_prereleases: false
+- name: DumbTerm
+  repo: dumbwareio/dumbterm
+  groups:
+  - releases-dumbterm
+  app_reference: dumbterm
+  include_prereleases: false
+- name: EasyGameProxy
+  repo: vulcandigitaldev/easygameproxy
+  groups:
+  - releases-easygameproxy
+  app_reference: easygameproxy
+  include_prereleases: false
+- name: HomeShare
+  repo: jugeekuz/homeshare
+  groups:
+  - releases-homeshare
+  app_reference: homeshare
+  include_prereleases: false
+- name: KeroTrack
+  repo: mrsijo/kerotrack
+  groups:
+  - releases-kerotrack
+  app_reference: kerotrack
+  include_prereleases: false
+- name: Kometa Quickstart
+  repo: kometa-team/quickstart
+  groups:
+  - releases-kometa-quickstart
+  app_reference: kometa-quickstart
+  include_prereleases: false
+- name: AkaiGrid
+  repo: louislam/akaigrid
+  groups:
+  - releases-akaigrid
+  app_reference: akaigrid
+  include_prereleases: false
+- name: ArloCloud-RPi
+  repo: vincepuc99/arlocloud-rpi
+  groups:
+  - releases-arlocloud-rpi
+  app_reference: arlocloud-rpi
+  include_prereleases: false
+- name: Bitwarden Secrets Manager Cache
+  repo: ripplefcl/bws-cache
+  groups:
+  - releases-bitwarden-secrets-mana-9d67
+  app_reference: bitwarden-secrets-manager-cache
+  include_prereleases: false
+- name: Brew-Web
+  repo: anndrox/brew-web
+  groups:
+  - releases-brew-web
+  app_reference: brew-web
+  include_prereleases: false
+- name: Glimpse
+  repo: jeremehancock/glimpse
+  groups:
+  - releases-glimpse
+  app_reference: glimpse
+  include_prereleases: false
+- name: HanziFive
+  repo: evangelosmeklis/hanzifive
+  groups:
+  - releases-hanzifive
+  app_reference: hanzifive
+  include_prereleases: false
+- name: EnvForge
+  repo: bernardoamorimalvarenga/envforge
+  groups:
+  - releases-envforge
+  app_reference: envforge
+  include_prereleases: false
+- name: Grafito
+  repo: ralsina/grafito
+  groups:
+  - releases-grafito
+  app_reference: grafito
+  include_prereleases: false
+- name: Jelly Music App
+  repo: stannnnn/jelly-app
+  groups:
+  - releases-jelly-music-app
+  app_reference: jelly-music-app
+  include_prereleases: false
+- name: OCDarr
+  repo: vansmak/ocdarr
+  groups:
+  - releases-ocdarr
+  app_reference: ocdarr
+  include_prereleases: false
+- name: OpenMaxIO
+  repo: openmaxio/openmaxio-object-browser
+  groups:
+  - releases-openmaxio
+  app_reference: openmaxio
+  include_prereleases: false
+- name: Patreon Email DL
+  repo: gtt1229/patreon-email-dl
+  groups:
+  - releases-patreon-email-dl
+  app_reference: patreon-email-dl
+  include_prereleases: false
+- name: PDF3MD
+  repo: murtaza-nasir/pdf3md
+  groups:
+  - releases-pdf3md
+  app_reference: pdf3md
+  include_prereleases: false
+- name: Preq
+  repo: prequel-dev/preq
+  groups:
+  - releases-preq
+  app_reference: preq
+  include_prereleases: false
+- name: VinylFlow
+  repo: olimic1000/vinylflow
+  groups:
+  - releases-vinylflow
+  app_reference: vinylflow
+  include_prereleases: false
+- name: 68kb
+  repo: umairulh2001/68kb
+  groups:
+  - releases-68kb
+  app_reference: 68kb
+  include_prereleases: false
+- name: Beatify
+  repo: mholzi/beatify
+  groups:
+  - releases-beatify
+  app_reference: beatify
+  include_prereleases: false
+- name: BrickGen
+  repo: scubar/brickgen
+  groups:
+  - releases-brickgen
+  app_reference: brickgen
+  include_prereleases: false
+- name: Bzl
+  repo: bzlapp/bzl
+  groups:
+  - releases-bzl
+  app_reference: bzl
+  include_prereleases: false
+- name: Cashlytics
+  repo: aaronjoeldev/cashlytics-ai
+  groups:
+  - releases-cashlytics
+  app_reference: cashlytics
+  include_prereleases: false
+- name: ComposeYogi
+  repo: appsyogi-com/composeyogi
+  groups:
+  - releases-composeyogi
+  app_reference: composeyogi
+  include_prereleases: false
+- name: Dashma
+  repo: lungshot/dashma
+  groups:
+  - releases-dashma
+  app_reference: dashma
+  include_prereleases: false
+- name: dayGlance
+  repo: krelltunez/dayglance
+  groups:
+  - releases-dayglance
+  app_reference: dayglance
+  include_prereleases: false
+- name: Dead Man's Switch
+  repo: circa10a/dead-mans-switch
+  groups:
+  - releases-dead-man-s-switch
+  app_reference: dead-man-s-switch
+  include_prereleases: false
+- name: Gazette
+  repo: radiocolin/gazette
+  groups:
+  - releases-gazette
+  app_reference: gazette
+  include_prereleases: false
+- name: Immich Places
+  repo: majorfi/immich-places
+  groups:
+  - releases-immich-places
+  app_reference: immich-places
+  include_prereleases: false
+- name: MuxMaster
+  repo: thebluwiz/muxmaster
+  groups:
+  - releases-muxmaster
+  app_reference: muxmaster
+  include_prereleases: false
+- name: OpenGrammar
+  repo: swadhinbiswas/opengrammar
+  groups:
+  - releases-opengrammar
+  app_reference: opengrammar
+  include_prereleases: false
+- name: Semaphore Chat
+  repo: semaphore-chat/semaphore-chat
+  groups:
+  - releases-semaphore-chat
+  app_reference: semaphore-chat
+  include_prereleases: false
+- name: SoundVault
+  repo: rkanapka/sound-vault
+  groups:
+  - releases-soundvault
+  app_reference: soundvault
+  include_prereleases: false
+- name: TaskFlow
+  repo: almoce/taskflow
+  groups:
+  - releases-taskflow
+  app_reference: taskflow
+  include_prereleases: false
+- name: Umono
+  repo: umono-cms/umono
+  groups:
+  - releases-umono
+  app_reference: umono
+  include_prereleases: false
+- name: CollabMD
+  repo: andes90/collabmd
+  groups:
+  - releases-collabmd
+  app_reference: collabmd
+  include_prereleases: false
+- name: DD Photos
+  repo: dougdonohoe/ddphotos
+  groups:
+  - releases-dd-photos
+  app_reference: dd-photos
+  include_prereleases: false
+- name: DM Hero
+  repo: flo0806/dm-hero
+  groups:
+  - releases-dm-hero
+  app_reference: dm-hero
+  include_prereleases: false
+- name: Harmony
+  repo: harmony-messenger/harmony-frontend
+  groups:
+  - releases-harmony
+  app_reference: harmony
+  include_prereleases: false
+- name: NaviSpot
+  repo: betsha1830/navispot
+  groups:
+  - releases-navispot
+  app_reference: navispot
+  include_prereleases: false
+- name: Vigil
+  repo: pineappledr/vigil
+  groups:
+  - releases-vigil
+  app_reference: vigil
+  include_prereleases: false
+- name: YouTube Watcher
+  repo: thejudge22/youtube-watcher
+  groups:
+  - releases-youtube-watcher
+  app_reference: youtube-watcher
+  include_prereleases: false
+- name: Ampdeck
+  repo: rackemrack/ampdeck
+  groups:
+  - releases-ampdeck
+  app_reference: ampdeck
+  include_prereleases: false
+- name: Beacon
+  repo: melosso/beacon
+  groups:
+  - releases-beacon
+  app_reference: beacon
+  include_prereleases: false
+- name: CineVault-Lite
+  repo: nonobzh22/cinevault-lite
+  groups:
+  - releases-cinevault-lite
+  app_reference: cinevault-lite
+  include_prereleases: false
+- name: Hassette
+  repo: nodejsmith/hassette
+  groups:
+  - releases-hassette
+  app_reference: hassette
+  include_prereleases: false
+- name: Mando
+  repo: rackandhost/getmando
+  groups:
+  - releases-mando
+  app_reference: mando
+  include_prereleases: false
+- name: Podfather
+  repo: jo-m/podfather
+  groups:
+  - releases-podfather
+  app_reference: podfather
+  include_prereleases: false
+- name: Prologue
+  repo: michaelstaake/prologue
+  groups:
+  - releases-prologue
+  app_reference: prologue
+  include_prereleases: false
+- name: Roampage
+  repo: anagraphy/roampage
+  groups:
+  - releases-roampage
+  app_reference: roampage
+  include_prereleases: false
+- name: Sandwitches
+  repo: martynvdijke/sandwitches
+  groups:
+  - releases-sandwitches
+  app_reference: sandwitches
+  include_prereleases: false
+- name: Shelflife
+  repo: fauxvo/shelflife
+  groups:
+  - releases-shelflife
+  app_reference: shelflife
+  include_prereleases: false
+- name: VaultCertsViewer
+  repo: julienhmmt/vcv
+  groups:
+  - releases-vaultcertsviewer
+  app_reference: vaultcertsviewer
+  include_prereleases: false
+- name: BackApp
+  repo: dennis960/backapp
+  groups:
+  - releases-backapp
+  app_reference: backapp
+  include_prereleases: false
+- name: Bouncarr
+  repo: teknostom/bouncarr
+  groups:
+  - releases-bouncarr
+  app_reference: bouncarr
+  include_prereleases: false
+- name: Dockadvisor
+  repo: deckrun/dockadvisor
+  groups:
+  - releases-dockadvisor
+  app_reference: dockadvisor
+  include_prereleases: false
+- name: Hevy Insights
+  repo: casudo/hevy-insights
+  groups:
+  - releases-hevy-insights
+  app_reference: hevy-insights
+  include_prereleases: false
+- name: Immich AutoTag
+  repo: txemi/immich-autotag
+  groups:
+  - releases-immich-autotag
+  app_reference: immich-autotag
+  include_prereleases: false
+- name: Immich Swipe
+  repo: dev-nick421/immich-swipe
+  groups:
+  - releases-immich-swipe
+  app_reference: immich-swipe
+  include_prereleases: false
+- name: InstradaOGM
+  repo: rdeangel/instradaogm
+  groups:
+  - releases-instradaogm
+  app_reference: instradaogm
+  include_prereleases: false
+- name: JadeDrive
+  repo: tot1337/jadedrive
+  groups:
+  - releases-jadedrive
+  app_reference: jadedrive
+  include_prereleases: false
+- name: Krawl
+  repo: blessedrebus/krawl
+  groups:
+  - releases-krawl
+  app_reference: krawl
+  include_prereleases: false
+- name: Lagident
+  repo: nook24/lagident
+  groups:
+  - releases-lagident
+  app_reference: lagident
+  include_prereleases: false
+- name: Liberty Gifs
+  repo: ericsharma/city-gifs
+  groups:
+  - releases-liberty-gifs
+  app_reference: liberty-gifs
+  include_prereleases: false
+- name: Listseerr
+  repo: guillevc/listseerr
+  groups:
+  - releases-listseerr
+  app_reference: listseerr
+  include_prereleases: false
+- name: MVidarr
+  repo: prefect421/mvidarr
+  groups:
+  - releases-mvidarr
+  app_reference: mvidarr
+  include_prereleases: false
+- name: Open Wearables
+  repo: the-momentum/open-wearables
+  groups:
+  - releases-open-wearables
+  app_reference: open-wearables
+  include_prereleases: false
+- name: Swiish
+  repo: mrcrin/swiish
+  groups:
+  - releases-swiish
+  app_reference: swiish
+  include_prereleases: false
+- name: Ariami
+  repo: picccassso/ariami
+  groups:
+  - releases-ariami
+  app_reference: ariami
+  include_prereleases: false
+- name: Audiio
+  repo: magicianjarden/audiio-official
+  groups:
+  - releases-audiio
+  app_reference: audiio
+  include_prereleases: false
+- name: Cartero
+  repo: dracarys18/cartero
+  groups:
+  - releases-cartero
+  app_reference: cartero
+  include_prereleases: false
+- name: Classifarr
+  repo: cloudbyday90/classifarr
+  groups:
+  - releases-classifarr
+  app_reference: classifarr
+  include_prereleases: false
+- name: Episeerr
+  repo: vansmak/episeerr
+  groups:
+  - releases-episeerr
+  app_reference: episeerr
+  include_prereleases: false
+- name: EPUB BookPrep
+  repo: gjessing1/epub-bookprep
+  groups:
+  - releases-epub-bookprep
+  app_reference: epub-bookprep
+  include_prereleases: false
+- name: Flix
+  repo: willbeeching/flix
+  groups:
+  - releases-flix
+  app_reference: flix
+  include_prereleases: false
+- name: Homescreen Hero
+  repo: trentferguson/homescreen-hero
+  groups:
+  - releases-homescreen-hero
+  app_reference: homescreen-hero
+  include_prereleases: false
+- name: JDownloader Shell
+  repo: al00x/jdsh
+  groups:
+  - releases-jdownloader-shell
+  app_reference: jdownloader-shell
+  include_prereleases: false
+- name: Kopia Alternate UI
+  repo: joachimdalen/kopia-alternate-ui
+  groups:
+  - releases-kopia-alternate-ui
+  app_reference: kopia-alternate-ui
+  include_prereleases: false
+- name: Low Tide
+  repo: eljojo/low-tide
+  groups:
+  - releases-low-tide
+  app_reference: low-tide
+  include_prereleases: false
+- name: neTV
+  repo: jvdillon/netv
+  groups:
+  - releases-netv
+  app_reference: netv
+  include_prereleases: false
+- name: Nimbus
+  repo: turbootzz/nimbus
+  groups:
+  - releases-nimbus
+  app_reference: nimbus
+  include_prereleases: false
+- name: NovaRadio
+  repo: novik133/novaradio
+  groups:
+  - releases-novaradio
+  app_reference: novaradio
+  include_prereleases: false
+- name: Pepperminto
+  repo: nulldoubt/pepperminto
+  groups:
+  - releases-pepperminto
+  app_reference: pepperminto
+  include_prereleases: false
+- name: Plex Wrapped
+  repo: kirarpit/plexwrap
+  groups:
+  - releases-plex-wrapped
+  app_reference: plex-wrapped
+  include_prereleases: false
+- name: Agam Space
+  repo: agam-space/agam-space
+  groups:
+  - releases-agam-space
+  app_reference: agam-space
+  include_prereleases: false
+- name: AtlasNode
+  repo: aletech-solutions/open-atlas-node
+  groups:
+  - releases-atlasnode
+  app_reference: atlasnode
+  include_prereleases: false
+- name: Loopi
+  repo: dyan-dev/loopi
+  groups:
+  - releases-loopi
+  app_reference: loopi
+  include_prereleases: false
+- name: Mediora
+  repo: ghobs91/mediora
+  groups:
+  - releases-mediora
+  app_reference: mediora
+  include_prereleases: false
+- name: OPNsense Manager
+  repo: etregin/opnsense_manager
+  groups:
+  - releases-opnsense-manager
+  app_reference: opnsense-manager
+  include_prereleases: false
+- name: OptiStack
+  repo: tylermiranda/optistack
+  groups:
+  - releases-optistack
+  app_reference: optistack
+  include_prereleases: false
+- name: PDFCraft
+  repo: pdfcrafttool/pdfcraft
+  groups:
+  - releases-pdfcraft
+  app_reference: pdfcraft
+  include_prereleases: false
+- name: Redd-Archiver
+  repo: 19-84/redd-archiver
+  groups:
+  - releases-redd-archiver
+  app_reference: redd-archiver
+  include_prereleases: false
+- name: Reddit Monitor
+  repo: zarif98/reddit-scraper-with-push-notifications
+  groups:
+  - releases-reddit-monitor
+  app_reference: reddit-monitor
+  include_prereleases: false
+- name: RetroRTC
+  repo: aligundogdu/retrortc
+  groups:
+  - releases-retrortc
+  app_reference: retrortc
+  include_prereleases: false
+- name: RICE Score Calculator
+  repo: aligundogdu/rice-score-calculator
+  groups:
+  - releases-rice-score-calculator
+  app_reference: rice-score-calculator
+  include_prereleases: false
+- name: Sendinator
+  repo: cartossin/sendinator
+  groups:
+  - releases-sendinator
+  app_reference: sendinator
+  include_prereleases: false
+- name: SimpleDMS
+  repo: simpledms/simpledms
+  groups:
+  - releases-simpledms
+  app_reference: simpledms
+  include_prereleases: false
+- name: Spreadsheet
+  repo: supunlakmal/spreadsheet
+  groups:
+  - releases-spreadsheet
+  app_reference: spreadsheet
+  include_prereleases: false
+- name: Umay Gantt Builder
+  repo: aligundogdu/umay-gantt-chart-builder
+  groups:
+  - releases-umay-gantt-builder
+  app_reference: umay-gantt-builder
+  include_prereleases: false
+- name: VaultOS
+  repo: mddanish/vaultos
+  groups:
+  - releases-vaultos
+  app_reference: vaultos
+  include_prereleases: false
+- name: File Wizard
+  repo: loredcast/filewizard
+  groups:
+  - releases-file-wizard
+  app_reference: file-wizard
+  include_prereleases: false
+- name: Home Information
+  repo: cassandra/home-information
+  groups:
+  - releases-home-information
+  app_reference: home-information
+  include_prereleases: false
+- name: HomeHub
+  repo: surajverma/homehub
+  groups:
+  - releases-homehub
+  app_reference: homehub
+  include_prereleases: false
+- name: Meshmon
+  repo: ripplefcl/meshmon
+  groups:
+  - releases-meshmon
+  app_reference: meshmon
+  include_prereleases: false
+- name: qBitConnect
+  repo: rajnishone/qbitconnect
+  groups:
+  - releases-qbitconnect
+  app_reference: qbitconnect
+  include_prereleases: false
+- name: Sommelierr
+  repo: rare-magma/sommelierr
+  groups:
+  - releases-sommelierr
+  app_reference: sommelierr
+  include_prereleases: false
+- name: the0
+  repo: alexanderwanyoike/the0
+  groups:
+  - releases-the0
+  app_reference: the0
+  include_prereleases: false
+- name: Toodoom
+  repo: ivucicev/toodoom
+  groups:
+  - releases-toodoom
+  app_reference: toodoom
+  include_prereleases: false
+- name: Docker Backup
+  repo: serversinc/docker-backup
+  groups:
+  - releases-docker-backup
+  app_reference: docker-backup
+  include_prereleases: false
+- name: Docker Proxy Filter
+  repo: foxxmd/docker-proxy-filter
+  groups:
+  - releases-docker-proxy-filter
+  app_reference: docker-proxy-filter
+  include_prereleases: false
+- name: Enq
+  repo: sirclappington/enq
+  groups:
+  - releases-enq
+  app_reference: enq
+  include_prereleases: false
+- name: Flixor
+  repo: flixorui/flixor
+  groups:
+  - releases-flixor
+  app_reference: flixor
+  include_prereleases: false
+- name: Gelato
+  repo: lostb1t/gelato
+  groups:
+  - releases-gelato
+  app_reference: gelato
+  include_prereleases: false
+- name: Grammar LLM
+  repo: whiteh4cker-tr/grammar-llm
+  groups:
+  - releases-grammar-llm
+  app_reference: grammar-llm
+  include_prereleases: false
+- name: NeverMiss
+  repo: manosmrgk/nevermiss
+  groups:
+  - releases-nevermiss
+  app_reference: nevermiss
+  include_prereleases: false
+- name: PequeRoku
+  repo: hectorpulido/pequeroku
+  groups:
+  - releases-pequeroku
+  app_reference: pequeroku
+  include_prereleases: false
+- name: Prunarr
+  repo: haijeploeg/prunarr
+  groups:
+  - releases-prunarr
+  app_reference: prunarr
+  include_prereleases: false
+- name: Travel Dashboard
+  repo: henrypenton/train_dashboard
+  groups:
+  - releases-travel-dashboard
+  app_reference: travel-dashboard
+  include_prereleases: false
+- name: Ardine
+  repo: ardinehq/ardine
+  groups:
+  - releases-ardine
+  app_reference: ardine
+  include_prereleases: false
+- name: Codebarr
+  repo: adelatour11/codebarr
+  groups:
+  - releases-codebarr
+  app_reference: codebarr
+  include_prereleases: false
+- name: Favicon API
+  repo: vemetric/favicon-api
+  groups:
+  - releases-favicon-api
+  app_reference: favicon-api
+  include_prereleases: false
+- name: Fira
+  repo: onix-systems/fira
+  groups:
+  - releases-fira
+  app_reference: fira
+  include_prereleases: false
+- name: Gosuki
+  repo: blob42/gosuki
+  groups:
+  - releases-gosuki
+  app_reference: gosuki
+  include_prereleases: false
+- name: happyDeliver
+  repo: happydomain/happydeliver
+  groups:
+  - releases-happydeliver
+  app_reference: happydeliver
+  include_prereleases: false
+- name: Homie
+  repo: brramble/homie
+  groups:
+  - releases-homie
+  app_reference: homie
+  include_prereleases: false
+- name: Wine Tasting Game
+  repo: ndsrf/wine-tasting-game
+  groups:
+  - releases-wine-tasting-game
+  app_reference: wine-tasting-game
+  include_prereleases: false
+- name: yt2radarr
+  repo: gilmeyuhas/yt2radarr
+  groups:
+  - releases-yt2radarr
+  app_reference: yt2radarr
+  include_prereleases: false
+- name: Coredock
+  repo: ad-on-is/coredock
+  groups:
+  - releases-coredock
+  app_reference: coredock
+  include_prereleases: false
+- name: CronDNS
+  repo: trc-loop/crondns
+  groups:
+  - releases-crondns
+  app_reference: crondns
+  include_prereleases: false
+- name: DCTS
+  repo: hackthedev/dcts-shipping
+  groups:
+  - releases-dcts
+  app_reference: dcts
+  include_prereleases: false
+- name: Docker Auto-Heal
+  repo: satya-sovan/docker-autoheal
+  groups:
+  - releases-docker-auto-heal
+  app_reference: docker-auto-heal
+  include_prereleases: false
+- name: Gharmonize
+  repo: g-grbz/gharmonize
+  groups:
+  - releases-gharmonize
+  app_reference: gharmonize
+  include_prereleases: false
+- name: GlowWorm
+  repo: nstephens/glowworm
+  groups:
+  - releases-glowworm
+  app_reference: glowworm
+  include_prereleases: false
+- name: Intercom
+  repo: zemendaniel/intercom
+  groups:
+  - releases-intercom
+  app_reference: intercom
+  include_prereleases: false
+- name: Plezy
+  repo: edde746/plezy
+  groups:
+  - releases-plezy
+  app_reference: plezy
+  include_prereleases: false
+- name: TribeNest
+  repo: drenathan/tribenest
+  groups:
+  - releases-tribenest
+  app_reference: tribenest
+  include_prereleases: false
+- name: Wildbox
+  repo: fabriziosalmi/wildbox
+  groups:
+  - releases-wildbox
+  app_reference: wildbox
+  include_prereleases: false
+- name: arr-monitor
+  repo: segin/arr-monitor
+  groups:
+  - releases-arr-monitor
+  app_reference: arr-monitor
+  include_prereleases: false
+- name: BackVault
+  repo: mvfc/backvault
+  groups:
+  - releases-backvault
+  app_reference: backvault
+  include_prereleases: false
+- name: Chronarr
+  repo: sbcrumb/chronarr
+  groups:
+  - releases-chronarr
+  app_reference: chronarr
+  include_prereleases: false
+- name: Eclaire
+  repo: eclaire-labs/eclaire
+  groups:
+  - releases-eclaire
+  app_reference: eclaire
+  include_prereleases: false
+- name: Forgotten Movies
+  repo: pyroghostx/forgottenmovies
+  groups:
+  - releases-forgotten-movies
+  app_reference: forgotten-movies
+  include_prereleases: false
+- name: SMS Backup Viewer
+  repo: lowcarbdev/sbv
+  groups:
+  - releases-sms-backup-viewer
+  app_reference: sms-backup-viewer
+  include_prereleases: false
+- name: Stitch Tracker
+  repo: aaronphaneuf/stitch_tracker
+  groups:
+  - releases-stitch-tracker
+  app_reference: stitch-tracker
+  include_prereleases: false
+- name: GitHub Notifications RSS
+  repo: timkicker/github-notifications-rss
+  groups:
+  - releases-github-notifications-rss
+  app_reference: github-notifications-rss
+  include_prereleases: false
+- name: Keepr
+  repo: bsamarji/keepr
+  groups:
+  - releases-keepr
+  app_reference: keepr
+  include_prereleases: false
+- name: LibreCrawl
+  repo: phialsbasement/librecrawl
+  groups:
+  - releases-librecrawl
+  app_reference: librecrawl
+  include_prereleases: false
+- name: Listing Lab
+  repo: adomi-io/listing-lab
+  groups:
+  - releases-listing-lab
+  app_reference: listing-lab
+  include_prereleases: false
+- name: LogLynx
+  repo: k0lin/loglynx
+  groups:
+  - releases-loglynx
+  app_reference: loglynx
+  include_prereleases: false
+- name: MemeLord
+  repo: l4rm4nd/memelord
+  groups:
+  - releases-memelord
+  app_reference: memelord
+  include_prereleases: false
+- name: InvoCLI
+  repo: cemalidev/invocli
+  groups:
+  - releases-invocli
+  app_reference: invocli
+  include_prereleases: false
+- name: Review
+  repo: loriage/review
+  groups:
+  - releases-review
+  app_reference: review
+  include_prereleases: false
+- name: Shownamer
+  repo: theamallalgi/shownamer
+  groups:
+  - releases-shownamer
+  app_reference: shownamer
+  include_prereleases: false
+- name: ShutHost
+  repo: 9smtm6/shuthost
+  groups:
+  - releases-shuthost
+  app_reference: shuthost
+  include_prereleases: false
+- name: Void
+  repo: hritwikjohri/void-for-jellyfin
+  groups:
+  - releases-void
+  app_reference: void
+  include_prereleases: false
+- name: VuIO
+  repo: vuiodev/vuio
+  groups:
+  - releases-vuio
+  app_reference: vuio
+  include_prereleases: false
+- name: Wally
+  repo: polius/wally
+  groups:
+  - releases-wally
+  app_reference: wally
+  include_prereleases: false
+- name: Authelia Admin Panel
+  repo: asalimonov/authelia-admin
+  groups:
+  - releases-authelia-admin-panel
+  app_reference: authelia-admin-panel
+  include_prereleases: false
+- name: PasteVault
+  repo: arc53/pastevault
+  groups:
+  - releases-pastevault
+  app_reference: pastevault
+  include_prereleases: false
+- name: reddit-dl
+  repo: patrickkfkan/reddit-dl
+  groups:
+  - releases-reddit-dl
+  app_reference: reddit-dl
+  include_prereleases: false
+- name: Remediarr
+  repo: sbcrumb/remediarr
+  groups:
+  - releases-remediarr
+  app_reference: remediarr
+  include_prereleases: false
+- name: Repliqate
+  repo: lminlone/repliqate
+  groups:
+  - releases-repliqate
+  app_reference: repliqate
+  include_prereleases: false
+- name: Shelly Manager
+  repo: jfmlima/shelly-manager
+  groups:
+  - releases-shelly-manager
+  app_reference: shelly-manager
+  include_prereleases: false
+- name: Streamrip Web GUI
+  repo: anoddname/streamrip-web-gui
+  groups:
+  - releases-streamrip-web-gui
+  app_reference: streamrip-web-gui
+  include_prereleases: false
+- name: ThemeClipper
+  repo: kumarvivek1752/themeclipper
+  groups:
+  - releases-themeclipper
+  app_reference: themeclipper
+  include_prereleases: false
+- name: WarpDeck
+  repo: loganrickert/warpdeck.app
+  groups:
+  - releases-warpdeck
+  app_reference: warpdeck
+  include_prereleases: false
+- name: WatchDigest
+  repo: 2boom-ua/watchdigest
+  groups:
+  - releases-watchdigest
+  app_reference: watchdigest
+  include_prereleases: false
+- name: Nginx Ignition
+  repo: lucasdillmann/nginx-ignition
+  groups:
+  - releases-nginx-ignition
+  app_reference: nginx-ignition
+  include_prereleases: false
+- name: Paperion
+  repo: blankresearch/paperion
+  groups:
+  - releases-paperion
+  app_reference: paperion
+  include_prereleases: false
+- name: Pocket2FA
+  repo: gmag11/pocket2fa
+  groups:
+  - releases-pocket2fa
+  app_reference: pocket2fa
+  include_prereleases: false
+- name: R2 Gallery
+  repo: sjackp/r2-gallery
+  groups:
+  - releases-r2-gallery
+  app_reference: r2-gallery
+  include_prereleases: false
+- name: RustNet
+  repo: domcyrus/rustnet
+  groups:
+  - releases-rustnet
+  app_reference: rustnet
+  include_prereleases: false
+- name: SayAThing
+  repo: kanthorlabs/sayathing
+  groups:
+  - releases-sayathing
+  app_reference: sayathing
+  include_prereleases: false
+- name: Unofficial Kometa GUI
+  repo: mutantmarine/unofficialkometagui
+  groups:
+  - releases-unofficial-kometa-gui
+  app_reference: unofficial-kometa-gui
+  include_prereleases: false
+- name: Atria
+  repo: thesubtleties/atria
+  groups:
+  - releases-atria
+  app_reference: atria
+  include_prereleases: false
+- name: Borgitory
+  repo: mlapaglia/borgitory
+  groups:
+  - releases-borgitory
+  app_reference: borgitory
+  include_prereleases: false
+- name: Diun Dash
+  repo: orkaa/diun-dash
+  groups:
+  - releases-diun-dash
+  app_reference: diun-dash
+  include_prereleases: false
+- name: Dockform
+  repo: gcstr/dockform
+  groups:
+  - releases-dockform
+  app_reference: dockform
+  include_prereleases: false
+- name: Lufin
+  repo: vityaschel/lufin
+  groups:
+  - releases-lufin
+  app_reference: lufin
+  include_prereleases: false
+- name: Maildrop
+  repo: haileyydev/maildrop
+  groups:
+  - releases-maildrop
+  app_reference: maildrop
+  include_prereleases: false
+- name: MinIO MC GUI Wrapper
+  repo: hassancs91/minio-windows-client
+  groups:
+  - releases-minio-mc-gui-wrapper
+  app_reference: minio-mc-gui-wrapper
+  include_prereleases: false
+- name: musrv
+  repo: smoqadam/musrv
+  groups:
+  - releases-musrv
+  app_reference: musrv
+  include_prereleases: false
+- name: Night Watcher
+  repo: daya0576/nightwatcher
+  groups:
+  - releases-night-watcher
+  app_reference: night-watcher
+  include_prereleases: false
+- name: NPM Remote
+  repo: masys/npm-ios
+  groups:
+  - releases-npm-remote
+  app_reference: npm-remote
+  include_prereleases: false
+- name: Restoqit
+  repo: kenwetech/restoqit
+  groups:
+  - releases-restoqit
+  app_reference: restoqit
+  include_prereleases: false
+- name: ShelfBridge
+  repo: rohit-purandare/shelfbridge
+  groups:
+  - releases-shelfbridge
+  app_reference: shelfbridge
+  include_prereleases: false
+- name: Syncwave
+  repo: syncwavedev/syncwave
+  groups:
+  - releases-syncwave
+  app_reference: syncwave
+  include_prereleases: false
+- name: Tempo
+  repo: leoneljdias/tempo
+  groups:
+  - releases-tempo
+  app_reference: tempo
+  include_prereleases: false
+- name: Tunnel Chat
+  repo: razchiriac/tunnel-chat
+  groups:
+  - releases-tunnel-chat
+  app_reference: tunnel-chat
+  include_prereleases: false
+- name: Vaponitor
+  repo: rex1234/vaponitor
+  groups:
+  - releases-vaponitor
+  app_reference: vaponitor
+  include_prereleases: false
+- name: VAULT
+  repo: polius/vault
+  groups:
+  - releases-vault
+  app_reference: vault
+  include_prereleases: false
+- name: yt-dlp-co2
+  repo: carbonatedwaterorg/yt-dlp-co2
+  groups:
+  - releases-yt-dlp-co2
+  app_reference: yt-dlp-co2
+  include_prereleases: false
+- name: Dropbox Consumer
+  repo: john-lazarus/dropbox-consumer
+  groups:
+  - releases-dropbox-consumer
+  app_reference: dropbox-consumer
+  include_prereleases: false
+- name: ImmichSafe
+  repo: epichfallen/immichsafe
+  groups:
+  - releases-immichsafe
+  app_reference: immichsafe
+  include_prereleases: false
+- name: Jclipper
+  repo: jermanoid/jclipper
+  groups:
+  - releases-jclipper
+  app_reference: jclipper
+  include_prereleases: false
+- name: MAM Audiobook Finder
+  repo: raygan/mam-audiofinder
+  groups:
+  - releases-mam-audiobook-finder
+  app_reference: mam-audiobook-finder
+  include_prereleases: false
+- name: MinifyTe
+  repo: wassi-real/minifyte
+  groups:
+  - releases-minifyte
+  app_reference: minifyte
+  include_prereleases: false
+- name: NeoSynth
+  repo: isolinear-labs/neosynth
+  groups:
+  - releases-neosynth
+  app_reference: neosynth
+  include_prereleases: false
+- name: ShelfScan
+  repo: mrsilver76/shelfscan
+  groups:
+  - releases-shelfscan
+  app_reference: shelfscan
+  include_prereleases: false
+- name: AudioDeck
+  repo: casantosmu/audiodeck
+  groups:
+  - releases-audiodeck
+  app_reference: audiodeck
+  include_prereleases: false
+- name: GPU Hot
+  repo: psalias2006/gpu-hot
+  groups:
+  - releases-gpu-hot
+  app_reference: gpu-hot
+  include_prereleases: false
+- name: mirror-docker
+  repo: lunastev/mirror-docker
+  groups:
+  - releases-mirror-docker
+  app_reference: mirror-docker
+  include_prereleases: false
+- name: Nvidia Stock Bot
+  repo: djeex/nvidia-stock-bot
+  groups:
+  - releases-nvidia-stock-bot
+  app_reference: nvidia-stock-bot
+  include_prereleases: false
+- name: PlexDL
+  repo: badraxas/plexdl
+  groups:
+  - releases-plexdl
+  app_reference: plexdl
+  include_prereleases: false
+- name: PrintGuard
+  repo: oliverbravery/printguard
+  groups:
+  - releases-printguard
+  app_reference: printguard
+  include_prereleases: false
+- name: swurApp
+  repo: owlcaribou/swurapp
+  groups:
+  - releases-swurapp
+  app_reference: swurapp
+  include_prereleases: false
+- name: tsbridge
+  repo: jtdowney/tsbridge
+  groups:
+  - releases-tsbridge
+  app_reference: tsbridge
+  include_prereleases: false
+- name: WhoRang
+  repo: beast12/who-rang
+  groups:
+  - releases-whorang
+  app_reference: whorang
+  include_prereleases: false
+- name: Winget-Repo
+  repo: dev-fynn/winget-repo
+  groups:
+  - releases-winget-repo
+  app_reference: winget-repo
+  include_prereleases: false
+- name: yougram
+  repo: mikejsavage/yougram
+  groups:
+  - releases-yougram
+  app_reference: yougram
+  include_prereleases: false
+- name: Log Manager
+  repo: bodyast/logmanager
+  groups:
+  - releases-log-manager
+  app_reference: log-manager
+  include_prereleases: false
+- name: Notir
+  repo: timzaak/notir
+  groups:
+  - releases-notir
+  app_reference: notir
+  include_prereleases: false
+- name: Open Payment Host
+  repo: abishekmuthian/open-payment-host
+  groups:
+  - releases-open-payment-host
+  app_reference: open-payment-host
+  include_prereleases: false
+- name: OpenICE
+  repo: ai-escape/open-ice
+  groups:
+  - releases-openice
+  app_reference: openice
+  include_prereleases: false
+- name: PiHoleVault
+  repo: theinfamoustoto/piholevault
+  groups:
+  - releases-piholevault
+  app_reference: piholevault
+  include_prereleases: false
+- name: Registry Console
+  repo: rtmmbarbosa/registry-console
+  groups:
+  - releases-registry-console
+  app_reference: registry-console
+  include_prereleases: false
+- name: Dashy Mobile
+  repo: ilkerol/dashymobile
+  groups:
+  - releases-dashy-mobile
+  app_reference: dashy-mobile
+  include_prereleases: false
+- name: EFish
+  repo: gluzzati/efish
+  groups:
+  - releases-efish
+  app_reference: efish
+  include_prereleases: false
+- name: Fleetview
+  repo: coolcat1575/fleetview
+  groups:
+  - releases-fleetview
+  app_reference: fleetview
+  include_prereleases: false
+- name: FreshVibes
+  repo: tryallthethings/freshvibes
+  groups:
+  - releases-freshvibes
+  app_reference: freshvibes
+  include_prereleases: false
+- name: Karaoke for Jellyfin
+  repo: johnpc/karaoke-for-jellyfin
+  groups:
+  - releases-karaoke-for-jellyfin
+  app_reference: karaoke-for-jellyfin
+  include_prereleases: false
+- name: marchat
+  repo: cod-e-codes/marchat
+  groups:
+  - releases-marchat
+  app_reference: marchat
+  include_prereleases: false
+- name: Brian RSS
+  repo: a-chris/brian-rss
+  groups:
+  - releases-brian-rss
+  app_reference: brian-rss
+  include_prereleases: false
+- name: Docker Wake-Up
+  repo: jelliott2021/dockerwakeup
+  groups:
+  - releases-docker-wake-up
+  app_reference: docker-wake-up
+  include_prereleases: false
+- name: git-stats
+  repo: taylorwilsdon/git-clone-stats
+  groups:
+  - releases-git-stats
+  app_reference: git-stats
+  include_prereleases: false
+- name: GitMirrors
+  repo: ioalexander/gitmirrors
+  groups:
+  - releases-gitmirrors
+  app_reference: gitmirrors
+  include_prereleases: false
+- name: Haus
+  repo: remvze/haus
+  groups:
+  - releases-haus
+  app_reference: haus
+  include_prereleases: false
+- name: KubeForge
+  repo: kubenote/kubeforge
+  groups:
+  - releases-kubeforge
+  app_reference: kubeforge
+  include_prereleases: false
+- name: Linkarr
+  repo: itsmejoeeey/linkarr
+  groups:
+  - releases-linkarr
+  app_reference: linkarr
+  include_prereleases: false
+- name: Memos Public Proxy
+  repo: clnhlzmn/memos-public-proxy
+  groups:
+  - releases-memos-public-proxy
+  app_reference: memos-public-proxy
+  include_prereleases: false
+- name: NetMirror
+  repo: catcat-blog/netmirror
+  groups:
+  - releases-netmirror
+  app_reference: netmirror
+  include_prereleases: false
+- name: Nzb DAV
+  repo: nzbdav-dev/nzbdav
+  groups:
+  - releases-nzb-dav
+  app_reference: nzb-dav
+  include_prereleases: false
+- name: VowVault
+  repo: chartmann1590/vowvault
+  groups:
+  - releases-vowvault
+  app_reference: vowvault
+  include_prereleases: false
+- name: Arbok
+  repo: mr-karan/arbok
+  groups:
+  - releases-arbok
+  app_reference: arbok
+  include_prereleases: false
+- name: Backup Suite
+  repo: lduesing/backup-suite
+  groups:
+  - releases-backup-suite
+  app_reference: backup-suite
+  include_prereleases: false
+- name: PTBot
+  repo: jacoknapp/ptbot
+  groups:
+  - releases-ptbot
+  app_reference: ptbot
+  include_prereleases: false
+- name: Cactoide
+  repo: polaroi8d/cactoide
+  groups:
+  - releases-cactoide
+  app_reference: cactoide
+  include_prereleases: false
+- name: FreeResend
+  repo: eibrahim/freeresend
+  groups:
+  - releases-freeresend
+  app_reference: freeresend
+  include_prereleases: false
+- name: Fuzzy Catalog
+  repo: jfro/fuzzy_catalog
+  groups:
+  - releases-fuzzy-catalog
+  app_reference: fuzzy-catalog
+  include_prereleases: false
+- name: Griffith
+  repo: si7li/griffith-voice
+  groups:
+  - releases-griffith
+  app_reference: griffith
+  include_prereleases: false
+- name: GrowChief
+  repo: growchief/growchief
+  groups:
+  - releases-growchief
+  app_reference: growchief
+  include_prereleases: false
+- name: Harbor Guard
+  repo: harborguard/harborguard
+  groups:
+  - releases-harbor-guard
+  app_reference: harbor-guard
+  include_prereleases: false
+- name: Inspectarr
+  repo: adamhl8/inspectarr
+  groups:
+  - releases-inspectarr
+  app_reference: inspectarr
+  include_prereleases: false
+- name: Intellidollar
+  repo: tannernelson16/intellidollar
+  groups:
+  - releases-intellidollar
+  app_reference: intellidollar
+  include_prereleases: false
+- name: Resume AI
+  repo: thiago4int/resume-ai
+  groups:
+  - releases-resume-ai
+  app_reference: resume-ai
+  include_prereleases: false
+- name: Shoptopus
+  repo: rolandtreiber/shoptopus
+  groups:
+  - releases-shoptopus
+  app_reference: shoptopus
+  include_prereleases: false
+- name: Simple Site Monitor
+  repo: darthtigerson/simple-site-monitor
+  groups:
+  - releases-simple-site-monitor
+  app_reference: simple-site-monitor
+  include_prereleases: false
+- name: VigiloAuth
+  repo: vigiloauth/vigilo
+  groups:
+  - releases-vigiloauth
+  app_reference: vigiloauth
+  include_prereleases: false
+- name: Berb
+  repo: nihaocami/berb
+  groups:
+  - releases-berb
+  app_reference: berb
+  include_prereleases: false
+- name: BookGrab
+  repo: johnpc/bookgrab
+  groups:
+  - releases-bookgrab
+  app_reference: bookgrab
+  include_prereleases: false
+- name: Bookologia
+  repo: blankresearch/bookologia
+  groups:
+  - releases-bookologia
+  app_reference: bookologia
+  include_prereleases: false
+- name: IntelliSSH
+  repo: clusterzx/intellissh
+  groups:
+  - releases-intellissh
+  app_reference: intellissh
+  include_prereleases: false
+- name: Jellyfin Collection Image Generator
+  repo: johnpc/jellyfin-plugin-collection-image-generator
+  groups:
+  - releases-jellyfin-collection-im-d911
+  app_reference: jellyfin-collection-image-generator
+  include_prereleases: false
+- name: Linky
+  repo: goncalopolido/linky
+  groups:
+  - releases-linky
+  app_reference: linky
+  include_prereleases: false
+- name: Simply Tweeted
+  repo: timotme/simplytweeted
+  groups:
+  - releases-simply-tweeted
+  app_reference: simply-tweeted
+  include_prereleases: false
+- name: wrtag
+  repo: sentriz/wrtag
+  groups:
+  - releases-wrtag
+  app_reference: wrtag
+  include_prereleases: false
+- name: Analog
+  repo: orangecoloured/analog
+  groups:
+  - releases-analog
+  app_reference: analog
+  include_prereleases: false
+- name: db-ui
+  repo: n7olkachev/db-ui
+  groups:
+  - releases-db-ui
+  app_reference: db-ui
+  include_prereleases: false
+- name: Evsy
+  repo: ivanskv2000/evsy
+  groups:
+  - releases-evsy
+  app_reference: evsy
+  include_prereleases: false
+- name: Frigate Snap-Sync
+  repo: thequantumphysicist/frigate-snap-sync
+  groups:
+  - releases-frigate-snap-sync
+  app_reference: frigate-snap-sync
+  include_prereleases: false
+- name: Plex Suggester
+  repo: theinfamoustoto/plex-suggester
+  groups:
+  - releases-plex-suggester
+  app_reference: plex-suggester
+  include_prereleases: false
+- name: PlexArrs Telegram Bot
+  repo: uniextra/plexarrs
+  groups:
+  - releases-plexarrs-telegram-bot
+  app_reference: plexarrs-telegram-bot
+  include_prereleases: false
+- name: Prxy
+  repo: madh93/prxy
+  groups:
+  - releases-prxy
+  app_reference: prxy
+  include_prereleases: false
+- name: Python Manager
+  repo: prismatex/python-manager
+  groups:
+  - releases-python-manager
+  app_reference: python-manager
+  include_prereleases: false
+- name: QRding
+  repo: rishikanthc/qrding
+  groups:
+  - releases-qrding
+  app_reference: qrding
+  include_prereleases: false
+- name: QuadParts
+  repo: hasmeni/quadparts
+  groups:
+  - releases-quadparts
+  app_reference: quadparts
+  include_prereleases: false
+- name: sapienAI
+  repo: academic-id/sapienai
+  groups:
+  - releases-sapienai
+  app_reference: sapienai
+  include_prereleases: false
+- name: SYSH
+  repo: barmiro/sysh
+  groups:
+  - releases-sysh
+  app_reference: sysh
+  include_prereleases: false
+- name: Turron
+  repo: fl1s/turron
+  groups:
+  - releases-turron
+  app_reference: turron
+  include_prereleases: false
+- name: Wicketkeeper
+  repo: a-ve/wicketkeeper
+  groups:
+  - releases-wicketkeeper
+  app_reference: wicketkeeper
+  include_prereleases: false
+- name: TradingView Fetcher
+  repo: dovudo/tradingview-websocket
+  groups:
+  - releases-tradingview-fetcher
+  app_reference: tradingview-fetcher
+  include_prereleases: false
+- name: URL Shortener
+  repo: lbodlev888/url_shortener
+  groups:
+  - releases-url-shortener
+  app_reference: url-shortener
+  include_prereleases: false
+- name: WOLNUT
+  repo: hardwarehaven/wolnut
+  groups:
+  - releases-wolnut
+  app_reference: wolnut
+  include_prereleases: false
+- name: Kurpod
+  repo: srv1n/kurpod
+  groups:
+  - releases-kurpod
+  app_reference: kurpod
+  include_prereleases: false
+- name: LeiaGuard
+  repo: arashvakil/leiaguard
+  groups:
+  - releases-leiaguard
+  app_reference: leiaguard
+  include_prereleases: false
+- name: Moley
+  repo: stupside/moley
+  groups:
+  - releases-moley
+  app_reference: moley
+  include_prereleases: false
+- name: next-blog
+  repo: ddoemonn/next-blog
+  groups:
+  - releases-next-blog
+  app_reference: next-blog
+  include_prereleases: false
+- name: OopsBudgeter
+  repo: oopsapps/oopsbudgeter
+  groups:
+  - releases-oopsbudgeter
+  app_reference: oopsbudgeter
+  include_prereleases: false
+- name: OpenFile
+  repo: openfiletax/openfile
+  groups:
+  - releases-openfile
+  app_reference: openfile
+  include_prereleases: false
+- name: cfex
+  repo: muthuishere/cfex-cli
+  groups:
+  - releases-cfex
+  app_reference: cfex
+  include_prereleases: false
+- name: CyberDock
+  repo: ramborogers/cyberdock
+  groups:
+  - releases-cyberdock
+  app_reference: cyberdock
+  include_prereleases: false
+- name: Dirigent
+  repo: derdavidbohl/dirigent-spring
+  groups:
+  - releases-dirigent
+  app_reference: dirigent
+  include_prereleases: false
+- name: BookSearcher
+  repo: gaodes/booksearcher
+  groups:
+  - releases-booksearcher
+  app_reference: booksearcher
+  include_prereleases: false
+- name: shoutrrr-web
+  repo: wlad031/shoutrrr-web
+  groups:
+  - releases-shoutrrr-web
+  app_reference: shoutrrr-web
+  include_prereleases: false
+- name: SpotSpot
+  repo: mattblackonly/spotspot
+  groups:
+  - releases-spotspot
+  app_reference: spotspot
+  include_prereleases: false
+- name: TalkFlow n8n
+  repo: jimmartinquisitive/talkflow-n8n
+  groups:
+  - releases-talkflow-n8n
+  app_reference: talkflow-n8n
+  include_prereleases: false
+- name: Umami Alerts
+  repo: thunderbottom/umami-alerts
+  groups:
+  - releases-umami-alerts
+  app_reference: umami-alerts
+  include_prereleases: false
+- name: UpGist
+  repo: zachatrocity/upgist
+  groups:
+  - releases-upgist
+  app_reference: upgist
+  include_prereleases: false
+- name: Atmoify
+  repo: bluegoosemedia/atmoify
+  groups:
+  - releases-atmoify
+  app_reference: atmoify
+  include_prereleases: false
+- name: Drag-and-Drop Email Designer
+  repo: sendwithses/drag-and-drop-email-designer
+  groups:
+  - releases-drag-and-drop-email-de-fe17
+  app_reference: drag-and-drop-email-designer
+  include_prereleases: false
+- name: Event Schedule
+  repo: eventschedule/eventschedule
+  groups:
+  - releases-event-schedule
+  app_reference: event-schedule
+  include_prereleases: false
+- name: GhostFile
+  repo: jon6fingrs/ghostfile
+  groups:
+  - releases-ghostfile
+  app_reference: ghostfile
+  include_prereleases: false
+- name: Jellyfin.Plugin.LocalPosts
+  repo: noonamer/jellyfin.plugin.localposters
+  groups:
+  - releases-jellyfin-plugin-localposts
+  app_reference: jellyfin-plugin-localposts
+  include_prereleases: false
+- name: JustDo
+  repo: justdoinc/justdo
+  groups:
+  - releases-justdo
+  app_reference: justdo
+  include_prereleases: false
+- name: ShareBox
+  repo: zalaso/sharebox
+  groups:
+  - releases-sharebox
+  app_reference: sharebox
+  include_prereleases: false
+- name: Strafe
+  repo: strafechat/web.strafe.chat
+  groups:
+  - releases-strafe
+  app_reference: strafe
+  include_prereleases: false
+- name: Zoomies
+  repo: eyupio/zoomies
+  groups:
+  - releases-zoomies
+  app_reference: zoomies
+  include_prereleases: false
+- name: Better Status Page
+  repo: belluu/betterstatuspage
+  groups:
+  - releases-better-status-page
+  app_reference: better-status-page
+  include_prereleases: false
+- name: DMKaraoke
+  repo: vttc08/demucs-karaoke-app
+  groups:
+  - releases-dmkaraoke
+  app_reference: dmkaraoke
+  include_prereleases: false
+- name: Gofer
+  repo: cristianadrielbraun/gofer
+  groups:
+  - releases-gofer
+  app_reference: gofer
+  include_prereleases: false
+- name: Handheld Hub
+  repo: guconstantino/handheld-hub
+  groups:
+  - releases-handheld-hub
+  app_reference: handheld-hub
+  include_prereleases: false
+- name: Helpdock
+  repo: docker-hunterpedia/helpdock
+  groups:
+  - releases-helpdock
+  app_reference: helpdock
+  include_prereleases: false
+- name: Hotly
+  repo: designathotly/hotly-os
+  groups:
+  - releases-hotly
+  app_reference: hotly
+  include_prereleases: false
+- name: Jotter
+  repo: muatasim-aswad/jotter
+  groups:
+  - releases-jotter
+  app_reference: jotter
+  include_prereleases: false
+- name: mailrelay
+  repo: gowthamgts/mailrelay
+  groups:
+  - releases-mailrelay
+  app_reference: mailrelay
+  include_prereleases: false
+- name: SilentSuite
+  repo: silent-suite/silentsuite
+  groups:
+  - releases-silentsuite
+  app_reference: silentsuite
+  include_prereleases: false
+- name: tiko
+  repo: tiko-run/tiko
+  groups:
+  - releases-tiko
+  app_reference: tiko
+  include_prereleases: false
+- name: Uptime City
+  repo: matthieusb/uptime-city
+  groups:
+  - releases-uptime-city
+  app_reference: uptime-city
+  include_prereleases: false
+- name: Bield
+  repo: manasseh-fikadu/bield
+  groups:
+  - releases-bield
+  app_reference: bield
+  include_prereleases: false
+- name: DashGate
+  repo: kha-kis/dashgate
+  groups:
+  - releases-dashgate
+  app_reference: dashgate
+  include_prereleases: false
+- name: Dinatos
+  repo: bergercookie/dinatos
+  groups:
+  - releases-dinatos
+  app_reference: dinatos
+  include_prereleases: false
+- name: FareBot
+  repo: nikosklms/farebot
+  groups:
+  - releases-farebot
+  app_reference: farebot
+  include_prereleases: false
+- name: Frameleaf
+  repo: frameleaf/frameleaf-app
+  groups:
+  - releases-frameleaf
+  app_reference: frameleaf
+  include_prereleases: false
+- name: LibrePaper
+  repo: librepaper/librepaper
+  groups:
+  - releases-librepaper
+  app_reference: librepaper
+  include_prereleases: false
+- name: OpenVPM
+  repo: evangauer/openvpm
+  groups:
+  - releases-openvpm
+  app_reference: openvpm
+  include_prereleases: false
+- name: Overlook
+  repo: bnlqn/overlook
+  groups:
+  - releases-overlook
+  app_reference: overlook
+  include_prereleases: false
+- name: PassGate
+  repo: axon07/passgate
+  groups:
+  - releases-passgate
+  app_reference: passgate
+  include_prereleases: false
+- name: Plain Week
+  repo: victor-falcon/plain-week
+  groups:
+  - releases-plain-week
+  app_reference: plain-week
+  include_prereleases: false
+- name: Runsten
+  repo: runsten-app/runsten
+  groups:
+  - releases-runsten
+  app_reference: runsten
+  include_prereleases: false
+- name: sora-to-ki
+  repo: koimsurai/sora-to-ki
+  groups:
+  - releases-sora-to-ki
+  app_reference: sora-to-ki
+  include_prereleases: false
+- name: Twigex
+  repo: twigex/twigex
+  groups:
+  - releases-twigex
+  app_reference: twigex
+  include_prereleases: false
+- name: Bureaucat
+  repo: bureaucatorg/bureaucat
+  groups:
+  - releases-bureaucat
+  app_reference: bureaucat
+  include_prereleases: false
+- name: Gami.Fied
+  repo: gami-fied/gami.fied
+  groups:
+  - releases-gami-fied
+  app_reference: gami-fied
+  include_prereleases: false
+- name: Igloo
+  repo: akkio-inc/igloo
+  groups:
+  - releases-igloo
+  app_reference: igloo
+  include_prereleases: false
+- name: Eenvo
+  repo: ivucicev/eenvo.io
+  groups:
+  - releases-eenvo
+  app_reference: eenvo
+  include_prereleases: false
+- name: DayOtter
+  repo: dayotter/dayotter
+  groups:
+  - releases-dayotter
+  app_reference: dayotter
+  include_prereleases: false
+- name: Kosh
+  repo: kzekiue/kosh
+  groups:
+  - releases-kosh
+  app_reference: kosh
+  include_prereleases: false
+- name: Lockstep
+  repo: caglaryalcin/lockstep
+  groups:
+  - releases-lockstep
+  app_reference: lockstep
+  include_prereleases: false
+- name: MinimaMemosa
+  repo: niteenautade/minimamemosa
+  groups:
+  - releases-minimamemosa
+  app_reference: minimamemosa
+  include_prereleases: false
+- name: OmniSight
+  repo: caglaryalcin/omnisight
+  groups:
+  - releases-omnisight
+  app_reference: omnisight
+  include_prereleases: false
+- name: Paperless Starfruit
+  repo: sabbaken/paperless-starfruit
+  groups:
+  - releases-paperless-starfruit
+  app_reference: paperless-starfruit
+  include_prereleases: false
+- name: Reverb
+  repo: maxjb-xyz/reverb
+  groups:
+  - releases-reverb
+  app_reference: reverb
+  include_prereleases: false
+- name: RunWisp
+  repo: runwisp/runwisp
+  groups:
+  - releases-runwisp
+  app_reference: runwisp
+  include_prereleases: false
+- name: DockDash
+  repo: dougmaitelli/dockdash
+  groups:
+  - releases-dockdash
+  app_reference: dockdash
+  include_prereleases: false
+- name: DoUpRo
+  repo: arnaudcharles/doupro
+  groups:
+  - releases-doupro
+  app_reference: doupro
+  include_prereleases: false
+- name: OneRep
+  repo: an2tha/onerep
+  groups:
+  - releases-onerep
+  app_reference: onerep
+  include_prereleases: false
+- name: OpenAnalytics
+  repo: openlabs-so/openanalytics
+  groups:
+  - releases-openanalytics
+  app_reference: openanalytics
+  include_prereleases: false
+- name: Popcorn Vote
+  repo: stadicus/popcorn-vote
+  groups:
+  - releases-popcorn-vote
+  app_reference: popcorn-vote
+  include_prereleases: false
+- name: Port-Light
+  repo: stepaniah/port-light
+  groups:
+  - releases-port-light
+  app_reference: port-light
+  include_prereleases: false
+- name: quicklogger
+  repo: varunpan/quicklogger
+  groups:
+  - releases-quicklogger
+  app_reference: quicklogger
+  include_prereleases: false
+- name: Sunred
+  repo: fuegoio/sunred
+  groups:
+  - releases-sunred
+  app_reference: sunred
+  include_prereleases: false
+- name: SVRx Pinry
+  repo: sruinz/svrx-pinry
+  groups:
+  - releases-svrx-pinry
+  app_reference: svrx-pinry
+  include_prereleases: false
+- name: Candlr
+  repo: ellite/candlr
+  groups:
+  - releases-candlr
+  app_reference: candlr
+  include_prereleases: false
+- name: CompDesk
+  repo: tahahydra/compdesk
+  groups:
+  - releases-compdesk
+  app_reference: compdesk
+  include_prereleases: false
+- name: Dewarr
+  repo: logabell/dewarr
+  groups:
+  - releases-dewarr
+  app_reference: dewarr
+  include_prereleases: false
+- name: Hakopod
+  repo: hakopod/hakopod
+  groups:
+  - releases-hakopod
+  app_reference: hakopod
+  include_prereleases: false
+- name: Jelly Crowd
+  repo: loklakh-s/jellycrowd
+  groups:
+  - releases-jelly-crowd
+  app_reference: jelly-crowd
+  include_prereleases: false
+- name: Kitab Link
+  repo: kurohiko-id/kitab-link-self-hosted
+  groups:
+  - releases-kitab-link
+  app_reference: kitab-link
+  include_prereleases: false
+- name: MC GamerTime
+  repo: strandgaard96/mc-gamertime
+  groups:
+  - releases-mc-gamertime
+  app_reference: mc-gamertime
+  include_prereleases: false
+- name: MetaMagic
+  repo: drxen00/metamagic
+  groups:
+  - releases-metamagic
+  app_reference: metamagic
+  include_prereleases: false
+- name: Patzer
+  repo: sikamikanikobg/patzer
+  groups:
+  - releases-patzer
+  app_reference: patzer
+  include_prereleases: false
+- name: RackDaddy
+  repo: rackdaddydcim/rackdaddy-lab
+  groups:
+  - releases-rackdaddy
+  app_reference: rackdaddy
+  include_prereleases: false
+- name: WAMF
+  repo: wamf-project/wamf
+  groups:
+  - releases-wamf
+  app_reference: wamf
+  include_prereleases: false
+- name: Blank Box
+  repo: blankboxcode/blankbox-community
+  groups:
+  - releases-blank-box
+  app_reference: blank-box
+  include_prereleases: false
+- name: Bookplate
+  repo: leophh/bookplate
+  groups:
+  - releases-bookplate
+  app_reference: bookplate
+  include_prereleases: false
+- name: feedme
+  repo: ardi4s/feedme
+  groups:
+  - releases-feedme
+  app_reference: feedme
+  include_prereleases: false
+- name: House Planner
+  repo: egmalt/house-planner
+  groups:
+  - releases-house-planner
+  app_reference: house-planner
+  include_prereleases: false
+- name: Markdown Preview Editor
+  repo: ovasendin/markdown_preview_editor
+  groups:
+  - releases-markdown-preview-editor
+  app_reference: markdown-preview-editor
+  include_prereleases: false
+- name: Resonand
+  repo: resonand-app/resonand
+  groups:
+  - releases-resonand
+  app_reference: resonand
+  include_prereleases: false
+- name: Songhive
+  repo: blacklight/songhive
+  groups:
+  - releases-songhive
+  app_reference: songhive
+  include_prereleases: false
+- name: Statup
+  repo: karl-cta/statup
+  groups:
+  - releases-statup
+  app_reference: statup
+  include_prereleases: false
+- name: Uptime Kotlin
+  repo: theomeunier/uptime-kotlin
+  groups:
+  - releases-uptime-kotlin
+  app_reference: uptime-kotlin
+  include_prereleases: false
+- name: Arcadeia
+  repo: travelonium/arcadeia
+  groups:
+  - releases-arcadeia
+  app_reference: arcadeia
+  include_prereleases: false
+- name: Artbucket
+  repo: pwnera/artbucket
+  groups:
+  - releases-artbucket
+  app_reference: artbucket
+  include_prereleases: false
+- name: Folio
+  repo: evergreen-it-dev/folio
+  groups:
+  - releases-folio
+  app_reference: folio
+  include_prereleases: false
+- name: HomeCenter
+  repo: yatzin/home-center
+  groups:
+  - releases-homecenter
+  app_reference: homecenter
+  include_prereleases: false
+- name: IMAGO
+  repo: paulomarques742/imago
+  groups:
+  - releases-imago
+  app_reference: imago
+  include_prereleases: false
+- name: Immerle
+  repo: immerle/immerle
+  groups:
+  - releases-immerle
+  app_reference: immerle
+  include_prereleases: false
+- name: Aldine
+  repo: trahloff/aldine
+  groups:
+  - releases-aldine
+  app_reference: aldine
+  include_prereleases: false
+- name: Yarrtube
+  repo: sergigp/yarrtube
+  groups:
+  - releases-yarrtube
+  app_reference: yarrtube
+  include_prereleases: false
+- name: Ballast
+  repo: bryanmanio/ballast
+  groups:
+  - releases-ballast
+  app_reference: ballast
+  include_prereleases: false
+- name: Guardou
+  repo: guardouapp/guardou
+  groups:
+  - releases-guardou
+  app_reference: guardou
+  include_prereleases: false
+- name: Listick
+  repo: listicktv/listick
+  groups:
+  - releases-listick
+  app_reference: listick
+  include_prereleases: false
+- name: Inkvoice
+  repo: pigontech/inkvoice
+  groups:
+  - releases-inkvoice
+  app_reference: inkvoice
+  include_prereleases: false
+- name: Odograph
+  repo: meandrousshark/odograph
+  groups:
+  - releases-odograph
+  app_reference: odograph
+  include_prereleases: false
+- name: only-tdy
+  repo: muatasim-aswad/only-tdy
+  groups:
+  - releases-only-tdy
+  app_reference: only-tdy
+  include_prereleases: false
+- name: Paper
+  repo: cliophate/paper-reader
+  groups:
+  - releases-paper
+  app_reference: paper
+  include_prereleases: false
+- name: Stride
+  repo: advxolltm/stride
+  groups:
+  - releases-stride
+  app_reference: stride
+  include_prereleases: false
+- name: synology-calendar-sync
+  repo: palocay/synology-calendar-sync
+  groups:
+  - releases-synology-calendar-sync
+  app_reference: synology-calendar-sync
+  include_prereleases: false
+- name: DockProbe
+  repo: deep-on/dockprobe
+  groups:
+  - releases-dockprobe
+  app_reference: dockprobe
+  include_prereleases: false
+- name: EasyTranscriber
+  repo: readtedium/easy-transcriber
+  groups:
+  - releases-easytranscriber
+  app_reference: easytranscriber
+  include_prereleases: false
+- name: Headendarr
+  repo: headendarr/headendarr
+  groups:
+  - releases-headendarr
+  app_reference: headendarr
+  include_prereleases: false
+- name: Heddle
+  repo: goweft/heddle
+  groups:
+  - releases-heddle
+  app_reference: heddle
+  include_prereleases: false
+- name: HolyClaude
+  repo: coderluii/holyclaude
+  groups:
+  - releases-holyclaude
+  app_reference: holyclaude
+  include_prereleases: false
+- name: Houndarr
+  repo: av1155/houndarr
+  groups:
+  - releases-houndarr
+  app_reference: houndarr
+  include_prereleases: false
+- name: Jarvis Dashboard
+  repo: animesh98/jarvis-dashboard
+  groups:
+  - releases-jarvis-dashboard
+  app_reference: jarvis-dashboard
+  include_prereleases: false
+- name: Milk Admin
+  repo: giuliopanda/milk-admin
+  groups:
+  - releases-milk-admin
+  app_reference: milk-admin
+  include_prereleases: false
+- name: OOTT
+  repo: rzuasti/oott
+  groups:
+  - releases-oott
+  app_reference: oott
+  include_prereleases: false
+- name: Parley
+  repo: sakethkanchi/parley
+  groups:
+  - releases-parley
+  app_reference: parley
+  include_prereleases: false
+- name: PrintStash
+  repo: xiao-villamor/printstash
+  groups:
+  - releases-printstash
+  app_reference: printstash
+  include_prereleases: false
+- name: qBitdebrid
+  repo: akhil-rana/qbitdebrid
+  groups:
+  - releases-qbitdebrid
+  app_reference: qbitdebrid
+  include_prereleases: false
+- name: Reframe
+  repo: stefexec/reframe
+  groups:
+  - releases-reframe
+  app_reference: reframe
+  include_prereleases: false
+- name: Seeder
+  repo: danielsyauqi/seeder
+  groups:
+  - releases-seeder
+  app_reference: seeder
+  include_prereleases: false
+- name: Browserr
+  repo: janpuc/browserr
+  groups:
+  - releases-browserr
+  app_reference: browserr
+  include_prereleases: false
+- name: Calculators
+  repo: binarycodes/calculators
+  groups:
+  - releases-calculators
+  app_reference: calculators
+  include_prereleases: false
+- name: Calyx
+  repo: stefexec/calyx
+  groups:
+  - releases-calyx
+  app_reference: calyx
+  include_prereleases: false
+- name: CookTrace
+  repo: traceapps/cooktrace
+  groups:
+  - releases-cooktrace
+  app_reference: cooktrace
+  include_prereleases: false
+- name: MindSpark
+  repo: prasadpatil25/mindspark
+  groups:
+  - releases-mindspark
+  app_reference: mindspark
+  include_prereleases: false
+- name: Mnemolis
+  repo: immortalbob/mnemolis
+  groups:
+  - releases-mnemolis
+  app_reference: mnemolis
+  include_prereleases: false
+- name: Moidify
+  repo: moid-m/moidify
+  groups:
+  - releases-moidify
+  app_reference: moidify
+  include_prereleases: false
+- name: Remux
+  repo: lostb1t/remux
+  groups:
+  - releases-remux
+  app_reference: remux
+  include_prereleases: false
+- name: Resonance
+  repo: vishwajit1610/resonance
+  groups:
+  - releases-resonance
+  app_reference: resonance
+  include_prereleases: false
+- name: Wyolet Relay
+  repo: wyolet/relay
+  groups:
+  - releases-wyolet-relay
+  app_reference: wyolet-relay
+  include_prereleases: false
+- name: Authula
+  repo: authula/authula
+  groups:
+  - releases-authula
+  app_reference: authula
+  include_prereleases: false
+- name: CliqRelay
+  repo: cliqrelay/cliqrelay
+  groups:
+  - releases-cliqrelay
+  app_reference: cliqrelay
+  include_prereleases: false
+- name: Firefly Personal Financial Dashboard
+  repo: giorobert88/financial-dashboard
+  groups:
+  - releases-firefly-personal-finan-3e4d
+  app_reference: firefly-personal-financial-dashboard
+  include_prereleases: false
+- name: Islandr
+  repo: chriscohnen/islandr
+  groups:
+  - releases-islandr
+  app_reference: islandr
+  include_prereleases: false
+- name: jack
+  repo: roziscoding/jack
+  groups:
+  - releases-jack
+  app_reference: jack
+  include_prereleases: false
+- name: Livinity
+  repo: utopusc/livinity-io
+  groups:
+  - releases-livinity
+  app_reference: livinity
+  include_prereleases: false
+- name: OpenFishing
+  repo: m1ndgames/openfishing
+  groups:
+  - releases-openfishing
+  app_reference: openfishing
+  include_prereleases: false
+- name: Perga
+  repo: getperga/perga-api
+  groups:
+  - releases-perga
+  app_reference: perga
+  include_prereleases: false
+- name: Playback Runner
+  repo: nonetss/playbook-runner
+  groups:
+  - releases-playback-runner
+  app_reference: playback-runner
+  include_prereleases: false
+- name: Promptly
+  repo: tristenlammi/promptly
+  groups:
+  - releases-promptly
+  app_reference: promptly
+  include_prereleases: false
+- name: PulseWeaver
+  repo: diegoguidaf/pulseweaver
+  groups:
+  - releases-pulseweaver
+  app_reference: pulseweaver
+  include_prereleases: false
+- name: Sencho
+  repo: studio-saelix/sencho
+  groups:
+  - releases-sencho
+  app_reference: sencho
+  include_prereleases: false
+- name: RelayTV
+  repo: mcgeezy/relaytv
+  groups:
+  - releases-relaytv
+  app_reference: relaytv
+  include_prereleases: false
+- name: Reticle
+  repo: mannders00/reticle
+  groups:
+  - releases-reticle
+  app_reference: reticle
+  include_prereleases: false
+- name: Rewatch
+  repo: gulian/rewatch
+  groups:
+  - releases-rewatch
+  app_reference: rewatch
+  include_prereleases: false
+- name: SoniqBoom
+  repo: sfcyris/soniqboom
+  groups:
+  - releases-soniqboom
+  app_reference: soniqboom
+  include_prereleases: false
+- name: Steam Game Manager
+  repo: ksrikanthcnc/steam-game-manager
+  groups:
+  - releases-steam-game-manager
+  app_reference: steam-game-manager
+  include_prereleases: false
+- name: tela
+  repo: zcag/tela
+  groups:
+  - releases-tela
+  app_reference: tela
+  include_prereleases: false
+- name: Trove
+  repo: techdox/trove
+  groups:
+  - releases-trove
+  app_reference: trove
+  include_prereleases: false
+- name: TuneLog
+  repo: adiiverma40/tunelog
+  groups:
+  - releases-tunelog
+  app_reference: tunelog
+  include_prereleases: false
+- name: ComposeBastion
+  repo: composebastion-admin/composebastion
+  groups:
+  - releases-composebastion
+  app_reference: composebastion
+  include_prereleases: false
+- name: cronstable
+  repo: ptweezy/cronstable
+  groups:
+  - releases-cronstable
+  app_reference: cronstable
+  include_prereleases: false
+- name: Harmonist
+  repo: randomphrase/harmonist
+  groups:
+  - releases-harmonist
+  app_reference: harmonist
+  include_prereleases: false
+- name: Intro Quiz
+  repo: colfin22/intro-quiz
+  groups:
+  - releases-intro-quiz
+  app_reference: intro-quiz
+  include_prereleases: false
+- name: Kasa Studio
+  repo: menahishayan/kasa-studio
+  groups:
+  - releases-kasa-studio
+  app_reference: kasa-studio
+  include_prereleases: false
+- name: MediaShelf
+  repo: ghltshubh/mediashelf
+  groups:
+  - releases-mediashelf
+  app_reference: mediashelf
+  include_prereleases: false
+- name: openGym
+  repo: duartesantos8/opengym
+  groups:
+  - releases-opengym
+  app_reference: opengym
+  include_prereleases: false
+- name: OrcaCD
+  repo: orcacd/orca-cd
+  groups:
+  - releases-orcacd
+  app_reference: orcacd
+  include_prereleases: false
+- name: Rasputin
+  repo: geekdojo/rasputin-control-plane
+  groups:
+  - releases-rasputin
+  app_reference: rasputin
+  include_prereleases: false
+- name: Shortlist
+  repo: stevezau/shortlist
+  groups:
+  - releases-shortlist
+  app_reference: shortlist
+  include_prereleases: false
+- name: Coneshare
+  repo: coneshare/coneshare
+  groups:
+  - releases-coneshare
+  app_reference: coneshare
+  include_prereleases: false
+- name: dumpsterr
+  repo: chase-roohms/dumpsterr
+  groups:
+  - releases-dumpsterr
+  app_reference: dumpsterr
+  include_prereleases: false
+- name: Back Me Up Scotty
+  repo: back-me-up-scotty/bmus
+  groups:
+  - releases-back-me-up-scotty
+  app_reference: back-me-up-scotty
+  include_prereleases: false
+- name: Backlogia
+  repo: sam1am/backlogia
+  groups:
+  - releases-backlogia
+  app_reference: backlogia
+  include_prereleases: false
+- name: Crooner
+  repo: agjini/crooner
+  groups:
+  - releases-crooner
+  app_reference: crooner
+  include_prereleases: false
+- name: Deckarr
+  repo: iregados/deckarr
+  groups:
+  - releases-deckarr
+  app_reference: deckarr
+  include_prereleases: false
+- name: docker-cloudflare-tunnel-sync
+  repo: darkdragon14/docker-cloudflare-tunnel-sync
+  groups:
+  - releases-docker-cloudflare-tunn-ca0b
+  app_reference: docker-cloudflare-tunnel-sync
+  include_prereleases: false
+- name: Job-Ops
+  repo: dakheera47/job-ops
+  groups:
+  - releases-job-ops
+  app_reference: job-ops
+  include_prereleases: false
+- name: ko-pellet
+  repo: tiscin/ko-pellet
+  groups:
+  - releases-ko-pellet
+  app_reference: ko-pellet
+  include_prereleases: false
+- name: LidBrainz
+  repo: dual-shock/lidbrainz
+  groups:
+  - releases-lidbrainz
+  app_reference: lidbrainz
+  include_prereleases: false
+- name: MarkStack
+  repo: kineticenforcer/markstack
+  groups:
+  - releases-markstack
+  app_reference: markstack
+  include_prereleases: false
+- name: PodCastDN
+  repo: notclickable-jordan/podcastdn
+  groups:
+  - releases-podcastdn
+  app_reference: podcastdn
+  include_prereleases: false
+- name: RackPeek
+  repo: timmoth/rackpeek
+  groups:
+  - releases-rackpeek
+  app_reference: rackpeek
+  include_prereleases: false
+- name: Scoutarr
+  repo: sufxgit/scoutarr
+  groups:
+  - releases-scoutarr
+  app_reference: scoutarr
+  include_prereleases: false
+- name: SendRec
+  repo: sendrec/sendrec
+  groups:
+  - releases-sendrec
+  app_reference: sendrec
+  include_prereleases: false
+- name: Temps
+  repo: gotempsh/temps
+  groups:
+  - releases-temps
+  app_reference: temps
+  include_prereleases: false
+- name: Terrain to STL
+  repo: modelrift/terrain-to-3d
+  groups:
+  - releases-terrain-to-stl
+  app_reference: terrain-to-stl
+  include_prereleases: false
+- name: Torqvoice
+  repo: torqvoice/torqvoice
+  groups:
+  - releases-torqvoice
+  app_reference: torqvoice
+  include_prereleases: false
+- name: Komodo-CD
+  repo: nonetss/komodo-cd
+  groups:
+  - releases-komodo-cd
+  app_reference: komodo-cd
+  include_prereleases: false
+- name: Lightpanda
+  repo: lightpanda-io/browser
+  groups:
+  - releases-lightpanda
+  app_reference: lightpanda
+  include_prereleases: false
+- name: ClawTalk
+  repo: sam-david/clawtalk-ios
+  groups:
+  - releases-clawtalk
+  app_reference: clawtalk
+  include_prereleases: false
+- name: CyberDeck
+  repo: sarogamedev/cyberdeck
+  groups:
+  - releases-cyberdeck
+  app_reference: cyberdeck
+  include_prereleases: false
+- name: Digarr
+  repo: iuliandita/digarr
+  groups:
+  - releases-digarr
+  app_reference: digarr
+  include_prereleases: false
+- name: Oscarr
+  repo: arediss/oscarr
+  groups:
+  - releases-oscarr
+  app_reference: oscarr
+  include_prereleases: false
+- name: Scrumboy
+  repo: markrai/scrumboy
+  groups:
+  - releases-scrumboy
+  app_reference: scrumboy
+  include_prereleases: false
+- name: Sylve
+  repo: alchemillahq/sylve
+  groups:
+  - releases-sylve
+  app_reference: sylve
+  include_prereleases: false
+- name: tickle
+  repo: theshaneobrien/tickle
+  groups:
+  - releases-tickle
+  app_reference: tickle
+  include_prereleases: false
+- name: VeloMate
+  repo: elduty/velomate
+  groups:
+  - releases-velomate
+  app_reference: velomate
+  include_prereleases: false
+- name: VIBENetBackup
+  repo: kulunkilabs/vibenetbackup
+  groups:
+  - releases-vibenetbackup
+  app_reference: vibenetbackup
+  include_prereleases: false
+- name: WireGUI
+  repo: bartei/wiregui
+  groups:
+  - releases-wiregui
+  app_reference: wiregui
+  include_prereleases: false
+- name: Livrarr
+  repo: kkodecs/livrarr
+  groups:
+  - releases-livrarr
+  app_reference: livrarr
+  include_prereleases: false
+- name: OneCamp
+  repo: onemana-soft/onecamp-fe
+  groups:
+  - releases-onecamp
+  app_reference: onecamp
+  include_prereleases: false
+- name: Qarote
+  repo: getqarote/qarote
+  groups:
+  - releases-qarote
+  app_reference: qarote
+  include_prereleases: false
+- name: Rewind
+  repo: bernardogiordano/rewind
+  groups:
+  - releases-rewind
+  app_reference: rewind
+  include_prereleases: false
+- name: Taskpony
+  repo: digdilem/taskpony
+  groups:
+  - releases-taskpony
+  app_reference: taskpony
+  include_prereleases: false
+- name: Yet Another Rclone Dashboard
+  repo: outlook84/yet-another-rclone-dashboard
+  groups:
+  - releases-yet-another-rclone-das-fa1c
+  app_reference: yet-another-rclone-dashboard
+  include_prereleases: false
+- name: Zublo
+  repo: danielalves96/zublo
+  groups:
+  - releases-zublo
+  app_reference: zublo
+  include_prereleases: false
+- name: Cinerr
+  repo: alexkouzel/cinerr
+  groups:
+  - releases-cinerr
+  app_reference: cinerr
+  include_prereleases: false
+- name: DutyDuke
+  repo: bitnoise/dutyduke
+  groups:
+  - releases-dutyduke
+  app_reference: dutyduke
+  include_prereleases: false
+- name: GoModel
+  repo: enterpilot/gomodel
+  groups:
+  - releases-gomodel
+  app_reference: gomodel
+  include_prereleases: false
+- name: Greenlight
+  repo: tscibilia/greenlight
+  groups:
+  - releases-greenlight
+  app_reference: greenlight
+  include_prereleases: false
+- name: Groly
+  repo: peterthepeter/groly
+  groups:
+  - releases-groly
+  app_reference: groly
+  include_prereleases: false
+- name: HomeLabInfo
+  repo: gregluffy/homelabinfo
+  groups:
+  - releases-homelabinfo
+  app_reference: homelabinfo
+  include_prereleases: false
+- name: PlugNPiN
+  repo: deepspace2/plugnpin
+  groups:
+  - releases-plugnpin
+  app_reference: plugnpin
+  include_prereleases: false
+- name: Sailarr Installer
+  repo: javipege/sailarr-installer
+  groups:
+  - releases-sailarr-installer
+  app_reference: sailarr-installer
+  include_prereleases: false
+- name: NewTon Tournament Manager
+  repo: skrodahl/newton
+  groups:
+  - releases-newton-tournament-manager
+  app_reference: newton-tournament-manager
+  include_prereleases: false
+- name: Scuttle
+  repo: whimsypingu/scuttle
+  groups:
+  - releases-scuttle
+  app_reference: scuttle
+  include_prereleases: false
+- name: Soulsolid
+  repo: contre95/soulsolid
+  groups:
+  - releases-soulsolid
+  app_reference: soulsolid
+  include_prereleases: false
+- name: UptimeKit
+  repo: abhixdd/uptimekit
+  groups:
+  - releases-uptimekit
+  app_reference: uptimekit
+  include_prereleases: false
+- name: Veterinarian
+  repo: asocpro/veterinarian
+  groups:
+  - releases-veterinarian
+  app_reference: veterinarian
+  include_prereleases: false
+- name: BetterShift
+  repo: pantelx/bettershift
+  groups:
+  - releases-bettershift
+  app_reference: bettershift
+  include_prereleases: false
+- name: GameShelf
+  repo: shannonwetnight/gameshelf
+  groups:
+  - releases-gameshelf
+  app_reference: gameshelf
+  include_prereleases: false
+- name: IPRememberMe
+  repo: circuitguy/iprememberme
+  groups:
+  - releases-iprememberme
+  app_reference: iprememberme
+  include_prereleases: false
+- name: KamiYomu
+  repo: kamiyomu/kamiyomu
+  groups:
+  - releases-kamiyomu
+  app_reference: kamiyomu
+  include_prereleases: false
+- name: Modular Homelab Dashboard
+  repo: kellojo/modular-homelab-dashboard
+  groups:
+  - releases-modular-homelab-dashboard
+  app_reference: modular-homelab-dashboard
+  include_prereleases: false
+- name: Musivault
+  repo: jeanball/musivault
+  groups:
+  - releases-musivault
+  app_reference: musivault
+  include_prereleases: false
+- name: MylarMobile
+  repo: rthaines211/mylarmobile
+  groups:
+  - releases-mylarmobile
+  app_reference: mylarmobile
+  include_prereleases: false
+- name: Newsku
+  repo: lamarios/newsku
+  groups:
+  - releases-newsku
+  app_reference: newsku
+  include_prereleases: false
+- name: OpenShort.link
+  repo: idhamsy/openshortlink
+  groups:
+  - releases-openshort-link
+  app_reference: openshort-link
+  include_prereleases: false
+- name: Pixload Darkroom
+  repo: pixload/darkroom
+  groups:
+  - releases-pixload-darkroom
+  app_reference: pixload-darkroom
+  include_prereleases: false
+- name: Relic
+  repo: ovidiuvio/relic
+  groups:
+  - releases-relic
+  app_reference: relic
+  include_prereleases: false
+- name: Snipo
+  repo: mohamedelashri/snipo
+  groups:
+  - releases-snipo
+  app_reference: snipo
+  include_prereleases: false
+- name: UniFi Time Machine
+  repo: bonn93/unifi-time-machine
+  groups:
+  - releases-unifi-time-machine
+  app_reference: unifi-time-machine
+  include_prereleases: false
+- name: Universal Reddit Scraper
+  repo: ksanjeev284/reddit-universal-scraper
+  groups:
+  - releases-universal-reddit-scraper
+  app_reference: universal-reddit-scraper
+  include_prereleases: false
+- name: updates2mqtt
+  repo: rhizomatics/updates2mqtt
+  groups:
+  - releases-updates2mqtt
+  app_reference: updates2mqtt
+  include_prereleases: false
+- name: qBittorrent Telegram Bot
+  repo: iosue-iulianus/qbit-telegram-bot
+  groups:
+  - releases-qbittorrent-telegram-bot
+  app_reference: qbittorrent-telegram-bot
+  include_prereleases: false
+- name: Rivulet
+  repo: l984-451/rivulet
+  groups:
+  - releases-rivulet
+  app_reference: rivulet
+  include_prereleases: false
+- name: Shelfarr
+  repo: pedro-revez-silva/shelfarr
+  groups:
+  - releases-shelfarr
+  app_reference: shelfarr
+  include_prereleases: false
+- name: Sonorium
+  repo: synssins/sonorium
+  groups:
+  - releases-sonorium
+  app_reference: sonorium
+  include_prereleases: false
+- name: Sortifyr
+  repo: topvennie/sortifyr
+  groups:
+  - releases-sortifyr
+  app_reference: sortifyr
+  include_prereleases: false
+- name: Sportarr
+  repo: sportarr/sportarr
+  groups:
+  - releases-sportarr
+  app_reference: sportarr
+  include_prereleases: false
+- name: SubTUI
+  repo: mattiapun/subtui
+  groups:
+  - releases-subtui
+  app_reference: subtui
+  include_prereleases: false
+- name: Tome
+  repo: masonfox/tome
+  groups:
+  - releases-tome
+  app_reference: tome
+  include_prereleases: false
+- name: Voux
+  repo: quintixlabs/voux
+  groups:
+  - releases-voux
+  app_reference: voux
+  include_prereleases: false
+- name: Playerr
+  repo: maikboarder/playerr
+  groups:
+  - releases-playerr
+  app_reference: playerr
+  include_prereleases: false
+- name: Podblock
+  repo: abbeyroad7/podblock
+  groups:
+  - releases-podblock
+  app_reference: podblock
+  include_prereleases: false
+- name: Questarr
+  repo: doezer/questarr
+  groups:
+  - releases-questarr
+  app_reference: questarr
+  include_prereleases: false
+- name: Replane
+  repo: replane-dev/replane
+  groups:
+  - releases-replane
+  app_reference: replane
+  include_prereleases: false
+- name: Sando
+  repo: mayberryjp/sando
+  groups:
+  - releases-sando
+  app_reference: sando
+  include_prereleases: false
+- name: Senlo
+  repo: igorfilippov3/senlo
+  groups:
+  - releases-senlo
+  app_reference: senlo
+  include_prereleases: false
+- name: Spotify to Plex
+  repo: jjdenhertog/spotify-to-plex
+  groups:
+  - releases-spotify-to-plex
+  app_reference: spotify-to-plex
+  include_prereleases: false
+- name: ThinkRead
+  repo: nikunjsingh93/thinkread-ebook-reader
+  groups:
+  - releases-thinkread
+  app_reference: thinkread
+  include_prereleases: false
+- name: Your Letterboxd
+  repo: yuyangchee98/your_letterboxd
+  groups:
+  - releases-your-letterboxd
+  app_reference: your-letterboxd
+  include_prereleases: false
+- name: Chalkboard
+  repo: kugie-app/chalkboard.id
+  groups:
+  - releases-chalkboard
+  app_reference: chalkboard
+  include_prereleases: false
+- name: Self-Hosted Search Engine
+  repo: aflin/self_hosted_search_engine
+  groups:
+  - releases-self-hosted-search-engine
+  app_reference: self-hosted-search-engine
+  include_prereleases: false
+- name: Snippets Library
+  repo: cojocaru-david/snippetslibrary.com
+  groups:
+  - releases-snippets-library
+  app_reference: snippets-library
+  include_prereleases: false
+- name: SubSync
+  repo: treyg/subsync
+  groups:
+  - releases-subsync
+  app_reference: subsync
+  include_prereleases: false
+- name: TCG Timer
+  repo: starg33kertcg/tcg_timer
+  groups:
+  - releases-tcg-timer
+  app_reference: tcg-timer
+  include_prereleases: false
+- name: TeXlyre
+  repo: texlyre/texlyre
+  groups:
+  - releases-texlyre
+  app_reference: texlyre
+  include_prereleases: false
+- name: Vibe-Kanban
+  repo: bloopai/vibe-kanban
+  groups:
+  - releases-vibe-kanban
+  app_reference: vibe-kanban
+  include_prereleases: false
+- name: WikiLoop Galaxy
+  repo: wikiloop/galaxy
+  groups:
+  - releases-wikiloop-galaxy
+  app_reference: wikiloop-galaxy
+  include_prereleases: false
+- name: ZipLeague
+  repo: lucalumetti/zipleague
+  groups:
+  - releases-zipleague
+  app_reference: zipleague
+  include_prereleases: false
+- name: ChordMini
+  repo: ptnghia-j/chordminiapp
+  groups:
+  - releases-chordmini
+  app_reference: chordmini
+  include_prereleases: false
+- name: Glass Keep
+  repo: nikunjsingh93/react-glass-keep
+  groups:
+  - releases-glass-keep
+  app_reference: glass-keep
+  include_prereleases: false
+- name: Homepage Project
+  repo: muxbh28/server-homepage
+  groups:
+  - releases-homepage-project
+  app_reference: homepage-project
+  include_prereleases: false
+- name: Paperless-NGX Uploader
+  repo: gmag11/paperless_ngx_uploader
+  groups:
+  - releases-paperless-ngx-uploader
+  app_reference: paperless-ngx-uploader
+  include_prereleases: false
+- name: pyload-qt
+  repo: milahu/pyload-qt
+  groups:
+  - releases-pyload-qt
+  app_reference: pyload-qt
+  include_prereleases: false
+- name: rwMarkable
+  repo: fccview/rwmarkable
+  groups:
+  - releases-rwmarkable
+  app_reference: rwmarkable
+  include_prereleases: false
+- name: Tamreen
+  repo: cybrarist/tamreen
+  groups:
+  - releases-tamreen
+  app_reference: tamreen
+  include_prereleases: false
+- name: Title Tidy
+  repo: digital-shane/title-tidy
+  groups:
+  - releases-title-tidy
+  app_reference: title-tidy
+  include_prereleases: false
+- name: BarKeep
+  repo: nckslvrmn/bar_keep
+  groups:
+  - releases-barkeep
+  app_reference: barkeep
+  include_prereleases: false
+- name: Zedis
+  repo: barddoo/zedis
+  groups:
+  - releases-zedis
+  app_reference: zedis
+  include_prereleases: false
+- name: 4ev.link
+  repo: 4ev-link/4ev.link
+  groups:
+  - releases-4ev-link
+  app_reference: 4ev-link
+  include_prereleases: false
+- name: Darts Scorer Application
+  repo: gsbrown/darts-app
+  groups:
+  - releases-darts-scorer-application
+  app_reference: darts-scorer-application
+  include_prereleases: false
+- name: Discord Quest Watcher
+  repo: xhos/discord-quest-watcher
+  groups:
+  - releases-discord-quest-watcher
+  app_reference: discord-quest-watcher
+  include_prereleases: false
+- name: DockMon
+  repo: darthnorse/dockmon
+  groups:
+  - releases-dockmon
+  app_reference: dockmon
+  include_prereleases: false
+- name: Family Chess
+  repo: kelvinq/family-chess
+  groups:
+  - releases-family-chess
+  app_reference: family-chess
+  include_prereleases: false
+- name: HASSL
+  repo: adanowitz/hassl
+  groups:
+  - releases-hassl
+  app_reference: hassl
+  include_prereleases: false
+- name: Journalot
+  repo: jtaylortech/journalot
+  groups:
+  - releases-journalot
+  app_reference: journalot
+  include_prereleases: false
+- name: Max Money Market Funds
+  repo: jasonyang-ee/mmmf
+  groups:
+  - releases-max-money-market-funds
+  app_reference: max-money-market-funds
+  include_prereleases: false
+- name: NewsGoat
+  repo: jarv/newsgoat
+  groups:
+  - releases-newsgoat
+  app_reference: newsgoat
+  include_prereleases: false
+- name: Noet
+  repo: rishikanthc/noet
+  groups:
+  - releases-noet
+  app_reference: noet
+  include_prereleases: false
+- name: SNI Proxy
+  repo: reddec/sni-proxy
+  groups:
+  - releases-sni-proxy
+  app_reference: sni-proxy
+  include_prereleases: false
+- name: Tier List Maker
+  repo: zhangchenchen/tier_list_maker
+  groups:
+  - releases-tier-list-maker
+  app_reference: tier-list-maker
+  include_prereleases: false
+- name: TubeTimeout
+  repo: relloyd/tubetimeout
+  groups:
+  - releases-tubetimeout
+  app_reference: tubetimeout
+  include_prereleases: false
+- name: Ultimate Audiobooks
+  repo: thovin/ultimate-audiobooks
+  groups:
+  - releases-ultimate-audiobooks
+  app_reference: ultimate-audiobooks
+  include_prereleases: false
+- name: Vikunja Voice Assistant
+  repo: neohuncho/vikunja-voice-assistant
+  groups:
+  - releases-vikunja-voice-assistant
+  app_reference: vikunja-voice-assistant
+  include_prereleases: false
+- name: Wake-LXC
+  repo: itsddpanda/pub_wake_lxc
+  groups:
+  - releases-wake-lxc
+  app_reference: wake-lxc
+  include_prereleases: false
+- name: ThinkDashboard
+  repo: matiasdesuu/thinkdashboard
+  groups:
+  - releases-thinkdashboard
+  app_reference: thinkdashboard
+  include_prereleases: false
+- name: LogWhisperer
+  repo: binary-knight/logwhisperer
+  groups:
+  - releases-logwhisperer
+  app_reference: logwhisperer
+  include_prereleases: false
+- name: LumenOne
+  repo: lumenlabss/lumenone
+  groups:
+  - releases-lumenone
+  app_reference: lumenone
+  include_prereleases: false
+- name: Datetime.app
+  repo: airyland/datetime.app
+  groups:
+  - releases-datetime-app
+  app_reference: datetime-app
+  include_prereleases: false
+- name: Fintrack
+  repo: ashishkapoor/fintrack
+  groups:
+  - releases-fintrack
+  app_reference: fintrack
+  include_prereleases: false
+- name: Gitea Mirror
+  repo: arunavo4/gitea-mirror
+  groups:
+  - releases-gitea-mirror
+  app_reference: gitea-mirror
+  include_prereleases: false
+- name: GOSync
+  repo: efeckc17/gosync
+  groups:
+  - releases-gosync
+  app_reference: gosync
+  include_prereleases: false
+- name: Kurup
+  repo: davistdaniel/kurup
+  groups:
+  - releases-kurup
+  app_reference: kurup
+  include_prereleases: false
+- name: MCP Server
+  repo: profullstack/mcp-server
+  groups:
+  - releases-mcp-server
+  app_reference: mcp-server
+  include_prereleases: false
+- name: Owlistic
+  repo: owlistic-notes/owlistic
+  groups:
+  - releases-owlistic
+  app_reference: owlistic
+  include_prereleases: false
+- name: Removarr
+  repo: thomas-philippot/removarr
+  groups:
+  - releases-removarr
+  app_reference: removarr
+  include_prereleases: false
+- name: Shako
+  repo: keksiqc/shako
+  groups:
+  - releases-shako
+  app_reference: shako
+  include_prereleases: false
+- name: Shelf
+  repo: projects-shelf/rss_generator
+  groups:
+  - releases-shelf
+  app_reference: shelf
+  include_prereleases: false
+- name: Dockscribe
+  repo: patricksthannon/dockscribe
+  groups:
+  - releases-dockscribe
+  app_reference: dockscribe
+  include_prereleases: false
+- name: DroidGround
+  repo: secforce/droidground
+  groups:
+  - releases-droidground
+  app_reference: droidground
+  include_prereleases: false
+- name: Purgarr
+  repo: steveharsant/purgarr
+  groups:
+  - releases-purgarr
+  app_reference: purgarr
+  include_prereleases: false
+- name: Quantixy
+  repo: maskalix/quantixy
+  groups:
+  - releases-quantixy
+  app_reference: quantixy
+  include_prereleases: false
+- name: Changerawr
+  repo: supernova3339/changerawr
+  groups:
+  - releases-changerawr
+  app_reference: changerawr
+  include_prereleases: false
+- name: Umami Dashboard
+  repo: songtianlun/umami-dashboard
+  groups:
+  - releases-umami-dashboard
+  app_reference: umami-dashboard
+  include_prereleases: false
+- name: ZenDo
+  repo: rishikanthc/zendo
+  groups:
+  - releases-zendo
+  app_reference: zendo
+  include_prereleases: false
+- name: Aralez
+  repo: sadoyan/aralez
+  groups:
+  - releases-aralez
+  app_reference: aralez
+  include_prereleases: false
+- name: autoResume
+  repo: aadya940/autoresume
+  groups:
+  - releases-autoresume
+  app_reference: autoresume
+  include_prereleases: false
+- name: Beszel Companion
+  repo: loriage/beszel-swift-app
+  groups:
+  - releases-beszel-companion
+  app_reference: beszel-companion
+  include_prereleases: false
+- name: CertMate
+  repo: fabriziosalmi/certmate
+  groups:
+  - releases-certmate
+  app_reference: certmate
+  include_prereleases: false
+- name: DiscoverLastFM
+  repo: mrrobotogit/discoverylastfm
+  groups:
+  - releases-discoverlastfm
+  app_reference: discoverlastfm
+  include_prereleases: false
+- name: Ermis
+  repo: koukobin/ermis
+  groups:
+  - releases-ermis
+  app_reference: ermis
+  include_prereleases: false
+- name: GlueLESS
+  repo: f-normies/glueless
+  groups:
+  - releases-glueless
+  app_reference: glueless
+  include_prereleases: false
+- name: Kube Composer
+  repo: same7ammar/kube-composer
+  groups:
+  - releases-kube-composer
+  app_reference: kube-composer
+  include_prereleases: false
+- name: MuseWeb
+  repo: kekepower/museweb
+  groups:
+  - releases-museweb
+  app_reference: museweb
+  include_prereleases: false
+- name: My Nudgr
+  repo: kenwetech/my-nudgr
+  groups:
+  - releases-my-nudgr
+  app_reference: my-nudgr
+  include_prereleases: false
+- name: Pocket2Linkding
+  repo: hkclark/pocket2linkding
+  groups:
+  - releases-pocket2linkding
+  app_reference: pocket2linkding
+  include_prereleases: false
+- name: re:Director
+  repo: re-director/re-director
+  groups:
+  - releases-re-director
+  app_reference: re-director
+  include_prereleases: false
+- name: Server Tools
+  repo: shrikshel/server-tools
+  groups:
+  - releases-server-tools
+  app_reference: server-tools
+  include_prereleases: false
+- name: Steam-Idler
+  repo: kostad02/steam-idler
+  groups:
+  - releases-steam-idler
+  app_reference: steam-idler
+  include_prereleases: false
+- name: ToCry
+  repo: ralsina/tocry
+  groups:
+  - releases-tocry
+  app_reference: tocry
+  include_prereleases: false
+- name: Equilibrium
+  repo: leoklaus/equilibrium
+  groups:
+  - releases-equilibrium
+  app_reference: equilibrium
+  include_prereleases: false
+- name: FOKS
+  repo: foks-proj/go-foks
+  groups:
+  - releases-foks
+  app_reference: foks
+  include_prereleases: false
+- name: Home Assistant Python Typer
+  repo: ten0/homeassistant_python_typer
+  groups:
+  - releases-home-assistant-python-typer
+  app_reference: home-assistant-python-typer
+  include_prereleases: false
+- name: Homelab Visualizer
+  repo: pradt/homelab-visualiser
+  groups:
+  - releases-homelab-visualizer
+  app_reference: homelab-visualizer
+  include_prereleases: false
+- name: Jellyfin Poster Manager
+  repo: thecommishdeuce/tpdb_jellyfinpostermanager
+  groups:
+  - releases-jellyfin-poster-manager
+  app_reference: jellyfin-poster-manager
+  include_prereleases: false
+- name: kv
+  repo: ralsina/kv
+  groups:
+  - releases-kv
+  app_reference: kv
+  include_prereleases: false
+- name: LuCI Mobile
+  repo: cogwheel0/luci-mobile
+  groups:
+  - releases-luci-mobile
+  app_reference: luci-mobile
+  include_prereleases: false
+- name: Materia
+  repo: stryan/materia
+  groups:
+  - releases-materia
+  app_reference: materia
+  include_prereleases: false
+- name: Media Journal
+  repo: mihail-pop/media-journal
+  groups:
+  - releases-media-journal
+  app_reference: media-journal
+  include_prereleases: false
+- name: MediaServer
+  repo: aminnausin/mediaserver
+  groups:
+  - releases-mediaserver
+  app_reference: mediaserver
+  include_prereleases: false
+- name: Immich Gallery for Apple TV
+  repo: mensadilabs/immich-gallery
+  groups:
+  - releases-immich-gallery-for-apple-tv
+  app_reference: immich-gallery-for-apple-tv
+  include_prereleases: false
+- name: Jellyfomo
+  repo: mycroftsnm/jellyfomo
+  groups:
+  - releases-jellyfomo
+  app_reference: jellyfomo
+  include_prereleases: false
+- name: LoanDash
+  repo: hamzamix/loandash
+  groups:
+  - releases-loandash
+  app_reference: loandash
+  include_prereleases: false
+- name: Microfolio
+  repo: aker-dev/microfolio
+  groups:
+  - releases-microfolio
+  app_reference: microfolio
+  include_prereleases: false
+- name: Pkgdex
+  repo: cipherdothost/pkgdex
+  groups:
+  - releases-pkgdex
+  app_reference: pkgdex
+  include_prereleases: false
+- name: LinkBuddy
+  repo: peterto/linkbuddy
+  groups:
+  - releases-linkbuddy
+  app_reference: linkbuddy
+  include_prereleases: false
+- name: Open Playground
+  repo: prvnsmpth/open-playground
+  groups:
+  - releases-open-playground
+  app_reference: open-playground
+  include_prereleases: false
+- name: SuhaibServer
+  repo: suhaibinator/suhaibserver
+  groups:
+  - releases-suhaibserver
+  app_reference: suhaibserver
+  include_prereleases: false
+- name: Telescope
+  repo: iamtelescope/telescope
+  groups:
+  - releases-telescope
+  app_reference: telescope
+  include_prereleases: false
+- name: BookTr
+  repo: aceberg/booktr
+  groups:
+  - releases-booktr
+  app_reference: booktr
+  include_prereleases: false
+- name: mdash
+  repo: beans-are-gross/mdash
+  groups:
+  - releases-mdash
+  app_reference: mdash
+  include_prereleases: false
+- name: NPM Mobile Manager
+  repo: kmanan/npm-mobile
+  groups:
+  - releases-npm-mobile-manager
+  app_reference: npm-mobile-manager
+  include_prereleases: false
+- name: pdfLLM
+  repo: ikantkode/pdfllm
+  groups:
+  - releases-pdfllm
+  app_reference: pdfllm
+  include_prereleases: false
+- name: Personal Accountant
+  repo: vchychuzhko/personal-accountant
+  groups:
+  - releases-personal-accountant
+  app_reference: personal-accountant
+  include_prereleases: false
+- name: Rabbit
+  repo: chapst1k/rabbitv1
+  groups:
+  - releases-rabbit
+  app_reference: rabbit
+  include_prereleases: false
+- name: WagmiOS
+  repo: mentholmike/wagmios
+  groups:
+  - releases-wagmios
+  app_reference: wagmios
+  include_prereleases: false
+- name: YouTube Playlist Processor
+  repo: ebrizzzz/youtube-playlist-to-formatted-text
+  groups:
+  - releases-youtube-playlist-processor
+  app_reference: youtube-playlist-processor
+  include_prereleases: false
+- name: Aegis 2FAuth Importer
+  repo: shalak/aegis-2fauth-importer
+  groups:
+  - releases-aegis-2fauth-importer
+  app_reference: aegis-2fauth-importer
+  include_prereleases: false
+- name: Asset
+  repo: red-panda-one/asset
+  groups:
+  - releases-asset
+  app_reference: asset
+  include_prereleases: false
+- name: Email Verifier
+  repo: umuterturk/email-verifier
+  groups:
+  - releases-email-verifier
+  app_reference: email-verifier
+  include_prereleases: false
+- name: Fileway
+  repo: proofrock/fileway
+  groups:
+  - releases-fileway
+  app_reference: fileway
+  include_prereleases: false
+- name: ggallery-nanogallery2
+  repo: creeston/ggallery-nanogallery2
+  groups:
+  - releases-ggallery-nanogallery2
+  app_reference: ggallery-nanogallery2
+  include_prereleases: false
+- name: Plauna
+  repo: ozangulle/plauna
+  groups:
+  - releases-plauna
+  app_reference: plauna
+  include_prereleases: false
+- name: Probly
+  repo: pragmaticmachinelearning/probly
+  groups:
+  - releases-probly
+  app_reference: probly
+  include_prereleases: false
+- name: Scrobblex
+  repo: ryck/scrobblex
+  groups:
+  - releases-scrobblex
+  app_reference: scrobblex
+  include_prereleases: false
+- name: SSL Track
+  repo: zimbres/ssltrack
+  groups:
+  - releases-ssl-track
+  app_reference: ssl-track
+  include_prereleases: false
+- name: Status Page
+  repo: finn1476/status-page
+  groups:
+  - releases-status-page
+  app_reference: status-page
+  include_prereleases: false
+- name: Agent Heroes
+  repo: agentheroes/agentheroes
+  groups:
+  - releases-agent-heroes
+  app_reference: agent-heroes
+  include_prereleases: false
+- name: Austen
+  repo: herol3oy/austen
+  groups:
+  - releases-austen
+  app_reference: austen
+  include_prereleases: false
