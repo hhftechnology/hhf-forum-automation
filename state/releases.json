@@ -194,7 +194,7 @@
     "codeberg.org/nwithan8/plex-prerolls": "4.3.1",
     "codeberg.org/readeck/readeck": "0.23.6",
     "codeberg.org/rimgo/rimgo": "v2.1.0",
-    "codeberg.org/rimu/pyfedi": "v1.9.3",
+    "codeberg.org/rimu/pyfedi": "v1.6.28",
     "codeberg.org/shroff/phylum": "releases/v0.11.2",
     "codeberg.org/silverpill/mitra": "v6.1.0",
     "codeberg.org/superseriousbusiness/gotosocial": "v0.22.3",
@@ -258,7 +258,7 @@
     "diced/zipline": "v4.8.4",
     "dictionarry-hub/profilarr": "v2.3.1",
     "dietrichmax/docker-staticmaps": "v0.11.9",
-    "dimkr/tootik": "v0.25.6",
+    "dimkr/tootik": "v0.25.7",
     "diogovalentte/homarr-iframes": "v1.27.0",
     "diogovalentte/mantium": "v6.12.1",
     "directus/directus": "v12.7.0",
@@ -291,7 +291,7 @@
     "drawdb-io/drawdb": "v1.9.0",
     "dreeveapp/dreeve": "v5.9.3",
     "drewpeifer/medialytics": "v2.6",
-    "drewthomasson/ebook2audiobook": "v26.12.1",
+    "drewthomasson/ebook2audiobook": "v26.12.6",
     "dribdat/dribdat": "v0.9.5",
     "drivebase/drivebase": "v4.0.0",
     "drop-oss/drop": "v0.4.0-rc-6",
@@ -313,8 +313,8 @@
     "eitchtee/wygiwyh": "0.28.0",
     "electerious/ackee": "v3.7.2",
     "element-hq/synapse": "v1.166.0",
-    "ellite/scrob": "v2.40.0",
-    "ellite/wallos": "v5.13.0",
+    "ellite/scrob": "v2.42.0",
+    "ellite/wallos": "v5.13.1",
     "emoncms/emoncms": "12.2.1",
     "enchant97/note-mark": "v1.1.2",
     "endurain-project/endurain": "v0.21.2",
@@ -572,7 +572,7 @@
     "kittendevv/invio": "v2.6.0",
     "klausmeyer/docker-registry-browser": "v1.10.4",
     "knadh/listmonk": "v7.0.0-beta.3",
-    "koala73/worldmonitor": "v2.11.8",
+    "koala73/worldmonitor": "v2.11.10",
     "kobii-git/rackpad": "v1.9.0",
     "kodestar/audiosilo-server": "v2.6.0",
     "koel/koel": "v10.0.0",
@@ -622,7 +622,7 @@
     "lingarr-translate/lingarr": "1.5.0",
     "linkstackorg/linkstack": "v4.8.8",
     "linkwarden/linkwarden": "v2.17.0",
-    "linuxserver/docker-swag": "5.10.0-ls504",
+    "linuxserver/docker-swag": "5.10.0-ls505",
     "linuxserver/docker-webtop": "f54a8399-ls332",
     "linuxserver/heimdall": "v2.8.5",
     "lissy93/dashy": "4.10.0",
@@ -725,12 +725,12 @@
     "mr-karan/logchef": "v2.8.3",
     "mrjackwills/oxker": "v0.13.4",
     "mrusse/soularr": "v1.2.3",
-    "msgbyte/tianji": "v2.2.0",
+    "msgbyte/tianji": "v2.2.1",
     "mudler/localai": "v5.2.0",
     "muety/anchr": "3.7.3",
     "muety/wakapi": "2.18.2",
     "mumble-voip/mumble": "v1.5.939",
-    "murtaza-nasir/speakr": "v0.11.10",
+    "murtaza-nasir/speakr": "v0.11.11",
     "music-assistant/server": "2.10.15",
     "mxpv/podsync": "v2.8.0",
     "mylarcomics/mylar3": "v0.11.0",
@@ -914,11 +914,11 @@
     "redlib-org/redlib": "v0.40.0",
     "relaticle/relaticle": "v3.14.1",
     "release-argus/argus": "0.40.2",
-    "requarks/wiki": "3.8.0",
+    "requarks/wiki": "3.8.1",
     "requestly/requestly": "changelog-2026.03.23",
     "restic/restic": "v0.20.0",
     "reviewboard/reviewboard": "release-8.0",
-    "rhee876527/chiyogami": "1.5.6",
+    "rhee876527/chiyogami": "1.5.7",
     "richardr1126/openreader": "v5.6.0",
     "ridafkih/keeper.sh": "v2.34.11",
     "rishikanthc/scriberr": "v1.2.0",
@@ -964,7 +964,7 @@
     "seaweedfs/seaweedfs": "4.56",
     "sebadob/rauthy": "v0.38.0",
     "secrover/secrover": "0.13.0",
-    "securo-finance/securo": "v0.24.0",
+    "securo-finance/securo": "v0.25.0",
     "seerr-team/seerr": "v3.5.2",
     "semaphoreio/semaphore": "v1.6.0",
     "semaphoreui/semaphore": "v2.20.23",
@@ -1057,7 +1057,7 @@
     "teelur/budget-board": "v3.9.3",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "v26.12.0",
-    "terry90/soulbeet": "v1.0.0-alpha-6",
+    "terry90/soulbeet": "v1.0.0-alpha-7",
     "teslamate-org/teslamate": "v4.5.0",
     "tess1o/geopulse": "v2.5.1",
     "th0th/poeticmetric": "v2.0.0-beta.8",
@@ -1085,7 +1085,7 @@
     "timothepoznanski/poznote": "7.0.0",
     "timwitzdam/gitsave": "1.4.0",
     "tinyauthapp/tinyauth": "v5.2.0",
-    "tirrenotechnologies/tirreno": "v0.10.1",
+    "tirrenotechnologies/tirreno": "v1.0.0-alpha",
     "tobiasmarschner/ferrishare": "v1.1.3",
     "tobychui/zoraxy": "v3.3.5",
     "toddsundsted/ktistec": "v3.16.2",
@@ -1139,15 +1139,15 @@
     "warp-tech/warpgate": "v0.31.1",
     "we-promise/sure": "v2026.11.30",
     "webdecoy/fcaptcha": "v1.53.0",
-    "weblateorg/weblate": "weblate-2026.12",
+    "weblateorg/weblate": "weblate-2026.12.1",
     "webmin/webmin": "2.680",
     "webreaper/damselfly": "4.5.3",
-    "wekan/wekan": "v13.43",
+    "wekan/wekan": "v13.44",
     "wg-easy/wg-easy": "v15.5.0",
     "wgdashboard/wgdashboard": "v4.3.4",
     "wger-project/wger": "2.7",
     "will-be-done/will-be-done": "v0.16.0",
-    "windmill-labs/windmill": "v1.897.0",
+    "windmill-labs/windmill": "v1.899.0",
     "windshiftapp/core": "v0.9.6",
     "wiredoor/wiredoor": "v1.8.1",
     "wizarrrr/wizarr": "v2026.12.0",
@@ -1167,7 +1167,7 @@
     "yourls/yourls": "1.10.6",
     "yourselfhosted/slash": "v0.5.3",
     "yunohost/yunohost": "debian/13.0.11",
-    "yusing/godoxy": "v0.34.2",
+    "yusing/godoxy": "v0.34.4",
     "yuukanoo/seelf": "v2.4.2",
     "zane-ops/zane-ops": "v1.15.2",
     "zavy86/wikidocs": "2.0.6",
@@ -1186,8 +1186,7 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "next": "chaitin/safeline",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -22152,7 +22151,11 @@
         "4413757",
         "4288006",
         "4072735",
-        "3682826"
+        "3682826",
+        "14236578",
+        "14236605",
+        "14236623",
+        "14236659"
       ]
     },
     "codeberg.org/shroff/phylum": {
@@ -28807,7 +28810,8 @@
         "124959727",
         "124663786",
         "124473491",
-        "123206531"
+        "123206531",
+        "470225176"
       ]
     },
     "diogovalentte/homarr-iframes": {
@@ -31675,7 +31679,8 @@
         "192289668",
         "179598455",
         "179017840",
-        "143120693"
+        "143120693",
+        "469983477"
       ]
     },
     "dribdat/dribdat": {
@@ -32847,7 +32852,9 @@
         "309606007",
         "309604397",
         "309581533",
-        "461654963"
+        "461654963",
+        "469488826",
+        "469644894"
       ]
     },
     "ellite/wallos": {
@@ -33085,7 +33092,8 @@
         "142498225",
         "142237569",
         "462281633",
-        "462318635"
+        "462318635",
+        "469708301"
       ]
     },
     "emoncms/emoncms": {
@@ -67201,7 +67209,9 @@
         "286408847",
         "286408833",
         "286408818",
-        "286408808"
+        "286408808",
+        "459615664",
+        "470242512"
       ]
     },
     "kobii-git/rackpad": {
@@ -71718,7 +71728,8 @@
         "29476376",
         "29289224",
         "29244369",
-        "461520303"
+        "461520303",
+        "470282449"
       ]
     },
     "linuxserver/docker-webtop": {
@@ -82734,7 +82745,8 @@
         "465203134",
         "466645254",
         "466720046",
-        "468203393"
+        "468203393",
+        "469526585"
       ]
     },
     "mudler/localai": {
@@ -83077,7 +83089,8 @@
         "460003667",
         "463166164",
         "465603363",
-        "465875492"
+        "465875492",
+        "470121641"
       ]
     },
     "music-assistant/server": {
@@ -108030,7 +108043,8 @@
         "5310148",
         "5291113",
         "462746111",
-        "467085622"
+        "467085622",
+        "469846730"
       ]
     },
     "requestly/requestly": {
@@ -108195,7 +108209,8 @@
         "200584166",
         "199187861",
         "199178764",
-        "198301597"
+        "198301597",
+        "470021095"
       ]
     },
     "rheosoph/flow-like": {
@@ -112088,7 +112103,8 @@
         "295427879",
         "295420261",
         "460664750",
-        "465272652"
+        "465272652",
+        "469652749"
       ]
     },
     "seerr-team/seerr": {
@@ -120636,7 +120652,8 @@
         "461872062",
         "462547151",
         "463837804",
-        "466510584"
+        "466510584",
+        "470052589"
       ]
     },
     "teslamate-org/teslamate": {
@@ -122641,7 +122658,8 @@
         "198168402",
         "197231068",
         "196674836",
-        "193207800"
+        "193207800",
+        "469972331"
       ]
     },
     "tobiasmarschner/ferrishare": {
@@ -130152,7 +130170,8 @@
         "18490959",
         "18491805",
         "18491813",
-        "464860279"
+        "464860279",
+        "469382597"
       ]
     },
     "webmin/webmin": {
@@ -131283,7 +131302,8 @@
         "466756624",
         "468165481",
         "468285010",
-        "468428179"
+        "468428179",
+        "469601425"
       ]
     },
     "wg-easy/wg-easy": {
@@ -133023,7 +133043,10 @@
         "465654322",
         "465949879",
         "466971762",
-        "468883945"
+        "468883945",
+        "469593115",
+        "469621800",
+        "469759691"
       ]
     },
     "windshiftapp/core": {
@@ -134873,7 +134896,9 @@
         "147072682",
         "146966895",
         "145660211",
-        "468903077"
+        "468903077",
+        "470195527",
+        "470231434"
       ]
     },
     "yuukanoo/seelf": {
