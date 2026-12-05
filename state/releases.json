@@ -1,4 +1,8 @@
 {
+  "group_repair": {
+    "next_page": 3,
+    "page_id": "08a7715345149634ddf5d28531ddc7259b1ab2ecf79f6671eeff6151d3fecfb1"
+  },
   "last": {
     "0pandadev/ziit": "v1.3.4",
     "0x2142/frigate-notify": "v0.5.4",
@@ -265,7 +269,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.12.4-8820.gacc16e0",
+    "diygod/rsshub": "v2026.12.5-8821.g9eb89b9",
     "diyhue/diyhue": "2022.8",
     "dkorecko/patchpanda": "v0.11.2",
     "dkorecko/ticky": "v2.0.0",
@@ -511,7 +515,7 @@
     "itskovacs/wingfit": "5.3.1",
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.43.0",
-    "jackett/jackett": "v0.25.89",
+    "jackett/jackett": "v0.25.97",
     "jakubito/spotify-release-list": "v3.10.0",
     "jamcalli/pulsarr": "v1.2.0",
     "jamesread/faridoon": "2.5.1",
@@ -568,7 +572,7 @@
     "kimai/kimai": "2.74.0",
     "kimdre/doco-cd": "v0.139.0",
     "kinto/kinto": "26.6.1",
-    "kite-org/kite": "v0.19.0",
+    "kite-org/kite": "v0.20.0",
     "kittendevv/invio": "v2.6.0",
     "klausmeyer/docker-registry-browser": "v1.10.4",
     "knadh/listmonk": "v7.0.0-beta.3",
@@ -591,7 +595,7 @@
     "kruptein/planarally": "v2026.2",
     "ksjaay/lunalytics": "0.10.23",
     "kubero-dev/kubero": "v3.1.1",
-    "kubetail-org/kubetail": "cli/v0.18.1",
+    "kubetail-org/kubetail": "cli/v0.18.3",
     "kuvasz-uptime/kuvasz": "4.9.0",
     "kyonew/dvinyl": "v4.0.1",
     "l4rm4nd/vouchervault": "v1.32.0",
@@ -705,7 +709,7 @@
     "meta/docusaurus": "v3.10.2",
     "metabase/metabase": "v0.64.10",
     "miantiao-me/broadcastchannel": "v0.3.0",
-    "miantiao-me/sink": "v0.3.1",
+    "miantiao-me/sink": "v0.3.4",
     "miniflux/v2": "2.3.6",
     "minthcm/minthcm": "4.3.7",
     "misskey-dev/misskey": "2026.11.1",
@@ -740,7 +744,7 @@
     "nasogaa/immich-drop": "v0.5.0-beta",
     "navidrome/navidrome": "v0.65.0",
     "need4swede/portall": "v2.0.4",
-    "neodb-social/neodb": "0.21.2",
+    "neodb-social/neodb": "0.22.0",
     "nesaku/biblioreads": "v4.6.0",
     "netalertx/netalertx": "v26.11.1",
     "netbirdio/netbird": "v0.84.1",
@@ -756,7 +760,7 @@
     "nextcloud/spreed": "v25.0.8",
     "nextcloud/tables": "v2.5.0",
     "nextcloud/tasks": "v0.18.1",
-    "nezhahq/nezha": "v2.9.0",
+    "nezhahq/nezha": "v2.10.0",
     "nezreka/soulsync": "3.7.1",
     "nginx-proxy/nginx-proxy": "1.11.8",
     "nicolargo/glances": "v5.0.0",
@@ -818,7 +822,7 @@
     "osticket/osticket": "v1.18.5",
     "outline/outline": "v1.13.0",
     "overleaf/overleaf": "v0.1.3",
-    "ovumcy/ovumcy-web": "v2.4.0",
+    "ovumcy/ovumcy-web": "v2.4.1",
     "owncast/owncast": "v0.3.0",
     "owncloud/core": "v10.16.8",
     "owncloud/ocis": "v8.2.4",
@@ -848,7 +852,7 @@
     "perses/perses": "v0.55.1",
     "perstarkse/minne": "v1.0.5",
     "petio-team/petio": "v0.5.5",
-    "pglombardo/passwordpusher": "v2.19.2",
+    "pglombardo/passwordpusher": "v2.19.3",
     "pgsty/silo": "RELEASE.2026-11-12T00-00-00Z",
     "phalcode/gamevault-app": "1.17.5.0",
     "photoprism/photoprism": "261029-963b58c50",
@@ -1186,7 +1190,7 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "next": "immich-power-tools/immich-power-tools",
+    "next": "oak-and-sprout/sprout-track",
     "pending": true
   },
   "tracking": {
@@ -29822,7 +29826,8 @@
         "469358304",
         "469419418",
         "469561565",
-        "469649884"
+        "469649884",
+        "470268269"
       ]
     },
     "diyhue/diyhue": {
@@ -61218,7 +61223,8 @@
         "464335397",
         "465818433",
         "467308392",
-        "468749219"
+        "468749219",
+        "470062045"
       ]
     },
     "jakubito/spotify-release-list": {
@@ -67053,7 +67059,8 @@
         "244874703",
         "243916953",
         "243918944",
-        "462145602"
+        "462145602",
+        "470358467"
       ]
     },
     "kittendevv/invio": {
@@ -68535,7 +68542,8 @@
         "142649021",
         "142154202",
         "141884163",
-        "141630449"
+        "141630449",
+        "470477439"
       ]
     },
     "kuvasz-uptime/kuvasz": {
@@ -80093,7 +80101,10 @@
         "166403299",
         "160074404",
         "158496462",
-        "157452430"
+        "157452430",
+        "470288047",
+        "470307290",
+        "470371193"
       ]
     },
     "mickael-kerjean/filestash": {
@@ -84493,7 +84504,8 @@
         "464753402",
         "464821095",
         "465513644",
-        "467906786"
+        "467906786",
+        "470552292"
       ]
     },
     "nesaku/biblioreads": {
@@ -87260,7 +87272,8 @@
         "461602623",
         "462483064",
         "462907733",
-        "470131505"
+        "470131505",
+        "470499101"
       ]
     },
     "nezreka/soulsync": {
@@ -93491,7 +93504,8 @@
         "293074694",
         "289575782",
         "461165245",
-        "469862484"
+        "469862484",
+        "470394800"
       ]
     },
     "owncast/owncast": {
@@ -96067,7 +96081,8 @@
         "461774165",
         "462456163",
         "462333868",
-        "463119198"
+        "463119198",
+        "469875493"
       ]
     },
     "pgsty/silo": {
