@@ -119,7 +119,7 @@
     "blackcandy-org/blackcandy": "v3.2.2",
     "blakeblackshear/frigate": "v0.18.3",
     "blinkospace/blinko": "1.8.9",
-    "bluewave-labs/checkmate": "v4.2.0",
+    "bluewave-labs/checkmate": "v4.2.1",
     "bookheaven/bookheaven.server": "v1.1.1",
     "bookwyrm-social/bookwyrm": "v0.10.1",
     "borgbackup/borg": "1.4.5",
@@ -172,13 +172,13 @@
     "chrisvel/tududi": "v2.1.6",
     "chroxify/haptic": "v0.1.4",
     "cially/cially": "v2.0.1",
-    "cinephage/cinephage": "v0.18.2",
+    "cinephage/cinephage": "v0.18.4",
     "cisco-talos/clamav": "clamav-1.5.5",
     "civilblur/mazanoke": "v1.1.7",
     "civilblur/youlag": "v4.6.0",
     "cleanuparr/cleanuparr": "v2.11.3",
     "clemcer/loggifly": "v2.2.0",
-    "clickhouse/clickhouse": "v26.9.46.12-stable",
+    "clickhouse/clickhouse": "v26.11.11.13-stable",
     "clidey/whodb": "0.142.0",
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.4",
     "cloudflare/cloudflared": "2026.12.0",
@@ -376,7 +376,7 @@
     "frappe/erpnext": "v14.92.15",
     "frederikemmer/medialyze": "v0.21.0",
     "fredrikburmester/streamystats": "v2.22.3",
-    "freescout-help-desk/freescout": "1.8.253",
+    "freescout-help-desk/freescout": "1.8.254",
     "freika/dawarich": "1.24.0",
     "freshrss/freshrss": "1.31.0",
     "friendica/friendica": "2026.05-1",
@@ -405,7 +405,7 @@
     "getumbrel/umbrel": "2.0.1",
     "getwud/wud": "9.10.1",
     "ghjj123/brainrotguard": "v1.33.0",
-    "ghostfolio/ghostfolio": "3.102.0",
+    "ghostfolio/ghostfolio": "3.103.0",
     "ghostwriters/dockstarter": "v1.20260831.1",
     "gilbertchen/duplicacy": "v3.3.1",
     "gimanh/taskview-community": "v1.58.2",
@@ -421,7 +421,7 @@
     "gitlab.com/storyteller-platform/storyteller": "web-v3.0.0-beta.66",
     "gitroomhq/postiz-app": "v2.26.1",
     "giuseppe99barchetta/suggestarr": "v3.6.0",
-    "gladysassistant/gladys": "v5.3.6",
+    "gladysassistant/gladys": "v5.3.7",
     "glanceapp/glance": "v0.8.8",
     "glauth/glauth": "GLAuth-v2.5.5",
     "glenndehaan/unifi-voucher-site": "8.14.0",
@@ -470,7 +470,7 @@
     "hieventsdev/hi.events": "v2.2.0",
     "higangssh/homebutler": "v1.11.0",
     "holyarrs/holyarrs": "1.3.27",
-    "homarr-labs/homarr": "v2.15.0",
+    "homarr-labs/homarr": "v2.16.0",
     "home-assistant/core": "2026.12.0",
     "homer-dashboard/homer": "v26.11.4",
     "hook0/hook0": "frontend/v1.2.1",
@@ -759,7 +759,7 @@
     "nezhahq/nezha": "v2.9.0",
     "nezreka/soulsync": "3.7.1",
     "nginx-proxy/nginx-proxy": "1.11.8",
-    "nicolargo/glances": "v4.5.9",
+    "nicolargo/glances": "v5.0.0",
     "nicotsx/zerobyte": "v0.46.0",
     "nilsteampassnet/teampass": "3.2.4.6",
     "nimtable/nimtable": "v0.1.0",
@@ -927,7 +927,7 @@
     "rocketchat/rocket.chat": "8.5.6",
     "roflcoopter/viseron": "v3.7.0",
     "rohitkumbhar/surmai": "v0.6.2",
-    "romenkova/doska": "v0.31.1",
+    "romenkova/doska": "v0.31.3",
     "rommapp/romm": "5.4.1",
     "rotki/rotki": "v1.44.3",
     "roundcube/roundcubemail": "1.7.7",
@@ -1186,7 +1186,8 @@
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
   "polling": {
-    "pending": false
+    "next": "immich-power-tools/immich-power-tools",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -12465,7 +12466,8 @@
         "187442456",
         "179223012",
         "174656945",
-        "469706319"
+        "469706319",
+        "470133942"
       ]
     },
     "bookheaven/bookheaven.server": {
@@ -19707,7 +19709,9 @@
         "309607394",
         "309497710",
         "309482645",
-        "459758051"
+        "459758051",
+        "470062997",
+        "470072770"
       ]
     },
     "circled-me/server": {
@@ -20843,7 +20847,9 @@
         "469167547",
         "469250510",
         "469327314",
-        "469465193"
+        "469465193",
+        "470321659",
+        "470383877"
       ]
     },
     "clidey/whodb": {
@@ -44545,7 +44551,8 @@
         "13933936",
         "13880545",
         "13776266",
-        "461308756"
+        "461308756",
+        "470222709"
       ]
     },
     "freika/dawarich": {
@@ -48074,7 +48081,8 @@
         "41611052",
         "41563477",
         "461502511",
-        "466596937"
+        "466596937",
+        "470350014"
       ]
     },
     "ghostwriters/dockstarter": {
@@ -49886,7 +49894,8 @@
         "2212901",
         "2095196",
         "1907967",
-        "462227588"
+        "462227588",
+        "470175873"
       ]
     },
     "glanceapp/glance": {
@@ -55870,7 +55879,8 @@
         "196192271",
         "195393409",
         "195325320",
-        "461703828"
+        "461703828",
+        "470187937"
       ]
     },
     "home-assistant/core": {
@@ -87485,7 +87495,9 @@
         "1916252",
         "1564608",
         "1564612",
-        "1564614"
+        "1564614",
+        "470175803",
+        "470219684"
       ]
     },
     "nicotsx/zerobyte": {
@@ -109568,7 +109580,9 @@
         "342342367",
         "341089415",
         "459647328",
-        "460006627"
+        "460006627",
+        "470266722",
+        "470283292"
       ]
     },
     "rommapp/romm": {
