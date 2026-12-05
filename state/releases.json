@@ -1,10 +1,11 @@
 {
   "group_repair": {
-    "next_page": 3,
-    "page_id": "08a7715345149634ddf5d28531ddc7259b1ab2ecf79f6671eeff6151d3fecfb1"
+    "next_page": 6,
+    "page_id": "017ec63a6c6606431e42be41ea1476e8a558e744de062c3deee1768b1e003e22"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
+    "0x101-cyber-security/netlock-rmm": "3.3.0.12",
     "0x2142/frigate-notify": "v0.5.4",
     "0x2e/fusion": "v1.3.2",
     "0xerr0r/blocky": "v0.38.0",
@@ -20,6 +21,7 @@
     "AdguardTeam/AdGuardHome": "v1.0.1",
     "NginxProxyManager/nginx-proxy-manager": "v2.17.1",
     "abhinavxd/libredesk": "v2.10.0",
+    "abrechen2/travstats": "v2.8.0",
     "aceberg/anyappstart": "0.1.6",
     "aceberg/exercisediary": "0.1.9",
     "aceberg/watchyourlan": "2.1.4",
@@ -77,6 +79,7 @@
     "archivebox/archivebox": "v0.9.77",
     "ardoviniandrea/viniplay": "v0.11.0",
     "arianrhodsandlot/retroassembly": "v7.260719.1051",
+    "arkeep-io/arkeep": "v0.13.2",
     "arp242/goatcounter": "v2.7.0",
     "arpanghosh8453/fitbit-grafana": "v2.1.0",
     "arpanghosh8453/garmin-grafana": "v0.6.0",
@@ -413,7 +416,7 @@
     "ghostwriters/dockstarter": "v1.20260831.1",
     "gilbertchen/duplicacy": "v3.3.1",
     "gimanh/taskview-community": "v1.58.2",
-    "gitea.baerentsen.space/frederikbaerentsen/bricktracker": "v1.4.2",
+    "gitea.baerentsen.space/frederikbaerentsen/bricktracker": "v1.4.3",
     "gitea.baerentsen.space/frederikbaerentsen/comicopds": "v1.1",
     "gitlab.com/comentario/comentario": "v3.20.1",
     "gitlab.com/crafty-controller/crafty-4": "v4.11.1",
@@ -698,7 +701,7 @@
     "mealie-recipes/mealie": "v3.32.0",
     "meceware/wapy.dev": "v2.2.0",
     "medama-io/medama": "v0.6.2",
-    "mediacms-io/mediacms": "v9.9.1",
+    "mediacms-io/mediacms": "v9.9.3",
     "medusajs/medusa": "v2.23.2",
     "meeb/tubesync": "v0.19.3",
     "meerkatcrm/meerkat-crm": "v1.8.0",
@@ -866,11 +869,12 @@
     "piratuks/invoice-builder": "v3.3.0",
     "piwigo/piwigo": "16.5.0",
     "pixelfed/pixelfed": "v0.15.2",
-    "pixlcore/xyops": "v1.1.20",
+    "pixlcore/xyops": "v1.1.21",
     "plankanban/planka": "v2.3.1",
     "plausible/analytics": "v3.2.2",
     "plutonhq/pluton": "pluton-v0.25.0",
     "pocket-id/pocket-id": "v2.19.3",
+    "pokled/nodyx": "v2.13.0",
     "polius/filesync": "v.5.2.0",
     "pommee/goaway": "v0.63.17",
     "portabase/portabase": "1.37.1",
@@ -1052,7 +1056,7 @@
     "tasmoadmin/tasmoadmin": "v5.1.2",
     "tautulli/tautulli": "v2.19.1",
     "tchapi/davis": "v5.6.4",
-    "teableio/teable": "release.2026-12-03T06-02-04Z.4146",
+    "teableio/teable": "release.2026-12-03T16-02-08Z.4158",
     "tech-kev/sharedmoments": "v2.0.3",
     "technitiumsoftware/dnsserver": "v15.6.2",
     "technomancer702/nodecast-tv": "v2.2.8",
@@ -1100,7 +1104,7 @@
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.1",
     "traceapps/nutritrace": "v1.4.0",
-    "tracewayapp/traceway": "cli/v2.1.3",
+    "tracewayapp/traceway": "cli/v2.1.4",
     "traefik/traefik": "v3.8.0",
     "traggo/server": "v0.8.3",
     "transmute-app/transmute": "v2.2.1",
@@ -1109,7 +1113,7 @@
     "tryghost/ghost": "v6.81.2",
     "ttlequals0/minuspod": "v2.103.8",
     "tubearchivist/tubearchivist": "v0.6.1",
-    "twentyhq/twenty": "sdk/v2.67.0",
+    "twentyhq/twenty": "sdk/v2.68.0",
     "twin/gatus": "v5.38.0",
     "tymeslot/tymeslot": "v1.53.0",
     "typemill/typemill": "v2.28.3",
@@ -1146,13 +1150,13 @@
     "weblateorg/weblate": "weblate-2026.12.1",
     "webmin/webmin": "2.680",
     "webreaper/damselfly": "4.5.3",
-    "wekan/wekan": "v13.44",
+    "wekan/wekan": "v13.45",
     "wg-easy/wg-easy": "v15.5.0",
     "wgdashboard/wgdashboard": "v4.3.4",
     "wger-project/wger": "2.7",
     "will-be-done/will-be-done": "v0.16.0",
     "windmill-labs/windmill": "v1.899.0",
-    "windshiftapp/core": "v0.9.6",
+    "windshiftapp/core": "v1.0.0-rc1",
     "wiredoor/wiredoor": "v1.8.1",
     "wizarrrr/wizarr": "v2026.12.0",
     "woocommerce/woocommerce": "11.3.1",
@@ -1189,9 +1193,35 @@
     "zulip/zulip": "13.3",
     "zwave-js/zwave-js-ui": "v11.27.1"
   },
+  "poll_failures": {
+    "codeberg.org/edfig/rosterhash": {
+      "failures": 1,
+      "reason": "upstream_http_404",
+      "retry_after": "2026-12-06T00:38:47.129513+00:00"
+    },
+    "codeberg.org/karrot/karrot-backend": {
+      "failures": 1,
+      "reason": "upstream_http_404",
+      "retry_after": "2026-12-06T00:38:22.593703+00:00"
+    },
+    "codeberg.org/ric_harvey/marp-ui": {
+      "failures": 1,
+      "reason": "upstream_http_404",
+      "retry_after": "2026-12-06T00:38:23.517926+00:00"
+    },
+    "codeberg.org/socialhome/socialhome": {
+      "failures": 1,
+      "reason": "upstream_http_404",
+      "retry_after": "2026-12-06T00:38:37.103863+00:00"
+    },
+    "gitlab.com/gitlab-org/gitlab-foss": {
+      "failures": 1,
+      "reason": "upstream_http_403",
+      "retry_after": "2026-12-06T00:38:15.708430+00:00"
+    }
+  },
   "polling": {
-    "next": "oak-and-sprout/sprout-track",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -1211,6 +1241,32 @@
         "220361300",
         "218800743",
         "464112767"
+      ]
+    },
+    "0x101-cyber-security/netlock-rmm": {
+      "seen": [
+        "443512546",
+        "438352032",
+        "390272206",
+        "385935232",
+        "383778389",
+        "373274451",
+        "353485202",
+        "352555883",
+        "351490171",
+        "350577893",
+        "290087105",
+        "289156665",
+        "268158995",
+        "240107923",
+        "234060984",
+        "219634403",
+        "214281804",
+        "208525993",
+        "205243484",
+        "205068960",
+        "204551114",
+        "185940298"
       ]
     },
     "0x2142/frigate-notify": {
@@ -2610,6 +2666,36 @@
         "202144363",
         "201892522",
         "466669556"
+      ]
+    },
+    "abrechen2/travstats": {
+      "seen": [
+        "470292902",
+        "427661209",
+        "397613280",
+        "384255574",
+        "383339806",
+        "383266077",
+        "369369787",
+        "367463444",
+        "367446446",
+        "353305699",
+        "352445522",
+        "349002824",
+        "348954988",
+        "339202438",
+        "339045382",
+        "339014458",
+        "338992999",
+        "321316649",
+        "321193408",
+        "319569948",
+        "316766511",
+        "314742572",
+        "314228155",
+        "310722407",
+        "310537607",
+        "310463502"
       ]
     },
     "aceberg/anyappstart": {
@@ -7336,6 +7422,37 @@
         "253810723",
         "243621735",
         "236035090"
+      ]
+    },
+    "arkeep-io/arkeep": {
+      "seen": [
+        "466070875",
+        "466017312",
+        "459257115",
+        "451598573",
+        "451469082",
+        "446842574",
+        "444007817",
+        "433793044",
+        "425413872",
+        "410750259",
+        "406854341",
+        "403822392",
+        "398336462",
+        "396392487",
+        "395411578",
+        "381263250",
+        "347867540",
+        "344760786",
+        "340566591",
+        "339401393",
+        "338019644",
+        "337918364",
+        "333645199",
+        "325032354",
+        "317776717",
+        "314052061",
+        "308412122"
       ]
     },
     "arp242/goatcounter": {
@@ -48347,7 +48464,8 @@
         "25902",
         "25898",
         "25894",
-        "25891"
+        "25891",
+        "26103"
       ]
     },
     "gitea.baerentsen.space/frederikbaerentsen/comicopds": {
@@ -78618,7 +78736,9 @@
         "468139392",
         "468168491",
         "469031649",
-        "469034034"
+        "469034034",
+        "470541712",
+        "470543079"
       ]
     },
     "medusajs/medusa": {
@@ -97179,7 +97299,8 @@
         "273466400",
         "273460684",
         "273317936",
-        "465549779"
+        "465549779",
+        "470567008"
       ]
     },
     "plankanban/planka": {
@@ -97476,6 +97597,55 @@
         "170061528",
         "170042057",
         "169858680"
+      ]
+    },
+    "pokled/nodyx": {
+      "seen": [
+        "411220304",
+        "367864963",
+        "366967351",
+        "353818706",
+        "349767372",
+        "349090308",
+        "342360936",
+        "333347358",
+        "322239108",
+        "318963596",
+        "318463131",
+        "313945784",
+        "310533354",
+        "306745179",
+        "305601902",
+        "303293010",
+        "299794856",
+        "299790142",
+        "299223530",
+        "298045329",
+        "297100274",
+        "297064840",
+        "295051611",
+        "295044071",
+        "294437905",
+        "294424012",
+        "294410600",
+        "294255257",
+        "294022286",
+        "293615972",
+        "292788888",
+        "292776368",
+        "292773595",
+        "292770844",
+        "291856519",
+        "291832719",
+        "291701656",
+        "291810805",
+        "291745053",
+        "291675134",
+        "291638636",
+        "291573042",
+        "291520960",
+        "291512734",
+        "291509419"
       ]
     },
     "polius/filesync": {
@@ -120318,7 +120488,8 @@
         "147403187",
         "460252936",
         "464203232",
-        "467379082"
+        "467379082",
+        "470310954"
       ]
     },
     "teampiped/piped": {
@@ -123979,7 +124150,9 @@
         "467348806",
         "467350257",
         "468683725",
-        "468684771"
+        "468684771",
+        "470394110",
+        "470395638"
       ]
     },
     "traefik/traefik": {
@@ -125869,7 +126042,9 @@
         "467595150",
         "467608851",
         "469057994",
-        "469059011"
+        "469059011",
+        "470503117",
+        "470497923"
       ]
     },
     "twin/gatus": {
@@ -131332,7 +131507,8 @@
         "468165481",
         "468285010",
         "468428179",
-        "469601425"
+        "469601425",
+        "470405744"
       ]
     },
     "wg-easy/wg-easy": {
@@ -133120,7 +133296,8 @@
         "304615287",
         "303746348",
         "303696651",
-        "303590666"
+        "303590666",
+        "466548078"
       ]
     },
     "wingysam/christmas-community": {
