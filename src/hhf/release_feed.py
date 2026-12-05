@@ -8,6 +8,7 @@ only staff can reply in closed topics).
 from __future__ import annotations
 
 import argparse
+from functools import lru_cache
 import hashlib
 import json
 import os
@@ -28,6 +29,7 @@ from .discourse import (
     DiscourseError,
     ForumUnavailable,
 )
+from . import release_lifecycle
 from .sources import releases
 from .webhook import DeliveryError, configured, post_webhook
 
@@ -367,9 +369,19 @@ def notify(repo: str, tag: str, groups: list[str], result: dict) -> None:
 FORUM_DOWN_AFTER = 3
 
 
-def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, checkpoint=None, budget: float = 600) -> int:
+def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, checkpoint=None,
+        budget: float = 600, lifecycle=None) -> int:
     """Post new releases, updating ``state`` in place. Returns the number of posts (planned if dry)."""
     fetch = fetch or releases.latest
+    lifecycle = lifecycle or {}
+
+    @lru_cache(maxsize=24)
+    def repo_rows(repo, per_page):
+        return fetch(repo, per_page=per_page)
+
+    def canonical_fetch(repo, *, per_page):
+        return repo_rows(repo.lower(), per_page)
+
     can_notify = configured("release")
     if not can_notify and any(e.get("groups") for e in entries):
         print("WORKFLOW_WEBHOOK_URL_RELEASE / WORKFLOW_WEBHOOK_TOKEN not set: no DMs will be sent")
@@ -389,6 +401,8 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
             deferred = True
             print(f"polling deferred at {repo}; continuing next scheduled run")
             break
+        if release_lifecycle.sleeping(e, lifecycle):
+            continue
         if not e.get("topic_id"):
             print(f"skip {repo}: no topic_id (run --bootstrap)")
             continue
@@ -397,7 +411,8 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
         if _parked(problems.get(repo)):
             continue
         try:
-            rows = _rows(e, fetch)
+            rows = _rows(e, canonical_fetch)
+            floor = release_lifecycle.resume_floor(e, lifecycle)
             if problems.pop(repo, None) and not problems:
                 state.pop("poll_failures", None)
             tracking = state.setdefault("tracking", {}).get(repo)
@@ -405,6 +420,8 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
             if tracking is None:
                 if last is None:
                     activation = moment(e.get("activated_at"))
+                    if floor is not None:
+                        activation = max(activation or _EPOCH, floor)
                     baseline = [row for row in rows if not activation or not moment(row.get("published_at"))
                                 or moment(row["published_at"]) <= activation]
                     tracking = state["tracking"][repo] = {"seen": [identity(row) for row in baseline]}
@@ -414,10 +431,19 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
                     if checkpoint and not dry_run:
                         checkpoint()
                 else:
-                    pending = new_releases(rows, last)
+                    # Resume uses publication time, not a tag that may have aged out of the provider window.
+                    pending = new_releases(rows, last) if floor is None else rows
                     pending_ids = {identity(row) for row in pending}
                     tracking = state["tracking"][repo] = {"seen": [identity(row) for row in rows if identity(row) not in pending_ids]}
             seen = set(tracking["seen"])
+            if floor is not None:
+                baseline_ids = [identity(row) for row in rows if identity(row) not in seen and
+                                (not moment(row.get("published_at")) or moment(row["published_at"]) <= floor)]
+                if baseline_ids:
+                    tracking["seen"].extend(baseline_ids)
+                    seen.update(baseline_ids)
+                    if checkpoint and not dry_run:
+                        checkpoint()
             pending = [row for row in rows if identity(row) not in seen]
             pending.reverse()
             if pending and all(moment(row.get("published_at")) for row in pending):
@@ -913,7 +939,14 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--repair-groups", action="store_true",
                     help="only fix release group names and missing icons, then exit")
     ap.add_argument("--continue-poll", action="store_true", help="resume an unfinished polling cycle during provisioning runs")
+    ap.add_argument("--lifecycle-policy", action="store_true",
+                    default=os.environ.get("HHF_RELEASE_LIFECYCLE_POLICY") == "true",
+                    help="enable the catalogue policy reader (already accepted policies always remain authoritative)")
+    ap.add_argument("--sleeping-poll-hours", type=int, default=24,
+                    help="minimum interval between lightweight successful polls for a sleeping repo")
     args = ap.parse_args(argv)
+    if not 1 <= args.sleeping_poll_hours <= 168:
+        ap.error("--sleeping-poll-hours must be between 1 and 168")
     if not 1 <= args.provision_limit <= 50:
         ap.error("--provision-limit must be between 1 and 50")
 
@@ -937,13 +970,23 @@ def main(argv: list[str] | None = None) -> int:
         client.deadline = started + JOB_BUDGET
     state = load_json(args.state)
     state.setdefault("last", {})
+    try:
+        lifecycle = state.get("release_lifecycle", {})
+        if args.lifecycle_policy or lifecycle.get("policy") is not None:
+            lifecycle = release_lifecycle.refresh(client, entries, state, dry_run=args.dry_run)
+    except release_lifecycle.PolicyUnavailable as error:
+        print(error, file=sys.stderr)
+        return 1
+    if not args.dry_run:
+        save_json(args.state, state)  # Persist the hold or resume before any mutation.
+    active_entries = [entry for entry in entries if not release_lifecycle.sleeping(entry, lifecycle)]
     if args.repair_groups:
         if args.dry_run:
             print("dry run: group repair needs the forum; nothing done")
             return 0
         pagination = state.setdefault("group_repair", {})
         try:
-            failed = repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+            failed = repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                                    pagination=pagination)
         except DeadlineReached:
             print("group repair deferred at the forum's rate limit; rerun to resume")
@@ -959,11 +1002,11 @@ def main(argv: list[str] | None = None) -> int:
         save_json(progress_path, {"releases": entries})
         _save_channels(args.channels, [entry for entry in entries if not entry.get("provisioning")])
     polls = not args.bootstrap or (args.continue_poll and state.get("polling", {}).get("pending"))
-    activated_before = {key(e) for e in entries if e.get("activated_at")}
+    activated_before = {key(e) for e in active_entries if e.get("activated_at")}
     provisioning_error = None
     provisioning_deferred = False
     try:
-        provisioning_deferred = bootstrap(entries, client, dry_run=args.dry_run, limit=args.provision_limit,
+        provisioning_deferred = bootstrap(active_entries, client, dry_run=args.dry_run, limit=args.provision_limit,
                   progress=None if args.dry_run else progress,
                   budget=PROVISION_SHARE if polls else 600)
     except DeadlineReached:  # e.g. during category discovery: nothing failed, the next run resumes
@@ -978,7 +1021,7 @@ def main(argv: list[str] | None = None) -> int:
         if not args.dry_run:
             progress()
     if not args.dry_run:
-        activated = [e for e in entries if e.get("activated_at") and key(e) not in activated_before]
+        activated = [e for e in active_entries if e.get("activated_at") and key(e) not in activated_before]
         if activated:
             seed_baselines(activated, state)
             save_json(args.state, state)
@@ -997,7 +1040,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         # Full runs keep group names and icons right; a failure is logged and retried next run.
         try:
-            repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+            repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                           pagination=state.setdefault("group_repair", {}))
         except DeadlineReached:
             # Repair has its own shorter deadline and preserves its page cursor.
@@ -1011,9 +1054,31 @@ def main(argv: list[str] | None = None) -> int:
             print(f"error: repairing release groups: {_describe(exc)}", file=sys.stderr)
         except Exception as exc:
             print(f"error: repairing release groups: {_describe(exc)}", file=sys.stderr)
+    active_repos = {entry["repo"].lower() for entry in active_entries
+                    if entry.get("topic_id") and not entry.get("provisioning")}
+    mixed_repos = active_repos & {entry["repo"].lower() for entry in entries
+                                  if release_lifecycle.sleeping(entry, lifecycle)}
+
+    @lru_cache(maxsize=24)
+    def active_fetch(repo, per_page):
+        if repo in mixed_repos:
+            return releases.latest(repo, per_page=per_page, evidence=True)
+        return releases.latest(repo, per_page=per_page)
+
+    def discovery_fetch(repo):
+        if repo in active_repos:
+            return active_fetch(repo, FETCH)  # Reuse the normal fetch for a mixed repo.
+        return releases.discovery(repo)
+
     try:
-        ready = [entry for entry in entries if entry.get("topic_id") and not entry.get("provisioning")]
-        run(ready, state, client, dry_run=args.dry_run,
+        if not args.dry_run:
+            release_lifecycle.discover(entries, lifecycle, client, fetch=discovery_fetch,
+                                       deadline=min(time.monotonic() + 45, started + JOB_BUDGET - 60),
+                                       checkpoint=lambda: save_json(args.state, state),
+                                       refresh_policy=lambda: release_lifecycle.refresh(client, entries, state),
+                                       interval=timedelta(hours=args.sleeping_poll_hours))
+        ready = [entry for entry in active_entries if entry.get("topic_id") and not entry.get("provisioning")]
+        run(ready, state, client, dry_run=args.dry_run, lifecycle=lifecycle, fetch=active_fetch,
             checkpoint=lambda: save_json(args.state, state),
             budget=max(0.0, JOB_BUDGET - (time.monotonic() - started)))
     finally:  # keep tags of posts already made even if a later post fails

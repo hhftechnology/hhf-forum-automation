@@ -167,7 +167,8 @@ def _list(r: httpx.Response) -> list:
     return rows
 
 
-def _github(repo: str, per_page: int) -> list[dict]:
+def _github(repo: str, per_page: int, *, max_pages: int | None = None,
+            evidence: bool = False) -> list[dict]:
     headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
@@ -178,9 +179,11 @@ def _github(repo: str, per_page: int) -> list[dict]:
                  headers, f"GitHub rate limit for {repo}")
         result.extend({"repo": repo, "id": x["id"], "tag": x.get("tag_name"),
                        "name": x.get("name") or x.get("tag_name"), "url": x["html_url"],
-                       "published_at": x.get("published_at"), "prerelease": bool(x.get("prerelease")),
+                       "published_at": x.get("published_at"),
+                       **({"verified_published_at": _utc(x.get("published_at"))} if evidence else {}),
+                       "prerelease": bool(x.get("prerelease")),
                        "body": x.get("body") or ""} for x in _list(r) if not x.get("draft"))
-        if not r.links.get("next"):
+        if (max_pages is not None and page >= max_pages) or not r.links.get("next"):
             return result
         page += 1
 
@@ -208,7 +211,8 @@ def _gitlab(repo: str, host: str, path: str, per_page: int) -> list[dict]:
         page += 1
 
 
-def _forgejo(repo: str, host: str, path: str, per_page: int) -> list[dict]:
+def _forgejo(repo: str, host: str, path: str, per_page: int, *, max_pages: int | None = None,
+            evidence: bool = False) -> list[dict]:
     url = f"https://{host}/api/v1/repos/{path}/releases"
     result, page = [], 1
     while True:
@@ -225,21 +229,22 @@ def _forgejo(repo: str, host: str, path: str, per_page: int) -> list[dict]:
                 link = f"{releases_url(repo)}/tag/{quote(tag, safe='')}"
             result.append({"repo": repo, "id": x["id"], "tag": tag, "name": x.get("name") or tag, "url": link,
                            "published_at": _utc(x.get("published_at") or x.get("created_at")),
+                           **({"verified_published_at": _utc(x.get("published_at"))} if evidence else {}),
                            "prerelease": bool(x.get("prerelease")), "body": x.get("body") or ""})
-        if not rows or not r.links.get("next"):
+        if not rows or (max_pages is not None and page >= max_pages) or not r.links.get("next"):
             return result
         page += 1
 
 
-def latest(repo: str, per_page: int = 100) -> list[dict]:
+def latest(repo: str, per_page: int = 100, *, evidence: bool = False) -> list[dict]:
     """Read all release pages. Failure is distinct from a repository with no releases."""
     kind, host, path = forge(repo)
     try:
         if kind == "github":
-            return _github(repo, per_page)
+            return _github(repo, per_page, evidence=evidence)
         if kind == "gitlab":
             return _gitlab(repo, host, path, per_page)
-        return _forgejo(repo, host, path, per_page)
+        return _forgejo(repo, host, path, per_page, evidence=evidence)
     except ReleaseRateLimit:
         raise
     except ReleaseChannelUnavailable as exc:
@@ -248,3 +253,18 @@ def latest(repo: str, per_page: int = 100) -> list[dict]:
         status = exc.response.status_code if isinstance(exc, httpx.HTTPStatusError) else None
         detail = f"{type(exc).__name__} {status}" if status else type(exc).__name__
         raise ReleaseFetchError(f"{forge_name(repo)} releases unavailable for {repo}: {detail}") from None
+
+
+def discovery(repo: str) -> list[dict]:
+    """One provider page of verified release objects, never a tag-only scan."""
+    kind, host, path = forge(repo)
+    try:
+        if kind == "github":
+            return _github(repo, 50, max_pages=1, evidence=True)
+        if kind == "forgejo":
+            return _forgejo(repo, host, path, 50, max_pages=1, evidence=True)
+        return []  # GitLab does not expose an immutable release-object ID.
+    except ReleaseRateLimit:
+        raise
+    except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
+        raise ReleaseFetchError(f"{forge_name(repo)} discovery unavailable: {type(exc).__name__}") from None
