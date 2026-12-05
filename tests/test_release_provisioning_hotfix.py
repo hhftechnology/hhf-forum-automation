@@ -171,3 +171,75 @@ def test_repair_does_not_advance_page_when_flair_upload_is_deferred_or_systemic(
         feed.repair_groups([entry], client, dry_run=False, pagination=pagination)
     assert pagination == {"next_page": 2, "page_id": "previous"}
     client.update_group.assert_not_called()
+
+
+def test_forbidden_icon_asset_is_parked_as_a_channel_error(monkeypatch):
+    source = "https://raw.githubusercontent.com/o/r/main/icon.png"
+    client = Mock(base_url="https://forum.example")
+    client.list_categories.return_value = []
+    client.get_group.return_value = None
+    client.get_app_icon.return_value = source
+
+    @contextmanager
+    def stream(method, url, **kwargs):
+        yield response(url, 403)
+
+    monkeypatch.setattr(feed.httpx, "stream", stream)
+    entry = {"repo": "o/r", "app_reference": "r"}
+    feed.bootstrap([entry], client, dry_run=False)
+    assert entry["provisioning_error"] == "icon_http_403"
+    assert entry["provisioning_retry"]["reason"] == "icon_http_403"
+    client.ensure_group.assert_not_called()
+
+
+@pytest.mark.parametrize("earlier_failure", [False, True])
+def test_provisioning_deferral_records_poll_pending_and_preserves_earlier_failure(
+    tmp_path, monkeypatch, earlier_failure,
+):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    config.write_text("releases:\n- {repo: o/bad, app_reference: bad}\n- {repo: o/slow, app_reference: slow}\n")
+    client = Mock()
+    client.list_categories.return_value = []
+    client.get_group.return_value = None
+    first = DiscourseError(500, "GET", "/icon") if earlier_failure else feed.IconUnavailable("icon_http_404")
+    client.get_app_icon.side_effect = [first, DeadlineReached(429, "GET", "/icon")]
+    monkeypatch.setattr(feed, "DiscourseClient", lambda: client)
+    poll = Mock()
+    monkeypatch.setattr(feed, "run", poll)
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels)]
+    if earlier_failure:
+        with pytest.raises(feed.ProvisioningFailed, match="o/bad"):
+            feed.main(args)
+    else:
+        assert feed.main(args) == 0
+    assert feed.load_json(state)["polling"]["pending"] is True
+    assert feed.load_json(tmp_path / "release_provisioning.json")["releases"][1]["provisioning"]
+    poll.assert_not_called()
+
+
+@pytest.mark.parametrize("throttled", [False, True])
+def test_on_demand_group_repair_reports_incomplete_scan_and_saves_cursor(tmp_path, monkeypatch, capsys, throttled):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    config.write_text("releases:\n- {repo: o/r, category_id: 1, topic_id: 42}\n")
+    state.write_text('{"group_repair":{"next_page":2}}')
+    monkeypatch.setattr(feed, "DiscourseClient", lambda: Mock(deadline=None))
+
+    def repair(*args, pagination, **kwargs):
+        if throttled:
+            raise DeadlineReached(429, "GET", "/groups.json")
+        pagination["next_page"] = 3
+        return []
+
+    monkeypatch.setattr(feed, "repair_groups", repair)
+    assert feed.main(["--repair-groups", "--config", str(config), "--state", str(state),
+                      "--channels", str(channels)]) == 0
+    assert "rerun" in capsys.readouterr().out
+    assert feed.load_json(state)["group_repair"]["next_page"] == (2 if throttled else 3)
+
+
+def test_initial_release_request_requires_a_reviewed_origin(monkeypatch):
+    get = Mock()
+    monkeypatch.setattr(releases.httpx, "get", get)
+    with pytest.raises(releases.ReleaseChannelUnavailable, match="upstream_origin_invalid"):
+        releases._get("https://example.invalid/releases", {}, {}, "fixture")
+    get.assert_not_called()

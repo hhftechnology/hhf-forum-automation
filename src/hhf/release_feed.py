@@ -556,7 +556,7 @@ def _forum_referer(client) -> dict:
 class IconUnavailable(ValueError):
     """A per-channel icon problem; safe to retry later without blocking other channels."""
 
-    def __init__(self, reason: str, description: str | None = None):
+    def __init__(self, reason: str, description: str | None = None) -> None:
         super().__init__(description or reason)
         self.reason = reason
 
@@ -603,7 +603,7 @@ def _icon_bytes(entry: dict, client) -> tuple[str, bytes] | None:
                     headers = {}  # no forum Referer or credentials on a cross-host public CDN hop
                 url = next_url
                 continue
-            if response.status_code in {400, 404, 410, 422}:
+            if response.status_code in {400, 403, 404, 410, 422}:
                 raise IconUnavailable(f"icon_http_{response.status_code}")
             response.raise_for_status()
             length = response.headers.get("content-length")
@@ -629,6 +629,12 @@ JOB_BUDGET = 720
 # the poll gets whatever is left.
 PROVISION_SHARE = 360
 REPAIR_UNTIL = 480
+
+
+class ProvisioningFailed(RuntimeError):
+    def __init__(self, channels: list[str], *, deferred: bool = False) -> None:
+        super().__init__(f"release provisioning failed for: {', '.join(channels)}")
+        self.deferred = deferred
 
 
 def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, progress=None,
@@ -746,6 +752,8 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
                 if progress:
                     progress()
                 print(f"provisioning deferred at {key(e)}; continuing next run")
+                if failed:
+                    raise ProvisioningFailed(failed, deferred=True) from exc
                 return True
             if exc.status in {401, 403}:
                 raise  # systemic authentication/configuration failure
@@ -769,7 +777,8 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
                 progress()
             print(f"error: provisioning {key(e)}: {_describe(exc)}", file=sys.stderr)
     if failed:
-        raise RuntimeError(f"release provisioning failed for: {", ".join(failed)}")
+        raise ProvisioningFailed(failed)
+    return None
 
 
 GROUP_REPAIR_PAGES = 3
@@ -932,11 +941,19 @@ def main(argv: list[str] | None = None) -> int:
         if args.dry_run:
             print("dry run: group repair needs the forum; nothing done")
             return 0
+        pagination = state.setdefault("group_repair", {})
         try:
             failed = repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
-                                   pagination=state.setdefault("group_repair", {}))
+                                   pagination=pagination)
+        except DeadlineReached:
+            print("group repair deferred at the forum's rate limit; rerun to resume")
+            return 0
         finally:
             save_json(args.state, state)
+        if pagination:
+            print(f"group repair paused after a bounded scan; rerun from page {pagination['next_page']}")
+        else:
+            print("group repair scan complete")
         return 1 if failed else 0
     def progress():
         save_json(progress_path, {"releases": entries})
@@ -952,6 +969,9 @@ def main(argv: list[str] | None = None) -> int:
     except DeadlineReached:  # e.g. during category discovery: nothing failed, the next run resumes
         print("provisioning deferred: forum rate limit at the run deadline; continuing next run")
         provisioning_deferred = True
+    except ProvisioningFailed as exc:
+        provisioning_error = exc
+        provisioning_deferred = exc.deferred
     except RuntimeError as exc:
         provisioning_error = exc
     finally:
@@ -967,6 +987,8 @@ def main(argv: list[str] | None = None) -> int:
     if provisioning_deferred and polls and not args.dry_run:
         state.setdefault("polling", {})["pending"] = True
         save_json(args.state, state)
+        if provisioning_error:
+            raise provisioning_error
         return 0
     if not polls:
         if provisioning_error:

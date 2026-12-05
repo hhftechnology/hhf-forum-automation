@@ -38,7 +38,7 @@ class ReleaseRateLimit(ReleaseFetchError):
 class ReleaseChannelUnavailable(ReleaseFetchError):
     """A stable per-channel upstream status, without including an untrusted URL or body."""
 
-    def __init__(self, reason: str, description: str | None = None):
+    def __init__(self, reason: str, description: str | None = None) -> None:
         super().__init__(description or reason)
         self.reason = reason
 
@@ -99,6 +99,17 @@ def _github_redirect(url: str, location: str | None) -> str | None:
 
 
 def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
+    # Provider adapters already construct URLs from reviewed hosts. Enforce this
+    # again at the transport boundary before attaching provider credentials.
+    try:
+        endpoint = urlsplit(url)
+        if (endpoint.scheme != "https" or
+                endpoint.hostname not in ({"api.github.com"} | GITLAB_HOSTS | FORGEJO_HOSTS) or
+                endpoint.port not in (None, 443) or endpoint.username or
+                endpoint.password or endpoint.fragment):
+            raise ReleaseChannelUnavailable("upstream_origin_invalid")
+    except ValueError:
+        raise ReleaseChannelUnavailable("upstream_origin_invalid") from None
     for attempt in range(5):
         try:
             for hop in range(3):
