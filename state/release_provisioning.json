@@ -16989,20 +16989,17 @@
       "topic_id": 10262
     },
     {
+      "activated_at": "2026-12-06T10:22:54.111246+00:00",
       "app_reference": "starboard",
+      "category_id": 1452,
+      "discussion_topic_id": 10270,
       "groups": [
         "releases-starboard"
       ],
       "include_prereleases": false,
       "name": "Starboard",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:07.145648+00:00"
-      },
-      "repo": "themightytrex/starboard"
+      "repo": "themightytrex/starboard",
+      "topic_id": 10269
     },
     {
       "activated_at": "2026-12-04T14:54:58.160708+00:00",
@@ -17018,36 +17015,30 @@
       "topic_id": 9883
     },
     {
+      "activated_at": "2026-12-06T10:22:59.934845+00:00",
       "app_reference": "whatsapp-backup-tools",
+      "category_id": 1453,
+      "discussion_topic_id": 10273,
       "groups": [
         "releases-whatsapp-backup-tools"
       ],
       "include_prereleases": false,
       "name": "WhatsApp Backup Tools",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:07.823042+00:00"
-      },
-      "repo": "auanasgheps/whatsapp-backup-tools"
+      "repo": "auanasgheps/whatsapp-backup-tools",
+      "topic_id": 10272
     },
     {
+      "activated_at": "2026-12-06T10:23:05.537521+00:00",
       "app_reference": "wikindie",
+      "category_id": 1454,
+      "discussion_topic_id": 10276,
       "groups": [
         "releases-wikindie"
       ],
       "include_prereleases": false,
       "name": "Wikindie",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:08.510349+00:00"
-      },
-      "repo": "dexgamedev/wikindie"
+      "repo": "dexgamedev/wikindie",
+      "topic_id": 10275
     },
     {
       "activated_at": "2026-12-04T14:55:06.459010+00:00",
@@ -17063,84 +17054,69 @@
       "topic_id": 9886
     },
     {
+      "activated_at": "2026-12-06T10:23:48.909854+00:00",
       "app_reference": "bookmark-manager",
+      "category_id": 1455,
+      "discussion_topic_id": 10279,
       "groups": [
         "releases-bookmark-manager"
       ],
       "include_prereleases": false,
       "name": "Bookmark Manager",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:09.182797+00:00"
-      },
-      "repo": "da-vinci-noob/bookmark-manager"
+      "repo": "da-vinci-noob/bookmark-manager",
+      "topic_id": 10278
     },
     {
+      "activated_at": "2026-12-06T10:23:54.840186+00:00",
       "app_reference": "flaresync",
+      "category_id": 1456,
+      "discussion_topic_id": 10282,
       "groups": [
         "releases-flaresync"
       ],
       "include_prereleases": false,
       "name": "FlareSync",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:50.757463+00:00"
-      },
-      "repo": "battermanz/flaresync"
+      "repo": "battermanz/flaresync",
+      "topic_id": 10281
     },
     {
+      "activated_at": "2026-12-06T10:24:00.633522+00:00",
       "app_reference": "jellyfin-featured-content-bar",
+      "category_id": 1457,
+      "discussion_topic_id": 10285,
       "groups": [
         "releases-jellyfin-featured-cont-1bd2"
       ],
       "include_prereleases": false,
       "name": "Jellyfin Featured Content Bar",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:51.524550+00:00"
-      },
-      "repo": "tedhinklater/jellyfin-featured-content-bar"
+      "repo": "tedhinklater/jellyfin-featured-content-bar",
+      "topic_id": 10284
     },
     {
+      "activated_at": "2026-12-06T10:24:06.458935+00:00",
       "app_reference": "jp-dit",
+      "category_id": 1458,
+      "discussion_topic_id": 10288,
       "groups": [
         "releases-jp-dit"
       ],
       "include_prereleases": false,
       "name": "JP-DIT",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:52.279284+00:00"
-      },
-      "repo": "elmeunick9/jp-dit"
+      "repo": "elmeunick9/jp-dit",
+      "topic_id": 10287
     },
     {
+      "activated_at": "2026-12-06T10:24:48.777981+00:00",
       "app_reference": "lurker",
+      "category_id": 1459,
+      "discussion_topic_id": 10291,
       "groups": [
         "releases-lurker"
       ],
       "include_prereleases": false,
       "name": "lurker",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:53.025497+00:00"
-      },
-      "repo": "oppiliappan/lurker"
+      "repo": "oppiliappan/lurker",
+      "topic_id": 10290
     },
     {
       "activated_at": "2026-12-04T14:55:52.852787+00:00",
@@ -17156,20 +17132,17 @@
       "topic_id": 9889
     },
     {
+      "activated_at": "2026-12-06T10:24:55.805615+00:00",
       "app_reference": "runr-sh",
+      "category_id": 1460,
+      "discussion_topic_id": 10294,
       "groups": [
         "releases-runr-sh"
       ],
       "include_prereleases": false,
       "name": "runr.sh",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:53.774898+00:00"
-      },
-      "repo": "theemeryverse/runr.sh"
+      "repo": "theemeryverse/runr.sh",
+      "topic_id": 10293
     },
     {
       "activated_at": "2026-12-04T14:56:00.495285+00:00",
@@ -17185,116 +17158,95 @@
       "topic_id": 9892
     },
     {
+      "activated_at": "2026-12-06T10:25:01.283029+00:00",
       "app_reference": "biblioteca",
+      "category_id": 1461,
+      "discussion_topic_id": 10297,
       "groups": [
         "releases-biblioteca"
       ],
       "include_prereleases": false,
       "name": "Biblioteca",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:54.522922+00:00"
-      },
-      "repo": "biblioverse/biblioteca"
+      "repo": "biblioverse/biblioteca",
+      "topic_id": 10296
     },
     {
+      "activated_at": "2026-12-06T10:25:06.725455+00:00",
       "app_reference": "fast-music-remover",
+      "category_id": 1462,
+      "discussion_topic_id": 10300,
       "groups": [
         "releases-fast-music-remover"
       ],
       "include_prereleases": false,
       "name": "Fast Music Remover",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:55.262036+00:00"
-      },
-      "repo": "omeryusufyagci/fast-music-remover"
+      "repo": "omeryusufyagci/fast-music-remover",
+      "topic_id": 10299
     },
     {
+      "activated_at": "2026-12-06T10:25:48.827109+00:00",
       "app_reference": "infinite-os",
+      "category_id": 1463,
+      "discussion_topic_id": 10303,
       "groups": [
         "releases-infinite-os"
       ],
       "include_prereleases": false,
       "name": "Infinite OS",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:55.994692+00:00"
-      },
-      "repo": "goinfinite/os"
+      "repo": "goinfinite/os",
+      "topic_id": 10302
     },
     {
+      "activated_at": "2026-12-06T10:25:56.882593+00:00",
       "app_reference": "paperpiai",
+      "category_id": 1464,
+      "discussion_topic_id": 10306,
       "groups": [
         "releases-paperpiai"
       ],
       "include_prereleases": false,
       "name": "PaperPiAI",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:56.740734+00:00"
-      },
-      "repo": "dylski/paperpiai"
+      "repo": "dylski/paperpiai",
+      "topic_id": 10305
     },
     {
+      "activated_at": "2026-12-06T10:26:02.442902+00:00",
       "app_reference": "questlog",
+      "category_id": 1465,
+      "discussion_topic_id": 10309,
       "groups": [
         "releases-questlog"
       ],
       "include_prereleases": false,
       "name": "QuestLog",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:57.472648+00:00"
-      },
-      "repo": "hussaino03/questlog"
+      "repo": "hussaino03/questlog",
+      "topic_id": 10308
     },
     {
+      "activated_at": "2026-12-06T10:26:08.043567+00:00",
       "app_reference": "rabbitscount",
+      "category_id": 1466,
+      "discussion_topic_id": 10312,
       "groups": [
         "releases-rabbitscount"
       ],
       "include_prereleases": false,
       "name": "RabbitScount",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:58.195955+00:00"
-      },
-      "repo": "ralve-org/rabbitscout"
+      "repo": "ralve-org/rabbitscout",
+      "topic_id": 10311
     },
     {
+      "activated_at": "2026-12-06T10:26:49.304965+00:00",
       "app_reference": "rate-my-ride",
+      "category_id": 1467,
+      "discussion_topic_id": 10315,
       "groups": [
         "releases-rate-my-ride"
       ],
       "include_prereleases": false,
       "name": "Rate My Ride",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:58.922093+00:00"
-      },
-      "repo": "d3v0ps-cloud/ratemyride"
+      "repo": "d3v0ps-cloud/ratemyride",
+      "topic_id": 10314
     },
     {
       "activated_at": "2026-12-04T14:56:46.809874+00:00",
@@ -17310,132 +17262,108 @@
       "topic_id": 9895
     },
     {
+      "activated_at": "2026-12-06T10:26:57.522633+00:00",
       "app_reference": "auto-vpn",
+      "category_id": 1468,
+      "discussion_topic_id": 10318,
       "groups": [
         "releases-auto-vpn"
       ],
       "include_prereleases": false,
       "name": "Auto-VPN",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:42:59.655448+00:00"
-      },
-      "repo": "g1ibby/auto-vpn"
+      "repo": "g1ibby/auto-vpn",
+      "topic_id": 10317
     },
     {
+      "activated_at": "2026-12-06T10:27:03.119753+00:00",
       "app_reference": "citybot2",
+      "category_id": 1469,
+      "discussion_topic_id": 10321,
       "groups": [
         "releases-citybot2"
       ],
       "include_prereleases": false,
       "name": "CityBot2",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:43:00.368006+00:00"
-      },
-      "repo": "ericrosenberg1/citybot2"
+      "repo": "ericrosenberg1/citybot2",
+      "topic_id": 10320
     },
     {
+      "activated_at": "2026-12-06T10:27:08.761945+00:00",
       "app_reference": "dynamic-notification-system",
+      "category_id": 1470,
+      "discussion_topic_id": 10324,
       "groups": [
         "releases-dynamic-notification-system"
       ],
       "include_prereleases": false,
       "name": "Dynamic Notification System",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:43:01.093702+00:00"
-      },
-      "repo": "zrougamed/dynamic-notification-system"
+      "repo": "zrougamed/dynamic-notification-system",
+      "topic_id": 10323
     },
     {
+      "activated_at": "2026-12-06T10:27:50.015933+00:00",
       "app_reference": "dynamix",
+      "category_id": 1471,
+      "discussion_topic_id": 10327,
       "groups": [
         "releases-dynamix"
       ],
       "include_prereleases": false,
       "name": "DynamiX",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:43:01.820822+00:00"
-      },
-      "repo": "theimaginear/dynamix"
+      "repo": "theimaginear/dynamix",
+      "topic_id": 10326
     },
     {
+      "activated_at": "2026-12-06T10:27:58.329125+00:00",
       "app_reference": "gift-goose",
+      "category_id": 1472,
+      "discussion_topic_id": 10330,
       "groups": [
         "releases-gift-goose"
       ],
       "include_prereleases": false,
       "name": "Gift Goose",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:43:02.539841+00:00"
-      },
-      "repo": "sewera/gift-goose"
+      "repo": "sewera/gift-goose",
+      "topic_id": 10329
     },
     {
+      "activated_at": "2026-12-06T10:28:03.962778+00:00",
       "app_reference": "github-stars-semantic-search",
+      "category_id": 1473,
+      "discussion_topic_id": 10333,
       "groups": [
         "releases-github-stars-semantic-9e3f"
       ],
       "include_prereleases": false,
       "name": "GitHub Stars Semantic Search",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:43:03.292006+00:00"
-      },
-      "repo": "luisreinoso/github-stars-semantic-search"
+      "repo": "luisreinoso/github-stars-semantic-search",
+      "topic_id": 10332
     },
     {
+      "activated_at": "2026-12-06T10:28:09.551839+00:00",
       "app_reference": "hanabira",
+      "category_id": 1474,
+      "discussion_topic_id": 10336,
       "groups": [
         "releases-hanabira"
       ],
       "include_prereleases": false,
       "name": "Hanabira",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:43:04.030928+00:00"
-      },
-      "repo": "tristcoil/hanabira.org"
+      "repo": "tristcoil/hanabira.org",
+      "topic_id": 10335
     },
     {
+      "activated_at": "2026-12-06T10:28:50.766159+00:00",
       "app_reference": "iot-watering-system",
+      "category_id": 1475,
+      "discussion_topic_id": 10339,
       "groups": [
         "releases-iot-watering-system"
       ],
       "include_prereleases": false,
       "name": "IoT Watering System",
-      "provisioning": true,
-      "provisioning_error": "icon_redirect_blocked",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T07:43:04.740375+00:00"
-      },
-      "repo": "barqawiz/iot_watering_system"
+      "repo": "barqawiz/iot_watering_system",
+      "topic_id": 10338
     },
     {
       "activated_at": "2026-12-04T17:30:57.864399+00:00",
