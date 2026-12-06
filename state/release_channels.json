@@ -13670,6 +13670,16 @@
       "topic_id": 10424
     },
     {
+      "category_id": 1500,
+      "discussion_topic_id": 10430,
+      "groups": [
+        "releases-sintoniza"
+      ],
+      "name": "Sintoniza",
+      "repo": "manualdousuario/sintoniza",
+      "topic_id": 10429
+    },
+    {
       "category_id": 1413,
       "discussion_topic_id": 10086,
       "groups": [
@@ -13678,6 +13688,16 @@
       "name": "TravStats",
       "repo": "abrechen2/travstats",
       "topic_id": 10085
+    },
+    {
+      "category_id": 1501,
+      "discussion_topic_id": 10433,
+      "groups": [
+        "releases-wardrowbe"
+      ],
+      "name": "Wardrowbe",
+      "repo": "anyesh/wardrowbe",
+      "topic_id": 10432
     },
     {
       "category_id": 1414,
@@ -13690,6 +13710,206 @@
       "topic_id": 10088
     },
     {
+      "category_id": 1502,
+      "discussion_topic_id": 10436,
+      "groups": [
+        "releases-codexa"
+      ],
+      "name": "Codexa",
+      "repo": "thehijacker/codexa",
+      "topic_id": 10435
+    },
+    {
+      "category_id": 1503,
+      "discussion_topic_id": 10439,
+      "groups": [
+        "releases-couplecards"
+      ],
+      "name": "CoupleCards",
+      "repo": "qiaeru/couplecards",
+      "topic_id": 10438
+    },
+    {
+      "category_id": 1504,
+      "discussion_topic_id": 10442,
+      "groups": [
+        "releases-galley"
+      ],
+      "name": "Galley",
+      "repo": "a-rbsn/galley",
+      "topic_id": 10441
+    },
+    {
+      "category_id": 1505,
+      "discussion_topic_id": 10445,
+      "groups": [
+        "releases-hostiqo"
+      ],
+      "name": "Hostiqo",
+      "repo": "hymns/hostiqo",
+      "topic_id": 10444
+    },
+    {
+      "category_id": 1506,
+      "discussion_topic_id": 10448,
+      "groups": [
+        "releases-hound"
+      ],
+      "name": "Hound",
+      "repo": "hound-media-server/hound",
+      "topic_id": 10447
+    },
+    {
+      "category_id": 1507,
+      "discussion_topic_id": 10451,
+      "groups": [
+        "releases-localetter"
+      ],
+      "name": "LocaLetter",
+      "repo": "koknidevloper/localetter",
+      "topic_id": 10450
+    },
+    {
+      "category_id": 1508,
+      "discussion_topic_id": 10454,
+      "groups": [
+        "releases-matcha"
+      ],
+      "name": "Matcha",
+      "repo": "floatpane/matcha",
+      "topic_id": 10453
+    },
+    {
+      "category_id": 1509,
+      "discussion_topic_id": 10457,
+      "groups": [
+        "releases-screentinker"
+      ],
+      "name": "ScreenTinker",
+      "repo": "screentinker/screentinker",
+      "topic_id": 10456
+    },
+    {
+      "category_id": 1510,
+      "discussion_topic_id": 10460,
+      "groups": [
+        "releases-sharely"
+      ],
+      "name": "Sharely",
+      "repo": "christianoooooo/sharely",
+      "topic_id": 10459
+    },
+    {
+      "category_id": 1511,
+      "discussion_topic_id": 10463,
+      "groups": [
+        "releases-stashcast"
+      ],
+      "name": "StashCast",
+      "repo": "jonocodes/stashcast",
+      "topic_id": 10462
+    },
+    {
+      "category_id": 1512,
+      "discussion_topic_id": 10466,
+      "groups": [
+        "releases-sympli-rss-fusion"
+      ],
+      "name": "Sympli RSS Fusion",
+      "repo": "greeneffect/sympli-rss-fusion",
+      "topic_id": 10465
+    },
+    {
+      "category_id": 1513,
+      "discussion_topic_id": 10469,
+      "groups": [
+        "releases-appshots"
+      ],
+      "name": "AppShots",
+      "repo": "oyeolamilekan/appshots",
+      "topic_id": 10468
+    },
+    {
+      "category_id": 1514,
+      "discussion_topic_id": 10472,
+      "groups": [
+        "releases-catalogit"
+      ],
+      "name": "CatalogIT",
+      "repo": "jonymaster/catalogit",
+      "topic_id": 10471
+    },
+    {
+      "category_id": 1515,
+      "discussion_topic_id": 10475,
+      "groups": [
+        "releases-compote"
+      ],
+      "name": "Compote",
+      "repo": "aicrafted/compote",
+      "topic_id": 10474
+    },
+    {
+      "category_id": 1516,
+      "discussion_topic_id": 10478,
+      "groups": [
+        "releases-email-signature-generator"
+      ],
+      "name": "Email Signature Generator",
+      "repo": "clarkemedia/email-signature-generator",
+      "topic_id": 10477
+    },
+    {
+      "category_id": 1517,
+      "discussion_topic_id": 10481,
+      "groups": [
+        "releases-evershelf"
+      ],
+      "name": "EverShelf",
+      "repo": "dadaloop82/evershelf",
+      "topic_id": 10480
+    },
+    {
+      "category_id": 1518,
+      "discussion_topic_id": 10484,
+      "groups": [
+        "releases-familynido"
+      ],
+      "name": "FamilyNido",
+      "repo": "pablitofernandez/familynido",
+      "topic_id": 10483
+    },
+    {
+      "category_id": 1519,
+      "discussion_topic_id": 10487,
+      "groups": [
+        "releases-solyto"
+      ],
+      "name": "Solyto",
+      "repo": "solyto/solyto",
+      "topic_id": 10486
+    },
+    {
+      "category_id": 1520,
+      "discussion_topic_id": 10490,
+      "groups": [
+        "releases-trailkeepr"
+      ],
+      "name": "TrailKeepr",
+      "repo": "theofabien/trailkeepr",
+      "topic_id": 10489
+    },
+    {
+      "category_id": 1521,
+      "discussion_topic_id": 10493,
+      "groups": [
+        "releases-untube"
+      ],
+      "name": "UnTube",
+      "repo": "tomfriart/untube",
+      "topic_id": 10492
+    },
+    {
       "category_id": 1416,
       "discussion_topic_id": 10126,
       "groups": [
@@ -13698,6 +13918,16 @@
       "name": "VolumeVault",
       "repo": "darkdragon14/volumevault",
       "topic_id": 10125
+    },
+    {
+      "category_id": 1522,
+      "discussion_topic_id": 10496,
+      "groups": [
+        "releases-avocook"
+      ],
+      "name": "AvoCook",
+      "repo": "logarex/avocook",
+      "topic_id": 10495
     },
     {
       "category_id": 1417,
@@ -13710,6 +13940,66 @@
       "topic_id": 10128
     },
     {
+      "category_id": 1523,
+      "discussion_topic_id": 10499,
+      "groups": [
+        "releases-caddy-proxy-manager"
+      ],
+      "name": "Caddy Proxy Manager",
+      "repo": "tomaszmek/cpm",
+      "topic_id": 10498
+    },
+    {
+      "category_id": 1524,
+      "discussion_topic_id": 10502,
+      "groups": [
+        "releases-condenseit"
+      ],
+      "name": "CondenseIt",
+      "repo": "wildlifechorus/condenseit",
+      "topic_id": 10501
+    },
+    {
+      "category_id": 1525,
+      "discussion_topic_id": 10505,
+      "groups": [
+        "releases-dawarich-atlas"
+      ],
+      "name": "Dawarich Atlas",
+      "repo": "dawarich-app/atlas",
+      "topic_id": 10504
+    },
+    {
+      "category_id": 1526,
+      "discussion_topic_id": 10508,
+      "groups": [
+        "releases-formto"
+      ],
+      "name": "FormTo",
+      "repo": "lumizone/formto",
+      "topic_id": 10507
+    },
+    {
+      "category_id": 1527,
+      "discussion_topic_id": 10511,
+      "groups": [
+        "releases-gatekeeper-ha"
+      ],
+      "name": "Gatekeeper HA",
+      "repo": "rusty4444/gatekeeper-ha",
+      "topic_id": 10510
+    },
+    {
+      "category_id": 1528,
+      "discussion_topic_id": 10514,
+      "groups": [
+        "releases-gisia"
+      ],
+      "name": "Gisia",
+      "repo": "gisiahq/gisia",
+      "topic_id": 10513
+    },
+    {
       "category_id": 1418,
       "discussion_topic_id": 10137,
       "groups": [
@@ -13718,6 +14008,116 @@
       "name": "Lumina Finance",
       "repo": "lumina-finance/lumina-finance",
       "topic_id": 10136
+    },
+    {
+      "category_id": 1529,
+      "discussion_topic_id": 10517,
+      "groups": [
+        "releases-mealie-planner"
+      ],
+      "name": "Mealie Planner",
+      "repo": "hawkinslabdev/mealie-planner",
+      "topic_id": 10516
+    },
+    {
+      "category_id": 1530,
+      "discussion_topic_id": 10520,
+      "groups": [
+        "releases-missedrun"
+      ],
+      "name": "MissedRun",
+      "repo": "missedrun/missedrun-selfhosted",
+      "topic_id": 10519
+    },
+    {
+      "category_id": 1531,
+      "discussion_topic_id": 10524,
+      "groups": [
+        "releases-replibook"
+      ],
+      "name": "Replibook",
+      "repo": "alexrosbach/replibook",
+      "topic_id": 10522
+    },
+    {
+      "category_id": 1532,
+      "discussion_topic_id": 10527,
+      "groups": [
+        "releases-stationarr"
+      ],
+      "name": "Stationarr",
+      "repo": "rroy676/stationarr",
+      "topic_id": 10526
+    },
+    {
+      "category_id": 1533,
+      "discussion_topic_id": 10530,
+      "groups": [
+        "releases-tower-dashboard"
+      ],
+      "name": "Tower Dashboard",
+      "repo": "brettkinny/tower-dashboard",
+      "topic_id": 10529
+    },
+    {
+      "category_id": 1534,
+      "discussion_topic_id": 10533,
+      "groups": [
+        "releases-unwatched"
+      ],
+      "name": "Unwatched",
+      "repo": "nrcom/unwatched",
+      "topic_id": 10532
+    },
+    {
+      "category_id": 1535,
+      "discussion_topic_id": 10536,
+      "groups": [
+        "releases-linearr"
+      ],
+      "name": "Linearr",
+      "repo": "gillberg1111/linearr",
+      "topic_id": 10535
+    },
+    {
+      "category_id": 1536,
+      "discussion_topic_id": 10539,
+      "groups": [
+        "releases-saynomore"
+      ],
+      "name": "SayNoMore",
+      "repo": "leproide/saynomore",
+      "topic_id": 10538
+    },
+    {
+      "category_id": 1537,
+      "discussion_topic_id": 10542,
+      "groups": [
+        "releases-skiff"
+      ],
+      "name": "Skiff",
+      "repo": "priyanshu-1622/skiff",
+      "topic_id": 10541
+    },
+    {
+      "category_id": 1538,
+      "discussion_topic_id": 10545,
+      "groups": [
+        "releases-slopsoil"
+      ],
+      "name": "Slopsoil",
+      "repo": "dev-topsoil/slopsoil",
+      "topic_id": 10544
+    },
+    {
+      "category_id": 1539,
+      "discussion_topic_id": 10548,
+      "groups": [
+        "releases-trevi"
+      ],
+      "name": "Trevi",
+      "repo": "dan6erbond/trevi",
+      "topic_id": 10547
     },
     {
       "category_id": 1419,
