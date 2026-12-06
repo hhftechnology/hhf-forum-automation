@@ -13390,6 +13390,126 @@
       "topic_id": 9923
     },
     {
+      "category_id": 1476,
+      "discussion_topic_id": 10356,
+      "groups": [
+        "releases-mealie-extension"
+      ],
+      "name": "Mealie Extension",
+      "repo": "sean-on-git/mealie-extension",
+      "topic_id": 10355
+    },
+    {
+      "category_id": 1477,
+      "discussion_topic_id": 10359,
+      "groups": [
+        "releases-notificox"
+      ],
+      "name": "Notificox",
+      "repo": "notificohq/notifico",
+      "topic_id": 10358
+    },
+    {
+      "category_id": 1478,
+      "discussion_topic_id": 10362,
+      "groups": [
+        "releases-pipegate"
+      ],
+      "name": "PipeGate",
+      "repo": "janbjorge/pipegate",
+      "topic_id": 10361
+    },
+    {
+      "category_id": 1479,
+      "discussion_topic_id": 10365,
+      "groups": [
+        "releases-portsinfo"
+      ],
+      "name": "PortsInfo",
+      "repo": "mfat/ports-info",
+      "topic_id": 10364
+    },
+    {
+      "category_id": 1480,
+      "discussion_topic_id": 10368,
+      "groups": [
+        "releases-server-manager"
+      ],
+      "name": "Server Manager",
+      "repo": "jaypyles/dashboard",
+      "topic_id": 10367
+    },
+    {
+      "category_id": 1481,
+      "discussion_topic_id": 10371,
+      "groups": [
+        "releases-testflight-watcher"
+      ],
+      "name": "Testflight Watcher",
+      "repo": "maximiliangt500/testflight-watcher",
+      "topic_id": 10370
+    },
+    {
+      "category_id": 1482,
+      "discussion_topic_id": 10374,
+      "groups": [
+        "releases-trakt-year-in-review"
+      ],
+      "name": "Trakt Year in Review",
+      "repo": "navilg/trakt-year-in-review",
+      "topic_id": 10373
+    },
+    {
+      "category_id": 1483,
+      "discussion_topic_id": 10377,
+      "groups": [
+        "releases-call-me"
+      ],
+      "name": "Call-Me",
+      "repo": "miroslavpejic85/call-me",
+      "topic_id": 10376
+    },
+    {
+      "category_id": 1484,
+      "discussion_topic_id": 10380,
+      "groups": [
+        "releases-epub-tts"
+      ],
+      "name": "epub-tts",
+      "repo": "rafael1mc/epub-tts",
+      "topic_id": 10379
+    },
+    {
+      "category_id": 1485,
+      "discussion_topic_id": 10383,
+      "groups": [
+        "releases-hassarr"
+      ],
+      "name": "Hassarr",
+      "repo": "tegridytate/hassarr",
+      "topic_id": 10382
+    },
+    {
+      "category_id": 1486,
+      "discussion_topic_id": 10386,
+      "groups": [
+        "releases-isley"
+      ],
+      "name": "Isley",
+      "repo": "dwot/isley",
+      "topic_id": 10385
+    },
+    {
+      "category_id": 1487,
+      "discussion_topic_id": 10389,
+      "groups": [
+        "releases-media-maid"
+      ],
+      "name": "Media-Maid",
+      "repo": "jaysea20/media-maid",
+      "topic_id": 10388
+    },
+    {
       "category_id": 1410,
       "discussion_topic_id": 10077,
       "groups": [
@@ -13398,6 +13518,76 @@
       "name": "NetLock RMM",
       "repo": "0x101-cyber-security/netlock-rmm",
       "topic_id": 10076
+    },
+    {
+      "category_id": 1488,
+      "discussion_topic_id": 10392,
+      "groups": [
+        "releases-receipt-harvester"
+      ],
+      "name": "Receipt Harvester",
+      "repo": "sgtwtf/receiptharvester",
+      "topic_id": 10391
+    },
+    {
+      "category_id": 1489,
+      "discussion_topic_id": 10395,
+      "groups": [
+        "releases-sealnotes"
+      ],
+      "name": "SealNotes",
+      "repo": "harshsbhat/sealnotes",
+      "topic_id": 10394
+    },
+    {
+      "category_id": 1490,
+      "discussion_topic_id": 10398,
+      "groups": [
+        "releases-simpledash"
+      ],
+      "name": "SimpleDash",
+      "repo": "securemindorg/simpledash",
+      "topic_id": 10397
+    },
+    {
+      "category_id": 1491,
+      "discussion_topic_id": 10401,
+      "groups": [
+        "releases-telegram-files"
+      ],
+      "name": "Telegram Files",
+      "repo": "jarvis2f/telegram-files",
+      "topic_id": 10400
+    },
+    {
+      "category_id": 1492,
+      "discussion_topic_id": 10404,
+      "groups": [
+        "releases-ark"
+      ],
+      "name": "ARK",
+      "repo": "zerschranzer/linux-asa-server-manager",
+      "topic_id": 10403
+    },
+    {
+      "category_id": 1493,
+      "discussion_topic_id": 10407,
+      "groups": [
+        "releases-qbt-resumer"
+      ],
+      "name": "qbt-resumer",
+      "repo": "sonaryr/qbt-resumer",
+      "topic_id": 10406
+    },
+    {
+      "category_id": 1494,
+      "discussion_topic_id": 10410,
+      "groups": [
+        "releases-quantum"
+      ],
+      "name": "Quantum",
+      "repo": "rodyherrera/quantum",
+      "topic_id": 10409
     },
     {
       "category_id": 1411,
@@ -13420,6 +13610,46 @@
       "topic_id": 10122
     },
     {
+      "category_id": 1495,
+      "discussion_topic_id": 10413,
+      "groups": [
+        "releases-infracanvas"
+      ],
+      "name": "InfraCanvas",
+      "repo": "bytestrix/infracanvas",
+      "topic_id": 10412
+    },
+    {
+      "category_id": 1496,
+      "discussion_topic_id": 10416,
+      "groups": [
+        "releases-lifeglance"
+      ],
+      "name": "lifeGLANCE",
+      "repo": "krelltunez/lifeglance",
+      "topic_id": 10415
+    },
+    {
+      "category_id": 1497,
+      "discussion_topic_id": 10419,
+      "groups": [
+        "releases-lyftr"
+      ],
+      "name": "Lyftr",
+      "repo": "cawlumm/lyftr",
+      "topic_id": 10418
+    },
+    {
+      "category_id": 1498,
+      "discussion_topic_id": 10422,
+      "groups": [
+        "releases-mainplate"
+      ],
+      "name": "Mainplate",
+      "repo": "flaggz/mainplate",
+      "topic_id": 10421
+    },
+    {
       "category_id": 1412,
       "discussion_topic_id": 10083,
       "groups": [
@@ -13428,6 +13658,16 @@
       "name": "Nodyx",
       "repo": "pokled/nodyx",
       "topic_id": 10082
+    },
+    {
+      "category_id": 1499,
+      "discussion_topic_id": 10425,
+      "groups": [
+        "releases-omnibus"
+      ],
+      "name": "Omnibus",
+      "repo": "hankscafe/omnibus",
+      "topic_id": 10424
     },
     {
       "category_id": 1413,
