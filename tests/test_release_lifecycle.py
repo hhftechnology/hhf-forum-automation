@@ -331,3 +331,32 @@ def test_forgejo_tag_date_is_not_evidence_and_does_not_suppress_late_release(mon
     assert feed.run([entry], state, client, dry_run=False, lifecycle=resumed) == 0
     assert feed.run([entry], state, client, dry_run=False, lifecycle=resumed) == 1
     assert "old-v2" in client.create_post.call_args.args[1]
+
+
+def test_candidate_endpoint_failure_preserves_active_release_and_fails_run(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    config.write_text("""releases:
+- {repo: org/project, tag_prefix: old-, name: Old, category_id: 1, topic_id: 1}
+- {repo: org/project, tag_prefix: now-, name: Current, category_id: 2, topic_id: 2}
+""")
+    feed.save_json(state, {"last": {}, "tracking": {feed.key(ACTIVE): {"seen": []}}})
+    client = Mock()
+    client.release_urls.return_value = set()
+    client.request.side_effect = [policy((ASLEEP, True), (ACTIVE, False)),
+                                  DiscourseError(503, "POST", lifecycle.CANDIDATES)]
+    monkeypatch.setattr(feed, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(feed, "repair_groups", Mock(return_value=[]))
+    monkeypatch.setattr(feed, "configured", lambda _: False)
+    now = datetime.now(timezone.utc)
+    monkeypatch.setattr(releases, "latest", Mock(return_value=[
+        release("old-v2", 1, published=now - timedelta(minutes=5)),
+        release("now-v2", 2, published=now - timedelta(minutes=5)),
+    ]))
+
+    with pytest.raises(DiscourseError) as error:
+        feed.main(["--lifecycle-policy", "--config", str(config), "--state", str(state),
+                   "--channels", str(channels)])
+    assert error.value.status == 503
+    client.create_post.assert_called_once()
+    assert client.create_post.call_args.args[0] == 2
+    assert feed.load_json(state)["tracking"][feed.key(ACTIVE)]["seen"] == ["2"]

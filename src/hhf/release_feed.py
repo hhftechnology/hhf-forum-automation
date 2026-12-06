@@ -1101,13 +1101,18 @@ def main(argv: list[str] | None = None) -> int:
             return active_fetch(repo, FETCH)  # Reuse the normal fetch for a mixed repo.
         return releases.discovery(repo)
 
+    discovery_error = None
     try:
         if not args.dry_run:
-            release_lifecycle.discover(entries, lifecycle, client, fetch=discovery_fetch,
-                                       deadline=min(time.monotonic() + 45, started + JOB_BUDGET - 60),
-                                       checkpoint=lambda: save_json(args.state, state),
-                                       refresh_policy=lambda: release_lifecycle.refresh(client, entries, state),
-                                       interval=timedelta(hours=args.sleeping_poll_hours))
+            try:
+                release_lifecycle.discover(entries, lifecycle, client, fetch=discovery_fetch,
+                                           deadline=min(time.monotonic() + 45, started + JOB_BUDGET - 60),
+                                           checkpoint=lambda: save_json(args.state, state),
+                                           refresh_policy=lambda: release_lifecycle.refresh(client, entries, state),
+                                           interval=timedelta(hours=args.sleeping_poll_hours))
+            except DiscourseError as exc:
+                discovery_error = exc
+                print(f"error: release candidate delivery: {_describe(exc)}", file=sys.stderr)
         ready = [entry for entry in active_entries if entry.get("topic_id") and not entry.get("provisioning")]
         run(ready, state, client, dry_run=args.dry_run, lifecycle=lifecycle, fetch=active_fetch,
             checkpoint=lambda: save_json(args.state, state),
@@ -1117,6 +1122,8 @@ def main(argv: list[str] | None = None) -> int:
             save_json(args.state, state)
     if provisioning_error:
         raise provisioning_error
+    if discovery_error:
+        raise discovery_error
     return 0
 
 
