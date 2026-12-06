@@ -360,3 +360,44 @@ def test_candidate_endpoint_failure_preserves_active_release_and_fails_run(tmp_p
     client.create_post.assert_called_once()
     assert client.create_post.call_args.args[0] == 2
     assert feed.load_json(state)["tracking"][feed.key(ACTIVE)]["seen"] == ["2"]
+
+
+def test_gitlab_release_kept_when_discovery_conflict_refreshes_resume_floor(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    config.write_text("""releases:
+- {repo: org/project, tag_prefix: old-, name: Old, category_id: 1, topic_id: 1}
+- {repo: gitlab.com/org/project, name: GitLab, category_id: 2, topic_id: 2}
+""")
+    gitlab = {"repo": "gitlab.com/org/project", "tag_prefix": "", "topic_id": 2}
+    now = datetime.now(timezone.utc)
+    floor = now - timedelta(hours=1)
+    feed.save_json(state, {"last": {}, "tracking": {feed.key(gitlab): {"seen": []}}})
+    client = Mock()
+    client.release_urls.return_value = set()
+    client.request.side_effect = [
+        policy((ASLEEP, True), (gitlab, False)),
+        DiscourseError(409, "POST", lifecycle.CANDIDATES),
+        policy((ASLEEP, False), ({**gitlab, "resume_since": stamp(floor)}, False), revision=401),
+    ]
+    monkeypatch.setattr(feed, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(feed, "repair_groups", Mock(return_value=[]))
+    monkeypatch.setattr(feed, "configured", lambda _: False)
+    monkeypatch.setattr(releases, "discovery", lambda _: [
+        release("old-v2", 1, published=now - timedelta(minutes=5)),
+    ])
+
+    def latest(repo, *, per_page, evidence=False):
+        assert repo == gitlab["repo"]
+        row = {**release("v2", 2, published=floor - timedelta(days=1)), "repo": repo}
+        row.pop("id")
+        row.pop("verified_published_at")
+        if evidence:
+            row["verified_published_at"] = stamp(now - timedelta(minutes=5))
+        return [row]
+
+    monkeypatch.setattr(releases, "latest", latest)
+    assert feed.main(["--lifecycle-policy", "--config", str(config), "--state", str(state),
+                      "--channels", str(channels)]) == 0
+    client.create_post.assert_called_once()
+    assert client.create_post.call_args.args[0] == 2
+    assert feed.load_json(state)["tracking"][feed.key(gitlab)]["seen"] == ["v2"]
