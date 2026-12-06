@@ -49,6 +49,34 @@ Permanent provider errors on established channels are recorded in `state/release
 marking any release seen. Group repair continues from its saved page and yields when the forum
 throttles it. Forum API authentication and server failures still fail the run, even if a later channel defers.
 
+### Catalogue lifecycle handoff
+
+The release workflow initially leaves its catalogue reader off. After deploying the compatible
+catalogue endpoints and scoping the existing forum-feed API key for release lifecycle, set the
+`HHF_RELEASE_LIFECYCLE_POLICY` workflow variable to `true` to read policy on the existing
+configured forum origin. Keep catalogue enforcement off during shadow rollout. Once a valid
+policy is seen, cached holds remain authoritative during endpoint errors or a failed downgrade;
+only an explicit valid policy can change them. A 404 allows legacy behavior only before the
+first valid response. Do not set the workflow variable or change production credentials solely
+to run repository tests.
+
+Sleeping-only repositories get a one-page stable-release discovery check, at most 25 repos per
+run and no more than daily after success (`--sleeping-poll-hours`, 1–168). When a repository also
+has an active channel, discovery can reuse that repository's ordinary fetch; follow rules remain
+per channel. Discovery submits public, immutable release ID and publication facts for staff
+review, and never creates a post, DM, topic, or group. GitLab releases have no immutable ID in the
+existing adapter; those channels stay asleep until verified commit evidence or a supported
+release identity becomes available. Failed discovery retries in later runs without advancing
+normal publication checkpoints.
+
+After catalogue-confirmed resumption, releases with a trustworthy publication time at or before
+the wake watermark are checkpointed silently. For releases without a reliable publication time, the
+first successful post-wake fetch silently checkpoints the identities it finds; subsequent unseen
+identities can post even when the provider reports an older tag date. Missing policy never reopens
+a held channel, even if the channel was temporarily removed from release configuration. For rollout rollback, disable enforcement in the catalogue and let the compatible
+reader accept that policy first, preserving its silent resume watermarks. Do not roll back to a
+binary with no policy support while the catalogue still imposes holds. No data reset is needed.
+
 
 Subscribing: releases are muted for everyone by default, so they stay out of Latest. A member joins the repo's public group (for example `releases-traefik`) to get the subcategory on Watching and a DM for every release. To unsubscribe, leave the group (stops the DMs) and set the subcategory's bell back to Normal: Discourse does not reset notification levels when a member leaves a group.
 
