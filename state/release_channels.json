@@ -12988,6 +12988,56 @@
       "name": "BookOrbit",
       "repo": "bookorbit/bookorbit",
       "topic_id": 10128
+    },
+    {
+      "category_id": 1418,
+      "discussion_topic_id": 10137,
+      "groups": [
+        "releases-lumina-finance"
+      ],
+      "name": "Lumina Finance",
+      "repo": "lumina-finance/lumina-finance",
+      "topic_id": 10136
+    },
+    {
+      "category_id": 1419,
+      "discussion_topic_id": 10140,
+      "groups": [
+        "releases-cairn"
+      ],
+      "name": "Cairn",
+      "repo": "morgankryze/cairn",
+      "topic_id": 10139
+    },
+    {
+      "category_id": 1420,
+      "discussion_topic_id": 10143,
+      "groups": [
+        "releases-kherad"
+      ],
+      "name": "Kherad",
+      "repo": "mohammadmaso/kherad",
+      "topic_id": 10142
+    },
+    {
+      "category_id": 1421,
+      "discussion_topic_id": 10146,
+      "groups": [
+        "releases-jellydash"
+      ],
+      "name": "JellyDash",
+      "repo": "themartz90/jellydash",
+      "topic_id": 10145
+    },
+    {
+      "category_id": 1422,
+      "discussion_topic_id": 10149,
+      "groups": [
+        "releases-haproxy-cluster-manager"
+      ],
+      "name": "HAProxy Cluster Manager",
+      "repo": "avandeputte/haproxy-manager",
+      "topic_id": 10148
     }
   ]
 }
