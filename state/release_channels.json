@@ -12908,6 +12908,136 @@
       "name": "Local Content Share",
       "repo": "tanq16/local-content-share",
       "topic_id": 9923
+    },
+    {
+      "category_id": 1410,
+      "discussion_topic_id": 10077,
+      "groups": [
+        "releases-netlock-rmm"
+      ],
+      "name": "NetLock RMM",
+      "repo": "0x101-cyber-security/netlock-rmm",
+      "topic_id": 10076
+    },
+    {
+      "category_id": 1411,
+      "discussion_topic_id": 10080,
+      "groups": [
+        "releases-rosterhash"
+      ],
+      "name": "RosterHash",
+      "repo": "codeberg.org/edfig/rosterhash",
+      "topic_id": 10079
+    },
+    {
+      "category_id": 1415,
+      "discussion_topic_id": 10123,
+      "groups": [
+        "releases-chorizard"
+      ],
+      "name": "Chorizard",
+      "repo": "codeberg.org/tony4dev/chorizard",
+      "topic_id": 10122
+    },
+    {
+      "category_id": 1412,
+      "discussion_topic_id": 10083,
+      "groups": [
+        "releases-nodyx"
+      ],
+      "name": "Nodyx",
+      "repo": "pokled/nodyx",
+      "topic_id": 10082
+    },
+    {
+      "category_id": 1413,
+      "discussion_topic_id": 10086,
+      "groups": [
+        "releases-travstats"
+      ],
+      "name": "TravStats",
+      "repo": "abrechen2/travstats",
+      "topic_id": 10085
+    },
+    {
+      "category_id": 1414,
+      "discussion_topic_id": 10089,
+      "groups": [
+        "releases-arkeep"
+      ],
+      "name": "Arkeep",
+      "repo": "arkeep-io/arkeep",
+      "topic_id": 10088
+    },
+    {
+      "category_id": 1416,
+      "discussion_topic_id": 10126,
+      "groups": [
+        "releases-volumevault"
+      ],
+      "name": "VolumeVault",
+      "repo": "darkdragon14/volumevault",
+      "topic_id": 10125
+    },
+    {
+      "category_id": 1417,
+      "discussion_topic_id": 10129,
+      "groups": [
+        "releases-bookorbit"
+      ],
+      "name": "BookOrbit",
+      "repo": "bookorbit/bookorbit",
+      "topic_id": 10128
+    },
+    {
+      "category_id": 1418,
+      "discussion_topic_id": 10137,
+      "groups": [
+        "releases-lumina-finance"
+      ],
+      "name": "Lumina Finance",
+      "repo": "lumina-finance/lumina-finance",
+      "topic_id": 10136
+    },
+    {
+      "category_id": 1419,
+      "discussion_topic_id": 10140,
+      "groups": [
+        "releases-cairn"
+      ],
+      "name": "Cairn",
+      "repo": "morgankryze/cairn",
+      "topic_id": 10139
+    },
+    {
+      "category_id": 1420,
+      "discussion_topic_id": 10143,
+      "groups": [
+        "releases-kherad"
+      ],
+      "name": "Kherad",
+      "repo": "mohammadmaso/kherad",
+      "topic_id": 10142
+    },
+    {
+      "category_id": 1421,
+      "discussion_topic_id": 10146,
+      "groups": [
+        "releases-jellydash"
+      ],
+      "name": "JellyDash",
+      "repo": "themartz90/jellydash",
+      "topic_id": 10145
+    },
+    {
+      "category_id": 1422,
+      "discussion_topic_id": 10149,
+      "groups": [
+        "releases-haproxy-cluster-manager"
+      ],
+      "name": "HAProxy Cluster Manager",
+      "repo": "avandeputte/haproxy-manager",
+      "topic_id": 10148
     }
   ]
 }

@@ -411,15 +411,7 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
         if _parked(problems.get(repo)):
             continue
         try:
-            rows = _rows(e, canonical_fetch)
-            floor = release_lifecycle.resume_floor(e, lifecycle)
-            if floor is not None:
-                floor = max(floor, moment(e.get("activated_at")) or floor)
-            forge = releases.forge(e["repo"])[0] if floor is not None else None
-            if forge == "github":
-                published = lambda row: moment(row.get("published_at"))
-            else:
-                published = lambda row: moment(row.get("verified_published_at"))
+            rows = _rows(e, fetch)
             if problems.pop(repo, None) and not problems:
                 state.pop("poll_failures", None)
             tracking = state.setdefault("tracking", {}).get(repo)
@@ -985,23 +977,13 @@ def main(argv: list[str] | None = None) -> int:
         client.deadline = started + JOB_BUDGET
     state = load_json(args.state)
     state.setdefault("last", {})
-    try:
-        lifecycle = state.get("release_lifecycle", {})
-        if args.lifecycle_policy or lifecycle.get("policy") is not None:
-            lifecycle = release_lifecycle.refresh(client, entries, state, dry_run=args.dry_run)
-    except release_lifecycle.PolicyUnavailable as error:
-        print(error, file=sys.stderr)
-        return 1
-    if not args.dry_run:
-        save_json(args.state, state)  # Persist the hold or resume before any mutation.
-    active_entries = [entry for entry in entries if not release_lifecycle.sleeping(entry, lifecycle)]
     if args.repair_groups:
         if args.dry_run:
             print("dry run: group repair needs the forum; nothing done")
             return 0
         pagination = state.setdefault("group_repair", {})
         try:
-            failed = repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+            failed = repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                                    pagination=pagination)
         except DeadlineReached:
             print("group repair deferred at the forum's rate limit; rerun to resume")
@@ -1021,7 +1003,7 @@ def main(argv: list[str] | None = None) -> int:
     provisioning_error = None
     provisioning_deferred = False
     try:
-        provisioning_deferred = bootstrap(active_entries, client, dry_run=args.dry_run, limit=args.provision_limit,
+        provisioning_deferred = bootstrap(entries, client, dry_run=args.dry_run, limit=args.provision_limit,
                   progress=None if args.dry_run else progress,
                   budget=PROVISION_SHARE if polls else 600)
     except DeadlineReached:  # e.g. during category discovery: nothing failed, the next run resumes
@@ -1055,7 +1037,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         # Full runs keep group names and icons right; a failure is logged and retried next run.
         try:
-            repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+            repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                           pagination=state.setdefault("group_repair", {}))
         except DeadlineReached:
             # Repair has its own shorter deadline and preserves its page cursor.
