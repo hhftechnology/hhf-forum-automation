@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 9,
-    "page_id": "c45857e659f207c575df6fd3f3d690da9ebd801cf6b75b87d95dc57c2d417376"
+    "next_page": 12,
+    "page_id": "8bc6b0b2ad3ab864cca07e7216b9d04b96c69b4f88124c311fd56bb17b829f40"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -205,6 +205,7 @@
     "codeberg.org/shroff/phylum": "releases/v0.11.2",
     "codeberg.org/silverpill/mitra": "v6.1.0",
     "codeberg.org/superseriousbusiness/gotosocial": "v0.22.3",
+    "codeberg.org/tony4dev/chorizard": "1.1.0",
     "coder/code-server": "v4.146.0",
     "coder/coder": "v2.40.0",
     "coderaiser/cloudcmd": "v19.25.1",
@@ -672,7 +673,7 @@
     "mail-in-a-box/mailinabox": "v77",
     "mailcow/mailcow-dockerized": "2026-11b",
     "maildev/maildev": "maildev@3.0.0",
-    "mailu/mailu": "2024.06.77",
+    "mailu/mailu": "2024.06.78",
     "maintainerr/maintainerr": "v3.33.0",
     "makeplane/plane": "v1.5.1",
     "manualdousuario/marreta": "3.0.7",
@@ -807,7 +808,7 @@
     "open-web-analytics/open-web-analytics": "2.0.0",
     "open-webui/open-webui": "v0.13.5",
     "openbao/openbao": "v2.7.3",
-    "openclaw/openclaw": "v2026.12.3",
+    "openclaw/openclaw": "v2026.10.35",
     "opencloud-eu/opencloud": "v9.2.0",
     "opencut-app/opencut": "v0.3.0",
     "openemr/openemr": "v8_5_0",
@@ -970,7 +971,7 @@
     "schlagmichdoch/pairdrop": "v1.11.3",
     "seanmorley15/adventurelog": "v0.14.0",
     "seaweedfs/seaweedfs": "4.56",
-    "sebadob/rauthy": "v0.38.0",
+    "sebadob/rauthy": "v0.38.1",
     "secrover/secrover": "0.13.0",
     "securo-finance/securo": "v0.25.0",
     "seerr-team/seerr": "v3.5.2",
@@ -1081,7 +1082,7 @@
     "thenickoftime/handbrake-web": "v0.8.1",
     "theonedev/onedev": "v17.2.8",
     "thepersonalaicompany/amurex": "v1.0.27",
-    "thespaghettidetective/obico-server": "2026.11.27",
+    "thespaghettidetective/obico-server": "2026.12.5",
     "thewicklowwolf/lidify": "v0.2.11",
     "thewicklowwolf/radarec": "v0.2.8",
     "thewicklowwolf/sonashow": "v0.2.13",
@@ -1090,7 +1091,7 @@
     "tiagozip/cap": "capd@4.0.23",
     "tiddlywiki/tiddlywiki5": "v5.4.1",
     "tiehfood/thrifty": "v1.12.1",
-    "timothepoznanski/poznote": "7.0.0",
+    "timothepoznanski/poznote": "7.0.1",
     "timwitzdam/gitsave": "1.4.0",
     "tinyauthapp/tinyauth": "v5.2.0",
     "tirrenotechnologies/tirreno": "v1.0.0-alpha",
@@ -1221,7 +1222,7 @@
     }
   },
   "polling": {
-    "next": "listenarrs/listenarr",
+    "next": "stoatchat/stoatchat",
     "pending": true
   },
   "tracking": {
@@ -22548,6 +22549,12 @@
         "3189881",
         "3189884",
         "3189887"
+      ]
+    },
+    "codeberg.org/tony4dev/chorizard": {
+      "seen": [
+        "10149410",
+        "8857010"
       ]
     },
     "coder/code-server": {
@@ -74813,7 +74820,8 @@
         "47465848",
         "460909343",
         "461718579",
-        "469822604"
+        "469822604",
+        "470743061"
       ]
     },
     "maintainerr/maintainerr": {
@@ -92653,7 +92661,8 @@
         "464115412",
         "465870871",
         "468007708",
-        "469930456"
+        "469930456",
+        "470014799"
       ]
     },
     "opencloud-eu/opencloud": {
@@ -112221,7 +112230,8 @@
         "111202062",
         "111060409",
         "110658357",
-        "463635171"
+        "463635171",
+        "470582208"
       ]
     },
     "secrover/secrover": {
@@ -122166,7 +122176,8 @@
         "454566144",
         "454566117",
         "454565762",
-        "461758668"
+        "461758668",
+        "470652642"
       ]
     },
     "thewicklowwolf/lidify": {
@@ -122819,7 +122830,8 @@
         "460312059",
         "463185687",
         "467371148",
-        "470146153"
+        "470146153",
+        "470636685"
       ]
     },
     "timwitzdam/gitsave": {

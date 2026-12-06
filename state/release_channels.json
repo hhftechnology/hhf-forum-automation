@@ -12930,6 +12930,16 @@
       "topic_id": 10079
     },
     {
+      "category_id": 1415,
+      "discussion_topic_id": 10123,
+      "groups": [
+        "releases-chorizard"
+      ],
+      "name": "Chorizard",
+      "repo": "codeberg.org/tony4dev/chorizard",
+      "topic_id": 10122
+    },
+    {
       "category_id": 1412,
       "discussion_topic_id": 10083,
       "groups": [
@@ -12958,6 +12968,26 @@
       "name": "Arkeep",
       "repo": "arkeep-io/arkeep",
       "topic_id": 10088
+    },
+    {
+      "category_id": 1416,
+      "discussion_topic_id": 10126,
+      "groups": [
+        "releases-volumevault"
+      ],
+      "name": "VolumeVault",
+      "repo": "darkdragon14/volumevault",
+      "topic_id": 10125
+    },
+    {
+      "category_id": 1417,
+      "discussion_topic_id": 10129,
+      "groups": [
+        "releases-bookorbit"
+      ],
+      "name": "BookOrbit",
+      "repo": "bookorbit/bookorbit",
+      "topic_id": 10128
     }
   ]
 }
