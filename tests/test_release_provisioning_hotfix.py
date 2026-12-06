@@ -243,3 +243,33 @@ def test_initial_release_request_requires_a_reviewed_origin(monkeypatch):
     with pytest.raises(releases.ReleaseChannelUnavailable, match="upstream_origin_invalid"):
         releases._get("https://example.invalid/releases", {}, {}, "fixture")
     get.assert_not_called()
+
+
+def test_blocked_icon_redirect_recovers_parked_channel_without_fetching_target(monkeypatch):
+    client = Mock()
+    client.list_categories.return_value = []
+    client.get_group.return_value = None
+    client.find_topic_by_title.return_value = None
+    client.create_category.side_effect = [{"id": 1}, {"id": 2}]
+    client.create_topic.side_effect = [{"topic_id": 3}, {"topic_id": 4}]
+    origin = "https://github.com/o/r/raw/main/icon.png"
+    calls = []
+
+    @contextmanager
+    def stream(method, url, **kwargs):
+        calls.append(url)
+        yield response(url, 302, headers={"location": "https://blocked.example/icon.png"})
+
+    monkeypatch.setattr(feed.httpx, "stream", stream)
+    entry = {
+        "repo": "o/r", "icon_url": origin, "provisioning": True,
+        "provisioning_error": "icon_redirect_blocked",
+        "provisioning_retry": {"reason": "icon_redirect_blocked", "failures": 1,
+                               "retry_after": "2099-01-01T00:00:00Z"},
+    }
+    feed.bootstrap([entry], client, dry_run=False)
+    assert calls == [origin]
+    client.upload_file.assert_not_called()
+    assert client.ensure_group.call_args.kwargs["flair_upload_id"] is None
+    assert (entry["category_id"], entry["topic_id"], entry["discussion_topic_id"]) == (2, 3, 4)
+    assert not any(key in entry for key in ("provisioning", "provisioning_error", "provisioning_retry"))
