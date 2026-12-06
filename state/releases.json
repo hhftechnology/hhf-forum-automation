@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 15,
-    "page_id": "6665d84c1f1bb69e8bf5caf3043eb8c363a596803a8593b487498a7ef191fc3d"
+    "next_page": 18,
+    "page_id": "1e5a11dbc88b2415e5582347a725d1803e36e9a6b7b236b28febbfc6c0048eb3"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -155,12 +155,12 @@
     "calibrain/shelfmark": "v1.8.0",
     "caprover/caprover": "v1.16.2",
     "carlnewton/habitat": "1.8.0",
-    "caronc/apprise": "v2.3.0",
+    "caronc/apprise": "v2.4.0",
     "casdoor/casdoor": "v4.34.0",
     "casvt/kapowarr": "V1.3.2",
     "causefx/organizr": "1.90",
     "cbenning/fussel": "3.3.1",
-    "cenodude/crosswatch": "v0.16.0",
+    "cenodude/crosswatch": "v0.16.1",
     "cerbos/cerbos": "v0.58.0",
     "cglatot/pasta": "3.0.0",
     "cgwire/kitsu": "v1.0.83",
@@ -359,7 +359,7 @@
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v2.0.0",
     "flohoss/gocron": "v0.14.3",
-    "fluxerapp/fluxer": "fluxer-app-proxy@2026.1205.225451",
+    "fluxerapp/fluxer": "fluxer-desktop-stable@2026.1206.41017",
     "foldergram/foldergram": "v1.4.2",
     "forceu/gokapi": "v2.2.4",
     "forgejo.isvery.ninja/xrsh/xrsh": "0.142",
@@ -480,7 +480,7 @@
     "hhftechnology/traefik-log-dashboard": "v3.1.1",
     "hieventsdev/hi.events": "v2.2.0",
     "higangssh/homebutler": "v1.11.0",
-    "holyarrs/holyarrs": "1.3.27",
+    "holyarrs/holyarrs": "1.3.28",
     "homarr-labs/homarr": "v2.16.0",
     "home-assistant/core": "2026.12.0",
     "homer-dashboard/homer": "v26.11.4",
@@ -511,7 +511,7 @@
     "interaapps/pastefy": "7.2.7",
     "intri-in/manage-my-damn-life-nextjs": "v0.10.4",
     "inventree/inventree": "1.7.5",
-    "investbrainapp/investbrain": "v1.4.5",
+    "investbrainapp/investbrain": "v1.4.6",
     "invoiceninja/invoiceninja": "v5.14.1",
     "invoiceplane/invoiceplane": "v1.7.2",
     "invoicerr-app/invoicerr": "v1.4.5c",
@@ -561,7 +561,7 @@
     "kanba-co/kanba": "1.0.8",
     "kanboard/kanboard": "v1.2.58",
     "kanidm/kanidm": "v1.12.2",
-    "karakeep-app/karakeep": "v0.35.0",
+    "karakeep-app/karakeep": "v0.36.0",
     "karam-ajaj/atlas": "3.3.4",
     "karanhudia/borg-ui": "v2.4.11",
     "karatektus/pl_mail": "v0.5.0",
@@ -754,7 +754,7 @@
     "navidrome/navidrome": "v0.65.0",
     "need4swede/portall": "v2.0.4",
     "neodb-social/neodb": "0.22.0",
-    "nesaku/biblioreads": "v4.6.0",
+    "nesaku/biblioreads": "v4.7.0",
     "netalertx/netalertx": "v26.11.1",
     "netbirdio/netbird": "v0.84.1",
     "netbox-community/netbox": "v4.7.6",
@@ -1068,7 +1068,7 @@
     "technomancer702/nodecast-tv": "v2.2.8",
     "techsquidtv/cliparr": "v3.1.2",
     "tecnativa/docker-socket-proxy": "v0.6.0",
-    "teelur/budget-board": "v3.9.3",
+    "teelur/budget-board": "v3.9.4",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "v26.12.0",
     "terry90/soulbeet": "v1.0.0-alpha-7",
@@ -1153,7 +1153,7 @@
     "wardpearce/paaster": "v3.6.3",
     "warp-tech/warpgate": "v0.31.1",
     "we-promise/sure": "v2026.11.30",
-    "webdecoy/fcaptcha": "v1.54.0",
+    "webdecoy/fcaptcha": "v1.54.1",
     "weblateorg/weblate": "weblate-2026.12.1",
     "webmin/webmin": "2.680",
     "webreaper/damselfly": "4.5.3",
@@ -1228,7 +1228,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "pansalut/koffan",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -15586,7 +15587,8 @@
         "12804567",
         "11252006",
         "10074991",
-        "10036679"
+        "10036679",
+        "469998151"
       ]
     },
     "casdoor/casdoor": {
@@ -17894,7 +17896,8 @@
         "260946158",
         "260027145",
         "459425945",
-        "467120563"
+        "467120563",
+        "470831272"
       ]
     },
     "cerbos/cerbos": {
@@ -41213,7 +41216,20 @@
         "470707646",
         "470710724",
         "470717966",
-        "470728767"
+        "470728767",
+        "470772373",
+        "470782964",
+        "470795932",
+        "470797351",
+        "470806555",
+        "470807401",
+        "470808070",
+        "470837923",
+        "470846199",
+        "470847107",
+        "470857810",
+        "470897973",
+        "470918112"
       ]
     },
     "foldergram/foldergram": {
@@ -56038,7 +56054,8 @@
         "469067496",
         "469474126",
         "469671605",
-        "469922624"
+        "469922624",
+        "470889154"
       ]
     },
     "homarr-labs/homarr": {
@@ -59429,7 +59446,8 @@
         "184253735",
         "184215881",
         "184057185",
-        "467232973"
+        "467232973",
+        "470898196"
       ]
     },
     "invoiceninja/invoiceninja": {
@@ -65315,7 +65333,8 @@
         "143270846",
         "143266416",
         "143249100",
-        "142869535"
+        "142869535",
+        "470855893"
       ]
     },
     "karam-ajaj/atlas": {
@@ -84903,7 +84922,8 @@
     "nesaku/biblioreads": {
       "seen": [
         "458962925",
-        "446229866"
+        "446229866",
+        "470810344"
       ]
     },
     "netalertx/netalertx": {
@@ -120996,7 +121016,8 @@
         "171193294",
         "170744445",
         "167961182",
-        "465771497"
+        "465771497",
+        "470882445"
       ]
     },
     "terdia/mqttui": {
@@ -130534,7 +130555,8 @@
         "273226030",
         "273131064",
         "459782665",
-        "470727858"
+        "470727858",
+        "470834353"
       ]
     },
     "weblateorg/weblate": {

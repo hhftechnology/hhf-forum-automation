@@ -18359,9 +18359,9 @@
       "provisioning": true,
       "provisioning_error": "icon_redirect_blocked",
       "provisioning_retry": {
-        "failures": 1,
+        "failures": 2,
         "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T04:41:10.901774+00:00"
+        "retry_after": "2026-12-06T13:14:00.533335+00:00"
       },
       "repo": "logarex/avocook"
     },
@@ -18388,9 +18388,9 @@
       "provisioning": true,
       "provisioning_error": "icon_redirect_blocked",
       "provisioning_retry": {
-        "failures": 1,
+        "failures": 2,
         "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T04:41:21.146773+00:00"
+        "retry_after": "2026-12-06T13:14:01.298120+00:00"
       },
       "repo": "tomaszmek/cpm"
     },
@@ -18404,9 +18404,9 @@
       "provisioning": true,
       "provisioning_error": "icon_redirect_blocked",
       "provisioning_retry": {
-        "failures": 1,
+        "failures": 2,
         "reason": "icon_redirect_blocked",
-        "retry_after": "2026-12-06T04:41:21.875283+00:00"
+        "retry_after": "2026-12-06T13:14:02.059362+00:00"
       },
       "repo": "wildlifechorus/condenseit"
     },
@@ -19202,6 +19202,13 @@
       ],
       "include_prereleases": false,
       "name": "Musicload",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:02.787140+00:00"
+      },
       "repo": "kingdaniel4747/musicload"
     },
     {
@@ -19211,6 +19218,13 @@
       ],
       "include_prereleases": false,
       "name": "ScratchPad",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:03.532225+00:00"
+      },
       "repo": "nwoodsman/scratchpad"
     },
     {
@@ -19220,16 +19234,27 @@
       ],
       "include_prereleases": false,
       "name": "Zoneless",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:04.292748+00:00"
+      },
       "repo": "zonelessdev/zoneless"
     },
     {
+      "activated_at": "2026-12-06T05:14:11.769129+00:00",
       "app_reference": "airwave-quixomatic",
+      "category_id": 1423,
+      "discussion_topic_id": 10161,
       "groups": [
         "releases-airwave-quixomatic"
       ],
       "include_prereleases": false,
       "name": "Airwave",
-      "repo": "quixomatic/airwave"
+      "repo": "quixomatic/airwave",
+      "topic_id": 10160
     },
     {
       "app_reference": "altero",
@@ -19238,6 +19263,13 @@
       ],
       "include_prereleases": false,
       "name": "altero",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:12.515509+00:00"
+      },
       "repo": "eseifert/altero"
     },
     {
@@ -19247,6 +19279,13 @@
       ],
       "include_prereleases": false,
       "name": "Billy",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:13.329507+00:00"
+      },
       "repo": "robin994/billy"
     },
     {
@@ -19256,6 +19295,13 @@
       ],
       "include_prereleases": false,
       "name": "Lantern",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:14.073768+00:00"
+      },
       "repo": "manasvinyadav/lantern"
     },
     {
@@ -19265,6 +19311,13 @@
       ],
       "include_prereleases": false,
       "name": "MTL Explorer",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:14.808404+00:00"
+      },
       "repo": "mindalyze-com/mtl-explorer"
     },
     {
@@ -19274,16 +19327,27 @@
       ],
       "include_prereleases": false,
       "name": "Pretty Please Print",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:15.534898+00:00"
+      },
       "repo": "danileau/prettypleaseprint"
     },
     {
+      "activated_at": "2026-12-06T05:14:23.031156+00:00",
       "app_reference": "proval",
+      "category_id": 1424,
+      "discussion_topic_id": 10164,
       "groups": [
         "releases-proval"
       ],
       "include_prereleases": false,
       "name": "Proval",
-      "repo": "seoes/proval"
+      "repo": "seoes/proval",
+      "topic_id": 10163
     },
     {
       "app_reference": "star-bookorbit",
@@ -19292,6 +19356,13 @@
       ],
       "include_prereleases": false,
       "name": "Star-BookOrbit",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:23.768535+00:00"
+      },
       "repo": "star-trowa/starbookorbit"
     },
     {
@@ -19301,6 +19372,13 @@
       ],
       "include_prereleases": false,
       "name": "Tally",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:14:59.413266+00:00"
+      },
       "repo": "spillebulle/tally"
     },
     {
@@ -19310,6 +19388,13 @@
       ],
       "include_prereleases": false,
       "name": "TexLite",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:00.182818+00:00"
+      },
       "repo": "swufe-db-group/texlite"
     },
     {
@@ -19319,6 +19404,13 @@
       ],
       "include_prereleases": false,
       "name": "Unback",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:00.967849+00:00"
+      },
       "repo": "davidebriscese/unback"
     },
     {
@@ -19328,6 +19420,13 @@
       ],
       "include_prereleases": false,
       "name": "AccessFlow",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:01.729879+00:00"
+      },
       "repo": "pantanet96/accessflow"
     },
     {
@@ -19337,6 +19436,13 @@
       ],
       "include_prereleases": false,
       "name": "Bookhoarder",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:02.483598+00:00"
+      },
       "repo": "bookhoard/bookhoarder"
     },
     {
@@ -19346,6 +19452,13 @@
       ],
       "include_prereleases": false,
       "name": "Syncle",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:03.243237+00:00"
+      },
       "repo": "osmanahmadxai/syncle"
     },
     {
@@ -19355,6 +19468,13 @@
       ],
       "include_prereleases": false,
       "name": "Timeline",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:03.992664+00:00"
+      },
       "repo": "besstiolle/timeline"
     },
     {
@@ -19364,6 +19484,13 @@
       ],
       "include_prereleases": false,
       "name": "Attic",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:04.737908+00:00"
+      },
       "repo": "lmmendes/attic"
     },
     {
@@ -19373,16 +19500,27 @@
       ],
       "include_prereleases": false,
       "name": "Ferry",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:05.492520+00:00"
+      },
       "repo": "max1874/ferry"
     },
     {
+      "activated_at": "2026-12-06T05:15:14.591055+00:00",
       "app_reference": "free-games-claimer",
+      "category_id": 1425,
+      "discussion_topic_id": 10167,
       "groups": [
         "releases-free-games-claimer"
       ],
       "include_prereleases": false,
       "name": "Free Games Claimer",
-      "repo": "p-adamiec/free-games-claimer-remaster"
+      "repo": "p-adamiec/free-games-claimer-remaster",
+      "topic_id": 10166
     },
     {
       "app_reference": "gigboy",
@@ -19391,16 +19529,27 @@
       ],
       "include_prereleases": false,
       "name": "Gigboy",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:15.335880+00:00"
+      },
       "repo": "blindpassasjer/gigboy"
     },
     {
+      "activated_at": "2026-12-06T05:15:22.980459+00:00",
       "app_reference": "homedex",
+      "category_id": 1426,
+      "discussion_topic_id": 10170,
       "groups": [
         "releases-homedex"
       ],
       "include_prereleases": false,
       "name": "Homedex",
-      "repo": "harshshah0203/homedex"
+      "repo": "harshshah0203/homedex",
+      "topic_id": 10169
     },
     {
       "app_reference": "peanut-split",
@@ -19409,6 +19558,13 @@
       ],
       "include_prereleases": false,
       "name": "Peanut Split",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:23.730953+00:00"
+      },
       "repo": "peanutprotocol/peanutsplit"
     },
     {
@@ -19418,6 +19574,13 @@
       ],
       "include_prereleases": false,
       "name": "Pipe Bomb",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:24.476482+00:00"
+      },
       "repo": "pipe-bomb/server"
     },
     {
@@ -19427,6 +19590,13 @@
       ],
       "include_prereleases": false,
       "name": "Libre Wedding Planner",
+      "provisioning": true,
+      "provisioning_error": "icon_http_403",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_http_403",
+        "retry_after": "2026-12-06T09:15:26.657597+00:00"
+      },
       "repo": "codeberg.org/libreweddingplanner/libre-wedding-planner-backend"
     },
     {
@@ -19436,6 +19606,13 @@
       ],
       "include_prereleases": false,
       "name": "Paperwise",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:15:27.395311+00:00"
+      },
       "repo": "zellux/paperwise"
     },
     {
@@ -19445,6 +19622,13 @@
       ],
       "include_prereleases": false,
       "name": "Sense Hive",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:01.029975+00:00"
+      },
       "repo": "855princekumar/sense-hive"
     },
     {
@@ -19454,6 +19638,13 @@
       ],
       "include_prereleases": false,
       "name": "VCompose",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:01.801697+00:00"
+      },
       "repo": "zbrave/vcompose"
     },
     {
@@ -19463,6 +19654,13 @@
       ],
       "include_prereleases": false,
       "name": "Absorb",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:02.582299+00:00"
+      },
       "repo": "pounat/absorb"
     },
     {
@@ -19472,6 +19670,13 @@
       ],
       "include_prereleases": false,
       "name": "Discographic",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:03.338587+00:00"
+      },
       "repo": "simonblancoe/discographic"
     },
     {
@@ -19481,6 +19686,13 @@
       ],
       "include_prereleases": false,
       "name": "EinVault",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:04.112856+00:00"
+      },
       "repo": "davefatkin/einvault"
     },
     {
@@ -19490,6 +19702,13 @@
       ],
       "include_prereleases": false,
       "name": "Feedarium",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:04.862616+00:00"
+      },
       "repo": "kodorama/feedarium"
     },
     {
@@ -19499,6 +19718,13 @@
       ],
       "include_prereleases": false,
       "name": "Invenicum",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:05.628697+00:00"
+      },
       "repo": "lopiv2/invenicum"
     },
     {
@@ -19508,6 +19734,13 @@
       ],
       "include_prereleases": false,
       "name": "LanLens",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:06.383402+00:00"
+      },
       "repo": "alexrosbach/lanlens"
     },
     {
@@ -19517,16 +19750,27 @@
       ],
       "include_prereleases": false,
       "name": "Obscura (Browser)",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:07.128817+00:00"
+      },
       "repo": "h4ckf0r0day/obscura"
     },
     {
+      "activated_at": "2026-12-06T05:16:14.954307+00:00",
       "app_reference": "reclaimerr",
+      "category_id": 1427,
+      "discussion_topic_id": 10173,
       "groups": [
         "releases-reclaimerr"
       ],
       "include_prereleases": false,
       "name": "Reclaimerr",
-      "repo": "jessielw/reclaimerr"
+      "repo": "jessielw/reclaimerr",
+      "topic_id": 10172
     },
     {
       "app_reference": "reisenotiz",
@@ -19535,6 +19779,13 @@
       ],
       "include_prereleases": false,
       "name": "Reisenotiz",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:15.682299+00:00"
+      },
       "repo": "mrmodest/reisenotiz"
     },
     {
@@ -19544,6 +19795,13 @@
       ],
       "include_prereleases": false,
       "name": "ShareTab",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:16.423455+00:00"
+      },
       "repo": "sw-carlos-cristobal/sharetab"
     },
     {
@@ -19553,6 +19811,13 @@
       ],
       "include_prereleases": false,
       "name": "Blackbox",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:18.468372+00:00"
+      },
       "repo": "maxjb-xyz/blackbox"
     },
     {
@@ -19562,6 +19827,13 @@
       ],
       "include_prereleases": false,
       "name": "Flightjar",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:19.203325+00:00"
+      },
       "repo": "mrsuttonmann/flightjar"
     },
     {
@@ -19571,6 +19843,13 @@
       ],
       "include_prereleases": false,
       "name": "Fulgurite",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:19.937137+00:00"
+      },
       "repo": "araneite/fulgurite"
     },
     {
@@ -19580,6 +19859,13 @@
       ],
       "include_prereleases": false,
       "name": "Garage UI",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:20.673874+00:00"
+      },
       "repo": "noooste/garage-ui"
     },
     {
@@ -19589,6 +19875,13 @@
       ],
       "include_prereleases": false,
       "name": "GyroidVault",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:21.411942+00:00"
+      },
       "repo": "teecodedev/gyroidvault"
     },
     {
@@ -19598,6 +19891,13 @@
       ],
       "include_prereleases": false,
       "name": "Homeio",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:22.147629+00:00"
+      },
       "repo": "doctor-io/homeio"
     },
     {
@@ -19607,6 +19907,13 @@
       ],
       "include_prereleases": false,
       "name": "JellyCC",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:22.898445+00:00"
+      },
       "repo": "parkejunior/jellycc-cli"
     },
     {
@@ -19616,6 +19923,13 @@
       ],
       "include_prereleases": false,
       "name": "MacroTrackr",
+      "provisioning": true,
+      "provisioning_error": "icon_redirect_blocked",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_redirect_blocked",
+        "retry_after": "2026-12-06T09:16:23.669087+00:00"
+      },
       "repo": "arogan178/macrotrackr"
     },
     {

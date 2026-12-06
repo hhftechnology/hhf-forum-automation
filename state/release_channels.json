@@ -13038,6 +13038,56 @@
       "name": "HAProxy Cluster Manager",
       "repo": "avandeputte/haproxy-manager",
       "topic_id": 10148
+    },
+    {
+      "category_id": 1423,
+      "discussion_topic_id": 10161,
+      "groups": [
+        "releases-airwave-quixomatic"
+      ],
+      "name": "Airwave",
+      "repo": "quixomatic/airwave",
+      "topic_id": 10160
+    },
+    {
+      "category_id": 1424,
+      "discussion_topic_id": 10164,
+      "groups": [
+        "releases-proval"
+      ],
+      "name": "Proval",
+      "repo": "seoes/proval",
+      "topic_id": 10163
+    },
+    {
+      "category_id": 1425,
+      "discussion_topic_id": 10167,
+      "groups": [
+        "releases-free-games-claimer"
+      ],
+      "name": "Free Games Claimer",
+      "repo": "p-adamiec/free-games-claimer-remaster",
+      "topic_id": 10166
+    },
+    {
+      "category_id": 1426,
+      "discussion_topic_id": 10170,
+      "groups": [
+        "releases-homedex"
+      ],
+      "name": "Homedex",
+      "repo": "harshshah0203/homedex",
+      "topic_id": 10169
+    },
+    {
+      "category_id": 1427,
+      "discussion_topic_id": 10173,
+      "groups": [
+        "releases-reclaimerr"
+      ],
+      "name": "Reclaimerr",
+      "repo": "jessielw/reclaimerr",
+      "topic_id": 10172
     }
   ]
 }
