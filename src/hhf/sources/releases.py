@@ -167,7 +167,8 @@ def _list(r: httpx.Response) -> list:
     return rows
 
 
-def _github(repo: str, per_page: int) -> list[dict]:
+def _github(repo: str, per_page: int, *, max_pages: int | None = None,
+            evidence: bool = False) -> list[dict]:
     headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"}
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if token:
@@ -178,14 +179,16 @@ def _github(repo: str, per_page: int) -> list[dict]:
                  headers, f"GitHub rate limit for {repo}")
         result.extend({"repo": repo, "id": x["id"], "tag": x.get("tag_name"),
                        "name": x.get("name") or x.get("tag_name"), "url": x["html_url"],
-                       "published_at": x.get("published_at"), "prerelease": bool(x.get("prerelease")),
+                       "published_at": x.get("published_at"),
+                       **({"verified_published_at": _utc(x.get("published_at"))} if evidence else {}),
+                       "prerelease": bool(x.get("prerelease")),
                        "body": x.get("body") or ""} for x in _list(r) if not x.get("draft"))
-        if not r.links.get("next"):
+        if (max_pages is not None and page >= max_pages) or not r.links.get("next"):
             return result
         page += 1
 
 
-def _gitlab(repo: str, host: str, path: str, per_page: int) -> list[dict]:
+def _gitlab(repo: str, host: str, path: str, per_page: int, *, evidence: bool = False) -> list[dict]:
     # GitLab releases carry no id and no pre-release flag: the tag is the identity, and an
     # "upcoming" release (released_at in the future) is not out yet.
     url = f"https://{host}/api/v4/projects/{quote(path, safe='')}/releases"
@@ -200,8 +203,13 @@ def _gitlab(repo: str, host: str, path: str, per_page: int) -> list[dict]:
             link = (x.get("_links") or {}).get("self")
             if not (isinstance(link, str) and link.startswith(f"https://{host}/")):
                 link = f"{releases_url(repo)}/{quote(tag, safe='')}"
+            created_at = _utc(x.get("created_at"))
+            released_at = _utc(x.get("released_at"))
+            # A release cannot have been public before creation, even when backdated.
+            verified_at = max(created_at, released_at or created_at) if created_at else None
             result.append({"repo": repo, "tag": tag, "name": x.get("name") or tag, "url": link,
-                           "published_at": _utc(x.get("released_at") or x.get("created_at")), "prerelease": False,
+                           "published_at": released_at or created_at, "prerelease": False,
+                           **({"verified_published_at": verified_at} if evidence else {}),
                            "body": x.get("description") or ""})
         if not r.links.get("next"):
             return result
@@ -225,20 +233,21 @@ def _forgejo(repo: str, host: str, path: str, per_page: int) -> list[dict]:
                 link = f"{releases_url(repo)}/tag/{quote(tag, safe='')}"
             result.append({"repo": repo, "id": x["id"], "tag": tag, "name": x.get("name") or tag, "url": link,
                            "published_at": _utc(x.get("published_at") or x.get("created_at")),
+                           # Forgejo/Gitea may derive this date from an existing tag.
                            "prerelease": bool(x.get("prerelease")), "body": x.get("body") or ""})
         if not rows or not r.links.get("next"):
             return result
         page += 1
 
 
-def latest(repo: str, per_page: int = 100) -> list[dict]:
+def latest(repo: str, per_page: int = 100, *, evidence: bool = False) -> list[dict]:
     """Read all release pages. Failure is distinct from a repository with no releases."""
     kind, host, path = forge(repo)
     try:
         if kind == "github":
-            return _github(repo, per_page)
+            return _github(repo, per_page, evidence=evidence)
         if kind == "gitlab":
-            return _gitlab(repo, host, path, per_page)
+            return _gitlab(repo, host, path, per_page, evidence=evidence)
         return _forgejo(repo, host, path, per_page)
     except ReleaseRateLimit:
         raise
@@ -248,3 +257,17 @@ def latest(repo: str, per_page: int = 100) -> list[dict]:
         status = exc.response.status_code if isinstance(exc, httpx.HTTPStatusError) else None
         detail = f"{type(exc).__name__} {status}" if status else type(exc).__name__
         raise ReleaseFetchError(f"{forge_name(repo)} releases unavailable for {repo}: {detail}") from None
+
+
+def discovery(repo: str) -> list[dict]:
+    """One provider page of verified release objects, never a tag-only scan."""
+    kind, _, _ = forge(repo)
+    try:
+        if kind == "github":
+            return _github(repo, 50, max_pages=1, evidence=True)
+        # GitLab lacks an immutable release ID; Forgejo lacks a trusted publication time.
+        return []
+    except ReleaseRateLimit:
+        raise
+    except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
+        raise ReleaseFetchError(f"{forge_name(repo)} discovery unavailable: {type(exc).__name__}") from None

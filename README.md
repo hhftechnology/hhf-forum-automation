@@ -40,14 +40,56 @@ Every 6 hours the feed provisions missing release channels, then posts new relea
 
 Each entry may set `parent` (parent category name, default "Project Releases"), `name` (subcategory name, default the repo basename) and `tag_prefix` (only tags starting with it are posted, so one repo can feed several subcategories, e.g. `ios-` / `mac-`, or skip moving tags like `stable`). State is keyed by the repo, or `repo#tag_prefix` when a prefix is set. Group names must be 1-60 characters of `a-z0-9_-` (the forum's `max_username_length`, 36 since 2026-11-26, is the real cap). Catalogue channels use `releases-<app reference>` handles (`group_handle`, mirrored by the plugin). New child categories give their release group `create_post` permission so members can reply in the separate open discussion topic; everyone remains read-only and the release feed topic is pinned and closed.
 
-Provisioning keeps partial category/topic progress. A missing or unusable approved icon, including a
-403 from the icon asset host, or a channel-specific validation error stays pending with its reason and a bounded retry time in
+Provisioning keeps partial category/topic progress. If an icon redirect is blocked, the channel
+provisions without flair: no request is made to the blocked destination. Group repair can add flair
+once a valid icon is available. Other icon failures, such as a 403 from the asset host, and
+channel-specific validation errors stay pending with a bounded retry time in
 `state/release_provisioning.json`; unrelated channels can progress on the next run. Resolved
 providers may redirect GitHub releases to GitHub's canonical API or icons to its known public
 image CDN. These redirects are checked explicitly; no API credential goes to another origin.
 Permanent provider errors on established channels are recorded in `state/releases.json` without
 marking any release seen. Group repair continues from its saved page and yields when the forum
 throttles it. Forum API authentication and server failures still fail the run, even if a later channel defers.
+
+### Catalogue lifecycle handoff
+
+The release workflow initially leaves its catalogue reader off. After deploying the compatible
+catalogue endpoints and scoping the existing forum-feed API key for release lifecycle, set the
+`HHF_RELEASE_LIFECYCLE_POLICY` workflow variable to `true` to read policy on the existing
+configured forum origin. Keep catalogue enforcement off during shadow rollout. Once a valid
+policy is seen, cached holds remain authoritative during endpoint errors or a failed downgrade;
+only an explicit valid policy can change them. A 404 allows legacy behavior only before the
+first valid response. Do not set the workflow variable or change production credentials solely
+to run repository tests.
+
+Sleeping-only repositories get a one-page stable-release discovery check, at most 25 repos per
+run and no more than daily after success (`--sleeping-poll-hours`, 1–168). When a repository also
+has an active channel, discovery can reuse that repository's ordinary fetch; follow rules remain
+per channel. Discovery submits public, immutable release ID and publication facts for staff
+review, and never creates a post, DM, topic, or group. Automatic sleeping discovery is currently
+GitHub-only: GitLab does not expose an immutable release ID here, and Forgejo/Gitea publication dates
+can be tag dates. These channels can wake through verified commit evidence. Failed discovery
+retries in later runs without advancing publication checkpoints. Authentication, server, and
+forum connection failures fail the run rather than reporting successful discovery.
+
+Hardening follow-up (2026-12-06): inventory blocked icon sources after the queue drains and move
+approved artwork to trusted origins. Add provider-specific discovery only when a release ID and
+actual publication time can both be verified.
+
+After catalogue-confirmed resumption, releases with a trustworthy publication time at or before
+the wake watermark are checkpointed silently. For releases without a reliable publication time, the
+first successful post-wake fetch silently checkpoints the identities it finds; subsequent unseen
+identities can post even when the provider reports an older tag date. Missing policy never reopens
+a held channel, even if the channel was temporarily removed from release configuration.
+
+For a rollout rollback, disable catalogue enforcement but keep the compatible reader running.
+Wait for a successful, full release poll after it accepts the new policy. A successful
+provision-only or partial poll does not count. In the committed `state/releases.json`,
+verify that every previously held channel has a `tracking[channel_key].resume_snapshot_for`
+matching the effective resume floor (the later of its persisted resume floor and its activation time).
+If a channel is parked, unfinished, or absent from the config, keep the compatible reader
+until it can checkpoint that channel, or keep the channel out of polling during rollback.
+Only then roll back the binary. Do not clear the saved state.
 
 
 Subscribing: releases are muted for everyone by default, so they stay out of Latest. A member joins the repo's public group (for example `releases-traefik`) to get the subcategory on Watching and a DM for every release. To unsubscribe, leave the group (stops the DMs) and set the subcategory's bell back to Normal: Discourse does not reset notification levels when a member leaves a group.
