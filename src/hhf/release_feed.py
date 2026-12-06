@@ -411,7 +411,15 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
         if _parked(problems.get(repo)):
             continue
         try:
-            rows = _rows(e, fetch)
+            rows = _rows(e, canonical_fetch)
+            floor = release_lifecycle.resume_floor(e, lifecycle)
+            if floor is not None:
+                floor = max(floor, moment(e.get("activated_at")) or floor)
+            forge = releases.forge(e["repo"])[0] if floor is not None else None
+            if forge == "github":
+                published = lambda row: moment(row.get("published_at"))
+            else:
+                published = lambda row: moment(row.get("verified_published_at"))
             if problems.pop(repo, None) and not problems:
                 state.pop("poll_failures", None)
             tracking = state.setdefault("tracking", {}).get(repo)
@@ -678,7 +686,10 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
     In dry-run, ``client`` is not used (may be None).
     """
     now = datetime.now(timezone.utc)
-    entries = [e for e in entries if not _parked(e.get("provisioning_retry"), now) and
+    entries = [e for e in entries if (
+                   e.get("provisioning_error") == "icon_redirect_blocked" or
+                   not _parked(e.get("provisioning_retry"), now)
+               ) and
                not (e.get("category_id") and e.get("topic_id") and not e.get("provisioning"))][:limit]
     deadline = time.monotonic() + budget
     # shortcut: deadline is checked between channels; add per-request deadlines if a channel exceeds the workflow budget.
@@ -718,7 +729,15 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
                 if g not in existing_groups:
                     existing_groups[g] = client.get_group(g)
                 if not existing_groups[g] and key(e) not in icons:
-                    icons[key(e)] = _icon_bytes(e, client)
+                    try:
+                        icons[key(e)] = _icon_bytes(e, client)
+                    except IconUnavailable as exc:
+                        if exc.reason != "icon_redirect_blocked":
+                            raise
+                        # Do not follow the redirect. Flair is optional and group repair
+                        # can add it later when a trusted icon becomes available.
+                        icons[key(e)] = None
+                        print(f"warning: provisioning {key(e)} without flair: {exc.reason}", file=sys.stderr)
                 if not existing_groups[g]:
                     icon = icons.get(key(e))
                     upload_id = client.upload_file(icon[0], icon[1], upload_type="group_flair")["id"] if icon else None
@@ -977,13 +996,23 @@ def main(argv: list[str] | None = None) -> int:
         client.deadline = started + JOB_BUDGET
     state = load_json(args.state)
     state.setdefault("last", {})
+    try:
+        lifecycle = state.get("release_lifecycle", {})
+        if args.lifecycle_policy or lifecycle.get("policy") is not None:
+            lifecycle = release_lifecycle.refresh(client, entries, state, dry_run=args.dry_run)
+    except release_lifecycle.PolicyUnavailable as error:
+        print(error, file=sys.stderr)
+        return 1
+    if not args.dry_run:
+        save_json(args.state, state)  # Persist the hold or resume before any mutation.
+    active_entries = [entry for entry in entries if not release_lifecycle.sleeping(entry, lifecycle)]
     if args.repair_groups:
         if args.dry_run:
             print("dry run: group repair needs the forum; nothing done")
             return 0
         pagination = state.setdefault("group_repair", {})
         try:
-            failed = repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+            failed = repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                                    pagination=pagination)
         except DeadlineReached:
             print("group repair deferred at the forum's rate limit; rerun to resume")
@@ -1003,7 +1032,7 @@ def main(argv: list[str] | None = None) -> int:
     provisioning_error = None
     provisioning_deferred = False
     try:
-        provisioning_deferred = bootstrap(entries, client, dry_run=args.dry_run, limit=args.provision_limit,
+        provisioning_deferred = bootstrap(active_entries, client, dry_run=args.dry_run, limit=args.provision_limit,
                   progress=None if args.dry_run else progress,
                   budget=PROVISION_SHARE if polls else 600)
     except DeadlineReached:  # e.g. during category discovery: nothing failed, the next run resumes
@@ -1037,7 +1066,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         # Full runs keep group names and icons right; a failure is logged and retried next run.
         try:
-            repair_groups(entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
+            repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                           pagination=state.setdefault("group_repair", {}))
         except DeadlineReached:
             # Repair has its own shorter deadline and preserves its page cursor.
@@ -1072,13 +1101,18 @@ def main(argv: list[str] | None = None) -> int:
             return active_fetch(repo, FETCH)  # Reuse the normal fetch for a mixed repo.
         return releases.discovery(repo)
 
+    discovery_error = None
     try:
         if not args.dry_run:
-            release_lifecycle.discover(entries, lifecycle, client, fetch=discovery_fetch,
-                                       deadline=min(time.monotonic() + 45, started + JOB_BUDGET - 60),
-                                       checkpoint=lambda: save_json(args.state, state),
-                                       refresh_policy=lambda: release_lifecycle.refresh(client, entries, state),
-                                       interval=timedelta(hours=args.sleeping_poll_hours))
+            try:
+                release_lifecycle.discover(entries, lifecycle, client, fetch=discovery_fetch,
+                                           deadline=min(time.monotonic() + 45, started + JOB_BUDGET - 60),
+                                           checkpoint=lambda: save_json(args.state, state),
+                                           refresh_policy=lambda: release_lifecycle.refresh(client, entries, state),
+                                           interval=timedelta(hours=args.sleeping_poll_hours))
+            except DiscourseError as exc:
+                discovery_error = exc
+                print(f"error: release candidate delivery: {_describe(exc)}", file=sys.stderr)
         ready = [entry for entry in active_entries if entry.get("topic_id") and not entry.get("provisioning")]
         run(ready, state, client, dry_run=args.dry_run, lifecycle=lifecycle, fetch=active_fetch,
             checkpoint=lambda: save_json(args.state, state),
@@ -1088,6 +1122,8 @@ def main(argv: list[str] | None = None) -> int:
             save_json(args.state, state)
     if provisioning_error:
         raise provisioning_error
+    if discovery_error:
+        raise discovery_error
     return 0
 
 

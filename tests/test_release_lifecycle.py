@@ -256,3 +256,107 @@ def test_first_poll_after_wake_honors_later_activation_time(monkeypatch):
     historical = release("old-preactivation", 3, published=NOW + timedelta(minutes=12))
     fetch.return_value = [after, historical, before]
     assert feed.run([entry], state, client, dry_run=False, fetch=fetch, lifecycle=resumed) == 0
+
+
+@pytest.mark.parametrize("cached", [False, True])
+def test_main_reads_policy_before_provisioning_or_polling(tmp_path, monkeypatch, cached):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    config.write_text("""releases:
+- {repo: org/project, tag_prefix: old-, name: Old, category_id: 1, topic_id: 1}
+- {repo: org/project, tag_prefix: now-, name: Current, category_id: 2, topic_id: 2}
+""")
+    payload = policy((ASLEEP, True), (ACTIVE, False))
+    client = Mock()
+    client.request.return_value = payload
+    if cached:
+        seeded = {}
+        lifecycle.refresh(client, [ASLEEP, ACTIVE], seeded, now=NOW)
+        feed.save_json(state, seeded)
+        client.request.reset_mock()
+    monkeypatch.delenv("HHF_RELEASE_LIFECYCLE_POLICY", raising=False)
+    monkeypatch.setattr(feed, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(feed, "repair_groups", Mock(return_value=[]))
+    monkeypatch.setattr(lifecycle, "discover", Mock())
+    monkeypatch.setattr(feed, "run", Mock(return_value=0))
+
+    def bootstrap(entries, *_args, **_kwargs):
+        client.request.assert_called_once_with("GET", lifecycle.POLICY, follow_redirects=False)
+        assert [entry["tag_prefix"] for entry in entries] == ["now-"]
+        assert lifecycle.sleeping(ASLEEP, feed.load_json(state)["release_lifecycle"])
+
+    monkeypatch.setattr(feed, "bootstrap", bootstrap)
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert feed.main(args if cached else [*args, "--lifecycle-policy"]) == 0
+    assert [entry["tag_prefix"] for entry in feed.run.call_args.args[0]] == ["now-"]
+
+
+@pytest.mark.parametrize("status", [401, 403, 503, 0])
+def test_discovery_reports_systemic_forum_failure_and_checkpoints_attempt(status):
+    from hhf.discourse import ForumUnavailable
+
+    client = Mock()
+    client.request.return_value = policy((ASLEEP, True))
+    result = lifecycle.refresh(client, [ASLEEP], {}, now=NOW)
+    error_class = ForumUnavailable if status == 0 else DiscourseError
+    client.request.side_effect = error_class(status, "POST", lifecycle.CANDIDATES)
+    checkpoint = Mock()
+    with pytest.raises(error_class):
+        lifecycle.discover([ASLEEP], result, client, fetch=lambda _: [release("old-v2", 1)],
+                           now=NOW, checkpoint=checkpoint)
+    checkpoint.assert_called_once()
+    progress = result["discovery"]["org/project"]
+    assert lifecycle.moment(progress["attempt"]) == NOW
+    assert "success" not in progress
+    client.create_post.assert_not_called()
+
+
+def test_forgejo_tag_date_is_not_evidence_and_does_not_suppress_late_release(monkeypatch):
+    import httpx
+
+    entry = {**ASLEEP, "repo": "codeberg.org/org/project"}
+    client = Mock()
+    client.release_urls.return_value = set()
+    state = {"last": {}}
+    client.request.return_value = policy((entry, True))
+    lifecycle.refresh(client, [entry], state, now=NOW)
+    client.request.return_value = policy((entry, False))
+    resumed = lifecycle.refresh(client, [entry], state, now=NOW)
+    old = {"id": 1, "tag_name": "old-v1", "published_at": stamp(NOW - timedelta(days=450))}
+    late = {**old, "id": 2, "tag_name": "old-v2"}
+    get = Mock(side_effect=[httpx.Response(200, json=rows) for rows in ([old], [late, old])])
+    monkeypatch.setattr(releases, "_get", get)
+    monkeypatch.setattr(feed, "configured", lambda _: False)
+    assert releases.discovery(entry["repo"]) == []
+    get.assert_not_called()
+    assert feed.run([entry], state, client, dry_run=False, lifecycle=resumed) == 0
+    assert feed.run([entry], state, client, dry_run=False, lifecycle=resumed) == 1
+    assert "old-v2" in client.create_post.call_args.args[1]
+
+
+def test_candidate_endpoint_failure_preserves_active_release_and_fails_run(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    config.write_text("""releases:
+- {repo: org/project, tag_prefix: old-, name: Old, category_id: 1, topic_id: 1}
+- {repo: org/project, tag_prefix: now-, name: Current, category_id: 2, topic_id: 2}
+""")
+    feed.save_json(state, {"last": {}, "tracking": {feed.key(ACTIVE): {"seen": []}}})
+    client = Mock()
+    client.release_urls.return_value = set()
+    client.request.side_effect = [policy((ASLEEP, True), (ACTIVE, False)),
+                                  DiscourseError(503, "POST", lifecycle.CANDIDATES)]
+    monkeypatch.setattr(feed, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(feed, "repair_groups", Mock(return_value=[]))
+    monkeypatch.setattr(feed, "configured", lambda _: False)
+    now = datetime.now(timezone.utc)
+    monkeypatch.setattr(releases, "latest", Mock(return_value=[
+        release("old-v2", 1, published=now - timedelta(minutes=5)),
+        release("now-v2", 2, published=now - timedelta(minutes=5)),
+    ]))
+
+    with pytest.raises(DiscourseError) as error:
+        feed.main(["--lifecycle-policy", "--config", str(config), "--state", str(state),
+                   "--channels", str(channels)])
+    assert error.value.status == 503
+    client.create_post.assert_called_once()
+    assert client.create_post.call_args.args[0] == 2
+    assert feed.load_json(state)["tracking"][feed.key(ACTIVE)]["seen"] == ["2"]

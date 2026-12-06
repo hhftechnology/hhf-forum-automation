@@ -6,7 +6,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from urllib.parse import quote
 
-from .discourse import DiscourseError
+from .discourse import DeadlineReached, DiscourseError, ForumUnavailable
 from .sources import releases
 
 POLICY = "/hhf-apps/release-lifecycle/policy.json"
@@ -170,7 +170,7 @@ def discover(entries, lifecycle, client, *, fetch=None, now=None, deadline=None,
     for entry in entries:
         if sleeping(entry, lifecycle):
             repo, prefix = channel(entry)
-            if releases.forge(repo)[0] != "gitlab":  # Its Releases API has no immutable release ID.
+            if releases.forge(repo)[0] == "github":  # Requires both a release ID and a trusted publication time.
                 by_repo.setdefault(repo, set()).add(prefix)
 
     cadence = lifecycle.setdefault("discovery", {})
@@ -215,7 +215,13 @@ def discover(entries, lifecycle, client, *, fetch=None, now=None, deadline=None,
                     if payload:
                         _submit(client, policy["revision"], payload)
             progress["success"] = _stamp(now)
-        except (releases.ReleaseFetchError, DiscourseError) as error:
+        except DeadlineReached:
+            return  # Keep the attempt checkpoint and leave the remaining budget for polling.
+        except DiscourseError as error:
+            if isinstance(error, ForumUnavailable) or error.status in {401, 403} or error.status >= 500:
+                raise
+            print(f"warning: release discovery deferred for {repo}: {type(error).__name__}", file=sys.stderr)
+        except releases.ReleaseFetchError as error:
             print(f"warning: release discovery deferred for {repo}: {type(error).__name__}", file=sys.stderr)
         finally:
             if checkpoint:
