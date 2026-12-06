@@ -80,9 +80,16 @@ After catalogue-confirmed resumption, releases with a trustworthy publication ti
 the wake watermark are checkpointed silently. For releases without a reliable publication time, the
 first successful post-wake fetch silently checkpoints the identities it finds; subsequent unseen
 identities can post even when the provider reports an older tag date. Missing policy never reopens
-a held channel, even if the channel was temporarily removed from release configuration. For rollout rollback, disable enforcement in the catalogue and let the compatible
-reader accept that policy first, preserving its silent resume watermarks. Do not roll back to a
-binary with no policy support while the catalogue still imposes holds. No data reset is needed.
+a held channel, even if the channel was temporarily removed from release configuration.
+
+For a rollout rollback, disable catalogue enforcement but keep the compatible reader running.
+Wait for a successful, full release poll after it accepts the new policy. A successful
+provision-only or partial poll does not count. In the committed `state/releases.json`,
+verify that every previously held channel has a `tracking[channel_key].resume_snapshot_for`
+matching the effective resume floor (the later of its persisted resume floor and its activation time).
+If a channel is parked, unfinished, or absent from the config, keep the compatible reader
+until it can checkpoint that channel, or keep the channel out of polling during rollback.
+Only then roll back the binary. Do not clear the saved state.
 
 
 Subscribing: releases are muted for everyone by default, so they stay out of Latest. A member joins the repo's public group (for example `releases-traefik`) to get the subcategory on Watching and a DM for every release. To unsubscribe, leave the group (stops the DMs) and set the subcategory's bell back to Normal: Discourse does not reset notification levels when a member leaves a group.

@@ -1085,14 +1085,11 @@ def main(argv: list[str] | None = None) -> int:
     mixed_repos = active_repos & {entry["repo"].lower() for entry in entries
                                   if release_lifecycle.sleeping(entry, lifecycle)}
 
-    resumed_repos = {
-        entry["repo"].lower() for entry in active_entries
-        if releases.forge(entry["repo"])[0] != "github" and release_lifecycle.resume_floor(entry, lifecycle)
-    }
-
     @lru_cache(maxsize=24)
     def active_fetch(repo, per_page):
-        if repo in mixed_repos or repo in resumed_repos:
+        # A candidate conflict can refresh policy after startup. GitLab needs creation
+        # time available even if the channel gained its resume floor during discovery.
+        if repo in mixed_repos or releases.forge(repo)[0] == "gitlab":
             return releases.latest(repo, per_page=per_page, evidence=True)
         return releases.latest(repo, per_page=per_page)
 
