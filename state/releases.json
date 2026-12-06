@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 18,
-    "page_id": "1e5a11dbc88b2415e5582347a725d1803e36e9a6b7b236b28febbfc6c0048eb3"
+    "next_page": 21,
+    "page_id": "7701fdcb50324dbb286ad62efb6f8ddfda2c5d25d0d814663be3134f3874c79d"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -689,7 +689,7 @@
     "marmelab/atomic-crm": "v2.0.0",
     "marvinvr/docktail": "1.9.0",
     "mastodon/mastodon": "v4.4.30",
-    "materialious/materialious": "1.19.7",
+    "materialious/materialious": "1.19.8",
     "mateusz-bak/openreads": "v2.13.0",
     "mathesar-foundation/mathesar": "0.12.0",
     "matomo-org/matomo": "6.0.0",
@@ -769,7 +769,7 @@
     "nextcloud/spreed": "v25.0.8",
     "nextcloud/tables": "v2.5.0",
     "nextcloud/tasks": "v0.18.1",
-    "nezhahq/nezha": "v2.10.0",
+    "nezhahq/nezha": "v2.11.0",
     "nezreka/soulsync": "3.7.1",
     "nginx-proxy/nginx-proxy": "1.11.8",
     "nicolargo/glances": "v5.0.0",
@@ -797,7 +797,7 @@
     "nzbgetcom/nzbget": "v26.3",
     "oak-and-sprout/sprout-track": "1.6.8",
     "oauth2-proxy/oauth2-proxy": "v7.15.6",
-    "octelium/octelium": "v0.53.0",
+    "octelium/octelium": "v0.54.0",
     "octoprint/octoprint": "2.0.2",
     "oetiker/smokeping": "v2.9.0",
     "offen/docker-volume-backup": "v2.51.0",
@@ -1013,7 +1013,7 @@
     "smallstep/certificates": "v0.30.2",
     "smaug6739/alexandrie": "v8.14.4",
     "smilyorg/photofield": "v0.25.1",
-    "smp46/pingvin-share-x": "v2.2.0",
+    "smp46/pingvin-share-x": "v2.2.1",
     "snapotter-hq/snapotter": "v2.4.0",
     "snouzy/workout-cool": "v1.3.2",
     "solidinvoice/solidinvoice": "3.1.4",
@@ -1228,7 +1228,7 @@
     }
   },
   "polling": {
-    "next": "pansalut/koffan",
+    "next": "gitroomhq/postiz-app",
     "pending": true
   },
   "tracking": {
@@ -76742,7 +76742,8 @@
         "465854143",
         "466083878",
         "469214628",
-        "470124982"
+        "470124982",
+        "470860351"
       ]
     },
     "mateusz-bak/openreads": {
@@ -87685,7 +87686,8 @@
         "462483064",
         "462907733",
         "470131505",
-        "470499101"
+        "470499101",
+        "470842973"
       ]
     },
     "nezreka/soulsync": {
@@ -90342,7 +90344,8 @@
         "219629770",
         "219578311",
         "219529059",
-        "462751882"
+        "462751882",
+        "470941428"
       ]
     },
     "octoprint/octoprint": {
@@ -115962,7 +115965,8 @@
         "281204601",
         "261966834",
         "248514370",
-        "248178987"
+        "248178987",
+        "470953795"
       ]
     },
     "snapotter-hq/snapotter": {

@@ -12800,6 +12800,16 @@
       "topic_id": 9778
     },
     {
+      "category_id": 1428,
+      "discussion_topic_id": 10194,
+      "groups": [
+        "releases-bondery"
+      ],
+      "name": "Bondery",
+      "repo": "usebondery/bondery",
+      "topic_id": 10193
+    },
+    {
       "category_id": 1399,
       "discussion_topic_id": 9869,
       "groups": [
@@ -12808,6 +12818,106 @@
       "name": "Codetta",
       "repo": "gavndev/codetta",
       "topic_id": 9868
+    },
+    {
+      "category_id": 1429,
+      "discussion_topic_id": 10197,
+      "groups": [
+        "releases-couchwave"
+      ],
+      "name": "Couchwave",
+      "repo": "hoyle95/couchwave",
+      "topic_id": 10196
+    },
+    {
+      "category_id": 1430,
+      "discussion_topic_id": 10200,
+      "groups": [
+        "releases-form-md"
+      ],
+      "name": "form.md",
+      "repo": "nodemode-dev/form.md",
+      "topic_id": 10199
+    },
+    {
+      "category_id": 1431,
+      "discussion_topic_id": 10203,
+      "groups": [
+        "releases-h6082"
+      ],
+      "name": "h6082",
+      "repo": "manihindrich/h6082",
+      "topic_id": 10202
+    },
+    {
+      "category_id": 1432,
+      "discussion_topic_id": 10206,
+      "groups": [
+        "releases-ianua"
+      ],
+      "name": "Ianua",
+      "repo": "ianuaidp/ianua",
+      "topic_id": 10205
+    },
+    {
+      "category_id": 1433,
+      "discussion_topic_id": 10209,
+      "groups": [
+        "releases-inbuxa"
+      ],
+      "name": "Inbuxa",
+      "repo": "inbuxa/inbuxa-server",
+      "topic_id": 10208
+    },
+    {
+      "category_id": 1434,
+      "discussion_topic_id": 10212,
+      "groups": [
+        "releases-library-doctor"
+      ],
+      "name": "Library Doctor",
+      "repo": "spikey1965/library-doctor",
+      "topic_id": 10211
+    },
+    {
+      "category_id": 1435,
+      "discussion_topic_id": 10215,
+      "groups": [
+        "releases-minecraft-server-manager"
+      ],
+      "name": "Minecraft Server Manager",
+      "repo": "anefzaoui/minecraft-server-manager",
+      "topic_id": 10214
+    },
+    {
+      "category_id": 1436,
+      "discussion_topic_id": 10218,
+      "groups": [
+        "releases-mish"
+      ],
+      "name": "mish",
+      "repo": "roobyx/mish",
+      "topic_id": 10217
+    },
+    {
+      "category_id": 1437,
+      "discussion_topic_id": 10221,
+      "groups": [
+        "releases-natel"
+      ],
+      "name": "Natel",
+      "repo": "kewindousse/natel",
+      "topic_id": 10220
+    },
+    {
+      "category_id": 1438,
+      "discussion_topic_id": 10224,
+      "groups": [
+        "releases-ododash"
+      ],
+      "name": "OdoDash",
+      "repo": "moshiur-hridoy/ododash",
+      "topic_id": 10223
     },
     {
       "category_id": 1400,
@@ -12820,6 +12930,36 @@
       "topic_id": 9871
     },
     {
+      "category_id": 1439,
+      "discussion_topic_id": 10227,
+      "groups": [
+        "releases-placard"
+      ],
+      "name": "Placard",
+      "repo": "placard-app/core",
+      "topic_id": 10226
+    },
+    {
+      "category_id": 1440,
+      "discussion_topic_id": 10230,
+      "groups": [
+        "releases-playroom"
+      ],
+      "name": "Playroom",
+      "repo": "hexguardsec/playroom-selfhosted",
+      "topic_id": 10229
+    },
+    {
+      "category_id": 1441,
+      "discussion_topic_id": 10233,
+      "groups": [
+        "releases-postfalcon"
+      ],
+      "name": "Postfalcon",
+      "repo": "postfalcon/postfalcon",
+      "topic_id": 10232
+    },
+    {
       "category_id": 1401,
       "discussion_topic_id": 9875,
       "groups": [
@@ -12828,6 +12968,16 @@
       "name": "ReleaseWatcher",
       "repo": "rozumek29/releasewatcher",
       "topic_id": 9874
+    },
+    {
+      "category_id": 1442,
+      "discussion_topic_id": 10236,
+      "groups": [
+        "releases-soliloquy"
+      ],
+      "name": "Soliloquy",
+      "repo": "skorokithakis/soliloquy",
+      "topic_id": 10235
     },
     {
       "category_id": 1402,
@@ -12840,6 +12990,46 @@
       "topic_id": 9877
     },
     {
+      "category_id": 1443,
+      "discussion_topic_id": 10239,
+      "groups": [
+        "releases-favicons-page"
+      ],
+      "name": "favicons.page",
+      "repo": "peleda-app/favicons",
+      "topic_id": 10238
+    },
+    {
+      "category_id": 1444,
+      "discussion_topic_id": 10242,
+      "groups": [
+        "releases-flyprint"
+      ],
+      "name": "Flyprint",
+      "repo": "billpwchan/flyprint",
+      "topic_id": 10241
+    },
+    {
+      "category_id": 1445,
+      "discussion_topic_id": 10245,
+      "groups": [
+        "releases-lore"
+      ],
+      "name": "LORE",
+      "repo": "jatin-roopchandani/lore",
+      "topic_id": 10244
+    },
+    {
+      "category_id": 1446,
+      "discussion_topic_id": 10248,
+      "groups": [
+        "releases-minnelux"
+      ],
+      "name": "Minnelux",
+      "repo": "ricardocabral/minnelux",
+      "topic_id": 10247
+    },
+    {
       "category_id": 1403,
       "discussion_topic_id": 9881,
       "groups": [
@@ -12848,6 +13038,56 @@
       "name": "OpenCaptions",
       "repo": "leogaudin/opencaptions",
       "topic_id": 9880
+    },
+    {
+      "category_id": 1447,
+      "discussion_topic_id": 10251,
+      "groups": [
+        "releases-plateshelf"
+      ],
+      "name": "PlateShelf",
+      "repo": "schnuecks/plateshelf",
+      "topic_id": 10250
+    },
+    {
+      "category_id": 1448,
+      "discussion_topic_id": 10254,
+      "groups": [
+        "releases-pley"
+      ],
+      "name": "Pley",
+      "repo": "pley-media-server/pley",
+      "topic_id": 10253
+    },
+    {
+      "category_id": 1449,
+      "discussion_topic_id": 10257,
+      "groups": [
+        "releases-roost"
+      ],
+      "name": "Roost",
+      "repo": "msrbuilds/roost",
+      "topic_id": 10256
+    },
+    {
+      "category_id": 1450,
+      "discussion_topic_id": 10260,
+      "groups": [
+        "releases-simple-photo-gallery"
+      ],
+      "name": "Simple Photo Gallery",
+      "repo": "simplephotogallery/core",
+      "topic_id": 10259
+    },
+    {
+      "category_id": 1451,
+      "discussion_topic_id": 10263,
+      "groups": [
+        "releases-staaash"
+      ],
+      "name": "Staaash",
+      "repo": "itsmeares/staaash",
+      "topic_id": 10262
     },
     {
       "category_id": 1404,
