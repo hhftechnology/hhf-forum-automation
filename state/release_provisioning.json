@@ -21149,364 +21149,524 @@
       "topic_id": 11267
     },
     {
+      "activated_at": "2026-12-07T23:25:30.964380+00:00",
       "app_reference": "world-arcade",
+      "category_id": 1748,
+      "discussion_topic_id": 11272,
       "groups": [
         "releases-world-arcade"
       ],
       "include_prereleases": false,
       "name": "World Arcade",
-      "repo": "dweam-team/world-arcade"
+      "repo": "dweam-team/world-arcade",
+      "topic_id": 11271
     },
     {
+      "activated_at": "2026-12-07T23:25:37.031198+00:00",
       "app_reference": "banban",
+      "category_id": 1749,
+      "discussion_topic_id": 11275,
       "groups": [
         "releases-banban"
       ],
       "include_prereleases": false,
       "name": "BanBan",
-      "repo": "m0g/banban"
+      "repo": "m0g/banban",
+      "topic_id": 11274
     },
     {
+      "activated_at": "2026-12-07T23:25:43.332023+00:00",
       "app_reference": "caddygen",
+      "category_id": 1750,
+      "discussion_topic_id": 11278,
       "groups": [
         "releases-caddygen"
       ],
       "include_prereleases": false,
       "name": "CaddyGen",
-      "repo": "deanward/caddygen"
+      "repo": "deanward/caddygen",
+      "topic_id": 11277
     },
     {
+      "activated_at": "2026-12-07T23:26:25.287960+00:00",
       "app_reference": "deepsubx",
+      "category_id": 1751,
+      "discussion_topic_id": 11281,
       "groups": [
         "releases-deepsubx"
       ],
       "include_prereleases": false,
       "name": "DeepSubX",
-      "repo": "garanda21/deepsubx"
+      "repo": "garanda21/deepsubx",
+      "topic_id": 11280
     },
     {
+      "activated_at": "2026-12-07T23:26:31.681898+00:00",
       "app_reference": "docker-dashboard",
+      "category_id": 1752,
+      "discussion_topic_id": 11284,
       "groups": [
         "releases-docker-dashboard"
       ],
       "include_prereleases": false,
       "name": "docker-dashboard",
-      "repo": "brandonleegit/docker-dashboard"
+      "repo": "brandonleegit/docker-dashboard",
+      "topic_id": 11283
     },
     {
+      "activated_at": "2026-12-07T23:26:37.703212+00:00",
       "app_reference": "epigram",
+      "category_id": 1753,
+      "discussion_topic_id": 11287,
       "groups": [
         "releases-epigram"
       ],
       "include_prereleases": false,
       "name": "Epigram",
-      "repo": "panda-sandeep/epigram"
+      "repo": "panda-sandeep/epigram",
+      "topic_id": 11286
     },
     {
+      "activated_at": "2026-12-07T23:26:44.155989+00:00",
       "app_reference": "fork-recipes",
+      "category_id": 1754,
+      "discussion_topic_id": 11290,
       "groups": [
         "releases-fork-recipes"
       ],
       "include_prereleases": false,
       "name": "Fork Recipes",
-      "repo": "mikebgrep/fork.recipes"
+      "repo": "mikebgrep/fork.recipes",
+      "topic_id": 11289
     },
     {
+      "activated_at": "2026-12-07T23:27:26.092706+00:00",
       "app_reference": "game-folder-renamer",
+      "category_id": 1755,
+      "discussion_topic_id": 11293,
       "groups": [
         "releases-game-folder-renamer"
       ],
       "include_prereleases": false,
       "name": "Game Folder Renamer",
-      "repo": "reggio-digital/game-folder-renamer"
+      "repo": "reggio-digital/game-folder-renamer",
+      "topic_id": 11292
     },
     {
+      "activated_at": "2026-12-07T23:27:32.638639+00:00",
       "app_reference": "paperless-gpt",
+      "category_id": 1756,
+      "discussion_topic_id": 11296,
       "groups": [
         "releases-paperless-gpt"
       ],
       "include_prereleases": false,
       "name": "Paperless GPT",
-      "repo": "icereed/paperless-gpt"
+      "repo": "icereed/paperless-gpt",
+      "topic_id": 11295
     },
     {
+      "activated_at": "2026-12-07T23:27:38.731435+00:00",
       "app_reference": "pfsense-docker-alias",
+      "category_id": 1757,
+      "discussion_topic_id": 11299,
       "groups": [
         "releases-pfsense-docker-alias"
       ],
       "include_prereleases": false,
       "name": "pfSense Docker Alias",
-      "repo": "toddawhittaker/pfsense-docker-alias"
+      "repo": "toddawhittaker/pfsense-docker-alias",
+      "topic_id": 11298
     },
     {
+      "activated_at": "2026-12-07T23:27:44.815575+00:00",
       "app_reference": "icloudpd-web",
+      "category_id": 1758,
+      "discussion_topic_id": 11302,
       "groups": [
         "releases-icloudpd-web"
       ],
       "include_prereleases": false,
       "name": "icloudpd-web",
-      "repo": "airswitchasa/icloudpd-web"
+      "repo": "airswitchasa/icloudpd-web",
+      "topic_id": 11301
     },
     {
+      "activated_at": "2026-12-07T23:28:26.224549+00:00",
       "app_reference": "lfx-forum-software",
+      "category_id": 1759,
+      "discussion_topic_id": 11305,
       "groups": [
         "releases-lfx-forum-software"
       ],
       "include_prereleases": false,
       "name": "LFX Forum Software",
-      "repo": "lakefox/lfx"
+      "repo": "lakefox/lfx",
+      "topic_id": 11304
     },
     {
+      "activated_at": "2026-12-07T23:28:32.537152+00:00",
       "app_reference": "rowfill",
+      "category_id": 1760,
+      "discussion_topic_id": 11308,
       "groups": [
         "releases-rowfill"
       ],
       "include_prereleases": false,
       "name": "Rowfill",
-      "repo": "harishdeivanayagam/rowfill"
+      "repo": "harishdeivanayagam/rowfill",
+      "topic_id": 11307
     },
     {
+      "activated_at": "2026-12-07T23:28:39.870128+00:00",
       "app_reference": "stack-back",
+      "category_id": 1761,
+      "discussion_topic_id": 11311,
       "groups": [
         "releases-stack-back"
       ],
       "include_prereleases": false,
       "name": "stack-back",
-      "repo": "lawndoc/stack-back"
+      "repo": "lawndoc/stack-back",
+      "topic_id": 11310
     },
     {
+      "activated_at": "2026-12-07T23:28:45.966325+00:00",
       "app_reference": "tellor",
+      "category_id": 1762,
+      "discussion_topic_id": 11314,
       "groups": [
         "releases-tellor"
       ],
       "include_prereleases": false,
       "name": "Tellor",
-      "repo": "voldrix/tellor"
+      "repo": "voldrix/tellor",
+      "topic_id": 11313
     },
     {
+      "activated_at": "2026-12-07T23:29:26.367957+00:00",
       "app_reference": "caddy-defender",
+      "category_id": 1763,
+      "discussion_topic_id": 11317,
       "groups": [
         "releases-caddy-defender"
       ],
       "include_prereleases": false,
       "name": "Caddy Defender",
-      "repo": "jasonlovesdoggo/caddy-defender"
+      "repo": "jasonlovesdoggo/caddy-defender",
+      "topic_id": 11316
     },
     {
+      "activated_at": "2026-12-07T23:29:32.588973+00:00",
       "app_reference": "goobydesk",
+      "category_id": 1764,
+      "discussion_topic_id": 11320,
       "groups": [
         "releases-goobydesk"
       ],
       "include_prereleases": false,
       "name": "GoobyDesk",
-      "repo": "goobyfrs/goobydesk"
+      "repo": "goobyfrs/goobydesk",
+      "topic_id": 11319
     },
     {
+      "activated_at": "2026-12-07T23:29:40.999783+00:00",
       "app_reference": "home-dms",
+      "category_id": 1765,
+      "discussion_topic_id": 11323,
       "groups": [
         "releases-home-dms"
       ],
       "include_prereleases": false,
       "name": "Home-DMS",
-      "repo": "rndusername/home-dms"
+      "repo": "rndusername/home-dms",
+      "topic_id": 11322
     },
     {
+      "activated_at": "2026-12-07T23:29:47.092552+00:00",
       "app_reference": "logoai",
+      "category_id": 1766,
+      "discussion_topic_id": 11326,
       "groups": [
         "releases-logoai"
       ],
       "include_prereleases": false,
       "name": "LogoAI",
-      "repo": "arindam200/logo-ai"
+      "repo": "arindam200/logo-ai",
+      "topic_id": 11325
     },
     {
+      "activated_at": "2026-12-07T23:30:27.817218+00:00",
       "app_reference": "nextflux",
+      "category_id": 1767,
+      "discussion_topic_id": 11329,
       "groups": [
         "releases-nextflux"
       ],
       "include_prereleases": false,
       "name": "Nextflux",
-      "repo": "electh/nextflux"
+      "repo": "electh/nextflux",
+      "topic_id": 11328
     },
     {
+      "activated_at": "2026-12-07T23:30:34.223061+00:00",
       "app_reference": "paradedb",
+      "category_id": 1768,
+      "discussion_topic_id": 11332,
       "groups": [
         "releases-paradedb"
       ],
       "include_prereleases": false,
       "name": "ParadeDB",
-      "repo": "paradedb/paradedb"
+      "repo": "paradedb/paradedb",
+      "topic_id": 11331
     },
     {
+      "activated_at": "2026-12-07T23:30:41.656958+00:00",
       "app_reference": "smart-home-api",
+      "category_id": 1769,
+      "discussion_topic_id": 11335,
       "groups": [
         "releases-smart-home-api"
       ],
       "include_prereleases": false,
       "name": "Smart Home API",
-      "repo": "mateuszbaranczyk/smart-home-api"
+      "repo": "mateuszbaranczyk/smart-home-api",
+      "topic_id": 11334
     },
     {
+      "activated_at": "2026-12-07T23:30:47.859095+00:00",
       "app_reference": "tok-dl",
+      "category_id": 1770,
+      "discussion_topic_id": 11338,
       "groups": [
         "releases-tok-dl"
       ],
       "include_prereleases": false,
       "name": "Tok-DL",
-      "repo": "sweepies/tok-dl"
+      "repo": "sweepies/tok-dl",
+      "topic_id": 11337
     },
     {
+      "activated_at": "2026-12-07T23:31:28.330649+00:00",
       "app_reference": "bookmarks-to-linkding",
+      "category_id": 1771,
+      "discussion_topic_id": 11341,
       "groups": [
         "releases-bookmarks-to-linkding"
       ],
       "include_prereleases": false,
       "name": "Bookmarks to Linkding",
-      "repo": "starx/bookmarks-to-linkding"
+      "repo": "starx/bookmarks-to-linkding",
+      "topic_id": 11340
     },
     {
+      "activated_at": "2026-12-07T23:31:34.519172+00:00",
       "app_reference": "docker-rss",
+      "category_id": 1772,
+      "discussion_topic_id": 11344,
       "groups": [
         "releases-docker-rss"
       ],
       "include_prereleases": false,
       "name": "docker-rss",
-      "repo": "thebigbone/docker-rss"
+      "repo": "thebigbone/docker-rss",
+      "topic_id": 11343
     },
     {
+      "activated_at": "2026-12-07T23:31:43.112559+00:00",
       "app_reference": "ghostboard",
+      "category_id": 1773,
+      "discussion_topic_id": 11347,
       "groups": [
         "releases-ghostboard"
       ],
       "include_prereleases": false,
       "name": "Ghostboard",
-      "repo": "jon6fingrs/ghostboard"
+      "repo": "jon6fingrs/ghostboard",
+      "topic_id": 11346
     },
     {
+      "activated_at": "2026-12-07T23:31:49.343793+00:00",
       "app_reference": "actual-prometheus-exporter",
+      "category_id": 1774,
+      "discussion_topic_id": 11350,
       "groups": [
         "releases-actual-prometheus-exporter"
       ],
       "include_prereleases": false,
       "name": "Actual Prometheus Exporter",
-      "repo": "sakowicz/actual-budget-prometheus-exporter"
+      "repo": "sakowicz/actual-budget-prometheus-exporter",
+      "topic_id": 11349
     },
     {
+      "activated_at": "2026-12-07T23:32:28.723212+00:00",
       "app_reference": "backhub",
+      "category_id": 1775,
+      "discussion_topic_id": 11353,
       "groups": [
         "releases-backhub"
       ],
       "include_prereleases": false,
       "name": "BackHub",
-      "repo": "tanq16/backhub"
+      "repo": "tanq16/backhub",
+      "topic_id": 11352
     },
     {
+      "activated_at": "2026-12-07T23:32:36.450137+00:00",
       "app_reference": "clix",
+      "category_id": 1776,
+      "discussion_topic_id": 11356,
       "groups": [
         "releases-clix"
       ],
       "include_prereleases": false,
       "name": "CLIX",
-      "repo": "jeremehancock/clix"
+      "repo": "jeremehancock/clix",
+      "topic_id": 11355
     },
     {
+      "activated_at": "2026-12-07T23:32:43.705408+00:00",
       "app_reference": "fluentfin",
+      "category_id": 1777,
+      "discussion_topic_id": 11359,
       "groups": [
         "releases-fluentfin"
       ],
       "include_prereleases": false,
       "name": "FluentFin",
-      "repo": "insomniachi/fluentfin"
+      "repo": "insomniachi/fluentfin",
+      "topic_id": 11358
     },
     {
+      "activated_at": "2026-12-07T23:32:49.796413+00:00",
       "app_reference": "hercules",
+      "category_id": 1778,
+      "discussion_topic_id": 11362,
       "groups": [
         "releases-hercules"
       ],
       "include_prereleases": false,
       "name": "Hercules",
-      "repo": "test-zeus-ai/testzeus-hercules"
+      "repo": "test-zeus-ai/testzeus-hercules",
+      "topic_id": 11361
     },
     {
+      "activated_at": "2026-12-07T23:33:29.378961+00:00",
       "app_reference": "immich-go-gui",
+      "category_id": 1779,
+      "discussion_topic_id": 11365,
       "groups": [
         "releases-immich-go-gui"
       ],
       "include_prereleases": false,
       "name": "Immich-Go GUI",
-      "repo": "shitan198u/immich-go-gui"
+      "repo": "shitan198u/immich-go-gui",
+      "topic_id": 11364
     },
     {
+      "activated_at": "2026-12-07T23:33:37.037672+00:00",
       "app_reference": "imply",
+      "category_id": 1780,
+      "discussion_topic_id": 11368,
       "groups": [
         "releases-imply"
       ],
       "include_prereleases": false,
       "name": "Imply",
-      "repo": "tri2820/imply"
+      "repo": "tri2820/imply",
+      "topic_id": 11367
     },
     {
+      "activated_at": "2026-12-07T23:33:44.679006+00:00",
       "app_reference": "kindly-rss-reader",
+      "category_id": 1781,
+      "discussion_topic_id": 11371,
       "groups": [
         "releases-kindly-rss-reader"
       ],
       "include_prereleases": false,
       "name": "Kindly RSS Reader",
-      "repo": "nicoan/kindly-rss-reader"
+      "repo": "nicoan/kindly-rss-reader",
+      "topic_id": 11370
     },
     {
+      "activated_at": "2026-12-07T23:33:50.721701+00:00",
       "app_reference": "ghost-mcp",
+      "category_id": 1782,
+      "discussion_topic_id": 11374,
       "groups": [
         "releases-ghost-mcp"
       ],
       "include_prereleases": false,
       "name": "Ghost MCP",
-      "repo": "mfydev/ghost-mcp"
+      "repo": "mfydev/ghost-mcp",
+      "topic_id": 11373
     },
     {
+      "activated_at": "2026-12-07T23:34:30.093233+00:00",
       "app_reference": "invoice-collector",
+      "category_id": 1783,
+      "discussion_topic_id": 11377,
       "groups": [
         "releases-invoice-collector"
       ],
       "include_prereleases": false,
       "name": "Invoice Collector",
-      "repo": "invoice-collector/invoice-collector"
+      "repo": "invoice-collector/invoice-collector",
+      "topic_id": 11376
     },
     {
+      "activated_at": "2026-12-07T23:34:37.695589+00:00",
       "app_reference": "lan-to-wg",
+      "category_id": 1784,
+      "discussion_topic_id": 11380,
       "groups": [
         "releases-lan-to-wg"
       ],
       "include_prereleases": false,
       "name": "lan-to-wg",
-      "repo": "kitsune0n/lan-to-wg"
+      "repo": "kitsune0n/lan-to-wg",
+      "topic_id": 11379
     },
     {
+      "activated_at": "2026-12-07T23:34:45.089638+00:00",
       "app_reference": "meeplestats",
+      "category_id": 1785,
+      "discussion_topic_id": 11383,
       "groups": [
         "releases-meeplestats"
       ],
       "include_prereleases": false,
       "name": "MeepleStats",
-      "repo": "tommythehuman/meeplestats"
+      "repo": "tommythehuman/meeplestats",
+      "topic_id": 11382
     },
     {
+      "activated_at": "2026-12-07T23:34:51.225907+00:00",
       "app_reference": "mybacksql",
+      "category_id": 1786,
+      "discussion_topic_id": 11386,
       "groups": [
         "releases-mybacksql"
       ],
       "include_prereleases": false,
       "name": "MyBackSQL",
-      "repo": "danmed/mybacksql"
+      "repo": "danmed/mybacksql",
+      "topic_id": 11385
     },
     {
+      "activated_at": "2026-12-07T23:35:30.247193+00:00",
       "app_reference": "switchseerr",
+      "category_id": 1787,
+      "discussion_topic_id": 11389,
       "groups": [
         "releases-switchseerr"
       ],
       "include_prereleases": false,
       "name": "Switchseerr",
-      "repo": "polonx/switchseerr"
+      "repo": "polonx/switchseerr",
+      "topic_id": 11388
     },
     {
       "app_reference": "tool-tracker",
