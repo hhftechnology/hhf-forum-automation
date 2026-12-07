@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 30,
-    "page_id": "1e757fdb91a2dfd5c36439903a0432720d4776be74531e7f71b426ccc2fdbd47"
+    "next_page": 33,
+    "page_id": "70f582925275350c2db513ef7ff71194cfc216649167eb5660f2853b4d82dfad"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -130,7 +130,7 @@
     "bitwarden/server": "v2026.11.1",
     "bknd-io/bknd": "v0.21.0",
     "blackcandy-org/blackcandy": "v3.2.2",
-    "blakeblackshear/frigate": "v0.18.3",
+    "blakeblackshear/frigate": "v0.18.4",
     "blinkospace/blinko": "1.8.9",
     "bluewave-labs/checkmate": "v4.2.1",
     "bookheaven/bookheaven.server": "v1.1.1",
@@ -257,7 +257,7 @@
     "dannybouwers/trala": "v0.20.0",
     "dark-alex-17/managarr": "v0.8.2",
     "darkdragon14/volumevault": "v2.0.15",
-    "darkrock-studios/hammer-editor": "v3.12.3+google-play",
+    "darkrock-studios/hammer-editor": "v4.0.0",
     "databasus/databasus": "v3.78.0",
     "datarhei/restreamer": "v2.12.0",
     "davideshay/groceries": "v1.1.9",
@@ -368,7 +368,7 @@
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v2.0.0",
     "flohoss/gocron": "v0.14.3",
-    "fluxerapp/fluxer": "fluxer-desktop-stable@2026.1206.41017",
+    "fluxerapp/fluxer": "fluxer-api@2026.1207.356",
     "foldergram/foldergram": "v1.4.2",
     "forceu/gokapi": "v2.2.4",
     "forgejo.isvery.ninja/xrsh/xrsh": "0.142",
@@ -493,7 +493,7 @@
     "hhftechnology/middleware-manager": "v4.5.0",
     "hhftechnology/traefik-log-dashboard": "v3.1.1",
     "hieventsdev/hi.events": "v2.2.0",
-    "higangssh/homebutler": "v1.11.0",
+    "higangssh/homebutler": "v1.12.0",
     "holyarrs/holyarrs": "1.3.28",
     "homarr-labs/homarr": "v2.16.0",
     "home-assistant/core": "2026.12.0",
@@ -539,7 +539,7 @@
     "itsmeares/staaash": "v2.1.0",
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.43.0",
-    "jackett/jackett": "v0.25.97",
+    "jackett/jackett": "v0.25.103",
     "jakubito/spotify-release-list": "v3.10.0",
     "jamcalli/pulsarr": "v1.2.0",
     "jamesread/faridoon": "2.5.1",
@@ -555,7 +555,7 @@
     "jeffcaldwellca/mkcertweb": "v5.0.1",
     "jellydeck/moocup": "1.0.53",
     "jellyfin/jellyfin": "v12.4",
-    "jesec/flood": "v4.16.4",
+    "jesec/flood": "v4.16.5",
     "jessielw/reclaimerr": "0.6.23",
     "jez500/pricebuddy": "v1.1.2",
     "jgraph/drawio": "v32.8.2",
@@ -999,7 +999,7 @@
     "sabre-io/dav": "4.7.1",
     "safebucket/safebucket": "v0.9.2",
     "saihgupr/homeassistanttimemachine": "v2.5.0",
-    "samr1/fittrackee": "v1.3.8",
+    "samr1/fittrackee": "v1.4.0",
     "samtv12345/podfetch": "v6.0.1",
     "samuelclay/newsblur": "v0.2.2",
     "sanjeet990/astroluma": "v1.0.2",
@@ -1241,7 +1241,7 @@
     "zerschranzer/linux-asa-server-manager": "v3.1",
     "zhfahim/anchor": "v0.18.1",
     "zhoros/superbin": "1.0.0",
-    "zibbp/ganymede": "v5.0.3",
+    "zibbp/ganymede": "v5.1.0",
     "zimengxiong/excalidash": "v0.7.0",
     "zitadel/zitadel": "v4.21.0",
     "zoeyvid/npmplus": "2026-11-18-r1",
@@ -1279,7 +1279,7 @@
     }
   },
   "polling": {
-    "next": "stffnb/edentext",
+    "next": "usekaneo/kaneo",
     "pending": true
   },
   "tracking": {
@@ -12297,7 +12297,8 @@
         "17291584",
         "17086894",
         "16453057",
-        "16075724"
+        "16075724",
+        "471399290"
       ]
     },
     "blinkospace/blinko": {
@@ -27736,7 +27737,8 @@
         "101196982",
         "101047924",
         "100604243",
-        "461112413"
+        "461112413",
+        "471604731"
       ]
     },
     "dartsteven/nutify": {
@@ -41542,7 +41544,34 @@
         "470847107",
         "470857810",
         "470897973",
-        "470918112"
+        "470918112",
+        "471203628",
+        "471226738",
+        "471235787",
+        "471237294",
+        "471248023",
+        "471247656",
+        "471262859",
+        "471263887",
+        "471277403",
+        "471286267",
+        "471338886",
+        "471339810",
+        "471343513",
+        "471377858",
+        "471417929",
+        "471420376",
+        "471467872",
+        "471496334",
+        "471537528",
+        "471561397",
+        "471580738",
+        "471584331",
+        "471586261",
+        "471615839",
+        "471637082",
+        "471639133",
+        "471651376"
       ]
     },
     "foldergram/foldergram": {
@@ -56636,7 +56665,8 @@
         "289464647",
         "289383620",
         "461752305",
-        "469934139"
+        "469934139",
+        "471350789"
       ]
     },
     "holyarrs/holyarrs": {
@@ -60146,7 +60176,8 @@
         "184215881",
         "184057185",
         "467232973",
-        "470898196"
+        "470898196",
+        "471260079"
       ]
     },
     "invoiceninja/invoiceninja": {
@@ -62254,7 +62285,8 @@
         "465818433",
         "467308392",
         "468749219",
-        "470062045"
+        "470062045",
+        "470953181"
       ]
     },
     "jakubito/spotify-release-list": {
@@ -62991,7 +63023,8 @@
         "34058124",
         "33810921",
         "33719149",
-        "33635467"
+        "33635467",
+        "471602381"
       ]
     },
     "jessielw/reclaimerr": {
@@ -112777,7 +112810,9 @@
         "36195128",
         "35920871",
         "35869368",
-        "31558150"
+        "31558150",
+        "471450997",
+        "471609346"
       ]
     },
     "samtv12345/podfetch": {
@@ -137425,7 +137460,8 @@
         "73201984",
         "72782386",
         "72649332",
-        "72537857"
+        "72537857",
+        "471560310"
       ]
     },
     "zimengxiong/excalidash": {
