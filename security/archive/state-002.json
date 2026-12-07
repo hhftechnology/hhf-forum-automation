@@ -21421,7 +21421,7 @@
         }
       ],
       "latest_release": "2026.11.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Discourse",
       "open_count": 6,
@@ -21788,6 +21788,162 @@
     "dockhand": {
       "app_reference": "dockhand",
       "archived": [
+        {
+          "affected": "< 1.0.43",
+          "aliases": [
+            "GHSA-8MXV-QWJG-G2VC"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "text",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "1.0.43"
+          ],
+          "fixed_in": "1.0.43",
+          "id": "CVE-2026-145581",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.0.60",
+          "published": "2026-12-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8MXV-QWJG-G2VC",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145581"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145581",
+              "https://github.com/advisories/GHSA-8MXV-QWJG-G2VC"
+            ],
+            "text": "Upgrade to 1.0.43 or later.",
+            "workaround": null
+          },
+          "score": 8.7,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege users to bypass the containers:exec permission check. Attackers with any environment role can open a WebSocket upgrade to /api/containers/{id}/exec with\u2026",
+          "title": "Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege\u2026"
+        },
+        {
+          "affected": "< 1.0.58",
+          "aliases": [
+            "GHSA-M325-JPJJ-XWRW"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "text",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "1.0.58"
+          ],
+          "fixed_in": "1.0.58",
+          "id": "CVE-2026-145580",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.0.60",
+          "published": "2026-12-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-M325-JPJJ-XWRW",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145580"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145580",
+              "https://github.com/advisories/GHSA-M325-JPJJ-XWRW"
+            ],
+            "text": "Upgrade to 1.0.58 or later.",
+            "workaround": null
+          },
+          "score": 5.1,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows users with settings:edit permission to reach internal hosts by supplying unvalidated SMTP hosts. Attackers can set the SMTP host in src/lib/server/notifications/smtp.ts to internal or cloud metadata addresses,\u2026",
+          "title": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows users with settings:edit permission to reach\u2026"
+        },
+        {
+          "affected": "< 1.0.58",
+          "aliases": [
+            "GHSA-RW9P-WGWM-PP4V"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "text",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "1.0.58"
+          ],
+          "fixed_in": "1.0.58",
+          "id": "CVE-2026-145579",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.0.60",
+          "published": "2026-12-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-RW9P-WGWM-PP4V",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145579"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145579",
+              "https://github.com/advisories/GHSA-RW9P-WGWM-PP4V"
+            ],
+            "text": "Upgrade to 1.0.58 or later.",
+            "workaround": null
+          },
+          "score": 5.1,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows attackers with settings:edit access to bypass URL safety checks by using hostnames resolving to private addresses. Attackers can configure webhook, ntfy, Gotify, or Apprise channels with a rebinding hostname to\u2026",
+          "title": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows attackers with settings:edit access to bypass URL\u2026"
+        },
+        {
+          "affected": ">= 1.0.18, < 1.0.50",
+          "aliases": [
+            "GHSA-VQP3-34MH-9G7P"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "text",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "1.0.50"
+          ],
+          "fixed_in": "1.0.50",
+          "id": "CVE-2026-145578",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.0.60",
+          "published": "2026-12-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-VQP3-34MH-9G7P",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145578"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145578",
+              "https://github.com/advisories/GHSA-VQP3-34MH-9G7P"
+            ],
+            "text": "Upgrade to 1.0.50 or later.",
+            "workaround": null
+          },
+          "score": 8.9,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute shell commands by crafting Docker network names evaluated by the self-update helper. In the Enterprise edition, users granted networks:create and networks:connect can attach\u2026",
+          "title": "Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute shell commands\u2026"
+        },
         {
           "affected": "< 1.0.50",
           "aliases": [
@@ -22952,7 +23108,7 @@
         }
       ],
       "latest_release": "1.0.60",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Dockhand",
       "open_count": 3,
@@ -24392,6 +24548,1763 @@
     "dokploy": {
       "app_reference": "dokploy",
       "archived": [
+        {
+          "affected": "<= 0.0.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-qwwm-hc7m-7xp9",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QWWM-HC7M-7XP9",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-QWWM-HC7M-7XP9"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy has a command injection vulnerability in its git provider implementation. The `--branch` argument to `git clone` is interpolated directly into shell command strings without any escaping, allowing an authenticated user to inject arbitrary OS commands by setting a malicious branch\u2026",
+          "title": "Command Injection via Unescaped Git Branch Names in All Providers"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-56g6-wjr4-5q7p"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-93425",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-56G6-WJR4-5Q7P",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-93425"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-56G6-WJR4-5Q7P",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-93425"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary The `patch.readRepoDirectories` tRPC procedure passes the user-controlled `repoPath` parameter directly into a shell command without any sanitization. An authenticated low-privilege organization member (not admin/owner) can inject arbitrary OS commands that execute as root inside the\u2026",
+          "title": "Authenticated OS Command Injection in patch.readRepoDirectories (repoPath) leads to RCE as root"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-wx75-vxph-2m2f"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-86059",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-WX75-VXPH-2M2F",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-86059"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-WX75-VXPH-2M2F",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-86059"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.6,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated organization **member** without git-provider access can retrieve plaintext git credentials (GitHub App private keys, OAuth tokens, app passwords, webhook secrets) through tRPC endpoints that skip `getAccessibleGitProviderIds()` checks. Affected routes include\u2026",
+          "title": "Git Provider Credential Exposure via Unprotected .one Endpoints and application.one"
+        },
+        {
+          "affected": "<= v0.28.3",
+          "aliases": [
+            "GHSA-w6r4-f26v-8g36"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72902",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-W6R4-F26V-8G36",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72902"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-W6R4-F26V-8G36",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72902"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary An authenticated command injection vulnerability in Dokploy's registry test API endpoints allows arbitrary command execution on the target server (local host or remote server via SSH). Any authenticated user who can call `registry.testRegistry` can inject shell metacharacters through the\u2026",
+          "title": "Authenticated RCE via Command Injection in registry.testRegistry / registry.testRegistryById"
+        },
+        {
+          "affected": "<=0.29.8",
+          "aliases": [
+            "GHSA-r89g-h7x9-phr2"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72886",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-R89G-H7X9-PHR2",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72886"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-R89G-H7X9-PHR2",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72886"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary A low-privilege Dokploy member can run commands as root on the host that Dokploy runs on. The member needs no host-access flags, only permission to create a service and access to one application. Dokploy lets only owners and admins create host-level schedules (the `server` and\u2026",
+          "title": "Non-admin member gains root on the host by bypassing the owner/admin check on server-level schedules (incomplete fix of CVE-2026-45632)"
+        },
+        {
+          "affected": "0.27.1",
+          "aliases": [
+            "GHSA-qjrc-g63x-qhp9"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72885",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QJRC-G63X-QHP9",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72885"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-QJRC-G63X-QHP9",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72885"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary This Dokploy dockerfile builder is vulnerable to command injection due to unfiltered input `dockerContextPath` being passed into a shell statement leading to command injection. ### Details - Affected Code in docker-file builder `packages/server/src/utils/builders/docker-file.ts` - In\u2026",
+          "title": "Authenticated Command Injection in Dokploy Dockerfile Builder"
+        },
+        {
+          "affected": "\u2264 0.29.4",
+          "aliases": [
+            "GHSA-qf9j-c9p4-r4xp"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72883",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QF9J-C9P4-R4XP",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72883"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-QF9J-C9P4-R4XP",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72883"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.8,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary The WebSocket handlers for server terminal, Docker container terminal, Docker container logs, and Docker stats check only that the connecting user belongs to the same organization as the target server. They do not enforce service-level or server-level access restrictions. Any member of\u2026",
+          "title": "WebSocket Terminal Missing Service-Level Access Control"
+        },
+        {
+          "affected": "<= 0.28.8",
+          "aliases": [
+            "GHSA-qcf5-jjjp-7794"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72882",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QCF5-JJJP-7794",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72882"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-QCF5-JJJP-7794",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72882"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated user who can create or update `file` mounts for a service can inject shell metacharacters into `filePath`, causing Dokploy to execute attacker-controlled commands on the configured remote managed server over SSH. In the default deployment model, this yields direct\u2026",
+          "title": "Authenticated blind command injection via file mounts leads to direct remote host RCE on managed servers"
+        },
+        {
+          "affected": "<= 0.0.0",
+          "aliases": [
+            "GHSA-qc73-mp78-4833"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72881",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QC73-MP78-4833",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72881"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-QC73-MP78-4833",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72881"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Database backup and restore commands interpolate user-controlled database credentials (username, password, database name) directly into shell command strings passed to `child_process.exec()`. An attacker can inject arbitrary OS commands through database configuration fields. ### Details\u2026",
+          "title": "Command Injection via database credentials in backup/restore commands"
+        },
+        {
+          "affected": "< 0.29.8",
+          "aliases": [
+            "GHSA-q9qw-ch66-5hw3"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.29.8"
+          ],
+          "fixed_in": "0.29.8",
+          "id": "CVE-2026-72880",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-Q9QW-CH66-5HW3",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72880"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-Q9QW-CH66-5HW3",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72880"
+            ],
+            "text": "Upgrade to 0.29.8 or later.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "| | | |---|---| | **Affected version** | v0.29.8 (commit `e9a0932b2`) | | **Component** | `@dokploy/server` \u2014 TLS certificate management | | **Authentication** | Authenticated; requires the `certificate:create`/`delete` permission | | **Status** | **Arbitrary file write confirmed dynamically.**\u2026",
+          "title": "Arbitrary File Write + Remote OS Command Injection via `certificatePath`"
+        },
+        {
+          "affected": "<= 0.0.0",
+          "aliases": [
+            "GHSA-prwq-2mcm-mvhr"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72879",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-PRWQ-2MCM-MVHR",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72879"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-PRWQ-2MCM-MVHR",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72879"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy has a command injection vulnerability in the swarm upload registry login flow. The `getRegistryCommands()` function in `packages/server/src/utils/cluster/upload.ts` interpolates `registry.password` and `registry.registryUrl` directly into a shell command string without escaping,\u2026",
+          "title": "Command Injection via Registry Credentials in Swarm Upload"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-p2c7-8j28-c7gq"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72878",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-P2C7-8J28-C7GQ",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72878"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-P2C7-8J28-C7GQ",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72878"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy's backup and restore pipeline constructs shell commands by directly interpolating user-controlled database fields into `bash -c \"...\"` and `sh -c \"...\"` strings, then executes them via `child_process.exec()`. An authenticated admin/owner can inject arbitrary OS commands that\u2026",
+          "title": "OS Command Injection in backup/restore pipeline via unescaped user-controlled shell arguments"
+        },
+        {
+          "affected": "v0.29.8",
+          "aliases": [
+            "GHSA-jxxj-gmpx-h5rj"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72877",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-JXXJ-GMPX-H5RJ",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72877"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-JXXJ-GMPX-H5RJ",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72877"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.6,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The `dockerImage` field is interpolated **unquoted** into shell commands in `buildRemoteDocker()`. The field is validated only with `z.string().optional()` \u2014 no shell-metacharacter restriction. An authenticated user with `application: create/update` permission can inject arbitrary shell\u2026",
+          "title": "Command Injection via dockerImage in buildRemoteDocker"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-jj6h-388v-9rwm"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72876",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-JJ6H-388V-9RWM",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72876"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-JJ6H-388V-9RWM",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72876"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Four procedures of the `swarm` tRPC router \u2014 `getNodes`, `getNodeInfo`, `getNodeApps`, `getAppInfos` \u2014 are gated by `withPermission(\"server\",\"read\")` but **omit the organization-ownership check** on their `serverId` input. The `serverId` is passed straight into `execAsyncRemote(serverId,\u2026",
+          "title": "Cross-organization IDOR leads to root RCE on another tenant's server via swarm.*"
+        },
+        {
+          "affected": "<= 0.28.6",
+          "aliases": [
+            "GHSA-j3pv-r5wg-235m"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72875",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-J3PV-R5WG-235M",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72875"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-J3PV-R5WG-235M",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72875"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.8,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary The `settings.readTraefikFile` endpoint is vulnerable to OS Command Injection (CWE-78). Although the path is validated against directory traversal, it does not reject shell metacharacters. An authenticated user with `traefikFiles.read` permissions can exploit this to execute arbitrary\u2026",
+          "title": "Remote Code Execution (RCE) via Command Injection in settings.readTraefikFile"
+        },
+        {
+          "affected": "<= 0.0.0",
+          "aliases": [
+            "GHSA-hrfh-82jj-3q46"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72874",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-HRFH-82JJ-3Q46",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72874"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-HRFH-82JJ-3Q46",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72874"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy has a command injection vulnerability in the custom git clone flow. The `customGitUrl` field is interpolated directly into a shell command string without escaping in `cloneGitRepository()`, allowing an authenticated user to execute arbitrary OS commands by providing a malicious\u2026",
+          "title": "Command Injection via Unescaped Git URL in Clone Commands"
+        },
+        {
+          "affected": "<= 0.28.8",
+          "aliases": [
+            "GHSA-hg9j-j5mc-phf5"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72873",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-HG9J-J5MC-PHF5",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72873"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-HG9J-J5MC-PHF5",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72873"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 6.5,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated organization member with only `service:read` access to an application can retrieve Git provider secrets that belong to a different user in the same organization. The `application.one` API returns the full nested GitHub provider object, including `githubClientSecret`,\u2026",
+          "title": "Cross-tenant Git provider secrets are disclosed to low-privileged service readers via `application.one`"
+        },
+        {
+          "affected": "< 0.29.8",
+          "aliases": [
+            "GHSA-grrj-6xrh-j6vp"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.29.8"
+          ],
+          "fixed_in": "0.29.8",
+          "id": "CVE-2026-72872",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-GRRJ-6XRH-J6VP",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72872"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-GRRJ-6XRH-J6VP",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72872"
+            ],
+            "text": "Upgrade to 0.29.8 or later.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "| | | |---|---| | **Affected version** | v0.29.8 (commit `e9a0932b2`) | | **Component** | `@dokploy/server` \u2014 Bitbucket git provider clone | | **Authentication** | Authenticated; low-privilege `member` with service deploy permission | | **Status** | Confirmed via out-of-band code execution (Burp\u2026",
+          "title": "OS Command Injection via Bitbucket `owner`/`repository` in `git clone`"
+        },
+        {
+          "affected": "<= 0.0.0",
+          "aliases": [
+            "GHSA-g9cg-4mmj-mh7p"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72870",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-G9CG-4MMJ-MH7P",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72870"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-G9CG-4MMJ-MH7P",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72870"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy has a command injection vulnerability in the `buildRemoteDocker()` function. The Docker registry `password`, `username`, and `dockerImage` fields are interpolated directly into a shell command string without escaping, allowing an authenticated user to execute arbitrary OS\u2026",
+          "title": "Command Injection via Docker Credentials in buildRemoteDocker"
+        },
+        {
+          "affected": "<= 0.29.7",
+          "aliases": [
+            "GHSA-f7mp-9jfp-mjrr"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72869",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-F7MP-9JFP-MJRR",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72869"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-F7MP-9JFP-MJRR",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72869"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated user with the `backup:restore` permission can execute arbitrary OS commands on the Dokploy **host** via the `databaseName` parameter of the `backup.restoreBackupWithLogs` tRPC subscription. The injected command runs on the host shell *before* `docker exec` is invoked,\u2026",
+          "title": "Authenticated OS command injection in backup.restoreBackupWithLogs (databaseName) leading to host RCE"
+        },
+        {
+          "affected": "<= 0.29.4",
+          "aliases": [
+            "GHSA-f6x8-vfwh-8hjr"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72868",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-F6X8-VFWH-8HJR",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72868"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-F6X8-VFWH-8HJR",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72868"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The `destination.testConnection` mutation interpolates user-controlled `accessKey`, `secretAccessKey`, `region`, `endpoint`, `provider`, and `bucket` into a `rclone ls` shell command, then runs it through `child_process.exec`. Fields are wrapped in `\"...\"` but never escaped, so a `\"` in\u2026",
+          "title": "Member-role RCE as host root via destination.testConnection rclone shell injection"
+        },
+        {
+          "affected": "<=0.29.5",
+          "aliases": [
+            "GHSA-c68r-7wg9-p7v2"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72866",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-C68R-7WG9-P7V2",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72866"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-C68R-7WG9-P7V2",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72866"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.8,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Classification | CWE | CVSS Score | Severity | Type | |-----|-----------|----------|------| | CWE-862 | 8.6 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H) | HIGH | Missing Authorization | ## 1. Description ### Summary Dokploy's WebSocket terminal handler uses `serverId=local` as a special value\u2026",
+          "title": "WebSocket Terminal Auth Bypass"
+        },
+        {
+          "affected": "< 0.29.8",
+          "aliases": [
+            "GHSA-8r5w-vqjr-8c44"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.29.8"
+          ],
+          "fixed_in": "0.29.8",
+          "id": "CVE-2026-72865",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8R5W-VQJR-8C44",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72865"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-8R5W-VQJR-8C44",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72865"
+            ],
+            "text": "Upgrade to 0.29.8 or later.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "| | | |---|---| | **Affected version** | v0.29.8 (commit `e9a0932b2`) | | **Component** | `@dokploy/server` \u2014 Docker Compose build/deploy | | **Authentication** | Authenticated; `member` with compose write+deploy permission | | **Status** | Confirmed via out-of-band code execution (Burp\u2026",
+          "title": "OS Command Injection via compose `composePath`"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-7r6p-v9gw-pwc8"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72863",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-7R6P-V9GW-PWC8",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72863"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-7R6P-V9GW-PWC8",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72863"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy's WebSocket handlers (in-app terminals and log streamers) authenticate the session but never authorize it. They establish who the user is via `validateRequest()` and then proceed without consulting the role/permission model that every tRPC procedure enforces. Any authenticated\u2026",
+          "title": "Missing authorization in WebSocket handlers allows a low-privilege member to gain root on the Docker host"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-6jrh-8qmg-jj3p"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72862",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-6JRH-8QMG-JJ3P",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72862"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-6JRH-8QMG-JJ3P",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72862"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Six Dokploy database service deployment functions pass user-controlled `dockerImage` fields unquoted into `docker pull ${dockerImage}` shell commands on the remote-server code path. The local (non-remote) code path for each service uses the Docker Engine API via Dockerode and is safe.\u2026",
+          "title": "OS Command Injection via dockerImage field in 6 database service deployment functions \u2192 HOST RCE"
+        },
+        {
+          "affected": "< 0.29.8",
+          "aliases": [
+            "GHSA-6693-xv3f-69px"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.29.8"
+          ],
+          "fixed_in": "0.29.8",
+          "id": "CVE-2026-72740",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-6693-XV3F-69PX",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72740"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-6693-XV3F-69PX",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72740"
+            ],
+            "text": "Upgrade to 0.29.8 or later.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "| | | |---|---| | **Affected version** | v0.29.8 (commit `e9a0932b2`) | | **Component** | `@dokploy/server` \u2014 Custom Git source (SSH variant) | | **Authentication** | Authenticated; `member` with service deploy permission | | **Status** | Confirmed via out-of-band code execution (Burp Collaborator)\u2026",
+          "title": "OS Command Injection via SSH-form `customGitUrl` domain in `ssh-keyscan`"
+        },
+        {
+          "affected": "0.29.6",
+          "aliases": [
+            "GHSA-5xv2-7f8w-9j5c"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72739",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-5XV2-7F8W-9J5C",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72739"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-5XV2-7F8W-9J5C",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72739"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 6.5,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## 1. Description ### Summary (One-liner) Compose deployment passes user-controlled service names and configuration through shell string interpolation, enabling command injection via crafted compose definitions. ### Root Cause - File: `apps/dokploy/server/api/routers/compose.ts:557-558` - Function:\u2026",
+          "title": "Command Injection via Compose Shell Execution"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-5vjv-73wr-rf79"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72738",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-5VJV-73WR-RF79",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72738"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-5VJV-73WR-RF79",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72738"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The `backup.listBackupFiles` tRPC endpoint accepts a `search` parameter that is interpolated unsanitized into a shell command executed via `child_process.exec()`. An authenticated user with `backup:read` permission can inject shell metacharacters to achieve remote code execution on the\u2026",
+          "title": "Authenticated RCE via Command Injection in backup.listBackupFiles search Parameter"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-56qv-89fq-3h2q"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72737",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-56QV-89FQ-3H2Q",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72737"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-56QV-89FQ-3H2Q",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72737"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.6,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary `backup.create`, `backup.update`, and `restoreBackupWithLogs` accept a client-supplied `destinationId` and use it **without verifying the destination belongs to the caller's active organization**. A member who can manage backups for one of their own database/compose services can\u2026",
+          "title": "Cross-organization IDOR in Dokploy backup destinations exposes another tenant's S3 credentials and backups"
+        },
+        {
+          "affected": "<= 0.29.8",
+          "aliases": [
+            "GHSA-4mfc-grxw-6858"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72736",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-4MFC-GRXW-6858",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72736"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-4MFC-GRXW-6858",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72736"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy passes user-controlled values directly into shell commands via unquoted template literal interpolation in two distinct management endpoints: registry credential testing and Docker Swarm cluster management. Both endpoints have a safe local code path (using `execFileAsync` or the\u2026",
+          "title": "OS Command Injection in registry credential testing and Swarm cluster management \u2192 HOST RCE"
+        },
+        {
+          "affected": "<= 0.29.5",
+          "aliases": [
+            "GHSA-478p-cx3j-hghc"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72735",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-478P-CX3J-HGHC",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72735"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-478P-CX3J-HGHC",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72735"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The fix for GHSA-p787 (command injection in Traefik config update) was incomplete. The `writeConfigRemote()` function was patched to use base64 encoding, but the sibling function `writeTraefikConfigRemote()` still uses the original vulnerable pattern: it serializes user-controlled\u2026",
+          "title": "Fix bypass for GHSA-p787: Command injection in writeTraefikConfigRemote via shell interpolation of unescaped YAML in SSH remote execution"
+        },
+        {
+          "affected": ">= 0.28.7, <= 0.29.8",
+          "aliases": [
+            "GHSA-3rpx-c3j9-q99x"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-72734",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-3RPX-C3J9-Q99X",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72734"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-3RPX-C3J9-Q99X",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72734"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.4,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The `server.remove` tRPC mutation accepts a caller-supplied `serverId` and deletes the corresponding server record (and related deployment rows) without verifying that the server belongs to the session's `activeOrganizationId`. An authenticated user whose active organization is\u2026",
+          "title": "Cross-organization authorization bypass in server.remove allows deletion of another organization's server registration"
+        },
+        {
+          "affected": "< 0.29.8",
+          "aliases": [
+            "GHSA-2xjq-p4xx-5x2p"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.29.8"
+          ],
+          "fixed_in": "0.29.8",
+          "id": "CVE-2026-72733",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-07-21",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2XJQ-P4XX-5X2P",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-72733"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-2XJQ-P4XX-5X2P",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-72733"
+            ],
+            "text": "Upgrade to 0.29.8 or later.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "| | | |---|---| | **Affected version** | v0.29.8 (commit `e9a0932b2`) | | **Component** | `@dokploy/server` \u2014 database restore command builder | | **Authentication** | Authenticated; `member` with service backup-restore permission | | **Status** | Confirmed via out-of-band code execution (Burp\u2026",
+          "title": "OS Command Injection via `databaseName` / `backupFile` in database restore"
+        },
+        {
+          "affected": "<= 0.29.1",
+          "aliases": [
+            "GHSA-9m66-74x3-5mwr"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45663",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-9M66-74X3-5MWR",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45663"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-9M66-74X3-5MWR",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45663"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Description: A command injection vulnerability exists in the Docker file upload functionality. When an authenticated user uploads a file to a container, the destinationPath parameter is not properly sanitized and is directly interpolated into a shell command string. By including shell\u2026",
+          "title": "Remote Code Execution via destinationPath in Container File Upload"
+        },
+        {
+          "affected": "<= 0.0.0",
+          "aliases": [
+            "GHSA-827c-7x62-29jq"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45662",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-827C-7X62-29JQ",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45662"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-827C-7X62-29JQ",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45662"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.8,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary The `deleteRegistry` function in Dokploy (`packages/server/src/services/registry.ts`) executes `docker logout ${response.registryUrl}` without shell escaping. In the same file, the `docker login` command correctly uses `shEscape()` to prevent command injection. This inconsistency\u2026",
+          "title": "Command Injection via incomplete shell escaping in docker logout (registry deletion)"
+        },
+        {
+          "affected": "0.26.5",
+          "aliases": [
+            "GHSA-66v7-g3fh-47h3"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45661",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-66V7-G3FH-47H3",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45661"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-66V7-G3FH-47H3",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45661"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "**Executive Summary** A critical path traversal vulnerability exists in Dokploy v0.26.5 that allows authenticated users to write arbitrary files to the filesystem during application deployment. When combined with Dokploy's remote server deployment feature, this vulnerability enables: - Arbitrary\u2026",
+          "title": "Remote Code Execution through Path Traversal"
+        },
+        {
+          "affected": "v0.26.6",
+          "aliases": [
+            "GHSA-wmqj-wr9q-327p"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45633",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-WMQJ-WR9Q-327P",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45633"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-WMQJ-WR9Q-327P",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45633"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "# Command Injection in /docker-container-logs Endpoint ## Summary Dokploy v0.26.6 contains a command injection vulnerability in the `/docker-container-logs` WebSocket endpoint. The `tail` and `since` parameters are not validated and are directly concatenated into shell commands, allowing\u2026",
+          "title": "Command Injection in /docker-container-logs Endpoint"
+        },
+        {
+          "affected": "<= v0.26.7",
+          "aliases": [
+            "GHSA-7wmr-57mg-h5q6"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45632",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-7WMR-57MG-H5Q6",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45632"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-7WMR-57MG-H5Q6",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45632"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The `schedule` router does not enforce organization/role checks. As a result, **any authenticated user** can create, update, run, or delete schedules belonging to other organizations if they know the `scheduleId`/`serverId`. Schedule types `server` and `dokploy-server` write and execute\u2026",
+          "title": "Schedule Authorization Bypass Enables Host/Server Command Execution"
+        },
+        {
+          "affected": ">= 0.27.0, <= 0.28.8",
+          "aliases": [
+            "GHSA-w3gm-rc4p-9rhj"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45631",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-W3GM-RC4P-9RHJ",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45631"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-W3GM-RC4P-9RHJ",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45631"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 10.0,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Hardcoded `BETTER_AUTH_SECRET` fallback (`\"better-auth-secret-123456789\"`) lets an unauthenticated attacker forge email verification JWTs, trigger auto-sign-in as admin, and execute commands on the host via the built-in SSH terminal. ## Details\u2026",
+          "title": "Pre-Auth Admin Takeover via Hardcoded Authentication Secret "
+        },
+        {
+          "affected": "\u2264 v0.28.8",
+          "aliases": [
+            "GHSA-p787-6gqg-cvp5"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45630",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-P787-6GQG-CVP5",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45630"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-P787-6GQG-CVP5",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45630"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Authenticated OS command injection in the `application.updateTraefikConfig` tRPC endpoint allows admin/owner users to execute arbitrary system commands on remote servers via unsanitized `echo` shell interpolation. ### Details **Affected files**: -\u2026",
+          "title": "Authenticated Remote Code Execution via Command Injection in updateTraefikConfig Echo Statement"
+        },
+        {
+          "affected": "\u2264 v0.28.8",
+          "aliases": [
+            "GHSA-r73h-qr3p-hf7f"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45629",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-R73H-QR3P-HF7F",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45629"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-R73H-QR3P-HF7F",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45629"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Authenticated OS command injection in the `/listen-deployment` WebSocket endpoint allows any organization member to execute arbitrary system commands on remote servers managed by Dokploy, leading to full server compromise. ## Details **Affected file**:\u2026",
+          "title": "Authenticated Remote Code Execution via Command Injection in /listen-deployment WebSocket Endpoint"
+        },
+        {
+          "affected": "v0.29.2",
+          "aliases": [
+            "GHSA-3frc-cfh9-ch2c"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-45628",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-3FRC-CFH9-CH2C",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-45628"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-3FRC-CFH9-CH2C",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-45628"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.6,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy constructs shell commands using JavaScript template literals and executes them via `child_process.exec()` (which runs through `/bin/sh -c`). User-supplied branch names, repository URLs, and Docker credentials are interpolated directly into these commands **without escaping**.\u2026",
+          "title": "Command Injection via Unescaped Branch Fields in Deployment Pipeline"
+        },
+        {
+          "affected": "<= 0.19.0",
+          "aliases": [
+            "GHSA-f8wj-5c4w-frhg"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-43917",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-F8WJ-5C4W-FRHG",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-43917"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-F8WJ-5C4W-FRHG",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-43917"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Multiple tRPC endpoints in Dokploy accept resource IDs but fail to verify that the resource belongs to the caller's active organization. While adjacent endpoints in the same router correctly check `ctx.session.activeOrganizationId`, these endpoints skip the check entirely, allowing any\u2026",
+          "title": "Cross-Organization IDOR: Multiple tRPC endpoints missing activeOrganizationId validation"
+        },
+        {
+          "affected": "<= v0.26.6",
+          "aliases": [
+            "GHSA-fcgq-jjfg-hrhj"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-27130",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-05-11",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FCGQ-JJFG-HRHJ",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-27130"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-FCGQ-JJFG-HRHJ",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-27130"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Dokploy is vulnerable to OS command injection through the `appName` parameter. User-controlled application names are passed through inadequate sanitization (`cleanAppName` function only replaces spaces and converts to lowercase) before being interpolated directly into shell commands\u2026",
+          "title": "Command Injection in Dokploy Service Operations"
+        },
+        {
+          "affected": "v0.26.5 <",
+          "aliases": [
+            "GHSA-vx6x-6559-x35r"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "v0.26.6"
+          ],
+          "fixed_in": "v0.26.6",
+          "id": "CVE-2026-24841",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-01-27",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-VX6X-6559-X35R",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-24841"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-VX6X-6559-X35R",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-24841"
+            ],
+            "text": "Upgrade to v0.26.6 or later.",
+            "workaround": null
+          },
+          "score": 9.9,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary A critical command injection vulnerability exists in Dokploy's WebSocket endpoint `/docker-container-terminal`. The `containerId` and `activeWay` parameters are directly interpolated into shell commands without sanitization, allowing authenticated attackers to execute arbitrary commands\u2026",
+          "title": "Authenticated Remote Code Execution via Command Injection in Docker Container Terminal WebSocket Endpoint"
+        },
+        {
+          "affected": "<= 0.26.3",
+          "aliases": [
+            "GHSA-c94j-8wgf-2q9q"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-24839",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.31.8",
+          "published": "2026-01-27",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-C94J-8WGF-2Q9Q",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-24839"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-C94J-8WGF-2Q9Q",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-24839"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 4.7,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary The Dokploy web interface is vulnerable to Clickjacking attacks due to missing frame-busting headers. This allows attackers to embed Dokploy pages in malicious iframes and trick authenticated users into performing unintended actions. ### Details The web server does not set\u2026",
+          "title": "Clickjacking vulnerability - Missing X-Frame-Options and CSP frame-ancestors headers"
+        },
         {
           "affected": "< 0.30.0",
           "aliases": [],
@@ -27706,15 +29619,53 @@
         }
       ],
       "latest_release": "0.31.8",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Dokploy",
-      "open_count": 45,
+      "open_count": 5,
       "repo": "dokploy/dokploy"
     },
     "dolibarr": {
       "app_reference": "dolibarr",
       "archived": [
+        {
+          "affected": "<= 22.0.4",
+          "aliases": [
+            "GHSA-2mfj-r695-5h9r"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-34036",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "24.0.4",
+          "published": "2026-03-25",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2MFJ-R695-5H9R",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-34036"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-2MFJ-R695-5H9R",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-34036"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 6.5,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "# Authenticated Local File Inclusion (LFI) via selectobject.php leading to sensitive data disclosure ## Target Dolibarr Core (Tested on version 22.0.4) ## Summary I have discovered a Local File Inclusion (LFI) vulnerability in the core AJAX endpoint `/core/ajax/selectobject.php`. By manipulating\u2026",
+          "title": "Authenticated Local File Inclusion (LFI) via selectobject.php leading to sensitive data disclosure"
+        },
         {
           "affected": ">= 11.0.0, < 24.0.0",
           "aliases": [],
@@ -27976,10 +29927,10 @@
         }
       ],
       "latest_release": "24.0.4",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Dolibarr",
-      "open_count": 4,
+      "open_count": 3,
       "repo": "dolibarr/dolibarr"
     },
     "donetick": {
@@ -28134,7 +30085,7 @@
         }
       ],
       "latest_release": "0.1.91",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Donetick",
       "open_count": 1,
@@ -28334,7 +30285,7 @@
         }
       ],
       "latest_release": "11.6.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Dozzle",
       "open_count": 10,
@@ -28957,8 +30908,8 @@
           "title": "Prototype pollution in GraphML (mxGraphMlCodec)"
         }
       ],
-      "latest_release": "32.8.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release": "32.8.2",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "draw.io",
       "open_count": 1,
@@ -29403,7 +31354,7 @@
         }
       ],
       "latest_release": "1.6.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Easy!Appointments",
       "open_count": 13,
@@ -30126,7 +32077,7 @@
         }
       ],
       "latest_release": "6.0.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Ech0",
       "open_count": 1,
@@ -30183,6 +32134,44 @@
     "emoncms": {
       "app_reference": "emoncms",
       "archived": [
+        {
+          "affected": "<11.16.8; <2.5.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.5.0",
+            "11.16.8"
+          ],
+          "fixed_in": "11.16.8",
+          "id": "GHSA-q562-259w-g5xf",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "12.2.1",
+          "published": "2026-08-22",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-Q562-259W-G5XF",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-Q562-259W-G5XF"
+            ],
+            "text": "Upgrade to 11.16.8 or later. Also fixed in 2.5.0.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Impact A privilege escalation vulnerability in the API helper pages of the schedule, process and device modules allowed the holder of an account's read API key to obtain that account's write API key. With the write key an attacker could modify or delete feed data. It also permitted changing the\u2026",
+          "title": "Read-only API key can be escalated to a write API key via module API helper pages"
+        },
         {
           "affected": "<11.16.8",
           "aliases": [],
@@ -30258,7 +32247,7 @@
         }
       ],
       "latest_release": "12.2.1",
-      "latest_release_checked": "2026-12-02",
+      "latest_release_checked": "2026-12-06",
       "max_severity": null,
       "name": "Emoncms",
       "open_count": 0,
@@ -30764,6 +32753,561 @@
       "app_reference": "erugo",
       "archived": [
         {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-v5g6-6267-8w74",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-V5G6-6267-8W74",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-V5G6-6267-8W74"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 3.5,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary AppBrandingController::uploadFavicon() (admin-only route) accepts an .svg file validated only by extension/MIME allowlist - it never inspects the SVG's content for embedded <script> or event-handler payloads, unlike uploadBackground() in the same file which does a magic-byte check and\u2026",
+          "title": "Stored XSS via admin-uploaded favicon SVG served inline with no sanitization"
+        },
+        {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-q2h5-3mgc-5cvj",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-Q2H5-3MGC-5CVJ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-Q2H5-3MGC-5CVJ"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 7.2,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Erugo allows admin users to customize email templates through the admin panel. The template engine (Twig) runs without a sandbox, and the customized templates are saved to a directory that takes priority over the bundled ones. This means an admin can inject arbitrary Twig code that gets\u2026",
+          "title": "Authenticated Remote Code Execution via Server-Side Template Injection in Email Templates"
+        },
+        {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-q253-4h8p-j829",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-Q253-4H8P-J829",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-Q253-4H8P-J829"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 7.4,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Erugo 0.4.0 fixes several account, token and upload problems found in a code review after earlier reports. The most serious is item 1: with `trust_email` turned on for an SSO provider, someone could sign in to another user's account. ### Problems fixed 1. **SSO email trust.** With\u2026",
+          "title": "Account, token and upload fixes in Erugo 0.4.0, including SSO account takeover with trust_email"
+        },
+        {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-mm63-42rw-4x83",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-MM63-42RW-4X83",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-MM63-42RW-4X83"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 5.4,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "**Summary:** Any logged-in user can change their own email address to any address that isn't taken yet, without entering their password and without confirming the new address. Two features trust the account's email address as proof of identity, so this lets a user take over another person's\u2026",
+          "title": "Email change without verification allows taking over reverse-share invites and (with trust_email) SSO pre-hijacking"
+        },
+        {
+          "affected": "<= 0.2.15",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.2.16"
+          ],
+          "fixed_in": "0.2.16",
+          "id": "GHSA-mc89-m476-2cgx",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-MC89-M476-2CGX",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-MC89-M476-2CGX"
+            ],
+            "text": "Upgrade to 0.2.16 or later.",
+            "workaround": null
+          },
+          "score": 6.5,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Summary The settings read endpoints are gated on authentication only, while the sibling write endpoints require admin. There is no key allowlist and no redaction, so any authenticated caller can read the whole system.smtp group, including the outgoing mail password in cleartext. The\u2026",
+          "title": "Any authenticated user, including reverse-share guests, can read all system settings and disclose the SMTP password"
+        },
+        {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-jh93-hhr3-g6wx",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-JH93-HHR3-G6WX",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-JH93-HHR3-G6WX"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 5.9,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Hi Erugo team, An unauthenticated attacker can enumerate share tokens and download other users' shared files, because the default share token is low-entropy and the public share routes have no rate limiting. I verified this against source and reproduced it end to end on an isolated local lab, never\u2026",
+          "title": "Unauthenticated share enumeration: low-entropy mt_rand share tokens plus no rate limiting expose other users' files"
+        },
+        {
+          "affected": "<= 0.3.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.3.2"
+          ],
+          "fixed_in": "0.3.2",
+          "id": "GHSA-gx8v-g36q-3pvc",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-GX8V-G36Q-3PVC",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-GX8V-G36Q-3PVC"
+            ],
+            "text": "Upgrade to 0.3.2 or later.",
+            "workaround": null
+          },
+          "score": 3.7,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary The public endpoint GET /api/shares/{long_id} (SharesController::read()) returns full share metadata -- file names, folder paths, sizes, MIME types, file count, share name/description, and sender name -- for a public, password-protected share, without requiring the share's password. The\u2026",
+          "title": "Password-protected public share metadata disclosure via GET /api/shares/{long_id}"
+        },
+        {
+          "affected": "<= 0.2.16",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.3.0"
+          ],
+          "fixed_in": "0.3.0",
+          "id": "GHSA-fmhm-j889-pcxf",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FMHM-J889-PCXF",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-FMHM-J889-PCXF"
+            ],
+            "text": "Upgrade to 0.3.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "`/api/tusd-hooks` (`app/Http/Controllers/TusdHooksController.php`) authorizes callers purely by checking whether `$request->ip()` starts with `172.`, `10.`, `192.168.`, `127.0.0.1`, or `::1`. tusd always runs in the same container as PHP/Caddy and calls this endpoint over loopback only (confirmed\u2026",
+          "title": "tusd webhook authentication relies on a source-IP allowlist bypassable in Erugo's own documented deployment pattern"
+        },
+        {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-9j35-4h6q-qc8g",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-9J35-4H6Q-QC8G",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-9J35-4H6Q-QC8G"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 3.1,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Erugo v0.2.15 contains a race condition in the initial first-user setup flow. The public `POST /api/setup` endpoint is protected by `NoUsersMiddleware`, which checks whether any users exist using `User::count()`. If the count is zero, the request proceeds to\u2026",
+          "title": "Unauthenticated Setup Race Allows Creation of Multiple Administrator Accounts"
+        },
+        {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-6qfx-5v2h-j35j",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-6QFX-5V2H-J35J",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-6QFX-5V2H-J35J"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 5.9,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "**Summary:** Share passwords can be guessed without any limit. The public share endpoints check the password on every request but have no rate limit, so an attacker with the share link can try passwords as fast as the server answers. **Affected:** 0.3.2 (current `main`, 65d6c3d). Endpoints that\u2026",
+          "title": "No rate limit on share password checks (share passwords can be brute-forced)"
+        },
+        {
+          "affected": "<= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-65wv-3r93-4v36",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-65WV-3R93-4V36",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-65WV-3R93-4V36"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 6.8,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary `UsersController::updateMe()` lets an authenticated user change the account's `email` without providing the current password. `current_password` is only required together with `password` (`required_with:password`). Because the email address is both the login identifier and the\u2026",
+          "title": "Account email can be changed without re-authentication (PUT /api/users/me), enabling account takeover from a stolen session"
+        },
+        {
+          "affected": ">= 0.2.0, <= 0.2.15",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.2.16"
+          ],
+          "fixed_in": "0.2.16",
+          "id": "GHSA-64hq-pv86-x9vj",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-64HQ-PV86-X9VJ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-64HQ-PV86-X9VJ"
+            ],
+            "text": "Upgrade to 0.2.16 or later.",
+            "workaround": null
+          },
+          "score": 4.8,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Email verification can be bypassed during new account registration. When a new user creates an account, the application asks for an email verification code that is sent by email. However, the user can bypass this verification step by going back one page and then logging in again with\u2026",
+          "title": "Email verification can be bypassed during new account registration"
+        },
+        {
+          "affected": "<= 0.2.15",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.2.16"
+          ],
+          "fixed_in": "0.2.16",
+          "id": "GHSA-434j-p38g-m742",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-434J-P38G-M742",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-434J-P38G-M742"
+            ],
+            "text": "Upgrade to 0.2.16 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Erugo run with PHP 8.3.14. ### Details https://www.php.net/index.php#2026-10-21-5 PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35 fix two critical vulnerabilities ### Proof of concept https://github.com/eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC On October 20, details of two pre-auth\u2026",
+          "title": "PHP - CVE-2026-109618 and CVE-2026-109619"
+        },
+        {
+          "affected": ">= 0.2.0, <= 0.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.0"
+          ],
+          "fixed_in": "0.4.0",
+          "id": "GHSA-3p4c-g7p4-prfr",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-3P4C-G7P4-PRFR",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-3P4C-G7P4-PRFR"
+            ],
+            "text": "Upgrade to 0.4.0 or later.",
+            "workaround": null
+          },
+          "score": 3.7,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary SelfRegistrationController::register() creates a new user account and locks the email address (via the unique:users,email validation rule) before the email is verified - the account is just marked inactive pending a 6-digit code. Critically, during registration, before any verification,\u2026",
+          "title": "Unverified email registration allows hijacking pending reverse-share invites (email squatting)"
+        },
+        {
+          "affected": "<= 0.2.16",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.3.0"
+          ],
+          "fixed_in": "0.3.0",
+          "id": "GHSA-2gqx-fhp4-7vph",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.0",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2GQX-FHP4-7VPH",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-2GQX-FHP4-7VPH"
+            ],
+            "text": "Upgrade to 0.3.0 or later.",
+            "workaround": null
+          },
+          "score": 3.7,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary During an authorized security assessment of a locally deployed Erugo instance, I identified three related issues affecting the authentication endpoints: 1. The unauthenticated password-reset endpoint accepted repeated requests without an observable rate-limit response. 2. Login attempts\u2026",
+          "title": "Authentication endpoint weaknesses: repeated password-reset requests, invalid-login HTTP 500, and potentially missing login throttling"
+        },
+        {
           "affected": "< 0.3.0",
           "aliases": [
             "GHSA-FMHM-J889-PCXF"
@@ -30951,7 +33495,7 @@
         }
       ],
       "latest_release": "0.4.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Erugo",
       "open_count": 1,
@@ -31251,6 +33795,154 @@
     "espocrm": {
       "app_reference": "espocrm",
       "archived": [
+        {
+          "affected": ">= 9.3.0 <= 10.0.11",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "10.0.12"
+          ],
+          "fixed_in": "10.0.12",
+          "id": "GHSA-qj87-75fr-jxvq",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "10.1.5",
+          "published": "2026-12-05",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QJ87-75FR-JXVQ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-QJ87-75FR-JXVQ"
+            ],
+            "text": "Upgrade to 10.0.12 or later.",
+            "workaround": null
+          },
+          "score": 7.5,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An unauthenticated denial-of-service (DoS) vulnerability exists in the opt-in username failed-attempts limitation mechanism due to a sleep calculation bug that can block PHP-FPM workers for long periods instead of intended 2 seconds. Preconditions: Exploitation requires\u2026",
+          "title": "Auth delay DoS in opt-in username failed attempts limitation mechanism"
+        },
+        {
+          "affected": "<= 10.0.11",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "10.0.12"
+          ],
+          "fixed_in": "10.0.12",
+          "id": "GHSA-fhrf-3j8m-h2r4",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "10.1.5",
+          "published": "2026-12-05",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FHRF-3J8M-H2R4",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-FHRF-3J8M-H2R4"
+            ],
+            "text": "Upgrade to 10.0.12 or later.",
+            "workaround": null
+          },
+          "score": 4.3,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary EspoCRM Roles support field-level read restrictions (e.g. `Account.emailAddress` set to \"No Access\" while the Account record stays readable). Several hand-built \"get email address list\" helpers bypass the normal `prepareEntityForOutput` field filter and must enforce the restriction\u2026",
+          "title": "Field-level ACL bypass in Opportunity `emailAddressList`: leaks a restricted `Account.emailAddress`"
+        },
+        {
+          "affected": "<= 10.0.11",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "10.0.12"
+          ],
+          "fixed_in": "10.0.12",
+          "id": "GHSA-7f5r-rc5h-9958",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "10.1.5",
+          "published": "2026-12-05",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-7F5R-RC5H-9958",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-7F5R-RC5H-9958"
+            ],
+            "text": "Upgrade to 10.0.12 or later.",
+            "workaround": null
+          },
+          "score": 4.3,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Note As EspoCRM does not use JSON files to store any sensitive data, the impact in low. ### Summary Any authenticated user, including the lowest-privilege regular role, can set their own language preference to a traversal string. On the next `GET /api/v1/I18n`, the server walks out of the\u2026",
+          "title": "Path traversal via language preference value allows authenticated user to read arbitrary JSON files"
+        },
+        {
+          "affected": "<= 10.0.11",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "10.0.12"
+          ],
+          "fixed_in": "10.0.12",
+          "id": "GHSA-4f38-rp92-vw4c",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "10.1.5",
+          "published": "2026-12-05",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-4F38-RP92-VW4C",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-4F38-RP92-VW4C"
+            ],
+            "text": "Upgrade to 10.0.12 or later.",
+            "workaround": null
+          },
+          "score": 4.3,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary An authenticated user who has access to an attachment field can make the server download an image from a URL with no size or time limit. The attachment size limit is only checked after the whole response is in memory. A large or slow response can use up PHP memory and workers, and\u2026",
+          "title": "Authenticated resource exhaustion through unbounded remote image download"
+        },
         {
           "affected": "<= 10.0.8; <= 9.3.10",
           "aliases": [],
@@ -32922,7 +35614,7 @@
         }
       ],
       "latest_release": "10.1.5",
-      "latest_release_checked": "2026-12-02",
+      "latest_release_checked": "2026-12-06",
       "max_severity": null,
       "name": "EspoCRM",
       "open_count": 0,
@@ -34148,11 +36840,60 @@
         }
       ],
       "latest_release": "0.320.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "evcc",
       "open_count": 1,
       "repo": "evcc-io/evcc"
+    },
+    "event-schedule": {
+      "app_reference": "event-schedule",
+      "archived": [
+        {
+          "affected": "<= 1.0.0",
+          "aliases": [
+            "GHSA-664j-55hw-p8fm"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-55190",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.0.154",
+          "published": "2026-06-17",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-664J-55HW-P8FM",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-55190"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-664J-55HW-P8FM",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-55190"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 6.5,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary `App\\Utils\\UrlUtils::isUrlSafe()` is the SSRF guard applied to user-supplied import URLs. It can be bypassed two ways, both reaching internal/localhost services when the URL is later fetched by `ImportCuratorEvents` (`Http::get($url)` then the response body is parsed and imported as\u2026",
+          "title": "SSRF: isUrlSafe() bypassable via bracketed IPv6 literals (parse_url keeps the brackets so the IPv6 guard never matches) and a v4-only-resolver fail-open; reaches internal/localhost services on event import"
+        }
+      ],
+      "latest_release": "1.0.154",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": null,
+      "name": "Event Schedule",
+      "open_count": 0,
+      "repo": "eventschedule/eventschedule"
     },
     "evershop": {
       "app_reference": "evershop",
@@ -34239,7 +36980,7 @@
         }
       ],
       "latest_release": "2.4.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "EverShop",
       "open_count": 1,
@@ -34670,7 +37411,7 @@
         }
       ],
       "latest_release": "1.1.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "LOW",
       "name": "Fail2Ban",
       "open_count": 3,
@@ -34802,7 +37543,7 @@
         }
       ],
       "latest_release": "2.8.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Ferron",
       "open_count": 5,
@@ -34811,6 +37552,46 @@
     "fider": {
       "app_reference": "fider",
       "archived": [
+        {
+          "affected": "< 0.36.0",
+          "aliases": [
+            "GHSA-vxjw-gv4f-vq58"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.36.0"
+          ],
+          "fixed_in": "0.36.0",
+          "id": "CVE-2026-65840",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.42.0",
+          "published": "2026-07-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-VXJW-GV4F-VQ58",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-65840"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-VXJW-GV4F-VQ58",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-65840"
+            ],
+            "text": "Upgrade to 0.36.0 or later.",
+            "workaround": null
+          },
+          "score": 9.6,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary In multi-tenant mode (`HOST_MODE=multi`), an attacker can use an email verification key issued by Tenant A to authenticate as the same email address on Tenant B. This completely bypasses tenant isolation and allows unauthorized account takeover across tenants. **Single-host deployments\u2026",
+          "title": "Cross-Tenant Authentication Bypass via Missing tenant_id Filter in getVerificationByKey"
+        },
         {
           "affected": "< 0.36.0",
           "aliases": [
@@ -35490,7 +38271,7 @@
         }
       ],
       "latest_release": "0.42.0",
-      "latest_release_checked": "2026-12-03",
+      "latest_release_checked": "2026-12-06",
       "max_severity": null,
       "name": "Fider",
       "open_count": 0,
@@ -36620,7 +39401,7 @@
         }
       ],
       "latest_release": "2.1.0-stable",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "FileBrowser Quantum",
       "open_count": 24,
@@ -36822,7 +39603,7 @@
         }
       ],
       "latest_release": "7.16.9",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "FileGator",
       "open_count": 1,
@@ -40502,7 +43283,7 @@
       "latest_release_error": "no_version_tag",
       "max_severity": "HIGH",
       "name": "Frames",
-      "open_count": 8,
+      "open_count": 24,
       "repo": "eleven-am/frames"
     },
     "frappe-erpnext": {
@@ -40626,7 +43407,7 @@
         }
       ],
       "latest_release": "14.92.15",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "ERPNext",
       "open_count": 153,
@@ -40635,6 +43416,43 @@
     "freescout": {
       "app_reference": "freescout",
       "archived": [
+        {
+          "affected": "<1.8.254",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "1.8.254"
+          ],
+          "fixed_in": "1.8.254",
+          "id": "GHSA-8967-5fxm-qh84",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.8.254",
+          "published": "2026-12-05",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8967-5FXM-QH84",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-8967-5FXM-QH84"
+            ],
+            "text": "Upgrade to 1.8.254 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "REPORTED BY :- Gadi Sundar Dayakar Singh ### Summary An authenticated non-admin support agent can bypass the **Customer Visibility** setting (`APP_LIMIT_USER_CUSTOMER_VISIBILITY=true`, UI: *Manage \u00bb Settings \u00bb Customer Visibility \u2192 \"Only customers from accessible mailboxes\"*) by supplying a\u2026",
+          "title": "Customer Visibility bypass via email normalization mismatch (cross-mailbox customer email hijack)"
+        },
         {
           "affected": "< 1.8.254",
           "aliases": [
@@ -46000,7 +48818,7 @@
         }
       ],
       "latest_release": "1.8.254",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": null,
       "name": "FreeScout",
       "open_count": 0,
@@ -48636,8 +51454,8 @@
           "title": "Arbitrary File Read via Export Thumbnail \"image_path\" parameter"
         }
       ],
-      "latest_release": "0.18.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release": "0.18.4",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Frigate",
       "open_count": 7,
@@ -48718,11 +51536,59 @@
         }
       ],
       "latest_release": "1.3.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Fusion",
       "open_count": 1,
       "repo": "0x2e/fusion"
+    },
+    "gharmonize": {
+      "app_reference": "gharmonize",
+      "archived": [
+        {
+          "affected": ">= 1.0.4, < 1.4.3",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "1.4.3"
+          ],
+          "fixed_in": "1.4.3",
+          "id": "GHSA-2492-98w3-qx9x",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.2.0",
+          "published": "2026-10-10",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2492-98W3-QX9X",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-2492-98W3-QX9X"
+            ],
+            "text": "Upgrade to 1.4.3 or later.",
+            "workaround": null
+          },
+          "score": 7.5,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The local-file conversion API was missing an administrator authorization check. A user who knew or guessed a media file's relative path could submit it directly as `localPath` to `POST /api/jobs`, bypassing the administrator checks on local-file browsing and probing. The resulting\u2026",
+          "title": "Missing administrator authorization on server-local media conversion"
+        }
+      ],
+      "latest_release": "2.2.0",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": null,
+      "name": "Gharmonize",
+      "open_count": 0,
+      "repo": "g-grbz/gharmonize"
     },
     "ghost": {
       "app_reference": "ghost",
@@ -49411,7 +52277,7 @@
       "repo": "akashrajpurohit/git-sync"
     }
   },
-  "generated_at": "2026-12-06T10:40:02Z",
+  "generated_at": "2026-12-07T11:52:35Z",
   "part": 2,
   "removed_apps": {},
   "schema_version": 1

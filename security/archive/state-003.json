@@ -4,6 +4,46 @@
       "app_reference": "gitea",
       "archived": [
         {
+          "affected": ">=1.17, <1.27.1",
+          "aliases": [
+            "GHSA-rcr6-4jqh-j84m"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-03",
+          "fixed_branches": [
+            "1.27.1"
+          ],
+          "fixed_in": "1.27.1",
+          "id": "CVE-2026-60004",
+          "kev": true,
+          "last_seen": "2026-12-06",
+          "latest_release": "28.4.0",
+          "published": "2026-08-25",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-RCR6-4JQH-J84M",
+            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-60004"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-60004",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+              "https://github.com/advisories/GHSA-RCR6-4JQH-J84M"
+            ],
+            "text": "Upgrade to 1.27.1 or later.",
+            "workaround": null
+          },
+          "score": 9.8,
+          "severity": "CRITICAL",
+          "source": "kev",
+          "status": "archived",
+          "summary": "Added to CISA KEV 2026-08-25: Gitea Code Injection Vulnerability",
+          "title": "Gitea Code Injection Vulnerability"
+        },
+        {
           "affected": "<= 1.23.7",
           "aliases": [],
           "archive_reason": "fixed_in_latest",
@@ -7828,10 +7868,10 @@
         }
       ],
       "latest_release": "28.4.0",
-      "latest_release_checked": "2026-12-05",
-      "max_severity": "UNKNOWN",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": null,
       "name": "Gitea",
-      "open_count": 1,
+      "open_count": 0,
       "repo": "go-gitea/gitea"
     },
     "github-release-monitor": {
@@ -8413,7 +8453,7 @@
         }
       ],
       "latest_release": "0.8.8",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Glance",
       "open_count": 1,
@@ -9457,7 +9497,7 @@
         }
       ],
       "latest_release": "5.0.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Glances",
       "open_count": 6,
@@ -9466,6 +9506,46 @@
     "glpi": {
       "app_reference": "glpi",
       "archived": [
+        {
+          "affected": ">= 9.5.4 & < 10.0.3",
+          "aliases": [
+            "GHSA-c5gx-789q-5pcr"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-03",
+          "fixed_branches": [
+            "10.0.3"
+          ],
+          "fixed_in": "10.0.3",
+          "id": "CVE-2022-35914",
+          "kev": true,
+          "last_seen": "2026-12-06",
+          "latest_release": "12.0.3",
+          "published": "2023-03-07",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-C5GX-789Q-5PCR",
+            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2022-35914"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2022-35914",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+              "https://github.com/advisories/GHSA-C5GX-789Q-5PCR"
+            ],
+            "text": "Upgrade to 10.0.3 or later.",
+            "workaround": null
+          },
+          "score": 9.8,
+          "severity": "CRITICAL",
+          "source": "kev",
+          "status": "archived",
+          "summary": "Added to CISA KEV 2023-03-07: Teclib GLPI Remote Code Execution Vulnerability",
+          "title": "Teclib GLPI Remote Code Execution Vulnerability"
+        },
         {
           "affected": ">= 11.0.0",
           "aliases": [],
@@ -18175,10 +18255,10 @@
         }
       ],
       "latest_release": "12.0.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "LOW",
       "name": "GLPI",
-      "open_count": 2,
+      "open_count": 1,
       "repo": "glpi-project/glpi"
     },
     "gogs": {
@@ -20811,7 +20891,7 @@
         }
       ],
       "latest_release": "0.14.4",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Gogs",
       "open_count": 21,
@@ -21222,11 +21302,244 @@
         }
       ],
       "latest_release": "2.2.4",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "LOW",
       "name": "Gokapi",
       "open_count": 1,
       "repo": "forceu/gokapi"
+    },
+    "gomodel": {
+      "app_reference": "gomodel",
+      "archived": [
+        {
+          "affected": "<= v0.2.7",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "v0.2.8"
+          ],
+          "fixed_in": "v0.2.8",
+          "id": "GHSA-vjv9-wgc6-6mqg",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.2.10",
+          "published": "2026-12-01",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-VJV9-WGC6-6MQG",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-VJV9-WGC6-6MQG"
+            ],
+            "text": "Upgrade to v0.2.8 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary With a master key configured, a managed key that has `dashboard_access` (and no `user_path`) is not allowed to add secret references: `PUT /admin/provider-credentials` with `\"api_keys\":[\"${file:/etc/hostname}\"]` is rejected with `secret_reference_requires_master_key`. The same key can\u2026",
+          "title": "Dashboard-access key can send the host's AWS_BEARER_TOKEN_BEDROCK to an arbitrary URL via a keyless bedrock-mantle provider"
+        },
+        {
+          "affected": "<= v0.1.105",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "v0.1.106"
+          ],
+          "fixed_in": "v0.1.106",
+          "id": "GHSA-mfw5-xr83-7cc5",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.2.10",
+          "published": "2026-12-01",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-MFW5-XR83-7CC5",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-MFW5-XR83-7CC5"
+            ],
+            "text": "Upgrade to v0.1.106 or later.",
+            "workaround": null
+          },
+          "score": 7.6,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary A managed (virtual) API key can be restricted to specific models via its `allowed_models` allowlist (documented as \"Restrict a key to specific models\"). On the HTTP passthrough route (`/p/{provider}/...`) that restriction is enforced ONLY for request bodies that name a model. Any\u2026",
+          "title": "Virtual-key model allowlist not enforced on model-less passthrough requests"
+        },
+        {
+          "affected": "<= v0.2.7",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "v0.2.8"
+          ],
+          "fixed_in": "v0.2.8",
+          "id": "GHSA-8qm9-9x88-mh97",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.2.10",
+          "published": "2026-12-01",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8QM9-9X88-MH97",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-8QM9-9X88-MH97"
+            ],
+            "text": "Upgrade to v0.2.8 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary `NewBufferedSSEStream` closes its upstream from a `context.AfterFunc` goroutine when the request context is cancelled, while its drain goroutine may be inside `upstream.Read`. In production the upstream is a provider stream converter whose `Close` is not synchronised with `Read` and\u2026",
+          "title": "Data race: buffered SSE stream closes the provider stream converter concurrently with Read, releasing pooled buffers that are still in use"
+        },
+        {
+          "affected": "<= v0.2.7",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "v0.2.8"
+          ],
+          "fixed_in": "v0.2.8",
+          "id": "GHSA-6344-qc7c-r975",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.2.10",
+          "published": "2026-12-01",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-6344-QC7C-R975",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-6344-QC7C-R975"
+            ],
+            "text": "Upgrade to v0.2.8 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary In the default configuration, a request that fails authentication is still written to the request log, including every request header, with no size cap. An unauthenticated client can therefore make the gateway store roughly 1.8 MB per request for the 30-day retention period, and\u2026",
+          "title": "Unauthenticated requests are persisted to the request log with uncapped headers (disk exhaustion and log pollution)"
+        },
+        {
+          "affected": "<= v0.1.105",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "v0.1.106"
+          ],
+          "fixed_in": "v0.1.106",
+          "id": "GHSA-4gpx-2qp7-qq7f",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.2.10",
+          "published": "2026-12-01",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-4GPX-2QP7-QQ7F",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-4GPX-2QP7-QQ7F"
+            ],
+            "text": "Upgrade to v0.1.106 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Hi, I run independent, pre-registered verification of AI-built software (Trenyx; the published engagements are at https://trenyx.io/audits.html). I did a static-only read of ENTERPILOT/GoModel at commit 638231ff (never built or ran it), with the attack plan hashed and anchored before I opened a\u2026",
+          "title": "Passthrough routes skip the model allowlist whenever the request body is not JSON; budget checks read persisted spend behind a 5-second flush"
+        },
+        {
+          "affected": ">= v0.1.52, <= v0.1.79",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "v0.1.80"
+          ],
+          "fixed_in": "v0.1.80",
+          "id": "GHSA-2qr4-ww3x-mq4g",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.2.10",
+          "published": "2026-08-30",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2QR4-WW3X-MQ4G",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-2QR4-WW3X-MQ4G"
+            ],
+            "text": "Upgrade to v0.1.80 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "gomodel's documentation names DNS rebinding explicitly and claims a defense against it: \"Streamable HTTP origin checks. Requests carrying an Origin header must match the GoModel host, preventing browser-based DNS rebinding attacks\" (`docs/features/mcp-gateway.mdx:169-170`). That defense does not\u2026",
+          "title": "DNS rebinding bypasses gomodel's own claimed Origin-check defense, exposing the aggregated MCP tool surface with no credential"
+        }
+      ],
+      "latest_release": "0.2.10",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": null,
+      "name": "GoModel",
+      "open_count": 0,
+      "repo": "enterpilot/gomodel"
     },
     "gotenberg": {
       "app_reference": "gotenberg",
@@ -23156,6 +23469,154 @@
       "app_reference": "gotify",
       "archived": [
         {
+          "affected": "<= 3.1.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "3.2.0"
+          ],
+          "fixed_in": "3.2.0",
+          "id": "GHSA-vphv-rfpv-xgrx",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "3.2.0",
+          "published": "2026-12-04",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-VPHV-RFPV-XGRX",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-VPHV-RFPV-XGRX"
+            ],
+            "text": "Upgrade to 3.2.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "The application endpoints (`POST /application` and `PUT /application/{id}`) in Gotify versions 3.1.1 and earlier do not validate the `sortKey` parameter. Any authenticated user can cause a fatal error that terminates the server process. ## Mitigation * Upgrade to Gotify 3.2.0 * Restrict access to\u2026",
+          "title": "Unvalidated application sortKey can lead to an application crash"
+        },
+        {
+          "affected": "<=3.1.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "3.2.0"
+          ],
+          "fixed_in": "3.2.0",
+          "id": "GHSA-qcrr-392r-g62h",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "3.2.0",
+          "published": "2026-12-04",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QCRR-392R-G62H",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-QCRR-392R-G62H"
+            ],
+            "text": "Upgrade to 3.2.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "The OIDC session elevation endpoint (GET /auth/oidc/elevate) in Gotify versions 3.0.0 to 3.1.1 does not verify that the request was made by the client session it elevates. An attacker in possession of a valid client token can send its owner a crafted link. If the owner completes the OIDC login, the\u2026",
+          "title": "OIDC session elevation isn't bound to the requesting session"
+        },
+        {
+          "affected": "<=3.1.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "3.2.0"
+          ],
+          "fixed_in": "3.2.0",
+          "id": "GHSA-fm4q-c6fg-wg5c",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "3.2.0",
+          "published": "2026-12-04",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FM4Q-C6FG-WG5C",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-FM4Q-C6FG-WG5C"
+            ],
+            "text": "Upgrade to 3.2.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "When a client is deleted at the same moment it is being updated, Gotify can re-create the deleted client. This can cause a revoked token to keep working. Exploiting it requires an existing valid client token. It grants no new access beyond keeping that already-issued token alive. # Mitigation *\u2026",
+          "title": "Deleted client token can be resurrected through a stale update race"
+        },
+        {
+          "affected": ">= 3.0.0, <=3.1.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "3.2.0"
+          ],
+          "fixed_in": "3.2.0",
+          "id": "GHSA-3222-gf72-3qrp",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "3.2.0",
+          "published": "2026-12-04",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-3222-GF72-3QRP",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-3222-GF72-3QRP"
+            ],
+            "text": "Upgrade to 3.2.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "The update endpoints `PUT /client/:id`, `PUT /application/:id`, and `POST /application/:id/image` in Gotify versions up to 3.1.1 return the stored token in their response. An attacker in possession of a valid client token can read the legacy tokens of other clients and applications of the same\u2026",
+          "title": "Legacy Client Bearer Token Disclosure via Client Update API"
+        },
+        {
           "affected": ">= 3.0.0, <= 3.1.0",
           "aliases": [],
           "archive_reason": "fixed_in_latest",
@@ -23348,7 +23809,7 @@
         }
       ],
       "latest_release": "3.2.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Gotify",
       "open_count": 1,
@@ -23357,6 +23818,90 @@
     "grafana": {
       "app_reference": "grafana",
       "archived": [
+        {
+          "affected": "8.0.0 - 8.3.0",
+          "aliases": [
+            "GHSA-8pjx-jj86-j47p"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-03",
+          "fixed_branches": [
+            "8.0.7",
+            "8.1.8",
+            "8.2.7",
+            "8.3.1"
+          ],
+          "fixed_in": "8.3.1",
+          "id": "CVE-2021-43798",
+          "kev": true,
+          "last_seen": "2026-12-06",
+          "latest_release": "13.3.2",
+          "published": "2025-10-09",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8PJX-JJ86-J47P",
+            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2021-43798"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2021-43798",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+              "https://github.com/advisories/GHSA-8PJX-JJ86-J47P"
+            ],
+            "text": "Upgrade to 8.3.1 or later. Also fixed in 8.0.7, 8.1.8, 8.2.7.",
+            "workaround": null
+          },
+          "score": 7.5,
+          "severity": "HIGH",
+          "source": "kev",
+          "status": "archived",
+          "summary": "Added to CISA KEV 2025-10-09: Grafana Path Traversal Vulnerability",
+          "title": "Grafana Path Traversal Vulnerability"
+        },
+        {
+          "affected": "<= 8.1.5",
+          "aliases": [
+            "GHSA-69j6-29vr-p3j9"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-03",
+          "fixed_branches": [
+            "7.5.11",
+            "8.1.6"
+          ],
+          "fixed_in": "8.1.6",
+          "id": "CVE-2021-39226",
+          "kev": true,
+          "last_seen": "2026-12-06",
+          "latest_release": "13.3.2",
+          "published": "2022-08-25",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-69J6-29VR-P3J9",
+            "kev": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2021-39226"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2021-39226",
+              "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+              "https://github.com/advisories/GHSA-69J6-29VR-P3J9"
+            ],
+            "text": "Upgrade to 8.1.6 or later. Also fixed in 7.5.11.",
+            "workaround": null
+          },
+          "score": 9.8,
+          "severity": "CRITICAL",
+          "source": "kev",
+          "status": "archived",
+          "summary": "Added to CISA KEV 2022-08-25: Grafana Authentication Bypass Vulnerability",
+          "title": "Grafana Authentication Bypass Vulnerability"
+        },
         {
           "affected": "6.3.0-beta1 - 9.3.1",
           "aliases": [
@@ -24306,10 +24851,10 @@
         }
       ],
       "latest_release": "13.3.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Grafana",
-      "open_count": 11,
+      "open_count": 9,
       "repo": "grafana/grafana"
     },
     "graylog": {
@@ -24962,7 +25507,7 @@
         }
       ],
       "latest_release": "7.2.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Graylog",
       "open_count": 4,
@@ -25794,7 +26339,7 @@
         }
       ],
       "latest_release": "5.53.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Habitica",
       "open_count": 3,
@@ -28456,7 +29001,7 @@
         }
       ],
       "latest_release": "3.0.8",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "HeyForm",
       "open_count": 6,
@@ -28589,7 +29134,7 @@
         }
       ],
       "latest_release": "2.2.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Hi.Events",
       "open_count": 1,
@@ -30173,7 +30718,7 @@
         }
       ],
       "latest_release": "2026.12.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Home Assistant",
       "open_count": 1,
@@ -31272,7 +31817,7 @@
         }
       ],
       "latest_release": "6.4",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "HortusFox",
       "open_count": 9,
@@ -31886,7 +32431,7 @@
         }
       ],
       "latest_release": "2026.11.30",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Huginn",
       "open_count": 1,
@@ -34476,7 +35021,7 @@
         }
       ],
       "latest_release": "3.4.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Immich",
       "open_count": 2,
@@ -36035,7 +36580,7 @@
         }
       ],
       "latest_release": "1.7.5",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "InvenTree",
       "open_count": 2,
@@ -37606,7 +38151,7 @@
         }
       ],
       "latest_release": "1.7.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "InvoicePlane",
       "open_count": 18,
@@ -38094,7 +38639,7 @@
         }
       ],
       "latest_release": "2.4.9",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "InvoiceShelf",
       "open_count": 17,
@@ -38439,10 +38984,10 @@
         }
       ],
       "latest_release": "0.2.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Issued",
-      "open_count": 6,
+      "open_count": 9,
       "repo": "metalogico/issued"
     },
     "jellyfin": {
@@ -39437,7 +39982,7 @@
         }
       ],
       "latest_release": "1.1.12",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Jellystat",
       "open_count": 2,
@@ -40966,7 +41511,7 @@
         }
       ],
       "latest_release": "3.7.24",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Joplin",
       "open_count": 3,
@@ -41420,7 +41965,7 @@
         }
       ],
       "latest_release": "0.8.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Kan",
       "open_count": 1,
@@ -42813,7 +43358,7 @@
         }
       ],
       "latest_release": "1.12.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Kanidm",
       "open_count": 1,
@@ -43570,7 +44115,7 @@
         }
       ],
       "latest_release": "0.36.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Karakeep",
       "open_count": 1,
@@ -46147,7 +46692,7 @@
         }
       ],
       "latest_release": "2.1.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "UNKNOWN",
       "name": "Kestra",
       "open_count": 1,
@@ -49574,7 +50119,7 @@
         }
       ],
       "latest_release": "26.8.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Keycloak",
       "open_count": 14,
@@ -51256,7 +51801,7 @@
         }
       ],
       "latest_release": "0.20.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Kite",
       "open_count": 2,
@@ -54104,7 +54649,7 @@
         }
       ],
       "latest_release": "3.17.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Leantime",
       "open_count": 1,
@@ -54864,14 +55409,14 @@
         }
       ],
       "latest_release": "0.19.21",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Lemmy",
       "open_count": 11,
       "repo": "lemmynet/lemmy"
     }
   },
-  "generated_at": "2026-12-06T10:40:02Z",
+  "generated_at": "2026-12-07T11:52:35Z",
   "part": 3,
   "removed_apps": {},
   "schema_version": 1

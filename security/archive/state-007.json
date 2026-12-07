@@ -1,0 +1,1274 @@
+{
+  "apps": {
+    "zipline": {
+      "app_reference": "zipline",
+      "archived": [
+        {
+          "affected": "4.4.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-05",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-rw9m-7mvm-6gxp",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "4.8.4",
+          "published": "2026-01-20",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-RW9M-7MVM-6GXP",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-RW9M-7MVM-6GXP"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary A path traversal and normalization mismatch in the file rename endpoint allows an authenticated user to overwrite existing files in the uploads directory by bypassing the application\u2019s \"name already exists\" check and causing fs.rename() to clobber the target on disk. ### Details In\u2026",
+          "title": "Authenticated Arbitrary File Overwrite in Uploads via Path Normalization Mismatch in PATCH /api/user/files/:id Rename"
+        },
+        {
+          "affected": "<= 3.7.9",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-05",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-j2cw-9fvc-wr4r",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "4.8.4",
+          "published": "2024-03-05",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-J2CW-9FVC-WR4R",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-J2CW-9FVC-WR4R"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.6,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Like the title says, i know this isnt really a security vuln its more on the sysadmin side (https://owasp.org/Top10/A05_2021-Security_Misconfiguration/) but read the details (it is a common misconfig) me and my friend ren found ### Details The endpoint /api/check is called when the user\u2026",
+          "title": "Common misconfig allowing registration without an invite when invites are enabled"
+        },
+        {
+          "affected": "4.4.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-05",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-8xjg-qm2p-75gm",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "4.8.4",
+          "published": "2026-01-20",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8XJG-QM2P-75GM",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-8XJG-QM2P-75GM"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated path traversal vulnerability allows a logged-in user to read arbitrary files from the server filesystem (e.g., /etc/passwd, /etc/shadow) by abusing a fallback that treats the URL :id parameter as a datasource key. ### Details In GET /api/user/files/:id/raw, the handler\u2026",
+          "title": "Authenticated Arbitrary File Read via Path Traversal"
+        },
+        {
+          "affected": "4.4.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-05",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-8g3f-425r-35rq",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "4.8.4",
+          "published": "2026-01-20",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8G3F-425R-35RQ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-8G3F-425R-35RQ"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.1,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary In v4.4.0, when passkeys are enabled, the WebAuthn login endpoint can create a session for the account associated with a supplied registered credential ID without verifying the cryptographic authentication assertion. ### Details and prerequisites The handler searches stored passkey\u2026",
+          "title": "Critical WebAuthn Authentication Bypass Allows Unauthenticated Account Takeover"
+        },
+        {
+          "affected": "<= 4.6.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-05",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-8643-cr38-p6qj",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "4.8.4",
+          "published": "2026-06-26",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8643-CR38-P6QJ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-8643-CR38-P6QJ"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 6.8,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "The GET /api/users and GET /api/users/:id endpoints were missing the canInteract check that PATCH and DELETE already enforced, and returned the full userSelect which includes plaintext totpSecret and OAuth accessToken/refreshToken. Any ADMIN could read a SUPERADMIN's 2FA secret or OAuth tokens,\u2026",
+          "title": "Privilege escalation and authorization bypass via missing role gates on user read and folder endpoints"
+        },
+        {
+          "affected": "<= 4.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-05",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-4jm6-mgwv-fq63",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "4.8.4",
+          "published": "2025-12-15",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-4JM6-MGWV-FQ63",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-4JM6-MGWV-FQ63"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 8.1,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary In the reviewed v4.3.2 code, an authenticated uploader can supply a filename override containing path traversal components. With the local datasource, the resulting path is used without checking that it remains inside the configured upload directory. ### Details and prerequisites The\u2026",
+          "title": "Arbitrary File Write and Read via Path Traversal in x-zipline-filename Header"
+        },
+        {
+          "affected": "4.4.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-05",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "GHSA-2wfm-prg7-x586",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "4.8.4",
+          "published": "2026-01-20",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2WFM-PRG7-X586",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-2WFM-PRG7-X586"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated attacker can delete arbitrary files on the server filesystem by creating a Zipline file record whose stored name contains path traversal sequences and then triggering expiry-based deletion. ### Details The upload pipeline allows attacker-controlled path content to enter\u2026",
+          "title": "Authenticated Arbitrary File Delete via Poisoned file.name + Expiry Cleanup"
+        },
+        {
+          "affected": "trunk-2026-10-21",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.8.3"
+          ],
+          "fixed_in": "4.8.3",
+          "id": "GHSA-wv59-rmw4-3m99",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-11-20",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-WV59-RMW4-3M99",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-WV59-RMW4-3M99"
+            ],
+            "text": "Upgrade to 4.8.3 or later.",
+            "workaround": null
+          },
+          "score": 4.3,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated user can cause a denial of service by saving a specially crafted template in their file view settings. When an affected file view page is requested, the template parser can spend an excessive amount of time processing the stored value, blocking the Node.js event loop\u2026",
+          "title": "ReDoS in View template parser parseString() lets any user hang the entire Zipline instance"
+        },
+        {
+          "affected": "<= 4.6.5",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.7.0"
+          ],
+          "fixed_in": "4.7.0",
+          "id": "GHSA-wq7g-g9f8-8q2p",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-08-16",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-WQ7G-G9F8-8Q2P",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-WQ7G-G9F8-8Q2P"
+            ],
+            "text": "Upgrade to 4.7.0 or later.",
+            "workaround": null
+          },
+          "score": 5.9,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary In the reviewed v4.6.5 code, invitation-use, upload-quota, and shortened-URL quota checks are separate from the writes that consume those limits. Concurrent requests can pass checks against the same prior state and exceed an administrator-configured limit. ### Details and prerequisites\u2026",
+          "title": "Race Condition (TOCTOU) in Invite Code Usage Limit, Storage Quota, and URL Quota Allows Bypass via Concurrent Requests"
+        },
+        {
+          "affected": "<= 4.6.4",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.6.5"
+          ],
+          "fixed_in": "4.6.5",
+          "id": "GHSA-wgjv-p9mm-qw77",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-07-28",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-WGJV-P9MM-QW77",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-WGJV-P9MM-QW77"
+            ],
+            "text": "Upgrade to 4.6.5 or later.",
+            "workaround": null
+          },
+          "score": 8.1,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Initial Setup Race Condition Allows Multiple SUPERADMIN Accounts ### Summary The initial setup endpoint `POST /api/setup` in Zipline 4.6.4 is vulnerable to a Time-of-Check Time-of-Use (TOCTOU) race condition. The `firstSetup` flag check, SUPERADMIN user creation, and flag reset are performed as\u2026",
+          "title": "Initial Setup Race Condition Allows Multiple SUPERADMIN Accounts"
+        },
+        {
+          "affected": ">=3.4.5",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "3.7.10"
+          ],
+          "fixed_in": "3.7.10",
+          "id": "GHSA-v38v-92cm-6mx8",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2024-09-12",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-V38V-92CM-6MX8",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-V38V-92CM-6MX8"
+            ],
+            "text": "Upgrade to 3.7.10 or later.",
+            "workaround": null
+          },
+          "score": 7.7,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Affecting Zipline >=3.4.5, a [path traversal](https://owasp.org/www-community/attacks/Path_Traversal) vulnerability has been present in the user data exporter, allowing an authenticated user to read any file on the server host. ### Details\u2026",
+          "title": "Arbitrary file read trough path traversal in user exporter"
+        },
+        {
+          "affected": "<= 4.5.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.5.1"
+          ],
+          "fixed_in": "4.5.1",
+          "id": "GHSA-m649-gvwx-j6qv",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-03-28",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-M649-GVWX-J6QV",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-M649-GVWX-J6QV"
+            ],
+            "text": "Upgrade to 4.5.1 or later.",
+            "workaround": null
+          },
+          "score": 8.7,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary A Cross-Site Scripting (XSS) vulnerability exists in the file viewing functionality of Zipline. The vulnerability allows an authenticated attacker to execute arbitrary JavaScript in the context of other users' browsers by uploading a malicious text file containing HTML/JavaScript\u2026",
+          "title": "Stored XSS in uploaded files via HighlightCode component"
+        },
+        {
+          "affected": "3.7.11",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "3.7.12"
+          ],
+          "fixed_in": "3.7.12",
+          "id": "GHSA-m288-p6wr-m6gv",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2025-01-31",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-M288-P6WR-M6GV",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-M288-P6WR-M6GV"
+            ],
+            "text": "Upgrade to 3.7.12 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary XSS on login ### Details I think this *might* be the issue https://github.com/diced/zipline/blob/b5f09673ac1de04b36da296bd6ddc1e09bb011b2/src/pages/auth/login.tsx#L99 could validate the string ### PoC `{domain}/auth/login?url=javascript:alert(document.domain)` -> login -> XSS",
+          "title": "XSS on login"
+        },
+        {
+          "affected": "<= 4.6.3",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.6.4"
+          ],
+          "fixed_in": "4.6.4",
+          "id": "GHSA-jh6v-w5f3-8p4x",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-07-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-JH6V-W5F3-8P4X",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-JH6V-W5F3-8P4X"
+            ],
+            "text": "Upgrade to 4.6.4 or later.",
+            "workaround": null
+          },
+          "score": 5.3,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary I found that Zipline's public folder API endpoint (`GET /api/server/folder/:id`) leaks the full paginated file listing from upload-only folders (configured as `allowUploads=true`, `public=false`) to unauthenticated callers. The intended behavior is that anonymous-upload folders allow\u2026",
+          "title": "Unauthenticated File Listing from Non-Public Upload-Only Folders via page Query Parameter"
+        },
+        {
+          "affected": "<= 4.6.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.6.1"
+          ],
+          "fixed_in": "4.6.1",
+          "id": "GHSA-gr35-qcpp-65w5",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-05-20",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-GR35-QCPP-65W5",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-GR35-QCPP-65W5"
+            ],
+            "text": "Upgrade to 4.6.1 or later.",
+            "workaround": null
+          },
+          "score": 5.7,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary In the reviewed v4.6.0 code, a SUPERADMIN can import file records containing traversal paths. Some local storage operations use those imported names without enforcing the upload-directory boundary, enabling access to files outside that directory with the Zipline process's permissions.\u2026",
+          "title": "Path traversal in LocalDatasource allows arbitrary file read/delete via imported filenames"
+        },
+        {
+          "affected": "<= 4.6.3",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.6.4"
+          ],
+          "fixed_in": "4.6.4",
+          "id": "GHSA-fp8p-hf8g-fw65",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-07-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FP8P-HF8G-FW65",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-FP8P-HF8G-FW65"
+            ],
+            "text": "Upgrade to 4.6.4 or later.",
+            "workaround": null
+          },
+          "score": 7.1,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated user can bypass Zipline\u2019s chunked-upload size/quota checks by sending tiny chunks with forged Content-Range offsets and totals. In my test, only 2 bytes were uploaded, but Zipline created a 64 MiB file on disk because it trusted the header offset when assembling the\u2026",
+          "title": "Allocation of Resources Without Limits or Throttling in zipline"
+        },
+        {
+          "affected": "<= 4.4.4",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.5.0"
+          ],
+          "fixed_in": "4.5.0",
+          "id": "GHSA-fgwh-2pc5-wr73",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-03-21",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FGWH-2PC5-WR73",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-FGWH-2PC5-WR73"
+            ],
+            "text": "Upgrade to 4.5.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary The PATCH endpoint for folders (`/api/user/folders/:id`) is missing ownership verification, allowing any authenticated user to modify any other user's folders. ## Vulnerability Details In `src/server/routes/api/user/folders/[id]/index.ts`: - **GET** (line 49): Correctly uses\u2026",
+          "title": "IDOR in Folder PATCH Endpoint - Missing Ownership Verification"
+        },
+        {
+          "affected": ">= 4.3.0, <= 4.4.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.5.0"
+          ],
+          "fixed_in": "4.5.0",
+          "id": "GHSA-9j96-vvqc-h9f8",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-03-21",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-9J96-VVQC-H9F8",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-9J96-VVQC-H9F8"
+            ],
+            "text": "Upgrade to 4.5.0 or later.",
+            "workaround": null
+          },
+          "score": 5.4,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An authenticated low-privilege user who can update their own profile via `PATCH /api/user` can achieve stored XSS by setting malicious embed settings. The SSR view handler interpolates user-controlled embed fields into HTML `<meta>` tags without HTML entity encoding. The injected HTML\u2026",
+          "title": "Stored XSS in file view pages via unescaped embed settings in SSR meta tags"
+        },
+        {
+          "affected": "<= 4.6.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.6.2"
+          ],
+          "fixed_in": "4.6.2",
+          "id": "GHSA-84c9-r2mj-p9pp",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-06-03",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-84C9-R2MJ-P9PP",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-84C9-R2MJ-P9PP"
+            ],
+            "text": "Upgrade to 4.6.2 or later.",
+            "workaround": null
+          },
+          "score": 5.4,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary `POST /api/user/folders` (`src/server/routes/api/user/folders/index.ts`) accepts an array of file IDs in the request body without verifying that the authenticated user owns those files. Any authenticated user (call them Mallory) can supply file CUIDs belonging to another user (Alice),\u2026",
+          "title": "Missing authorization in POST /api/user/folders allows cross-user file reparenting and URL disclosure"
+        },
+        {
+          "affected": "= 4.8.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.8.3"
+          ],
+          "fixed_in": "4.8.3",
+          "id": "GHSA-7xvc-65qq-h93c",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-11-20",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-7XVC-65QQ-H93C",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-7XVC-65QQ-H93C"
+            ],
+            "text": "Upgrade to 4.8.3 or later.",
+            "workaround": null
+          },
+          "score": 2.4,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary In Zipline v4.8.2, resetting another user's password through `PATCH /api/users/{id}` leaves that user's existing sessions valid. The password changes successfully, but sessions created before the reset can continue accessing the account. ### Details and prerequisites Zipline\u2026",
+          "title": "Administrator password resets do not revoke existing user sessions"
+        },
+        {
+          "affected": "4.0.0, 4.0.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.0.2"
+          ],
+          "fixed_in": "4.0.2",
+          "id": "GHSA-6rg9-q9ww-w2rw",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2025-03-19",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-6RG9-Q9WW-W2RW",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-6RG9-Q9WW-W2RW"
+            ],
+            "text": "Upgrade to 4.0.2 or later.",
+            "workaround": null
+          },
+          "score": 5.3,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Filenames can be predicted by recovering `Math.random` random state with 5 known consecutive gfycat-style filenames, as long as the instance has not been restarted. ### Details Filenames are generated with `Math.random`, and 5 consecutive gfycat-style filenames gives enough information\u2026",
+          "title": "Filenames are predictable with 5 known consecutive gfycat-style filenames"
+        },
+        {
+          "affected": "<= 4.4.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.5.0"
+          ],
+          "fixed_in": "4.5.0",
+          "id": "GHSA-6q69-pgmp-w93c",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-03-21",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-6Q69-PGMP-W93C",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-6Q69-PGMP-W93C"
+            ],
+            "text": "Upgrade to 4.5.0 or later.",
+            "workaround": null
+          },
+          "score": 5.4,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "**Summary** A stored open redirect vulnerability exists in the URL shortener feature of Zipline. The `POST /api/user/urls` endpoint accepts any string as a `destination` value without validating the URL scheme. This allows any authenticated user to store a `javascript:` URI or arbitrary URL as a\u2026",
+          "title": "Stored Open Redirect / XSS via unvalidated destination in POST /api/user/urls"
+        },
+        {
+          "affected": "<= 4.6.3",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.6.4"
+          ],
+          "fixed_in": "4.6.4",
+          "id": "GHSA-2qgq-hv52-jhqq",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-07-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2QGQ-HV52-JHQQ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-2QGQ-HV52-JHQQ"
+            ],
+            "text": "Upgrade to 4.6.4 or later.",
+            "workaround": null
+          },
+          "score": 6.5,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary In the reviewed v4.6.3 code, requests can evade rate limiting through two different mechanisms. Varying the query string changes the limiter key on protected routes. Separately, an upload-specific header exemption can bypass the limiter used for ordinary uploads. ### Details and\u2026",
+          "title": "Rate Limit Bypass via x-zipline-p-filename Header Enables Unlimited Brute-Force on Login and Password Endpoints"
+        },
+        {
+          "affected": ">=4.2.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.6.2"
+          ],
+          "fixed_in": "4.6.2",
+          "id": "GHSA-2h25-m8rf-v86j",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2026-06-03",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-2H25-M8RF-V86J",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-2H25-M8RF-V86J"
+            ],
+            "text": "Upgrade to 4.6.2 or later.",
+            "workaround": null
+          },
+          "score": 4.9,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Zipline allows configuration via environment variables, such as `OAUTH_OIDC_CLIENT_SECRET=` and `OAUTH_OIDC_CLIENT_SECRET_FILE=`. The server logs, on startup, the contents of sensitive data like client secrets without redaction, resulting in a leakage in logging facilities (e.g. system\u2026",
+          "title": "OAuth2 Client Secret leakage in logs when configuring with environment variables"
+        },
+        {
+          "affected": "<4.2.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": [
+            "4.2.2"
+          ],
+          "fixed_in": "4.2.2",
+          "id": "GHSA-26wv-mhc3-5xfq",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.8.4",
+          "published": "2025-08-08",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-26WV-MHC3-5XFQ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-26WV-MHC3-5XFQ"
+            ],
+            "text": "Upgrade to 4.2.2 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary Any authorized user can use the transaction endpoint to modify any users file, including delete them. ### PoC Use the `/api/user/files/transaction` endpoint to modify any user's file. ### Impact This does require having the File ID of the file to edit which should greatly reduces impact\u2026",
+          "title": "No Ownership Check on /api/user/files/transaction"
+        }
+      ],
+      "latest_release": "4.8.4",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": "MEDIUM",
+      "name": "Zipline",
+      "open_count": 4,
+      "repo": "diced/zipline"
+    },
+    "zitadel": {
+      "app_reference": "zitadel",
+      "archived": [
+        {
+          "affected": ">= 4.0.0, < 4.20.5",
+          "aliases": [
+            "GHSA-QQV8-37GW-WW2Q"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-04",
+          "confidence": "text",
+          "first_seen": "2026-12-04",
+          "fixed_branches": [
+            "4.20.5"
+          ],
+          "fixed_in": "4.20.5",
+          "id": "CVE-2026-145022",
+          "kev": false,
+          "last_seen": "2026-12-04",
+          "latest_release": "4.21.0",
+          "published": "2026-12-04",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QQV8-37GW-WW2Q",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145022"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145022",
+              "https://github.com/advisories/GHSA-QQV8-37GW-WW2Q"
+            ],
+            "text": "Upgrade to 4.20.5 or later.",
+            "workaround": null
+          },
+          "score": 8.6,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL from 4.0.0 before 4.20.5 contains an MFA bypass vulnerability in Login V2 that allows attackers knowing a user's password to enroll new authenticators without verifying the enrolled second factor. Attackers can open setup pages like the passkey set page directly to register their own\u2026",
+          "title": "ZITADEL from 4.0.0 before 4.20.5 contains an MFA bypass vulnerability in Login V2 that allows attackers knowing a user's password to enroll\u2026"
+        },
+        {
+          "affected": ">= 4.0.0, < 4.20.8",
+          "aliases": [
+            "GHSA-8CR2-7RVM-HXQ5"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-04",
+          "confidence": "text",
+          "first_seen": "2026-12-04",
+          "fixed_branches": [
+            "4.20.8"
+          ],
+          "fixed_in": "4.20.8",
+          "id": "CVE-2026-144969",
+          "kev": false,
+          "last_seen": "2026-12-04",
+          "latest_release": "4.21.0",
+          "published": "2026-12-04",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-8CR2-7RVM-HXQ5",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-144969"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-144969",
+              "https://github.com/advisories/GHSA-8CR2-7RVM-HXQ5"
+            ],
+            "text": "Upgrade to 4.20.8 or later.",
+            "workaround": null
+          },
+          "score": 8.6,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL 4.0.0 before 4.20.8 contains an account takeover vulnerability in Login V2 that allows unauthenticated attackers to hijack external IdP sign-ins by spoofing public host headers. Attackers send victims an IdP authorization link built with a spoofed x-forwarded-host header, capturing the\u2026",
+          "title": "ZITADEL 4.0.0 before 4.20.8 contains an account takeover vulnerability in Login V2 that allows unauthenticated attackers to hijack external\u2026"
+        },
+        {
+          "affected": ">= 4.0.0, < 4.20.3",
+          "aliases": [
+            "GHSA-GX82-3GQQ-J4H5"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
+          "fixed_in": "4.20.3",
+          "id": "CVE-2026-140413",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.21.0",
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-GX82-3GQQ-J4H5",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140413"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-140413",
+              "https://github.com/advisories/GHSA-GX82-3GQQ-J4H5"
+            ],
+            "text": "Upgrade to 4.20.3 or later.",
+            "workaround": null
+          },
+          "score": 7.1,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL from 4.0.0 before 4.20.3 contains an authentication bypass vulnerability that allows attackers with a known user password to sign in despite organization policies disabling local authentication. Attackers can submit password checks through Login V2 or the Session API CreateSession and\u2026",
+          "title": "ZITADEL from 4.0.0 before 4.20.3 contains an authentication bypass vulnerability that allows attackers with a known user password to sign\u2026"
+        },
+        {
+          "affected": ">= 4.0.0, < 4.20.3",
+          "aliases": [
+            "GHSA-3GWF-PH53-V73C"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
+          "fixed_in": "4.20.3",
+          "id": "CVE-2026-140412",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": "4.21.0",
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-3GWF-PH53-V73C",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140412"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-140412",
+              "https://github.com/advisories/GHSA-3GWF-PH53-V73C"
+            ],
+            "text": "Upgrade to 4.20.3 or later.",
+            "workaround": null
+          },
+          "score": 9.1,
+          "severity": "CRITICAL",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL 4.0.0 before 4.20.3 completes OIDC and SAML authorization requests without requiring a login client holding session.link to verify the session, allowing completion with unauthenticated sessions. Unauthenticated attackers knowing a victim's login name can obtain tokens via Login V2, and\u2026",
+          "title": "ZITADEL 4.0.0 before 4.20.3 completes OIDC and SAML authorization requests without requiring a login client holding session.link to verify\u2026"
+        },
+        {
+          "affected": ">= 4.0.0, < 4.20.3",
+          "aliases": [
+            "GHSA-FPHG-99FF-7QRP"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
+          "fixed_in": "4.20.3",
+          "id": "CVE-2026-140411",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": "4.21.0",
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FPHG-99FF-7QRP",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140411"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-140411",
+              "https://github.com/advisories/GHSA-FPHG-99FF-7QRP"
+            ],
+            "text": "Upgrade to 4.20.3 or later.",
+            "workaround": null
+          },
+          "score": 5.1,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL from 4.0.0 before 4.20.3 contains a login cross-site request forgery vulnerability in Login V2 that allows attackers to swap sessions by not binding external IdP callbacks to the initiating browser. Attackers can send a victim a link completing an attacker-started IdP sign-in, signing the\u2026",
+          "title": "ZITADEL from 4.0.0 before 4.20.3 contains a login cross-site request forgery vulnerability in Login V2 that allows attackers to swap\u2026"
+        },
+        {
+          "affected": ">= 4.0.0, < 4.20.3",
+          "aliases": [
+            "GHSA-9VFG-MJ6P-VWJC"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
+          "fixed_in": "4.20.3",
+          "id": "CVE-2026-140410",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": "4.21.0",
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-9VFG-MJ6P-VWJC",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140410"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-140410",
+              "https://github.com/advisories/GHSA-9VFG-MJ6P-VWJC"
+            ],
+            "text": "Upgrade to 4.20.3 or later.",
+            "workaround": null
+          },
+          "score": 5.3,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL from 4.0.0 before 4.20.3 contains a cross-site request forgery vulnerability in the hosted Login V2 UI that adds OTP-Email or OTP-SMS factors on page load. Attackers can lure signed-in users into opening a setup link to enroll weaker second factors without confirmation, weakening their\u2026",
+          "title": "ZITADEL from 4.0.0 before 4.20.3 contains a cross-site request forgery vulnerability in the hosted Login V2 UI that adds OTP-Email or\u2026"
+        },
+        {
+          "affected": ">= 4.0.0, < 4.20.3",
+          "aliases": [
+            "GHSA-VG5J-VF6H-586M"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
+          "fixed_in": "4.20.3",
+          "id": "CVE-2026-140409",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": "4.21.0",
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-VG5J-VF6H-586M",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140409"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-140409",
+              "https://github.com/advisories/GHSA-VG5J-VF6H-586M"
+            ],
+            "text": "Upgrade to 4.20.3 or later.",
+            "workaround": null
+          },
+          "score": 9.1,
+          "severity": "CRITICAL",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL from 4.0.0 before 4.20.3 contains a missing authentication vulnerability in Login V2 that allows unauthenticated attackers to invoke internal server functions running with the Login V2 service account. Attackers knowing a user ID can trigger invite or verification emails with\u2026",
+          "title": "ZITADEL from 4.0.0 before 4.20.3 contains a missing authentication vulnerability in Login V2 that allows unauthenticated attackers to\u2026"
+        },
+        {
+          "affected": ">= 4.5.0, < 4.20.3",
+          "aliases": [
+            "GHSA-PM3X-9HH8-G745"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
+          "fixed_in": "4.20.3",
+          "id": "CVE-2026-140408",
+          "kev": false,
+          "last_seen": "2026-12-02",
+          "latest_release": "4.21.0",
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-PM3X-9HH8-G745",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140408"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-140408",
+              "https://github.com/advisories/GHSA-PM3X-9HH8-G745"
+            ],
+            "text": "Upgrade to 4.20.3 or later.",
+            "workaround": null
+          },
+          "score": 5.3,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL 4.5.0 before 4.20.3 contains an open redirect vulnerability in Login V2 external identity provider error pages that take the Back to Login destination unvalidated from the link. Unauthenticated attackers can craft branded links on the trusted ZITADEL domain whose Back to Login button sends\u2026",
+          "title": "ZITADEL 4.5.0 before 4.20.3 contains an open redirect vulnerability in Login V2 external identity provider error pages that take the Back\u2026"
+        },
+        {
+          "affected": ">= 4.0.0, < 4.20.3",
+          "aliases": [
+            "GHSA-3985-45JM-558M"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-02",
+          "confidence": "text",
+          "first_seen": "2026-12-01",
+          "fixed_branches": [
+            "4.20.3"
+          ],
+          "fixed_in": "4.20.3",
+          "id": "CVE-2026-140407",
+          "kev": false,
+          "last_seen": "2026-12-01",
+          "latest_release": "4.21.0",
+          "published": "2026-12-01",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-3985-45JM-558M",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-140407"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-140407",
+              "https://github.com/advisories/GHSA-3985-45JM-558M"
+            ],
+            "text": "Upgrade to 4.20.3 or later.",
+            "workaround": null
+          },
+          "score": 8.6,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "ZITADEL 4.0.0 before 4.20.3 contains an authentication bypass vulnerability in the hosted Login V1 UI that allows authenticated attackers to obtain OIDC tokens for other users. Attackers who sign in with their own account and know a victim's login name can redeem unbound authorization codes to\u2026",
+          "title": "ZITADEL 4.0.0 before 4.20.3 contains an authentication bypass vulnerability in the hosted Login V1 UI that allows authenticated attackers\u2026"
+        }
+      ],
+      "latest_release": "4.21.0",
+      "latest_release_checked": "2026-12-04",
+      "max_severity": null,
+      "name": "Zitadel",
+      "open_count": 0,
+      "repo": "zitadel/zitadel"
+    }
+  },
+  "generated_at": "2026-12-07T11:52:35Z",
+  "part": 7,
+  "removed_apps": {},
+  "schema_version": 1
+}

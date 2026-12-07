@@ -5989,7 +5989,7 @@
         }
       ],
       "latest_release": "2.7.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Appsmith",
       "open_count": 1,
@@ -6750,7 +6750,7 @@
         }
       ],
       "latest_release": "3.2.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Arcane",
       "open_count": 2,
@@ -6936,7 +6936,7 @@
         }
       ],
       "latest_release": "601",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Atheos",
       "open_count": 2,
@@ -10437,7 +10437,7 @@
         }
       ],
       "latest_release": "0.24.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "AzuraCast",
       "open_count": 23,
@@ -10568,7 +10568,7 @@
         }
       ],
       "latest_release": "6.16.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "LOW",
       "name": "Bar Assistant",
       "open_count": 1,
@@ -10867,7 +10867,7 @@
         }
       ],
       "latest_release": "3.0.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Baserow",
       "open_count": 1,
@@ -11225,7 +11225,7 @@
         }
       ],
       "latest_release": "1.6.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Bazarr",
       "open_count": 3,
@@ -11270,10 +11270,10 @@
         }
       ],
       "latest_release": "1.9.1",
-      "latest_release_checked": "2026-12-05",
-      "max_severity": null,
+      "latest_release_checked": "2026-12-06",
+      "max_severity": "UNKNOWN",
       "name": "Beacon",
-      "open_count": 0,
+      "open_count": 1,
       "repo": "melosso/beacon"
     },
     "bentopdf": {
@@ -11435,7 +11435,7 @@
         }
       ],
       "latest_release": "2.8.12",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "BentoPDF",
       "open_count": 2,
@@ -14276,7 +14276,7 @@
         }
       ],
       "latest_release": "4.0.5",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "BigBlueButton",
       "open_count": 1,
@@ -14322,7 +14322,7 @@
         }
       ],
       "latest_release": "0.25.52",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Bigcapital",
       "open_count": 1,
@@ -14369,7 +14369,7 @@
         }
       ],
       "latest_release": "2026.11.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Bitwarden",
       "open_count": 1,
@@ -21777,8 +21777,8 @@
           "title": "VM2 Constructor Escape Vulnerability"
         }
       ],
-      "latest_release": "4.3.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release": "4.4.0",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Budibase",
       "open_count": 5,
@@ -24766,7 +24766,7 @@
         }
       ],
       "latest_release": "1.6.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "ByteStash",
       "open_count": 1,
@@ -25769,6 +25769,131 @@
       "open_count": 0,
       "repo": "tomaszmek/cpm"
     },
+    "caddy-waf": {
+      "app_reference": "caddy-waf",
+      "archived": [
+        {
+          "affected": "< 0.3.9",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.3.9"
+          ],
+          "fixed_in": "0.3.9",
+          "id": "GHSA-w6gv-76q4-prqg",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.19",
+          "published": "2026-07-28",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-W6GV-76Q4-PRQG",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-W6GV-76Q4-PRQG"
+            ],
+            "text": "Upgrade to 0.3.9 or later.",
+            "workaround": null
+          },
+          "score": 7.5,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Two silent defects in caddy-waf's blacklist subsystem. Both fail without surfacing an error, and in one case the logs actively report success. 1. **The IP blacklist never blocked anything.** Every deployment relying on `ip_blacklist_file` \u2014 including the 223,770-entry list bundled with\u2026",
+          "title": "IP blacklist silently enforced nothing, and hot-reloading a blacklist deadlocked the server"
+        },
+        {
+          "affected": "< 0.4.17",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.4.17"
+          ],
+          "fixed_in": "0.4.17",
+          "id": "GHSA-rfqq-hwhp-26m7",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.19",
+          "published": "2026-11-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-RFQQ-HWHP-26M7",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-RFQQ-HWHP-26M7"
+            ],
+            "text": "Upgrade to 0.4.17 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Impact A rule in phase 3 (response headers) that matches and has action `block` does not block the response. - When no phase 4 rule is loaded, the response recorder forwards the upstream response as it arrives. The client receives the upstream status and body (for example `200` with the\u2026",
+          "title": "Response-phase block rules do not stop the upstream response"
+        },
+        {
+          "affected": "< 0.3.4",
+          "aliases": [
+            "GHSA-gfj3-cmff-q8wh"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.3.4"
+          ],
+          "fixed_in": "0.3.4",
+          "id": "CVE-2026-104866",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "0.4.19",
+          "published": "2026-07-28",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-GFJ3-CMFF-Q8WH",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-104866"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-GFJ3-CMFF-Q8WH",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-104866"
+            ],
+            "text": "Upgrade to 0.3.4 or later.",
+            "workaround": null
+          },
+          "score": 7.5,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Unbounded Response Buffering in caddy-waf Middleware Leads to Remote Denial of Service ### Summary `caddy-waf` v0.3.3 (commit `e1a4a33`) buffers the *entire* upstream HTTP response body in an unbounded, in-memory `bytes.Buffer` before forwarding any of it to the client. The `responseRecorder`\u2026",
+          "title": "Unbounded Response Buffering in caddy-waf Middleware Leads to Remote Denial of Service"
+        }
+      ],
+      "latest_release": "0.4.19",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": null,
+      "name": "Caddy WAF",
+      "open_count": 0,
+      "repo": "fabriziosalmi/caddy-waf"
+    },
     "cal-com": {
       "app_reference": "cal-com",
       "archived": [
@@ -25923,11 +26048,356 @@
         }
       ],
       "latest_release": "6.2.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Cal.com",
       "open_count": 2,
       "repo": "calcom/cal.diy"
+    },
+    "certmate": {
+      "app_reference": "certmate",
+      "archived": [
+        {
+          "affected": "< 2.17.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.17.1"
+          ],
+          "fixed_in": "2.17.1",
+          "id": "GHSA-rwh6-w89f-xcg5",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-RWH6-W89F-XCG5",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-RWH6-W89F-XCG5"
+            ],
+            "text": "Upgrade to 2.17.1 or later.",
+            "workaround": null
+          },
+          "score": 7.1,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "--- **Title**: Path Traversal via Unsanitized `common_name` in Client-Certificate Creation (Arbitrary Directory Write Outside the Client-Certs Store) **Description**: ### Summary The client-certificate creation endpoint builds an on-disk directory name by interpolating the user-supplied\u2026",
+          "title": "Path traversal via unsanitized common_name in client-certificate creation (arbitrary directory write)"
+        },
+        {
+          "affected": "< 2.60.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.60.1"
+          ],
+          "fixed_in": "2.60.1",
+          "id": "GHSA-rgmr-28xv-x42h",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-12-01",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-RGMR-28XV-X42H",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-RGMR-28XV-X42H"
+            ],
+            "text": "Upgrade to 2.60.1 or later.",
+            "workaround": null
+          },
+          "score": 8.1,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An API key restricted to domains (`allowed_domains`, role operator) could obtain a certificate for a name outside its domains, by writing a SAN as a URL whose end looks like a name in scope: `https://other.example/x.team.example` with a key restricted to `*.team.example`. The scope\u2026",
+          "title": "Domain-scoped API key bypasses `allowed_domains` via a URL-form SAN (cross-tenant certificate and private-key issuance)"
+        },
+        {
+          "affected": ">= 2.2.2, < 2.2.4; >= 2.3.0, < 2.3.2",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.2.4",
+            "2.3.2"
+          ],
+          "fixed_in": "2.3.2",
+          "id": "GHSA-hr54-6xqq-9mqj",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-HR54-6XQQ-9MQJ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-HR54-6XQQ-9MQJ"
+            ],
+            "text": "Upgrade to 2.3.2 or later. Also fixed in 2.2.4.",
+            "workaround": null
+          },
+          "score": 9.1,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary All 7 certificate management endpoints in `modules/web/cert_routes.py` are accessible without authentication. This allows any unauthenticated network attacker to list, create, renew, download (including private keys), and delete TLS certificates. The vulnerability was introduced as a\u2026",
+          "title": "CWE-862: All certificate management endpoints missing authentication in cert_routes.py (regression in v2.2.2)   "
+        },
+        {
+          "affected": "< 2.41.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.41.0"
+          ],
+          "fixed_in": "2.41.0",
+          "id": "GHSA-f6xx-574w-mgcx",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-F6XX-574W-MGCX",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://github.com/advisories/GHSA-F6XX-574W-MGCX"
+            ],
+            "text": "Upgrade to 2.41.0 or later.",
+            "workaround": null
+          },
+          "score": 9.8,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "--- **Title**: Unauthenticated Admin Access by Default \u2014 Authentication Bypass When Local Auth Is Disabled (the shipped default), Bearer Token Never Enforced **Description**: ### Summary In its shipped default configuration, CertMate grants **full `admin` access to every API and dashboard endpoint\u2026",
+          "title": "Unauthenticated admin access by default \u2014 authentication bypass when local auth is disabled (the shipped default), bearer token never enforced"
+        },
+        {
+          "affected": "< 2.41.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.41.0"
+          ],
+          "fixed_in": "2.41.0",
+          "id": "GHSA-9qp7-gx5m-83j5",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-9QP7-GX5M-83J5",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-9QP7-GX5M-83J5"
+            ],
+            "text": "Upgrade to 2.41.0 or later.",
+            "workaround": null
+          },
+          "score": 7.7,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary `POST /api/settings/test-ca-provider` requires only the operator role, and its `ca_provider=private_ca` branch performs `requests.get()` on the caller-supplied `config.acme_url`. The only validation is an `http://`/`https://` prefix check; the project's own SSRF guards\u2026",
+          "title": "CertMate test-ca-provider SSRF: private_ca acme_url reaches internal and cloud-metadata addresses"
+        },
+        {
+          "affected": "< 2.41.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.41.0"
+          ],
+          "fixed_in": "2.41.0",
+          "id": "GHSA-9c9j-q3j8-65mv",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-9C9J-Q3J8-65MV",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-9C9J-Q3J8-65MV"
+            ],
+            "text": "Upgrade to 2.41.0 or later.",
+            "workaround": null
+          },
+          "score": 8.5,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "--- **Title**: Server-Side Request Forgery via CA Provider \"Test Connection\" (operator-reachable, with response oracle) **Description**: ### Summary The CA-provider test endpoint (`POST /api/settings/ca/test`, `CAProviderTest`) fetches an attacker-supplied `acme_url` from the server with no SSRF\u2026",
+          "title": "SSRF via CA provider \"Test Connection\" (operator-reachable, with response oracle)"
+        },
+        {
+          "affected": "< 2.35.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.35.0"
+          ],
+          "fixed_in": "2.35.0",
+          "id": "GHSA-79x7-vrg2-3jvw",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-79X7-VRG2-3JVW",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-79X7-VRG2-3JVW"
+            ],
+            "text": "Upgrade to 2.35.0 or later.",
+            "workaround": null
+          },
+          "score": 7.7,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "--- **Title**: Notification Webhook URLs (Bearer Credentials) Disclosed to Viewer Role and Persisted in Delivery Logs \u2014 Incomplete Secret Redaction **Description**: ### Summary CertMate redacts secrets in settings responses by matching **field names** against the regex\u2026",
+          "title": "Notification webhook URLs (bearer credentials) disclosed to viewer role and persisted in delivery logs"
+        },
+        {
+          "affected": "< 2.41.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.41.0"
+          ],
+          "fixed_in": "2.41.0",
+          "id": "GHSA-6g67-vh5w-g55c",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-6G67-VH5W-G55C",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-6G67-VH5W-G55C"
+            ],
+            "text": "Upgrade to 2.41.0 or later.",
+            "workaround": null
+          },
+          "score": 5.0,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "--- **Title**: Server-Side Request Forgery via Storage-Backend \"Test Connection\" (operator-reachable, semi-blind) **Description**: ### Summary The storage-backend test endpoint (`POST /api/settings/storage/test`, `StorageBackendTest`) constructs a backend client from an attacker-supplied `config`\u2026",
+          "title": "SSRF via storage-backend \"Test Connection\" (operator-reachable, semi-blind)"
+        },
+        {
+          "affected": "< 2.41.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "2.41.0"
+          ],
+          "fixed_in": "2.41.0",
+          "id": "GHSA-4v3q-727m-g6xr",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "2.62.0",
+          "published": "2026-09-29",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-4V3Q-727M-G6XR",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-4V3Q-727M-G6XR"
+            ],
+            "text": "Upgrade to 2.41.0 or later.",
+            "workaround": null
+          },
+          "score": 4.2,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "--- **Title**: Open Redirect via `next` Parameter on the Local Login Page (client-side `/\\` guard bypass) **Description**: ### Summary The local login flow validates the post-login `next` redirect target only client-side, with a check that blocks `//evil.com` but not `/\\evil.com` (or\u2026",
+          "title": "Open redirect via next parameter on the local login page (client-side guard bypass)"
+        }
+      ],
+      "latest_release": "2.62.0",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": null,
+      "name": "CertMate",
+      "open_count": 0,
+      "repo": "fabriziosalmi/certmate"
     },
     "changedetection": {
       "app_reference": "changedetection",
@@ -26708,7 +27178,7 @@
         }
       ],
       "latest_release": "0.71.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "ChangeDetection",
       "open_count": 3,
@@ -26717,6 +27187,44 @@
     "chartbrew": {
       "app_reference": "chartbrew",
       "archived": [
+        {
+          "affected": "<= 5.2.2",
+          "aliases": [
+            "GHSA-qvv4-r3q6-8797"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-02",
+          "fixed_branches": null,
+          "fixed_in": null,
+          "id": "CVE-2026-85295",
+          "kev": false,
+          "last_seen": "2026-12-05",
+          "latest_release": "6.0.2",
+          "published": "2026-09-06",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-QVV4-R3Q6-8797",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-85295"
+          },
+          "remediation": {
+            "action": "monitor",
+            "links": [
+              "https://github.com/advisories/GHSA-QVV4-R3Q6-8797",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-85295"
+            ],
+            "text": "No fix published yet.",
+            "workaround": null
+          },
+          "score": 9.8,
+          "severity": "CRITICAL",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## Summary Chartbrew's server authenticates every API and websocket request by verifying the bearer JWT against two keys: first `CB_ENCRYPTION_KEY`, then, on failure, a second key `CB_SECRET` (`server/modules/verifyToken.js:26`, `verifyUser.js:27`, `getUserFromToken.js:22`, `socketManager.js:43`).\u2026",
+          "title": "Full account takeover via JWTs accepted under default CB_SECRET"
+        },
         {
           "affected": "4.8.5",
           "aliases": [
@@ -28928,10 +29436,10 @@
         }
       ],
       "latest_release": "6.0.2",
-      "latest_release_checked": "2026-12-05",
-      "max_severity": "CRITICAL",
+      "latest_release_checked": "2026-12-06",
+      "max_severity": null,
       "name": "Chartbrew",
-      "open_count": 1,
+      "open_count": 0,
       "repo": "chartbrew/chartbrew"
     },
     "chatwoot": {
@@ -29404,7 +29912,7 @@
         }
       ],
       "latest_release": "4.2.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Checkmate",
       "open_count": 1,
@@ -31209,7 +31717,7 @@
         }
       ],
       "latest_release": "1.2.25",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "circled.me",
       "open_count": 1,
@@ -31975,8 +32483,8 @@
           "title": "Heap buffer overflow in T64 codec decompression"
         }
       ],
-      "latest_release": "26.9.47.10-stable",
-      "latest_release_checked": "2026-12-05",
+      "latest_release": "26.9.48.3-stable",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "ClickHouse",
       "open_count": 1,
@@ -40502,7 +41010,7 @@
       "latest_release_error": "unparseable_tag",
       "max_severity": "MEDIUM",
       "name": "Convert to it!",
-      "open_count": 3,
+      "open_count": 4,
       "repo": "p2r3/convert"
     },
     "convertx": {
@@ -45919,7 +46427,7 @@
         }
       ],
       "latest_release": "1.8.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "LOW",
       "name": "CrowdSec",
       "open_count": 1,
@@ -48249,7 +48757,7 @@
         }
       ],
       "latest_release": "7.3.7",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "DbGate",
       "open_count": 2,
@@ -51650,7 +52158,7 @@
       "repo": "directus/directus"
     }
   },
-  "generated_at": "2026-12-06T10:40:02Z",
+  "generated_at": "2026-12-07T11:52:35Z",
   "part": 1,
   "removed_apps": {},
   "schema_version": 1

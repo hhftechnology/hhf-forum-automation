@@ -3726,7 +3726,7 @@
         }
       ],
       "latest_release": "2.10.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "LOW",
       "name": "Libredesk",
       "open_count": 1,
@@ -4251,7 +4251,7 @@
         }
       ],
       "latest_release": "1.7.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "LibrePhotos",
       "open_count": 3,
@@ -4570,7 +4570,7 @@
         }
       ],
       "latest_release": "7.13.0+261130",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "LimeSurvey",
       "open_count": 1,
@@ -5954,7 +5954,7 @@
         }
       ],
       "latest_release": "7.0.0-beta.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "listmonk",
       "open_count": 3,
@@ -7510,8 +7510,8 @@
           "title": "XSS via unescaped RelayState in SAML auto-submit form"
         }
       ],
-      "latest_release": "1.46.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release": "1.47.0",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Logto",
       "open_count": 1,
@@ -10861,7 +10861,7 @@
         }
       ],
       "latest_release": "2026-11b",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Mailcow",
       "open_count": 1,
@@ -12323,7 +12323,7 @@
         }
       ],
       "latest_release": "2024.06.78",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Mailu",
       "open_count": 5,
@@ -15817,7 +15817,7 @@
         }
       ],
       "latest_release": "5.0.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Mastodon",
       "open_count": 4,
@@ -15945,7 +15945,7 @@
         }
       ],
       "latest_release": "0.12.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Mathesar",
       "open_count": 1,
@@ -20617,10 +20617,10 @@
         }
       ],
       "latest_release": "0.47.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "May",
-      "open_count": 37,
+      "open_count": 84,
       "repo": "dannymcc/may"
     },
     "mbin": {
@@ -20860,6 +20860,123 @@
       "app_reference": "mcp-server",
       "archived": [
         {
+          "affected": ">= 0.21.1, < 0.28.2",
+          "aliases": [
+            "GHSA-CP2W-PC8V-R54P"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "text",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.28.2"
+          ],
+          "fixed_in": "0.28.2",
+          "id": "CVE-2026-145654",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.7.1",
+          "published": "2026-12-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-CP2W-PC8V-R54P",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+              "https://github.com/advisories/GHSA-CP2W-PC8V-R54P"
+            ],
+            "text": "Upgrade to 0.28.2 or later.",
+            "workaround": null
+          },
+          "score": 9.3,
+          "severity": "CRITICAL",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect and call its tools, bypassing ownership, access rules, virtual\u2026",
+          "title": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access\u2026"
+        },
+        {
+          "affected": ">= 0.8.0, < 0.28.2",
+          "aliases": [
+            "GHSA-GJV5-3GXW-G748"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "text",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.28.2"
+          ],
+          "fixed_in": "0.28.2",
+          "id": "CVE-2026-145653",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.7.1",
+          "published": "2026-12-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-GJV5-3GXW-G748",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653"
+          },
+          "remediation": {
+            "action": "upgrade_urgent",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+              "https://github.com/advisories/GHSA-GJV5-3GXW-G748"
+            ],
+            "text": "Upgrade to 0.28.2 or later.",
+            "workaround": null
+          },
+          "score": 9.3,
+          "severity": "CRITICAL",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for the initiator. An authenticated attacker can start a sign-in and send the authorization link to a signed-in Obot user, then run\u2026",
+          "title": "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so\u2026"
+        },
+        {
+          "affected": ">= 0.12.0, < 0.28.2",
+          "aliases": [
+            "GHSA-89QX-GCH8-6RCW"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-06",
+          "confidence": "text",
+          "first_seen": "2026-12-06",
+          "fixed_branches": [
+            "0.28.2"
+          ],
+          "fixed_in": "0.28.2",
+          "id": "CVE-2026-145652",
+          "kev": false,
+          "last_seen": "2026-12-06",
+          "latest_release": "1.7.1",
+          "published": "2026-12-06",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-89QX-GCH8-6RCW",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-145652"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-145652",
+              "https://github.com/advisories/GHSA-89QX-GCH8-6RCW"
+            ],
+            "text": "Upgrade to 0.28.2 or later.",
+            "workaround": null
+          },
+          "score": 7.0,
+          "severity": "HIGH",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Obot from 0.12.0 before 0.28.2 contains a URL template injection vulnerability that allows authenticated users to redirect remote MCP server connections by supplying crafted template values. Attackers can inject URL syntax into host template variables to route connections to attacker-controlled\u2026",
+          "title": "Obot from 0.12.0 before 0.28.2 contains a URL template injection vulnerability that allows authenticated users to redirect remote MCP\u2026"
+        },
+        {
           "affected": "< 0.43.1",
           "aliases": [
             "GHSA-6M8F-W97W-99H7"
@@ -21008,7 +21125,7 @@
         }
       ],
       "latest_release": "1.7.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "MCP Server",
       "open_count": 1,
@@ -22244,7 +22361,7 @@
         }
       ],
       "latest_release": "3.32.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Mealie",
       "open_count": 1,
@@ -22619,7 +22736,7 @@
         }
       ],
       "latest_release": "2.23.2",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Medusa",
       "open_count": 1,
@@ -22666,8 +22783,8 @@
           "title": "Meilisearch before 1.55.1 and 1.56.x before 1.56.1 contains a quadratic memory consumption vulnerability in filter-parser that allows\u2026"
         }
       ],
-      "latest_release": "1.59.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release": "1.60.0",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Meilisearch",
       "open_count": 1,
@@ -22805,7 +22922,7 @@
         }
       ],
       "latest_release": "0.65.8",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Metabase",
       "open_count": 45,
@@ -27930,7 +28047,7 @@
         }
       ],
       "latest_release": "2.10.15",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "Music Assistant",
       "open_count": 2,
@@ -37855,8 +37972,8 @@
           "title": "n8n before 1.123.96, 2.47.6, 2.48.3, and 3.2.2 contains a path traversal vulnerability in integration nodes that build API request paths\u2026"
         }
       ],
-      "latest_release": "3.4.4",
-      "latest_release_checked": "2026-12-05",
+      "latest_release": "3.4.5",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "n8n",
       "open_count": 4,
@@ -38274,7 +38391,7 @@
         }
       ],
       "latest_release": "2026.11.0",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "LOW",
       "name": "NanoClaw",
       "open_count": 1,
@@ -40865,7 +40982,7 @@
         }
       ],
       "latest_release": "0.84.1",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "NetBird",
       "open_count": 1,
@@ -40913,7 +41030,7 @@
         }
       ],
       "latest_release": "4.7.6",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "NetBox",
       "open_count": 1,
@@ -41381,7 +41498,7 @@
         }
       ],
       "latest_release": "35.0.3",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "HIGH",
       "name": "Nextcloud",
       "open_count": 3,
@@ -45965,7 +46082,7 @@
         }
       ],
       "latest_release": "3.0.9",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "CRITICAL",
       "name": "Nginx UI",
       "open_count": 4,
@@ -46441,7 +46558,7 @@
         }
       ],
       "latest_release": "2.2.53",
-      "latest_release_checked": "2026-12-05",
+      "latest_release_checked": "2026-12-06",
       "max_severity": "MEDIUM",
       "name": "NocoBase",
       "open_count": 1,
@@ -53619,1527 +53736,9 @@
       "name": "Notifuse",
       "open_count": 0,
       "repo": "notifuse/notifuse"
-    },
-    "novu": {
-      "app_reference": "novu",
-      "archived": [
-        {
-          "affected": "0.12.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "0.13.0"
-          ],
-          "fixed_in": "0.13.0",
-          "id": "GHSA-xj4x-44hh-737v",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2025-01-30",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-XJ4X-44HH-737V",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-XJ4X-44HH-737V"
-            ],
-            "text": "Upgrade to 0.13.0 or later.",
-            "workaround": null
-          },
-          "score": 6.3,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary _Short summary of the problem. Make the impact and severity as clear as possible. For example: An unsafe deserialization vulnerability allows any unauthenticated user to execute arbitrary code on the server._ I don't see any email verification mechanism in your application. Attacker can\u2026",
-          "title": "Pre-account takeover vulnerability"
-        },
-        {
-          "affected": "<=3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "GHSA-x4qm-j29v-j3qj",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-X4QM-J29V-J3QJ",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-X4QM-J29V-J3QJ"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Summary `isPrivateIp()` in `packages/shared/src/utils/ssrf-url-validation.ts` classifies private/reserved addresses with text-based regular expressions. Several IPv6 encodings of private/reserved IPv4 addresses are not matched, so a webhook (or any outbound URL flowing through this guard) can be\u2026",
-          "title": "SSRF filter bypass: alternate IPv6 encodings classified as public in isPrivateIp (webhook/outbound URL validation)"
-        },
-        {
-          "affected": "<= 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "GHSA-wjx8-c9gq-37gg",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-WJX8-C9GQ-37GG",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-WJX8-C9GQ-37GG"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary The authenticated Inbox route `PATCH /v1/inbox/notifications/:id/unsnooze` resolves the target notification and its scheduled unsnooze job by `notificationId + environment` only, without binding the lookup to the internal `_subscriberId` of the subscriber JWT that made the request. The\u2026",
-          "title": "Inbox subscriber can delete another subscriber's scheduled unsnooze job (cross-subscriber IDOR)"
-        },
-        {
-          "affected": "<= 3.17.1",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "GHSA-whjp-9qvh-r3gj",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-WHJP-9QVH-R3GJ",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-WHJP-9QVH-R3GJ"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "LOW",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Vulnerability Details **Files / Lines**: - `apps/api/src/app/internal/guards/internal-callback.guard.ts:20` - `apps/api/src/app/integrations/usecases/azure-setup-oauth-callback/azure-setup-oauth-callback.usecase.ts:144` -\u2026",
-          "title": "Multiple non-constant-time secret/signature comparisons (CWE-208) in apps/api"
-        },
-        {
-          "affected": "<=v2.0.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": null,
-          "fixed_in": null,
-          "id": "GHSA-w8vm-jx29-52fr",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2025-06-03",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-W8VM-JX29-52FR",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "monitor",
-            "links": [
-              "https://github.com/advisories/GHSA-W8VM-JX29-52FR"
-            ],
-            "text": "No fix published yet.",
-            "workaround": null
-          },
-          "score": 5.5,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary Two issues - Self-XSS (how about \"Invited Members\" feature? So possible without prefix \"Self-\") and opportunity to make \"a Proxy\" from Novu. I decided to let you know about both of these issues with single report, because it's connected. I hope it will be useful and valuable for you.\u2026",
-          "title": "Self-XSS and Preview window as a Proxy"
-        },
-        {
-          "affected": "<= v3.18.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "v3.18.0"
-          ],
-          "fixed_in": "v3.18.0",
-          "id": "GHSA-vxrq-3xr2-7fr2",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-11-22",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-VXRQ-3XR2-7FR2",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-VXRQ-3XR2-7FR2"
-            ],
-            "text": "Upgrade to v3.18.0 or later.",
-            "workaround": null
-          },
-          "score": 5.5,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Security Advisory \u2014 Novu **Vulnerability Type:** Server-Side Request Forgery via the Bridge Endpoints \u2014 the SSRF Denylist Applied on Self-Hosted Deployments (`assertSafeOutboundUrl`) Blocks Only Literal Hostnames (`localhost`, `metadata.google.internal`) and Never Checks\u2026",
-          "title": "SSRF via Bridge endpoints on self-hosted: assertSafeOutboundUrl denylist misses private/loopback/metadata IP literals"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-v5g4-xcv5-fprc",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-V5G4-XCV5-FPRC",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-V5G4-XCV5-FPRC"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Environment-Scoped API Key Can Create or Update Resources in Sibling Environments ## Executive Summary An environment API key is expected to be scoped to exactly one environment. In the affected flow, that guarantee is not preserved after authentication. The API key is accepted as valid for\u2026",
-          "title": "Environment-Scoped API Key Can Create or Update Resources in Sibling Environments"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-rgr9-mpmj-mpw8",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-RGR9-MPMJ-MPW8",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-RGR9-MPMJ-MPW8"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Environment API Key Can Read Decrypted Integration Credentials ## Executive Summary Novu exposes `GET /v1/integrations` and `GET /v1/integrations/active` through `@ExternalApiAccessible()`. When the caller authenticates with an environment API key, the auth layer grants `ALL_PERMISSIONS`, which\u2026",
-          "title": "Environment API Key Can Read Decrypted Integration Credentials"
-        },
-        {
-          "affected": "<= 3.15.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "GHSA-mx95-9xxx-c8xc",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-MX95-9XXX-C8XC",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-MX95-9XXX-C8XC"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Environment-Scoped API Key Can Read, Overwrite, and Delete Sibling-Environment Variables ## Report Metadata - Target: Novu - Product area: environment variables, API key authorization, environment isolation - Verified against: self-hosted Novu 3.15.0 - Finding type: broken access control,\u2026",
-          "title": "Environment-scoped API key can read, overwrite, and delete sibling-environment variables"
-        },
-        {
-          "affected": "<0.10.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "0.10.0"
-          ],
-          "fixed_in": "0.10.0",
-          "id": "GHSA-mv6w-52pf-9qhf",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2023-09-06",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-MV6W-52PF-9QHF",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-MV6W-52PF-9QHF"
-            ],
-            "text": "Upgrade to 0.10.0 or later.",
-            "workaround": null
-          },
-          "score": 3.5,
-          "severity": "LOW",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary Due to lack of validation for fields like Full Name and Organization name, bad actors can send emails with spoofed content as Novu (because in fact these emails are real Novu emails) at this moment. Please notice that there are allowed different characters like (_) spaces etc, that\u2026",
-          "title": "Content spoofing - real Novu emails"
-        },
-        {
-          "affected": "<= 3.19.2",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.20.0"
-          ],
-          "fixed_in": "3.20.0",
-          "id": "GHSA-mjcf-6fjm-86wv",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-11-22",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-MJCF-6FJM-86WV",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-MJCF-6FJM-86WV"
-            ],
-            "text": "Upgrade to 3.20.0 or later.",
-            "workaround": null
-          },
-          "score": 5.4,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Summary The Novu API server returns stored notification call-to-action (CTA) redirect URLs without scheme validation on its widget and legacy subscriber API endpoints. An authenticated API key holder injects a `javascript:` URL via the event trigger payload. The URL persists in MongoDB and is\u2026",
-          "title": "Novu API: Stored XSS via unsanitized redirect URL in widget and legacy subscriber API endpoints"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-m8fc-28r4-cc27",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-M8FC-28R4-CC27",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-M8FC-28R4-CC27"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "This route is intended to let an authenticated inbox subscriber manage workflow preferences for that subscriber's own topic subscription. However, the API resolves the target topic subscription by environment, organization, identifier, and optional context without enforcing that the subscription\u2026",
-          "title": "Inbox subscriber can plant workflow preferences on another subscriber's topic subscription"
-        },
-        {
-          "affected": "<= 3.19.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.20.0"
-          ],
-          "fixed_in": "3.20.0",
-          "id": "GHSA-m237-hr4q-9m23",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-11-22",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-M237-HR4Q-9M23",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-M237-HR4Q-9M23"
-            ],
-            "text": "Upgrade to 3.20.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Why It's Vulnerable Novu's Environment Variables feature explicitly supports `isSecret: true` values that are described in the controller's own Swagger docs as \"encrypted at rest and masked in API responses\" (`environment-variables.controller.ts`). Reading them directly via `GET\u2026",
-          "title": "Secret environment variables readable in plaintext by WORKFLOW_READ users via step preview endpoint"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-j9gr-2ggr-3w4j",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-J9GR-2GGR-3W4J",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-J9GR-2GGR-3W4J"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": 5.4,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Stateless Event Trigger Bypasses the SSRF-Safe Bridge Path and Performs Outbound Discovery to Attacker-Controlled URLs ## Executive Summary Novu has an explicit SSRF protection model for bridge-related functionality. The bridge management flow enforces that policy and rejects loopback\u2026",
-          "title": "Stateless Event Trigger Bypasses the SSRF-Safe Bridge Path and Performs Outbound Discovery to Attacker-Controlled URLs"
-        },
-        {
-          "affected": "<= 3.19.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.20.0"
-          ],
-          "fixed_in": "3.20.0",
-          "id": "GHSA-hm26-w28q-wxjg",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-11-22",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-HM26-W28Q-WXJG",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-HM26-W28Q-WXJG"
-            ],
-            "text": "Upgrade to 3.20.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "LOW",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# VULN-021 \u2014 Email Webhook / Generic SMS providers skip SSRF validation entirely on self-hosted builds ## Status CONFIRMED ## Classification - **Vulnerability**: Server-Side Request Forgery (SSRF) \u2014 feature-flag-gated bypass of the outbound-URL guard - **CWE**: CWE-918 \u2014 Server-Side Request Forgery\u2026",
-          "title": "Email Webhook / Generic SMS providers skip SSRF validation entirely when NOVU_ENTERPRISE is unset (default self-hosted config)"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-gjq2-233w-4p49",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-GJQ2-233W-4P49",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-GJQ2-233W-4P49"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Unauthenticated Legacy Slack OAuth Callback Can Bind Attacker-Controlled Webhook Endpoints to Arbitrary Subscribers ## Report Metadata - Target: Novu - Product area: subscriber authorization, legacy OAuth flow, channel endpoint ownership - Verified against: self-hosted Novu 3.15.0 - Finding type:\u2026",
-          "title": "Unauthenticated Legacy Slack OAuth Callback Can Bind Attacker-Controlled Webhook Endpoints to Arbitrary Subscribers"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-gc83-w27f-hp7m",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-GC83-W27F-HP7M",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-GC83-W27F-HP7M"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": 6.5,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary The SES/SNS webhook verification flow trusts certificates hosted on generic `s3.amazonaws.com` endpoints during SNS signature verification. Because S3 path-style URLs are accepted, an attacker may supply an attacker-controlled certificate hosted in a public S3 bucket and use it during\u2026",
-          "title": "SNS Signature Verification Bypass via Trusted S3 Path-Style Certificate URLs"
-        },
-        {
-          "affected": "< 2.1.1",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_after": [
-            "2.2.0"
-          ],
-          "fixed_branches": null,
-          "fixed_in": null,
-          "id": "GHSA-fq5w-6qwc-6xx2",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2025-05-12",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-FQ5W-6QWC-6XX2",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-FQ5W-6QWC-6XX2"
-            ],
-            "text": "Upgrade to a release after 2.2.0.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "LOW",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary New Relic alerted me about 3 vulnerabilities in the api / worker services: * [CVE-2024-39338](https://nvd.nist.gov/vuln/detail/cve-2024-39338) * [CVE-2024-45590](https://nvd.nist.gov/vuln/detail/cve-2024-45590) * [CVE-2025-27152](https://nvd.nist.gov/vuln/detail/CVE-2025-27152) ###\u2026",
-          "title": "3 Vulnerabilities in api / worker services (v2.1.1)"
-        },
-        {
-          "affected": "<= 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "GHSA-f37j-mqhm-fvh9",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-F37J-MQHM-FVH9",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-F37J-MQHM-FVH9"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": 4.3,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary An environment-scoped API key can read a workflow that belongs to a different environment in the same organization by passing that environment's id in a query parameter. The workflow read path checks only that the environment belongs to the caller's organization, and does not apply the\u2026",
-          "title": "Novu environment-scoped API key can read a sibling environments workflow via a caller-supplied environmentId"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-cg43-fcgr-x9m8",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-CG43-FCGR-X9M8",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-CG43-FCGR-X9M8"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Environment API Key Can Read Stored Channel-Connection Provider Access Tokens ## Executive Summary Novu exposes the channel-connections management API through `@ExternalApiAccessible()`. When the caller authenticates with an environment API key, the auth layer grants `ALL_PERMISSIONS`, so the API\u2026",
-          "title": "Environment API Key Can Read Stored Channel-Connection Provider Access Tokens"
-        },
-        {
-          "affected": "< 0.20.0 < 0.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "0.20.0"
-          ],
-          "fixed_in": "0.20.0",
-          "id": "GHSA-9qpp-g5jm-xqrp",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2023-10-30",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-9QPP-G5JM-XQRP",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-9QPP-G5JM-XQRP"
-            ],
-            "text": "Upgrade to 0.20.0 or later.",
-            "workaround": null
-          },
-          "score": 7.1,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Description We have recently identified and addressed a significant security vulnerability concerning an authorization bypass that allows an attacker to issue an integration removal request by obtaining the internal _id of MongoDB. And issuing an unauthorized DELETE command to delete this\u2026",
-          "title": "Insecure Direct Object References when deleting an integration"
-        },
-        {
-          "affected": "<=3.17.1",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "GHSA-9mvf-8qqp-4mfc",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-09",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-9MVF-8QQP-4MFC",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-9MVF-8QQP-4MFC"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": 6.5,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Summary Novu's workflow/layout preview builds a variables object from Maily editor paths with lodash `set`, using an unvalidated path. A low-privileged authenticated user (any organization member; the route requires only `WORKFLOW_READ`) sends one preview request whose Maily `each` path is\u2026",
-          "title": "Persistent DoS via a single authenticated preview request (second-order prototype pollution)"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-9gfw-25xh-7m5q",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-9GFW-25XH-7M5Q",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-9GFW-25XH-7M5Q"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Subscriber JWT Can Enumerate and Delete Channel Connections Across Context Boundaries ## Executive Summary Novu exposes inbox functionality through subscriber JWTs. Those tokens are meant to represent a subscriber within a specific context. In the affected flow, the context boundary is not\u2026",
-          "title": "Subscriber JWT Can Enumerate and Delete Channel Connections Across Context Boundaries"
-        },
-        {
-          "affected": "<=3.18.3",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.19.0"
-          ],
-          "fixed_in": "3.19.0",
-          "id": "GHSA-8r9x-mc5v-3g34",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-11-22",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-8R9X-MC5V-3G34",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-8R9X-MC5V-3G34"
-            ],
-            "text": "Upgrade to 3.19.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary The standalone webhook service (apps/webhook) exposes provider callbacks at POST /webhooks/organizations/:organizationId/environments/:environmentId/{email|sms}/:providerOrIntegrationId with no authentication and without ever invoking the provider signature verification that the\u2026",
-          "title": "Unauthenticated provider webhook endpoint accepts forged delivery events "
-        },
-        {
-          "affected": "<2.0.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "2.0.0"
-          ],
-          "fixed_in": "2.0.0",
-          "id": "GHSA-789m-74pq-qghp",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2025-06-30",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-789M-74PQ-QGHP",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-789M-74PQ-QGHP"
-            ],
-            "text": "Upgrade to 2.0.0 or later.",
-            "workaround": null
-          },
-          "score": 8.5,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "**### Affected Asset:** \u2022 Domain: https://dashboard-v2.novu.co \u2022 Components: o Organization Creation API o Team Invite API ________________________________________ ### **Description:** A critical race condition vulnerability exists across multiple features of the Novu dashboard. By exploiting\u2026",
-          "title": "Unauthorized Access to Paid Features on Organization Creation, Team Invite & Workflow Creation Functionality"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-63xr-j3cr-gc9p",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-63XR-J3CR-GC9P",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-63XR-J3CR-GC9P"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Legacy Widgets `markAs` Route Can Leak Another Subscriber's Notification by Raw Message ID ## Report Metadata - Target: Novu - Product area: legacy widgets, in-app notifications, subscriber authorization - Verified against: self-hosted Novu 3.15.0 - Finding type: broken access control,\u2026",
-          "title": "Legacy widgets markAs route can leak another subscriber's notification by raw message ID"
-        },
-        {
-          "affected": "< 0.0.1",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "0.0.1"
-          ],
-          "fixed_in": "0.0.1",
-          "id": "GHSA-5vff-ww4r-q4j5",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2024-02-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-5VFF-WW4R-Q4J5",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-5VFF-WW4R-Q4J5"
-            ],
-            "text": "Upgrade to 0.0.1 or later.",
-            "workaround": null
-          },
-          "score": 3.7,
-          "severity": "LOW",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "Hi Team, We have found your website vulnerable to this vulnerability. Vulnerability Type: Mail Server Misconfiguration Leads To Hijack Your Mail Server Due To BAD DMARC Implementation/Cross-Site Scripting Attacks/ Malicious Payloads Injection/Victim PC Hijack Severity: Critical Description: DMARC\u2026",
-          "title": "Vulnerability Report (02) Mail Server Misconfiguration Leads To Hijack Your Mail Server Due To BAD DMARC Implementation/Cross-Site Scripting Attacks/ Malicious Payloads Injection/Victim PC Hijack"
-        },
-        {
-          "affected": "<= 3.19.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.20.0"
-          ],
-          "fixed_in": "3.20.0",
-          "id": "GHSA-4mvx-v62j-cwrr",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-11-22",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-4MVX-V62J-CWRR",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-4MVX-V62J-CWRR"
-            ],
-            "text": "Upgrade to 3.20.0 or later.",
-            "workaround": null
-          },
-          "score": 6.4,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary Seven delivery providers built their outbound HTTP target directly from tenant-supplied integration credentials without passing it through Novu's outbound SSRF policy. A member with `INTEGRATION_WRITE` (Owner, Admin, or Author \u2014 self-service on Novu Cloud) could point a provider at\u2026",
-          "title": "SSRF in @novu/providers: integration base-URL/host credentials bypass the outbound SSRF policy on 7 providers"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-46mm-g2xj-wfr5",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-46MM-G2XJ-WFR5",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-46MM-G2XJ-WFR5"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Environment-Scoped API Key Can Read Sibling Production API Keys via Environment Listing ## Report Metadata - Target: Novu - Product area: environments, API key authorization, secrets exposure - Verified against: self-hosted Novu 3.15.0 - Finding type: broken access control, credential disclosure,\u2026",
-          "title": "Environment-Scoped API Key Can Read Sibling Production API Keys via Environment Listing"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "GHSA-32mr-9p6f-cx3x",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-32MR-9P6F-CX3X",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-32MR-9P6F-CX3X"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "# Inbox Subscriber Can Read and Modify Another Subscriber's Topic Subscription by Identifier ## Report Metadata - Target: Novu - Product area: Inbox, topic subscriptions, subscriber authorization - Verified against: self-hosted Novu 3.15.0 - Finding type: broken access control,\u2026",
-          "title": "Inbox subscriber can read and modify another subscriber's topic subscription by identifier"
-        },
-        {
-          "affected": "< 3.14.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.14.0"
-          ],
-          "fixed_in": "3.14.0",
-          "id": "GHSA-323c-xqcq-fpcp",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-02-26",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-323C-XQCQ-FPCP",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-323C-XQCQ-FPCP"
-            ],
-            "text": "Upgrade to 3.14.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Summary `GET /v2/workflows/:workflowId` accepts an optional `environmentId` query parameter that overrides the authenticated user's session environmentId. The underlying repository query (`notification-template.repository.ts:findById`) only filters by `_environmentId` (not `_organizationId`),\u2026",
-          "title": "Cross-tenant workflow IDOR via environmentId query parameter override"
-        },
-        {
-          "affected": "< 3.14.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.15.0"
-          ],
-          "fixed_in": "3.15.0",
-          "id": "GHSA-26wg-9xf2-q495",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-04-13",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-26WG-9XF2-Q495",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-26WG-9XF2-Q495"
-            ],
-            "text": "Upgrade to 3.15.0 or later.",
-            "workaround": null
-          },
-          "score": 8.1,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary XSS sanitization is incomplete, some attributes are missing such as `oncontentvisibilityautostatechange=`. This allows for the email preview to render HTML that executes arbitrary JavaScript, ### Details Sanitization is implemented here:\u2026",
-          "title": "XSS sanitization bypass"
-        },
-        {
-          "affected": "<3.20.0",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.20.0"
-          ],
-          "fixed_in": "3.20.0",
-          "id": "GHSA-244j-pq88-5m65",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-11-23",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-244J-PQ88-5M65",
-            "kev": null,
-            "nvd": null
-          },
-          "remediation": {
-            "action": "upgrade_urgent",
-            "links": [
-              "https://github.com/advisories/GHSA-244J-PQ88-5M65"
-            ],
-            "text": "Upgrade to 3.20.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "CRITICAL",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary Novu API container images before 3.20.0 bundle Handlebars 4.7.9, which is affected by several critical JavaScript-injection vulnerabilities in the Handlebars template compiler. Novu compiles user-authored Handlebars templates on the server when rendering legacy (v1) workflow step\u2026",
-          "title": "Remote code execution via vulnerable Handlebars in Novu API"
-        },
-        {
-          "affected": "<= 3.17.0",
-          "aliases": [
-            "GHSA-jh6r-hjhp-wh2h"
-          ],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "CVE-2026-75517",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-JH6R-HJHP-WH2H",
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-75517"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-JH6R-HJHP-WH2H",
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-75517"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": 6.5,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary Several integration management use cases look up integrations by `_id` and `_organizationId` but do NOT filter by `_environmentId`. In Novu, a single organization has multiple environments (e.g., Development, Staging, Production), each with its own API key. This means an authenticated\u2026",
-          "title": "Cross-Environment Integration Manipulation (IDOR)"
-        },
-        {
-          "affected": "<=3.17.0",
-          "aliases": [
-            "GHSA-pg9q-8v57-hqph"
-          ],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "CVE-2026-75511",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-PG9Q-8V57-HQPH",
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-75511"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-PG9Q-8V57-HQPH",
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-75511"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "### Summary Server-Side Request Forgery (SSRF) in Novu's chat notification providers allows an authenticated user with standard permissions to make the server issue HTTP requests to arbitrary internal network addresses. Multiple chat provider implementations (Slack, Discord, Mattermost, MS Teams,\u2026",
-          "title": "Server-Side Request Forgery (SSRF) via Chat Provider Webhook URLs"
-        },
-        {
-          "affected": "<= 3.17.0",
-          "aliases": [
-            "GHSA-8gr3-5j6f-25gp"
-          ],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.18.0"
-          ],
-          "fixed_in": "3.18.0",
-          "id": "CVE-2026-75510",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-07-08",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-8GR3-5J6F-25GP",
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-75510"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-8GR3-5J6F-25GP",
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-75510"
-            ],
-            "text": "Upgrade to 3.18.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "LOW",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Summary The `@novu/js` In-App Inbox renderer passes a notification's `redirect.url` to `window.open()` with no URL-scheme validation. The value originates from a notification's call-to-action and is delivered to the recipient verbatim. An authenticated organization member (or any holder of the\u2026",
-          "title": "Stored XSS in In-App Inbox via notification redirect.url javascript: scheme"
-        },
-        {
-          "affected": "< 3.17.0",
-          "aliases": [
-            "GHSA-vg6v-j97m-h5xq"
-          ],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.17.0"
-          ],
-          "fixed_in": "3.17.0",
-          "id": "CVE-2026-125115",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-06-07",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-VG6V-J97M-H5XQ",
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125115"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-VG6V-J97M-H5XQ",
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-125115"
-            ],
-            "text": "Upgrade to 3.17.0 or later.",
-            "workaround": null
-          },
-          "score": 6.8,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "Hi Novu team, Reporting an SSRF blocklist gap in the shared `validateUrlSsrf` guard. A complete self-contained reproduction is inlined below \u2014 copy the four files into a directory and run `docker compose up`, plus a single-file probe that runs against Node directly. Locally validated against HEAD\u2026",
-          "title": "`validateUrlSsrf` permits CGNAT (100.64.0.0/10) destinations \u2014 affects Workflow HTTP request step + Webhook filter condition"
-        },
-        {
-          "affected": "<= 2.6.1",
-          "aliases": [
-            "GHSA-4x48-cgf9-q33f"
-          ],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "3.15.0"
-          ],
-          "fixed_in": "3.15.0",
-          "id": "CVE-2026-125114",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2026-04-13",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-4X48-CGF9-Q33F",
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-125114"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-4X48-CGF9-Q33F",
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-125114"
-            ],
-            "text": "Upgrade to 3.15.0 or later.",
-            "workaround": null
-          },
-          "score": null,
-          "severity": "HIGH",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "## Summary The conditions filter webhook at `libs/application-generic/src/usecases/conditions-filter/conditions-filter.usecase.ts` line 261 sends POST requests to user-configured URLs using raw `axios.post()` with no SSRF validation. The HTTP Request workflow step in the same codebase correctly\u2026",
-          "title": "SSRF via conditions filter webhook bypasses validateUrlSsrf() protection"
-        },
-        {
-          "affected": "<= v0.15",
-          "aliases": [
-            "GHSA-xxv3-m43w-gv79"
-          ],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-03",
-          "confidence": "ghsa",
-          "first_seen": "2026-12-03",
-          "fixed_branches": [
-            "v0.16"
-          ],
-          "fixed_in": "v0.16",
-          "id": "CVE-2023-35948",
-          "kev": false,
-          "last_seen": "2026-12-03",
-          "latest_release": "3.21.0",
-          "published": "2023-07-06",
-          "ranges_complete": true,
-          "references": {
-            "ghsa": "https://github.com/advisories/GHSA-XXV3-M43W-GV79",
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2023-35948"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://github.com/advisories/GHSA-XXV3-M43W-GV79",
-              "https://nvd.nist.gov/vuln/detail/CVE-2023-35948"
-            ],
-            "text": "Upgrade to v0.16 or later.",
-            "workaround": null
-          },
-          "score": 5.4,
-          "severity": "MEDIUM",
-          "source": "ghsa",
-          "status": "archived",
-          "summary": "We have recently identified and addressed a significant security vulnerability concerning an open redirect in the \"Sign In with GitHub\" functionality of our login process. This vulnerability could have allowed an attacker to force a victim into opening a malicious URL and thus, potentially log into\u2026",
-          "title": "Open Redirect Vulnerability in Sign-In with GitHub Functionality"
-        }
-      ],
-      "latest_release": "3.21.0",
-      "latest_release_checked": "2026-12-05",
-      "max_severity": "CRITICAL",
-      "name": "Novu",
-      "open_count": 2,
-      "repo": "novuhq/novu"
-    },
-    "ntfy": {
-      "app_reference": "ntfy",
-      "archived": [
-        {
-          "affected": "< v2.38.3",
-          "aliases": [],
-          "archive_reason": "fixed_in_latest",
-          "archived_at": "2026-12-02",
-          "confidence": "text",
-          "first_seen": "2026-11-27",
-          "fixed_branches": [
-            "v2.38.3"
-          ],
-          "fixed_in": "v2.38.3",
-          "id": "CVE-2026-138048",
-          "kev": false,
-          "last_seen": "2026-11-27",
-          "latest_release": "2.38.3",
-          "published": "2026-11-27",
-          "references": {
-            "ghsa": null,
-            "kev": null,
-            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-138048"
-          },
-          "remediation": {
-            "action": "upgrade",
-            "links": [
-              "https://nvd.nist.gov/vuln/detail/CVE-2026-138048"
-            ],
-            "text": "Upgrade to v2.38.3 or later.",
-            "workaround": null
-          },
-          "score": 6.9,
-          "severity": "MEDIUM",
-          "source": "nvd",
-          "status": "archived",
-          "summary": "ntfy before v2.38.3 contains a server-side request forgery vulnerability that allows remote attackers to bypass the web push endpoint allow-list by crafting a URL containing '#' or '?' characters that satisfy the [^/]+ regex pattern used to validate mozaws.net and notify.windows.com hosts.\u2026",
-          "title": "ntfy before v2.38.3 contains a server-side request forgery vulnerability that allows remote attackers to bypass the web push endpoint\u2026"
-        }
-      ],
-      "latest_release": "2.38.3",
-      "latest_release_checked": "2026-12-02",
-      "max_severity": null,
-      "name": "ntfy",
-      "open_count": 0,
-      "repo": "binwiederhier/ntfy"
     }
   },
-  "generated_at": "2026-12-06T10:40:02Z",
+  "generated_at": "2026-12-07T11:52:35Z",
   "part": 4,
   "removed_apps": {},
   "schema_version": 1

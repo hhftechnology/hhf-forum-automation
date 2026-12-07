@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-06T10:40:02Z",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-07T11:52:35Z",
   "matches": [
     {
       "app": "WordPress",
@@ -63,6 +63,16 @@
       "term": "wordpress"
     },
     {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2024-50079",
+      "published": "2024-10-29",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: io_uring/sqpoll: ensure task state is TASK_RUNNING when running task_work When the sqpoll is exiting and cancels pending work\u2026",
+      "term": "may"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2025-10579",
@@ -103,6 +113,36 @@
       "term": "frames"
     },
     {
+      "app": "RSS",
+      "app_reference": "rss-danbrown",
+      "cve": "CVE-2025-38207",
+      "published": "2025-07-04",
+      "reason": "hyphen_compound",
+      "repo": "codeberg.org/danb/rss",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mm: fix uprobe pte be overwritten when expanding vma Patch series \"Fix uprobe pte be overwritten when expanding vma\". This patch\u2026",
+      "term": "rss"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2025-71117",
+      "published": "2026-01-14",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: block: Remove queue freezing from several sysfs store callbacks Freezing the request queue from inside sysfs store callbacks may\u2026",
+      "term": "may"
+    },
+    {
+      "app": "pyLoad",
+      "app_reference": "pyload",
+      "cve": "CVE-2025-71479",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "pyload/pyload",
+      "summary": "pyLoad before 0.5.0b3.dev89 contains a log injection vulnerability in the /json/add_package API because newline characters in the add_name parameter are not escaped when the 'Added package' log entry\u2026",
+      "term": "pyload"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2025-8209",
@@ -121,6 +161,26 @@
       "repo": "wordpress/wordpress",
       "summary": "The King Addons for Elementor \u2013 Free Elements, Widgets, Templates, and Features for Elementor plugin for WordPress is vulnerable to privilege escalation in versions 24.12.92 to 51.1.14 . This is due\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "Folio",
+      "app_reference": "folio",
+      "cve": "CVE-2026-100073",
+      "published": "2026-09-25",
+      "reason": "passing_mention",
+      "repo": "evergreen-it-dev/folio",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ext4: fix transaction overflow during writeback Commit 95ad8ee45cdb (\"ext4: correct the reserved credits for extent conversion\")\u2026",
+      "term": "folio"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-100073",
+      "published": "2026-09-25",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ext4: fix transaction overflow during writeback Commit 95ad8ee45cdb (\"ext4: correct the reserved credits for extent conversion\")\u2026",
+      "term": "may"
     },
     {
       "app": "WordPress",
@@ -281,6 +341,16 @@
       "repo": "semaphoreui/semaphore",
       "summary": "The kernel object core framework (kernel/obj_core.c) linked every participating kernel object (semaphores, mutexes, message queues, stacks, pipes, events, and so on) into a per-type singly linked\u2026",
       "term": "semaphore"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-104640",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Gutenberg Block Editor Toolkit WordPress plugin through 1.40.6 does not validate a user-supplied URL before using it in a server-side HTTP request and returns the response to the caller, allowing\u2026",
+      "term": "wordpress"
     },
     {
       "app": "WooCommerce",
@@ -625,6 +695,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-111968",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Mail Subscribe List WordPress plugin through 2.1.10 does not perform CSRF checks when updating its widget configuration or when importing subscribers, allowing attackers to make a logged-in\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-112231",
       "published": "2026-11-28",
       "reason": "subject_guard",
@@ -923,6 +1003,16 @@
       "term": "secret"
     },
     {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-118419",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP Directory Kit WordPress plugin before 1.6.5 does not restrict the URL scheme of its Elementor button widgets' links and gives request data precedence over the stored widget configuration,\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "WooCommerce",
       "app_reference": "woocommerce",
       "cve": "CVE-2026-118588",
@@ -961,6 +1051,16 @@
       "repo": "mattermost/mattermost",
       "summary": "Mattermost Desktop App versions <=6.3 6.4.2.0 fail to scope the pre-auth and basic-auth challenge modals to the triggering server's own view or limit how often they reopen after rejection, which\u2026",
       "term": "mattermost"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-119041",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The WP Crowdfunding WordPress plugin through 2.2.2 does not verify that a requested user profile is intended to be public before returning it, allowing unauthenticated attackers to disclose\u2026",
+      "term": "wordpress"
     },
     {
       "app": "WordPress",
@@ -1895,6 +1995,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-128903",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Social News Center WordPress plugin through 0.0.8 does not have authorisation and CSRF checks when saving its Instagram application credentials, allowing unauthenticated users to overwrite them.",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-128982",
       "published": "2026-12-03",
       "reason": "subject_guard",
@@ -2395,6 +2505,16 @@
     {
       "app": "WordPress",
       "app_reference": "wordpress",
+      "cve": "CVE-2026-13141",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Hostinger Tools WordPress plugin before 3.0.70 does not exclude a cloud authentication configuration file from its packaged release, leaving it in a publicly accessible directory and allowing\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
       "cve": "CVE-2026-131578",
       "published": "2026-11-27",
       "reason": "subject_guard",
@@ -2663,6 +2783,16 @@
       "term": "wordpress"
     },
     {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-132060",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Webcomic WordPress plugin through 5.0.8 does not restrict the post statuses that can be requested through one of its AJAX actions available to unauthenticated users, allowing them to retrieve the\u2026",
+      "term": "wordpress"
+    },
+    {
       "app": "WooCommerce",
       "app_reference": "woocommerce",
       "cve": "CVE-2026-132063",
@@ -2680,6 +2810,16 @@
       "reason": "subject_guard",
       "repo": "wordpress/wordpress",
       "summary": "The 2C2P Redirect API for WooCommerce WordPress plugin through 7.0.3 does not stop processing a payment callback whose checksum fails verification, and instead marks the targeted order as failed and\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-132067",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "The Amazon Product in a Post Plugin WordPress plugin through 5.2.2 does not check authorisation or a nonce before deleting a custom button configuration, allowing unauthenticated attackers who know a\u2026",
       "term": "wordpress"
     },
     {
@@ -6283,6 +6423,26 @@
       "term": "ntfy"
     },
     {
+      "app": "Issued",
+      "app_reference": "issued",
+      "cve": "CVE-2026-139105",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "metalogico/issued",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: netdev-genl: ignore NETDEV_UNREGISTER rebroadcasts netdev_wait_allrefs_any() re-sends NETDEV_UNREGISTER every second while it waits\u2026",
+      "term": "issued"
+    },
+    {
+      "app": "Convert to it!",
+      "app_reference": "convert-to-it",
+      "cve": "CVE-2026-139107",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "p2r3/convert",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: apparmor: convert duplicated dfa transitions to match_char() For historical reasons several matchers duplicate the dfa character\u2026",
+      "term": "convert"
+    },
+    {
       "app": "Semaphore",
       "app_reference": "semaphore",
       "cve": "CVE-2026-139158",
@@ -6303,6 +6463,76 @@
       "term": "semaphore"
     },
     {
+      "app": "Quantum",
+      "app_reference": "quantum",
+      "cve": "CVE-2026-139188",
+      "published": "2026-11-30",
+      "reason": "qualified_name",
+      "repo": "rodyherrera/quantum",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: harden qdisc_pkt_len_segs_init() against malicious GSO packets An SKB_GSO_DODGY packet can carry untrusted gso_size and\u2026",
+      "term": "quantum"
+    },
+    {
+      "app": "Folio",
+      "app_reference": "folio",
+      "cve": "CVE-2026-139197",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "evergreen-it-dev/folio",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ceph: fix writeback_count leak when a bounce page allocation fails ceph_process_folio_batch() calls is_write_congestion_happened(),\u2026",
+      "term": "folio"
+    },
+    {
+      "app": "Folio",
+      "app_reference": "folio",
+      "cve": "CVE-2026-139198",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "evergreen-it-dev/folio",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ceph: wait for pending fscache write in write_folio_nounlock() write_folio_nounlock() marks the folio with PG_private_2 via\u2026",
+      "term": "folio"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-139292",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf: Let bpf_dynptr_write() mark a global function The caller of a global function loses its packet pointers if the function may\u2026",
+      "term": "may"
+    },
+    {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-139293",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf, cpumap: Hold the device of frames in the queue A frame that is redirected to another CPU waits in the queue of the cpumap\u2026",
+      "term": "frames"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-139293",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: bpf, cpumap: Hold the device of frames in the queue A frame that is redirected to another CPU waits in the queue of the cpumap\u2026",
+      "term": "may"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-139347",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ublk: use global index for reported zones ublk_report_zones() may split a zone report into multiple requests when the number of\u2026",
+      "term": "may"
+    },
+    {
       "app": "Stash",
       "app_reference": "stash",
       "cve": "CVE-2026-139355",
@@ -6311,6 +6541,16 @@
       "repo": "stashapp/stash",
       "summary": "In the Linux kernel, the following vulnerability has been resolved: RDMA/rxe: Hold netdev reference for transmit skbs rxe_init_packet() assigns skb->dev from an RCU-protected GID attribute without\u2026",
       "term": "stash"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-139765",
+      "published": "2026-11-30",
+      "reason": "qualified_name",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: RDMA/hns: Fix missing CQE when UD QP use different SL Due to the hardware contraint, CQEs may be dropped when a UD QP sends with\u2026",
+      "term": "may"
     },
     {
       "app": "Backslash",
@@ -7083,6 +7323,16 @@
       "term": "woocommerce"
     },
     {
+      "app": "Folio",
+      "app_reference": "folio",
+      "cve": "CVE-2026-142794",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "evergreen-it-dev/folio",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mm: khugepaged: fix folio is used after pte_unmap_unlock() After the page table lock has dropped, the folio can be freed\u2026",
+      "term": "folio"
+    },
+    {
       "app": "Semaphore",
       "app_reference": "semaphore",
       "cve": "CVE-2026-142876",
@@ -7103,6 +7353,36 @@
       "term": "semaphore"
     },
     {
+      "app": "jack",
+      "app_reference": "jack",
+      "cve": "CVE-2026-142917",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "roziscoding/jack",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ALSA: hda: Use linked list for jack table So far we've used snd_array infrastructure for managing the hda_jack_tbl elements, but it\u2026",
+      "term": "jack"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-142917",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ALSA: hda: Use linked list for jack table So far we've used snd_array infrastructure for managing the hda_jack_tbl elements, but it\u2026",
+      "term": "may"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-142927",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ACPI: glue: Carry out companion lookup under bus_type_sem When acpi_device_notify() looks up an ACPI companion for the given\u2026",
+      "term": "may"
+    },
+    {
       "app": "Semaphore",
       "app_reference": "semaphore",
       "cve": "CVE-2026-142927",
@@ -7121,6 +7401,76 @@
       "repo": "semaphoreui/semaphore",
       "summary": "In the Linux kernel, the following vulnerability has been resolved: ACPI: glue: Carry out companion lookup under bus_type_sem When acpi_device_notify() looks up an ACPI companion for the given\u2026",
       "term": "semaphore"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-142968",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: USB: serial: io_edgeport: fix NULL-deref on early status The driver submits the interrupt-in URB during probe or on first port\u2026",
+      "term": "may"
+    },
+    {
+      "app": "Transactions",
+      "app_reference": "transactions",
+      "cve": "CVE-2026-142975",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "sufyan-motala/transactions",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: w1: use the bus mutex for the \"rw\" file Commit b02f8bede217 (\"W1: split master mutex to avoid deadlocks.\") gave the bus a mutex of\u2026",
+      "term": "transactions"
+    },
+    {
+      "app": "Transactions",
+      "app_reference": "transactions",
+      "cve": "CVE-2026-142978",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "sufyan-motala/transactions",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: w1: ds28e04: use the bus mutex to talk on the bus Since commit b02f8bede217 (\"W1: split master mutex to avoid deadlocks.\") the\u2026",
+      "term": "transactions"
+    },
+    {
+      "app": "Transactions",
+      "app_reference": "transactions",
+      "cve": "CVE-2026-142979",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "sufyan-motala/transactions",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: w1: ds2805: use the bus mutex to talk on the bus Since commit b02f8bede217 (\"W1: split master mutex to avoid deadlocks.\") the slave\u2026",
+      "term": "transactions"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-143033",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't retry failed writes forever regardless of mount options smb2_writev_callback() marks a write for retry whenever\u2026",
+      "term": "may"
+    },
+    {
+      "app": "Void",
+      "app_reference": "void",
+      "cve": "CVE-2026-143086",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "hritwikjohri/void-for-jellyfin",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: sched/core: Fix cpuset_mutex double unlock in __sched_setscheduler() A sched_setattr() with SCHED_FLAG_KEEP_POLICY on a\u2026",
+      "term": "void"
+    },
+    {
+      "app": "Void",
+      "app_reference": "void",
+      "cve": "CVE-2026-143087",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "hritwikjohri/void-for-jellyfin",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: sched/uclamp: Reject clamp values above SCHED_CAPACITY_SCALE sched_setattr() accepts sched_util_min and sched_util_max values that\u2026",
+      "term": "void"
     },
     {
       "app": "Semaphore",
@@ -7153,6 +7503,36 @@
       "term": "convert"
     },
     {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-143129",
+      "published": "2026-12-03",
+      "reason": "qualified_name",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net/sched: act_ife: require a full Ethernet header on egress This is a followup of commit 5b483f7791b0 (\"net/sched: act_ife: Only\u2026",
+      "term": "frames"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-143134",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: xt_recent: do not call remove_proc_entry() under recent_lock recent_proc_net_exit() removes the\u2026",
+      "term": "may"
+    },
+    {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-143164",
+      "published": "2026-12-03",
+      "reason": "qualified_name",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: macsec: reject frames that decapsulate into runt Ethernet frames When an SCI is unknown and the C bit is clear,\u2026",
+      "term": "frames"
+    },
+    {
       "app": "Semaphore",
       "app_reference": "semaphore",
       "cve": "CVE-2026-143209",
@@ -7181,6 +7561,46 @@
       "repo": "stashapp/stash",
       "summary": "In the Linux kernel, the following vulnerability has been resolved: idpf: free stashed XSk Rx frame when releasing the queue idpf_xskrq_poll() stashes a partially received multi-buffer frame in\u2026",
       "term": "stash"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-143238",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: NFS: Fix inverted cross-directory rename check nfs_rename_is_unsafe_cross_dir() returns false for cross-directory renames, causing\u2026",
+      "term": "may"
+    },
+    {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-143310",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: Bluetooth: hci_sync: Copy the resolving-list IRK under RCU hci_le_add_resolve_list_sync() copies the peer IRK into the LE Add\u2026",
+      "term": "frames"
+    },
+    {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-143326",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: sparx5/lan969x: release the in-flight slot of a stale TX skb sparx5_ptp_txtstamp_request() counts every two step TX skb\u2026",
+      "term": "frames"
+    },
+    {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-143345",
+      "published": "2026-12-03",
+      "reason": "passing_mention",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: stmmac: drop split frames on AF_XDP zero-copy RX stmmac_rx_zc() assumes a 1:1 mapping between a received frame and an XSK pool\u2026",
+      "term": "frames"
     },
     {
       "app": "Folio",
@@ -7345,11 +7765,31 @@
     {
       "app": "WooCommerce",
       "app_reference": "woocommerce",
+      "cve": "CVE-2026-143993",
+      "published": "2026-12-06",
+      "reason": "hyphen_compound",
+      "repo": "woocommerce/woocommerce",
+      "summary": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed allows Path Traversal.This issue affects\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
       "cve": "CVE-2026-143995",
       "published": "2026-12-04",
       "reason": "hyphen_compound",
       "repo": "woocommerce/woocommerce",
       "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed allows DOM-Based XSS.This issue affects\u2026",
+      "term": "woocommerce"
+    },
+    {
+      "app": "WooCommerce",
+      "app_reference": "woocommerce",
+      "cve": "CVE-2026-144016",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "woocommerce/woocommerce",
+      "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pektsekye Simple Product Options for WooCommerce product-options-for-woocommerce allows Stored\u2026",
       "term": "woocommerce"
     },
     {
@@ -7763,6 +8203,206 @@
       "term": "siyuan"
     },
     {
+      "app": "Dockhand",
+      "app_reference": "dockhand",
+      "cve": "CVE-2026-145578",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "finsys/dockhand",
+      "summary": "Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute shell commands by crafting Docker network names evaluated by the\u2026",
+      "term": "dockhand"
+    },
+    {
+      "app": "Apprise",
+      "app_reference": "apprise",
+      "cve": "CVE-2026-145579",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "caronc/apprise",
+      "summary": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows attackers with settings:edit access to bypass URL safety checks by using hostnames resolving to private\u2026",
+      "term": "apprise"
+    },
+    {
+      "app": "Gotify",
+      "app_reference": "gotify",
+      "cve": "CVE-2026-145579",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "gotify/server",
+      "summary": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows attackers with settings:edit access to bypass URL safety checks by using hostnames resolving to private\u2026",
+      "term": "gotify"
+    },
+    {
+      "app": "ntfy",
+      "app_reference": "ntfy",
+      "cve": "CVE-2026-145579",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "binwiederhier/ntfy",
+      "summary": "Dockhand before 1.0.58 contains a server-side request forgery vulnerability that allows attackers with settings:edit access to bypass URL safety checks by using hostnames resolving to private\u2026",
+      "term": "ntfy"
+    },
+    {
+      "app": "SiYuan",
+      "app_reference": "siyuan",
+      "cve": "CVE-2026-145598",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "siyuan-note/siyuan",
+      "summary": "SiYuan before 3.8.12 fully decompresses Zstandard-encoded WebDAV sync index data without bounding decoded output before validating the index, allowing unbounded memory allocation. On-path attackers\u2026",
+      "term": "siyuan"
+    },
+    {
+      "app": "Backslash",
+      "app_reference": "backslash",
+      "cve": "CVE-2026-145619",
+      "published": "2026-12-06",
+      "reason": "hyphen_compound",
+      "repo": "manan-santoki/backslash",
+      "summary": "Snipe-IT from 8.7.0 before 8.8.0 contains an open redirect vulnerability in Helper::sameOriginUrl() that allows unauthenticated attackers to bypass the SAML RelayState redirect guard using a\u2026",
+      "term": "backslash"
+    },
+    {
+      "app": "Spreadsheet",
+      "app_reference": "spreadsheet",
+      "cve": "CVE-2026-145623",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "supunlakmal/spreadsheet",
+      "summary": "Snipe-IT before 8.8.0 contains a CSV formula injection vulnerability in ReportsController postCustom that allows users with the customfields permission to inject formulas through unescaped custom\u2026",
+      "term": "spreadsheet"
+    },
+    {
+      "app": "Snipe-IT",
+      "app_reference": "snipe-it",
+      "cve": "CVE-2026-145631",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "grokability/snipe-it",
+      "summary": "Snipe-IT before 8.8.0 contains an authentication bypass vulnerability in the snipe-it:ldap-sync command that matches local usernames via case/accent-folding collation without an exact-match guard.\u2026",
+      "term": "snipe it"
+    },
+    {
+      "app": "Snipe-IT",
+      "app_reference": "snipe-it",
+      "cve": "CVE-2026-145633",
+      "published": "2026-12-06",
+      "reason": "qualified_name",
+      "repo": "grokability/snipe-it",
+      "summary": "Grokability Snipe-IT from 8.5.0 before 8.8.0 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to bypass login lockout due to\u2026",
+      "term": "snipe it"
+    },
+    {
+      "app": "Snipe-IT",
+      "app_reference": "snipe-it",
+      "cve": "CVE-2026-145634",
+      "published": "2026-12-06",
+      "reason": "qualified_name",
+      "repo": "grokability/snipe-it",
+      "summary": "Grokability Snipe-IT before 8.8.0 contains a CSV formula injection vulnerability in ReportsController::postAssetAcceptanceReport that allows authenticated users to bypass formula escaping by\u2026",
+      "term": "snipe it"
+    },
+    {
+      "app": "Snipe-IT",
+      "app_reference": "snipe-it",
+      "cve": "CVE-2026-145646",
+      "published": "2026-12-06",
+      "reason": "qualified_name",
+      "repo": "grokability/snipe-it",
+      "summary": "Grokability Snipe-IT from 8.7.0 before 8.8.0 contains a race condition in the AdjustsQuantity trait that lets authenticated users bypass the on-hand quantity floor check. Users with ordinary edit\u2026",
+      "term": "snipe it"
+    },
+    {
+      "app": "MCP Server",
+      "app_reference": "mcp-server",
+      "cve": "CVE-2026-145654",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "profullstack/mcp-server",
+      "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous. Attackers who know\u2026",
+      "term": "mcp server"
+    },
+    {
+      "app": "pyLoad",
+      "app_reference": "pyload",
+      "cve": "CVE-2026-145664",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "pyload/pyload",
+      "summary": "pyLoad before 0.5.0b3.dev103 contains a server-side request forgery vulnerability in the XDCC downloader that connects a raw TCP socket to an unvalidated IP from a DCC SEND message. An authenticated\u2026",
+      "term": "pyload"
+    },
+    {
+      "app": "pyLoad",
+      "app_reference": "pyload",
+      "cve": "CVE-2026-145665",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "pyload/pyload",
+      "summary": "pyLoad before 0.5.0b3.dev102 contains an improper handling of highly compressed data vulnerability that allows remote attackers to exhaust disk space through unbounded archive extraction. Attackers\u2026",
+      "term": "pyload"
+    },
+    {
+      "app": "pyLoad",
+      "app_reference": "pyload",
+      "cve": "CVE-2026-145667",
+      "published": "2026-12-06",
+      "reason": "hyphen_compound",
+      "repo": "pyload/pyload",
+      "summary": "pyLoad (pyload-ng) before 0.5.0b3.dev102 preserves setuid/setgid mode bits on extracted regular files because UnTar._safe_extractall calls tarfile.extractall without a filter argument, which defaults\u2026",
+      "term": "pyload"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-145762",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "A vulnerability was found in Brainstorm Force SureMembers Plugin up to 1.4.1 on WordPress. Affected by this issue is the function Template_Redirect::processed_content of the file\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "Pi-hole",
+      "app_reference": "pi-hole",
+      "cve": "CVE-2026-145797",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "pi-hole/pi-hole",
+      "summary": "Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows authenticated admins to execute OS commands as the pihole user via the files.gravity setting.\u2026",
+      "term": "pi hole"
+    },
+    {
+      "app": "WordPress",
+      "app_reference": "wordpress",
+      "cve": "CVE-2026-145804",
+      "published": "2026-12-06",
+      "reason": "subject_guard",
+      "repo": "wordpress/wordpress",
+      "summary": "Itthinx Affiliates WordPress plugin before 7.2.0 contains a cross-site request forgery vulnerability in Affiliates_Totals::view() that processes action=close_referrals GET requests without nonce\u2026",
+      "term": "wordpress"
+    },
+    {
+      "app": "Dub",
+      "app_reference": "dub",
+      "cve": "CVE-2026-145807",
+      "published": "2026-12-06",
+      "reason": "passing_mention",
+      "repo": "dubinc/dub.link",
+      "summary": "Dub through commit d491d09 contains an improper authorization vulnerability in its link import endpoints that lets workspace members add domains without the domains.write permission. Members with\u2026",
+      "term": "dub link"
+    },
+    {
+      "app": "Transactions",
+      "app_reference": "transactions",
+      "cve": "CVE-2026-145813",
+      "published": "2026-12-06",
+      "reason": "qualified_name",
+      "repo": "sufyan-motala/transactions",
+      "summary": "Aptos Go SDK through 1.14.0 and 2.0.0 through 2.3.0 contains an unbounded allocation vulnerability in MultiKey.UnmarshalBCS and MultiKeySignature.UnmarshalBCS that allows unauthenticated attackers to\u2026",
+      "term": "transactions"
+    },
+    {
       "app": "WordPress",
       "app_reference": "wordpress",
       "cve": "CVE-2026-15400",
@@ -8053,6 +8693,26 @@
       "term": "appflowy"
     },
     {
+      "app": "Beacon",
+      "app_reference": "beacon",
+      "cve": "CVE-2026-68470",
+      "published": "2026-08-15",
+      "reason": "qualified_name",
+      "repo": "melosso/beacon",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: mac80211: validate extension-frame layout before RX Extension frames only have the extension header at the regular 802.11\u2026",
+      "term": "beacon"
+    },
+    {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-68470",
+      "published": "2026-08-15",
+      "reason": "qualified_name",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: wifi: mac80211: validate extension-frame layout before RX Extension frames only have the extension header at the regular 802.11\u2026",
+      "term": "frames"
+    },
+    {
       "app": "Livebook",
       "app_reference": "livebook",
       "cve": "CVE-2026-68746",
@@ -8271,6 +8931,16 @@
       "repo": "wordpress/wordpress",
       "summary": "The WP-BusinessDirectory WordPress plugin through 4.0.2 does not sanitise and escape a parameter before using it in a SQL query, allowing unauthenticated attackers to append additional SQL queries\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "May",
+      "app_reference": "may",
+      "cve": "CVE-2026-89739",
+      "published": "2026-09-11",
+      "reason": "passing_mention",
+      "repo": "dannymcc/may",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: usb: dwc3: gadget: Fix use-after-free in dwc3_gadget_free_endpoints due to race condition In dwc3_gadget_init_endpoint,\u2026",
+      "term": "may"
     },
     {
       "app": "WordPress",
@@ -8531,6 +9201,46 @@
       "repo": "wordpress/wordpress",
       "summary": "The Events Manager \u2013 Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via 'categories_label' Shortcode Attribute in all versions\u2026",
       "term": "wordpress"
+    },
+    {
+      "app": "Folio",
+      "app_reference": "folio",
+      "cve": "CVE-2026-99506",
+      "published": "2026-11-19",
+      "reason": "passing_mention",
+      "repo": "evergreen-it-dev/folio",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mm/hugetlb: fix use-after-free of a new anon folio For a fault in a private mapping with nothing in the page cache,\u2026",
+      "term": "folio"
+    },
+    {
+      "app": "Folio",
+      "app_reference": "folio",
+      "cve": "CVE-2026-99643",
+      "published": "2026-11-20",
+      "reason": "passing_mention",
+      "repo": "evergreen-it-dev/folio",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: khugepaged: fix readahead lock inversion in collapse_file() collapse_file() can call page_cache_sync_readahead() while still\u2026",
+      "term": "folio"
+    },
+    {
+      "app": "Folio",
+      "app_reference": "folio",
+      "cve": "CVE-2026-99665",
+      "published": "2026-11-20",
+      "reason": "passing_mention",
+      "repo": "evergreen-it-dev/folio",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mm/khugepaged: preserve dirty bits when collapsing PTE-mapped THPs try_collapse_pte_mapped_thp() clears PTEs without transferring\u2026",
+      "term": "folio"
+    },
+    {
+      "app": "Frames",
+      "app_reference": "frames",
+      "cve": "CVE-2026-99881",
+      "published": "2026-11-30",
+      "reason": "passing_mention",
+      "repo": "eleven-am/frames",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: ALSA: ua101: Bound packet copies by the PCM buffer size copy_capture_data() and copy_playback_data() wrap the ring buffer position\u2026",
+      "term": "frames"
     }
   ],
   "schema_version": 1
