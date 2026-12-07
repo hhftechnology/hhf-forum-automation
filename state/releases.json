@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 39,
-    "page_id": "d9c69b34f4a92279b8b70926766822a35b272eb9ae23a5f07a307e6109bea883"
+    "next_page": 42,
+    "page_id": "2fad0b747b8d62f6f548fea941a33104f4cdd109aa1207b78b35121083922c0c"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -124,7 +124,7 @@
     "bigcapitalhq/bigcapital": "v0.25.52",
     "billpwchan/flyprint": "v1.1.0",
     "binwiederhier/ntfy": "v2.38.3",
-    "biolend83/tubehaus": "app-v2.6.0",
+    "biolend83/tubehaus": "v2.7.0",
     "birdnet-team/birdnet-analyzer": "v3.0.0",
     "bitmagnet-io/bitmagnet": "v0.10.0",
     "bitwarden/server": "v2026.11.1",
@@ -314,7 +314,7 @@
     "drivebase/drivebase": "v4.0.0",
     "drop-oss/drop": "v0.4.0-rc-6",
     "droppedneedle/droppedneedle": "v3.4.0",
-    "drytrix/timetracker": "v5.23.0",
+    "drytrix/timetracker": "v5.24.0",
     "dsgnr/portchecker.io": "v4.2.0",
     "dullage/flatnotes": "v5.5.5",
     "dumbwareio/dumbassets": "v1.0.11",
@@ -763,13 +763,13 @@
     "mr-karan/logchef": "v2.8.3",
     "mrjackwills/oxker": "v0.13.4",
     "mrusse/soularr": "v1.2.3",
-    "msgbyte/tianji": "v2.2.1",
+    "msgbyte/tianji": "v2.2.2",
     "msrbuilds/roost": "v0.0.2",
     "mudler/localai": "v5.2.0",
     "muety/anchr": "3.7.3",
-    "muety/wakapi": "2.18.2",
+    "muety/wakapi": "2.19.0",
     "mumble-voip/mumble": "v1.5.939",
-    "murtaza-nasir/speakr": "v0.11.12",
+    "murtaza-nasir/speakr": "v0.12.0",
     "music-assistant/server": "2.10.15",
     "mxpv/podsync": "v2.8.0",
     "mylarcomics/mylar3": "v0.11.0",
@@ -796,11 +796,11 @@
     "nextcloud/tables": "v2.5.0",
     "nextcloud/tasks": "v0.18.1",
     "nezhahq/nezha": "v2.11.1",
-    "nezreka/soulsync": "3.7.1",
+    "nezreka/soulsync": "3.7.2",
     "nginx-proxy/nginx-proxy": "1.11.8",
     "nicolargo/glances": "v5.0.0",
     "nicotsx/zerobyte": "v0.46.0",
-    "nilsteampassnet/teampass": "3.2.4.6",
+    "nilsteampassnet/teampass": "3.2.4.7",
     "nimtable/nimtable": "v0.1.0",
     "nirui/sshwifty": "0.4.13-beta-release-prebuild",
     "nixopus/nixopus": "v0.1.0-alpha.168",
@@ -1006,7 +1006,7 @@
     "sanyam-g/airpipe": "v5.1.0",
     "sassanix/warracker": "1.0.9",
     "sathvik-rao/clipcascade": "v3.5.1",
-    "sbondco/watcharr": "v4.4.0",
+    "sbondco/watcharr": "v4.5.0",
     "sbrl/pepperminty-wiki": "v0.24",
     "scanopy/scanopy": "v0.20.2",
     "schelskedevco/ignidash": "v0.4.0",
@@ -1088,7 +1088,7 @@
     "suitux/tagr": "v1.19.1",
     "sunshinestream/sunshine": "v2026.914.233613",
     "supabase/supabase": "v1.26.08",
-    "super-productivity/super-productivity": "v20.2.0",
+    "super-productivity/super-productivity": "v20.3.2",
     "surveyjs/survey-library": "v3.3.0",
     "svenstaro/miniserve": "v0.35.0",
     "swetrix/swetrix": "mcp-server@0.1.0",
@@ -1106,7 +1106,7 @@
     "tasmoadmin/tasmoadmin": "v5.1.2",
     "tautulli/tautulli": "v2.19.1",
     "tchapi/davis": "v5.6.4",
-    "teableio/teable": "release.2026-12-03T16-02-08Z.4158",
+    "teableio/teable": "release.2026-12-06T21-15-34Z.4209",
     "tech-kev/sharedmoments": "v2.0.3",
     "technitiumsoftware/dnsserver": "v15.6.2",
     "technomancer702/nodecast-tv": "v2.2.8",
@@ -1159,7 +1159,7 @@
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.1",
     "traceapps/nutritrace": "v1.4.0",
-    "tracewayapp/traceway": "cli/v2.1.4",
+    "tracewayapp/traceway": "cli/v2.1.5",
     "traefik/traefik": "v3.8.0",
     "traggo/server": "v0.8.3",
     "transmute-app/transmute": "v2.2.1",
@@ -1168,9 +1168,9 @@
     "tryghost/ghost": "v6.81.2",
     "ttlequals0/minuspod": "v2.103.8",
     "tubearchivist/tubearchivist": "v0.6.1",
-    "twentyhq/twenty": "sdk/v2.68.0",
+    "twentyhq/twenty": "twenty/v2.69.0",
     "twin/gatus": "v5.38.0",
-    "tymeslot/tymeslot": "v1.53.0",
+    "tymeslot/tymeslot": "v1.54.0",
     "typemill/typemill": "v2.28.3",
     "typetype-video/typetype": "v1.21.0",
     "tzahi12345/youtubedl-material": "v4.3.2",
@@ -1279,7 +1279,7 @@
     }
   },
   "polling": {
-    "next": "andrii-kryvoviaz/slink",
+    "next": "windmill-labs/windmill",
     "pending": true
   },
   "tracking": {
@@ -11872,7 +11872,9 @@
         "464878532",
         "467856234",
         "469190030",
-        "469211321"
+        "469211321",
+        "471251533",
+        "471253682"
       ]
     },
     "birdnet-team/birdnet-analyzer": {
@@ -32581,7 +32583,8 @@
         "242564830",
         "242561637",
         "242464780",
-        "465523186"
+        "465523186",
+        "471217174"
       ]
     },
     "dsgnr/portchecker.io": {
@@ -84230,7 +84233,8 @@
         "466645254",
         "466720046",
         "468203393",
-        "469526585"
+        "469526585",
+        "471212996"
       ]
     },
     "msrbuilds/roost": {
@@ -84446,7 +84450,8 @@
         "36758683",
         "36696341",
         "36085935",
-        "35992064"
+        "35992064",
+        "446237973"
       ]
     },
     "mumble-voip/mumble": {
@@ -84580,7 +84585,8 @@
         "465603363",
         "465875492",
         "470121641",
-        "470880894"
+        "470880894",
+        "471873657"
       ]
     },
     "music-assistant/server": {
@@ -88866,7 +88872,8 @@
         "246650187",
         "241669624",
         "460238153",
-        "465610723"
+        "465610723",
+        "471355950"
       ]
     },
     "nginx-proxy/nginx-proxy": {
@@ -89268,7 +89275,8 @@
         "1853928",
         "731211",
         "620919",
-        "338713"
+        "338713",
+        "471968929"
       ]
     },
     "nimtable/nimtable": {
@@ -113129,7 +113137,8 @@
         "99570282",
         "99211857",
         "98988749",
-        "98835469"
+        "98835469",
+        "471414958"
       ]
     },
     "sbrl/pepperminty-wiki": {
@@ -120355,7 +120364,8 @@
         "8608648",
         "8601383",
         "8442611",
-        "461788336"
+        "461788336",
+        "471155595"
       ]
     },
     "surveyjs/survey-library": {
@@ -122181,7 +122191,8 @@
         "460252936",
         "464203232",
         "467379082",
-        "470310954"
+        "470310954",
+        "471750925"
       ]
     },
     "teampiped/piped": {
@@ -125987,7 +125998,9 @@
         "468683725",
         "468684771",
         "470394110",
-        "470395638"
+        "470395638",
+        "471865737",
+        "471867023"
       ]
     },
     "traefik/traefik": {
@@ -127882,7 +127895,9 @@
         "469057994",
         "469059011",
         "470503117",
-        "470497923"
+        "470497923",
+        "471908178",
+        "471902893"
       ]
     },
     "twin/gatus": {
@@ -128171,7 +128186,8 @@
         "295573826",
         "461025690",
         "463820467",
-        "466580840"
+        "466580840",
+        "471338629"
       ]
     },
     "typemill/typemill": {

@@ -14710,6 +14710,16 @@
       "topic_id": 10701
     },
     {
+      "category_id": 1676,
+      "discussion_topic_id": 11020,
+      "groups": [
+        "releases-libre-wedding-planner"
+      ],
+      "name": "Libre Wedding Planner",
+      "repo": "codeberg.org/libreweddingplanner/libre-wedding-planner-backend",
+      "topic_id": 11019
+    },
+    {
       "category_id": 1591,
       "discussion_topic_id": 10705,
       "groups": [
@@ -15568,6 +15578,236 @@
       "name": "Gluetun WebUI",
       "repo": "sir-scuzza/gluetun-webui",
       "topic_id": 10995
+    },
+    {
+      "category_id": 1677,
+      "discussion_topic_id": 11023,
+      "groups": [
+        "releases-gryt"
+      ],
+      "name": "Gryt",
+      "repo": "gryt-chat/gryt",
+      "topic_id": 11022
+    },
+    {
+      "category_id": 1678,
+      "discussion_topic_id": 11026,
+      "groups": [
+        "releases-hapass"
+      ],
+      "name": "HAPass",
+      "repo": "rohithkadaveru/ha-pass",
+      "topic_id": 11025
+    },
+    {
+      "category_id": 1679,
+      "discussion_topic_id": 11029,
+      "groups": [
+        "releases-instbyte"
+      ],
+      "name": "Instbyte",
+      "repo": "mohitgauniyal/instbyte",
+      "topic_id": 11028
+    },
+    {
+      "category_id": 1680,
+      "discussion_topic_id": 11032,
+      "groups": [
+        "releases-laterfeed"
+      ],
+      "name": "Laterfeed",
+      "repo": "orellazri/laterfeed",
+      "topic_id": 11031
+    },
+    {
+      "category_id": 1681,
+      "discussion_topic_id": 11035,
+      "groups": [
+        "releases-leet-container-dashboard"
+      ],
+      "name": "Leet Container Dashboard",
+      "repo": "swindex/leet-container-dashboard",
+      "topic_id": 11034
+    },
+    {
+      "category_id": 1682,
+      "discussion_topic_id": 11038,
+      "groups": [
+        "releases-linux-update-dashboard"
+      ],
+      "name": "Linux Update Dashboard",
+      "repo": "theduffman85/linux-update-dashboard",
+      "topic_id": 11037
+    },
+    {
+      "category_id": 1683,
+      "discussion_topic_id": 11041,
+      "groups": [
+        "releases-homebranch"
+      ],
+      "name": "Homebranch",
+      "repo": "oghamark/homebranch",
+      "topic_id": 11040
+    },
+    {
+      "category_id": 1684,
+      "discussion_topic_id": 11044,
+      "groups": [
+        "releases-moneystill"
+      ],
+      "name": "moneystill",
+      "repo": "krisauseu/moneystill",
+      "topic_id": 11043
+    },
+    {
+      "category_id": 1685,
+      "discussion_topic_id": 11047,
+      "groups": [
+        "releases-nodebyte"
+      ],
+      "name": "Nodebyte",
+      "repo": "dot-billy/nodebyte",
+      "topic_id": 11046
+    },
+    {
+      "category_id": 1686,
+      "discussion_topic_id": 11050,
+      "groups": [
+        "releases-omni"
+      ],
+      "name": "Omni",
+      "repo": "getomnico/omni",
+      "topic_id": 11049
+    },
+    {
+      "category_id": 1687,
+      "discussion_topic_id": 11053,
+      "groups": [
+        "releases-pve-notebuddy"
+      ],
+      "name": "PVE NoteBuddy",
+      "repo": "jangajones/pve-notebuddy",
+      "topic_id": 11052
+    },
+    {
+      "category_id": 1688,
+      "discussion_topic_id": 11056,
+      "groups": [
+        "releases-sunwet"
+      ],
+      "name": "Sunwet",
+      "repo": "andrewbaxter/sunwet",
+      "topic_id": 11055
+    },
+    {
+      "category_id": 1689,
+      "discussion_topic_id": 11059,
+      "groups": [
+        "releases-tablog"
+      ],
+      "name": "TABlog",
+      "repo": "tropical-algae/tablog",
+      "topic_id": 11058
+    },
+    {
+      "category_id": 1690,
+      "discussion_topic_id": 11062,
+      "groups": [
+        "releases-yoink"
+      ],
+      "name": "yoink",
+      "repo": "flyinpancake/yoink",
+      "topic_id": 11061
+    },
+    {
+      "category_id": 1691,
+      "discussion_topic_id": 11065,
+      "groups": [
+        "releases-catalogrr"
+      ],
+      "name": "Catalogrr",
+      "repo": "texx2818/catalogrr",
+      "topic_id": 11064
+    },
+    {
+      "category_id": 1692,
+      "discussion_topic_id": 11068,
+      "groups": [
+        "releases-immich-upload-optimizer"
+      ],
+      "name": "Immich Upload Optimizer",
+      "repo": "miguelangel-nubla/immich-upload-optimizer",
+      "topic_id": 11067
+    },
+    {
+      "category_id": 1693,
+      "discussion_topic_id": 11071,
+      "groups": [
+        "releases-kubestatus"
+      ],
+      "name": "Kubestatus",
+      "repo": "soub4i/kubestatus-operator",
+      "topic_id": 11070
+    },
+    {
+      "category_id": 1694,
+      "discussion_topic_id": 11074,
+      "groups": [
+        "releases-litkeeper"
+      ],
+      "name": "LitKeeper",
+      "repo": "redwoodstory/litkeeper",
+      "topic_id": 11073
+    },
+    {
+      "category_id": 1695,
+      "discussion_topic_id": 11077,
+      "groups": [
+        "releases-nimletter"
+      ],
+      "name": "Nimletter",
+      "repo": "thomastjdev/nimletter",
+      "topic_id": 11076
+    },
+    {
+      "category_id": 1696,
+      "discussion_topic_id": 11080,
+      "groups": [
+        "releases-rain-wave-discord-bot"
+      ],
+      "name": "Rain.Wave Discord Bot",
+      "repo": "clockwinder/rainwavediscordbot",
+      "topic_id": 11079
+    },
+    {
+      "category_id": 1697,
+      "discussion_topic_id": 11083,
+      "groups": [
+        "releases-savehere"
+      ],
+      "name": "SaveHere",
+      "repo": "gudarzi/savehere",
+      "topic_id": 11082
+    },
+    {
+      "category_id": 1698,
+      "discussion_topic_id": 11086,
+      "groups": [
+        "releases-simplelink"
+      ],
+      "name": "SimpleLink",
+      "repo": "waveringana/simplelink",
+      "topic_id": 11085
+    },
+    {
+      "category_id": 1699,
+      "discussion_topic_id": 11089,
+      "groups": [
+        "releases-subsyncarr"
+      ],
+      "name": "Subsyncarr",
+      "repo": "johnpc/subsyncarr",
+      "topic_id": 11088
     }
   ]
 }
