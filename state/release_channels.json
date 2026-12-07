@@ -15808,6 +15808,246 @@
       "name": "Subsyncarr",
       "repo": "johnpc/subsyncarr",
       "topic_id": 11088
+    },
+    {
+      "category_id": 1700,
+      "discussion_topic_id": 11108,
+      "groups": [
+        "releases-tubetube"
+      ],
+      "name": "TubeTube",
+      "repo": "mattblackonly/tubetube",
+      "topic_id": 11107
+    },
+    {
+      "category_id": 1701,
+      "discussion_topic_id": 11111,
+      "groups": [
+        "releases-vfd"
+      ],
+      "name": "VFD",
+      "repo": "kiinami/vfd",
+      "topic_id": 11110
+    },
+    {
+      "category_id": 1702,
+      "discussion_topic_id": 11114,
+      "groups": [
+        "releases-apt-repository-previewer"
+      ],
+      "name": "APT Repository Previewer",
+      "repo": "heymeco/webapt",
+      "topic_id": 11113
+    },
+    {
+      "category_id": 1703,
+      "discussion_topic_id": 11117,
+      "groups": [
+        "releases-auntie-pdf"
+      ],
+      "name": "Auntie PDF",
+      "repo": "btahir/auntie-pdf",
+      "topic_id": 11116
+    },
+    {
+      "category_id": 1704,
+      "discussion_topic_id": 11120,
+      "groups": [
+        "releases-calibre-web-companion"
+      ],
+      "name": "Calibre-Web Companion",
+      "repo": "doen1el/calibre-web-companion",
+      "topic_id": 11119
+    },
+    {
+      "category_id": 1705,
+      "discussion_topic_id": 11123,
+      "groups": [
+        "releases-docker-cron"
+      ],
+      "name": "Docker Cron",
+      "repo": "11notes/docker-cron",
+      "topic_id": 11122
+    },
+    {
+      "category_id": 1706,
+      "discussion_topic_id": 11126,
+      "groups": [
+        "releases-goadblock"
+      ],
+      "name": "GoAdBlock",
+      "repo": "vivek-pk/goadblock",
+      "topic_id": 11125
+    },
+    {
+      "category_id": 1707,
+      "discussion_topic_id": 11129,
+      "groups": [
+        "releases-iframe-widget-for-nextcloud"
+      ],
+      "name": "iFrame Widget for Nextcloud",
+      "repo": "it-baer/nc-iframewidget",
+      "topic_id": 11128
+    },
+    {
+      "category_id": 1708,
+      "discussion_topic_id": 11132,
+      "groups": [
+        "releases-iplayarr"
+      ],
+      "name": "iPlayarr",
+      "repo": "nikorag/iplayarr",
+      "topic_id": 11131
+    },
+    {
+      "category_id": 1709,
+      "discussion_topic_id": 11135,
+      "groups": [
+        "releases-jellying-custom-javasc-7851"
+      ],
+      "name": "Jellying Custom JavaScript Plugin",
+      "repo": "johnpc/jellyfin-plugin-custom-javascript",
+      "topic_id": 11134
+    },
+    {
+      "category_id": 1710,
+      "discussion_topic_id": 11138,
+      "groups": [
+        "releases-libresail"
+      ],
+      "name": "LibreSail",
+      "repo": "eodowd/libresail",
+      "topic_id": 11137
+    },
+    {
+      "category_id": 1711,
+      "discussion_topic_id": 11141,
+      "groups": [
+        "releases-reddit-terminal"
+      ],
+      "name": "Reddit Terminal",
+      "repo": "mrpbennett/reddit_terminal",
+      "topic_id": 11140
+    },
+    {
+      "category_id": 1712,
+      "discussion_topic_id": 11144,
+      "groups": [
+        "releases-restopos"
+      ],
+      "name": "RestoPOS",
+      "repo": "faizaldevs/restopos",
+      "topic_id": 11143
+    },
+    {
+      "category_id": 1713,
+      "discussion_topic_id": 11147,
+      "groups": [
+        "releases-snapyour-codes"
+      ],
+      "name": "SnapYour.Codes",
+      "repo": "devkkxingh/snapyour.codes",
+      "topic_id": 11146
+    },
+    {
+      "category_id": 1714,
+      "discussion_topic_id": 11150,
+      "groups": [
+        "releases-uci-linkding-bookmarks"
+      ],
+      "name": "uci-linkding-bookmarks",
+      "repo": "ucommandit/uci-linkding-bookmarks",
+      "topic_id": 11149
+    },
+    {
+      "category_id": 1715,
+      "discussion_topic_id": 11153,
+      "groups": [
+        "releases-beeper-desktop-web"
+      ],
+      "name": "Beeper Desktop Web",
+      "repo": "zachatrocity/docker-beeper",
+      "topic_id": 11152
+    },
+    {
+      "category_id": 1716,
+      "discussion_topic_id": 11156,
+      "groups": [
+        "releases-openregex"
+      ],
+      "name": "OpenRegex",
+      "repo": "sunnev/openregex",
+      "topic_id": 11155
+    },
+    {
+      "category_id": 1717,
+      "discussion_topic_id": 11159,
+      "groups": [
+        "releases-multinotify"
+      ],
+      "name": "MultiNotify",
+      "repo": "ethanocurtis/multinotify",
+      "topic_id": 11158
+    },
+    {
+      "category_id": 1718,
+      "discussion_topic_id": 11162,
+      "groups": [
+        "releases-netwatcher"
+      ],
+      "name": "Netwatcher",
+      "repo": "coolcat1575/netwatcher",
+      "topic_id": 11161
+    },
+    {
+      "category_id": 1719,
+      "discussion_topic_id": 11165,
+      "groups": [
+        "releases-nextt"
+      ],
+      "name": "Nextt",
+      "repo": "whiskeycoder/nextt",
+      "topic_id": 11164
+    },
+    {
+      "category_id": 1720,
+      "discussion_topic_id": 11168,
+      "groups": [
+        "releases-octoplex"
+      ],
+      "name": "Octoplex",
+      "repo": "rfwatson/octoplex",
+      "topic_id": 11167
+    },
+    {
+      "category_id": 1721,
+      "discussion_topic_id": 11171,
+      "groups": [
+        "releases-rmeta"
+      ],
+      "name": "rMeta",
+      "repo": "kitquietdev/rmeta",
+      "topic_id": 11170
+    },
+    {
+      "category_id": 1722,
+      "discussion_topic_id": 11174,
+      "groups": [
+        "releases-sonoscontrol"
+      ],
+      "name": "SonosControl",
+      "repo": "darkatek7/sonoscontrol",
+      "topic_id": 11173
+    },
+    {
+      "category_id": 1723,
+      "discussion_topic_id": 11177,
+      "groups": [
+        "releases-youtubetldr"
+      ],
+      "name": "YouTubeTLDR",
+      "repo": "milkshiift/youtubetldr",
+      "topic_id": 11176
     }
   ]
 }
