@@ -831,3 +831,32 @@ def test_write_json_refuses_files_at_or_over_6mb(tmp_path):
     import pytest
     with pytest.raises(ValueError):
         cve.write_json(tmp_path / "big.json", {"x": "x" * 6_000_000})
+
+
+def test_load_state_refuses_missing_archive_part(tmp_path):
+    import pytest
+    state = {"apps": {"app": {"app_reference": "app", "repo": "o/app",
+                              "open": [], "archived": [
+                                  {"id": "CVE-1", "status": "archived"}]}},
+             "removed_apps": {}}
+    latest, docs = cve.latest_doc_from_state(
+        state, "2026-12-06T00:00:00Z", 1,
+        {"open": 0, "archived": 1, "new_today": 0,
+         "critical_open": 0, "kev_open": 0})
+    cve.write_state(tmp_path, latest, docs)
+    (tmp_path / latest["archive_files"][0]).unlink()
+    with pytest.raises(ValueError, match="missing or malformed"):
+        cve.load_state(tmp_path)
+
+
+def test_load_run_doc_refuses_missing_part(tmp_path):
+    import pytest
+    run_doc = {"schema_version": 1, "date": "2026-12-02",
+               "new": [{"id": f"CVE-{i}", "summary": "x" * 2000}
+                       for i in range(4000)],
+               "updated": [], "archived": []}
+    parts = cve.write_run_doc(tmp_path, "2026-12-02", run_doc)
+    assert parts
+    (tmp_path / parts[0]).unlink()
+    with pytest.raises(ValueError, match="missing or malformed"):
+        cve.load_run_doc(tmp_path, "2026-12-02")

@@ -1758,10 +1758,10 @@ def write_state(sec, latest_doc, archive_docs):
         name = f"state-{i:03d}.json"
         keep.add(name)
         write_json(archive_dir / name, doc)
+    write_json(sec / "latest.json", latest_doc)
     for old in archive_dir.glob("state-*.json"):
         if old.name not in keep:
             old.unlink()
-    write_json(sec / "latest.json", latest_doc)
 
 
 def load_state(sec):
@@ -1776,7 +1776,11 @@ def load_state(sec):
         archive_files = [f"archive/{p.name}" for p in
                          sorted((sec / "archive").glob("state-*.json"))]
     for rel in archive_files:
-        doc = load_json(sec / rel, None) or {}
+        doc = load_json(sec / rel, None)
+        if not isinstance(doc, dict):
+            raise ValueError(
+                f"archive part listed in latest.json is missing or "
+                f"malformed: {rel}; refusing to drop archived history")
         for section in ("apps", "removed_apps"):
             for key, chunk_entry in (doc.get(section, {}) or {}).items():
                 entry = state[section].setdefault(key, {})
@@ -1805,7 +1809,11 @@ def load_run_doc(sec, run_date):
     for field in ("new", "updated", "archived"):
         merged[field] = list(doc.get(field, []) or [])
     for rel in parts:
-        part = load_json(Path(sec) / rel, None) or {}
+        part = load_json(Path(sec) / rel, None)
+        if not isinstance(part, dict):
+            raise ValueError(
+                f"run part listed in {run_date}.json is missing or "
+                f"malformed: {rel}; refusing to drop audit records")
         for field in ("new", "updated", "archived"):
             merged[field].extend(part.get(field, []) or [])
     return merged
@@ -1817,9 +1825,9 @@ def write_run_doc(sec, run_date, run_doc):
     runs_dir.mkdir(parents=True, exist_ok=True)
     part_pattern = f"{run_date}-part-*.json"
     if json_size(run_doc) <= JSON_TARGET_BYTES:
+        write_json(runs_dir / f"{run_date}.json", run_doc)
         for old in runs_dir.glob(part_pattern):
             old.unlink()
-        write_json(runs_dir / f"{run_date}.json", run_doc)
         return []
     parts = []
     current = {"schema_version": 1, "date": run_date, "part": 1,
@@ -1853,15 +1861,15 @@ def write_run_doc(sec, run_date, run_doc):
         keep.add(name)
         part_files.append(f"runs/{name}")
         write_json(runs_dir / name, part)
-    for old in runs_dir.glob(part_pattern):
-        if old.name not in keep:
-            old.unlink()
     manifest = dict(run_doc)
     manifest["new"] = []
     manifest["updated"] = []
     manifest["archived"] = []
     manifest["parts"] = part_files
     write_json(runs_dir / f"{run_date}.json", manifest)
+    for old in runs_dir.glob(part_pattern):
+        if old.name not in keep:
+            old.unlink()
     return part_files
 
 
