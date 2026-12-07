@@ -4,13 +4,18 @@ One JSON feed of new CVEs and security advisories for the apps in the
 HHF Technology Forum app catalogue, rebuilt every day and committed to
 this repo so every run is traceable in git history. The forum's apps
 page re-ingests `security/latest.json` (one fetch, one stable URL).
+`latest.json` is the fresh, open-focused file users fetch; archived
+history is split into `security/archive/state-NNN.json` parts. Every
+JSON file stays below 6 MB.
 
 ## Files
 
 ```
 security/
-  latest.json                  current state: open + archived advisories
+  latest.json                  fresh current state: open advisories + archived counts
+  archive/state-NNN.json       archived state, split below 6 MB per file
   runs/YYYY-MM-DD.json         that day's new / updated / archived / delta
+  runs/YYYY-MM-DD-part-NNN.json  oversized run records, split below 6 MB
   runs/index.json              listing of all run files
   review/name-matches.json     low-confidence candidates for human review
   ignore.json                  [{id, app_reference, reason}] — suppresses new matches
@@ -159,7 +164,7 @@ Matching rules (from the v3.6 dry-run matcher, verified on 4,232 CVEs):
 - **Ignored ids.** Any `(id, app_reference)` in `security/ignore.json`
   suppresses NEW matches for that pair. An open advisory that is added
   to the ignore list is archived with reason `ignored` and stays in the
-  public history (in `latest.json`'s archived list and in earlier run
+  public history (in the archive state files and in earlier run
   files) — the ignore list is not a deletion tool. Removing the entry
   reopens the advisory on the next run.
 
@@ -173,6 +178,7 @@ Top-level keys:
 | `generated_at` | UTC timestamp of the run that wrote the file. |
 | `inventory` | `{"source": "config/releases.yml", "apps": <entry count>}`. |
 | `summary` | `{"open": N, "archived": N, "new_today": N, "critical_open": N, "kev_open": N}` — counts over open advisories, except `archived` (all archived) and `new_today` (this run's new count). |
+| `archive_files` | Archived-state parts, e.g. `["archive/state-001.json"]`. Full archived advisory objects live there, not in `latest.json`. |
 | `apps` | Map keyed by `app_reference` (or the repo-slug fallback). Only apps with at least one open or archived advisory appear. |
 | `removed_apps` | Whole entries for apps gone from `releases.yml` that had advisories. Never dropped. |
 
@@ -186,7 +192,7 @@ Per-app entry:
 | `open_count` | Number of open advisories. |
 | `max_severity` | Highest severity among open advisories, or `null` when none are open. |
 | `open` | List of advisory objects (below), severity descending, then id. |
-| `archived` | List of advisory objects, most recently archived first. |
+| `archived_count` | Number of archived advisories for the app. The archived objects are in the `archive_files` parts. |
 | `latest_release` | The app's latest version from GitHub (see "Archiving"), present once a token run has looked it up. Kept when a later lookup fails. |
 | `latest_release_checked` | Run date of the last successful lookup. |
 | `latest_release_error` | Why the last lookup found no version (`no_version_tag`, `unparseable_tag`, `not_github`, `budget`, `http_403`, …). Absent after a successful lookup. |
@@ -347,6 +353,11 @@ One file per run. Fields:
 | `archived` | Advisory objects archived this run (with `app_reference`). |
 | `summary` | `{"new", "updated", "archived", "by_confidence": {cpe/repo/text/product/ghsa counts among new}, "kev_new", "name_matches_set_aside", "name_matches_by_reason": {reason: count}}`. |
 | `state_after` | `{"open", "archived", "critical_open", "kev_open"}` after the run. |
+
+When a run's records would make its JSON file 6 MB or larger, the
+`YYYY-MM-DD.json` file becomes a manifest with empty `new` / `updated`
+/ `archived` lists and a `parts` list; the records live in
+`runs/YYYY-MM-DD-part-NNN.json` files, each below 6 MB.
 
 `security/runs/index.json` lists every run file with its date, file
 name and counts. Re-running a date merges with that date's existing

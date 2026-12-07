@@ -1625,19 +1625,252 @@ def load_json(path, default):
         return default
 
 
+# Every JSON file users or the workflow fetch stays below 6 MB. Pack
+# archive/state and oversized run records into parts with headroom.
+JSON_MAX_BYTES = 6_000_000
+JSON_TARGET_BYTES = 2_500_000
+
+
+def json_text(obj):
+    return json.dumps(obj, indent=2, sort_keys=True) + "\n"
+
+
+def json_size(obj):
+    return len(json_text(obj).encode("utf-8"))
+
+
+def json_nested_size(obj):
+    """Size estimate for obj nested inside a larger pretty-printed doc:
+    standalone size plus the extra indent on every line."""
+    text = json_text(obj)
+    return len(text.encode("utf-8")) + text.count("\n") * 8 + 200
+
+
 def write_json(path, obj):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(obj, indent=2, sort_keys=True) + "\n",
-                    encoding="utf-8")
+    text = json_text(obj)
+    if len(text.encode("utf-8")) >= JSON_MAX_BYTES:
+        raise ValueError(f"{path} would exceed the 6 MB JSON limit")
+    path.write_text(text, encoding="utf-8")
+
+
+def _entry_without_archived(entry):
+    out = {k: v for k, v in entry.items() if k != "archived"}
+    out["archived_count"] = len(entry.get("archived", []) or [])
+    return out
+
+
+def archive_state_docs(state, generated_at):
+    """Split archived state into JSON docs below the size limit.
+
+    latest.json stays the fresh, open-focused file users fetch. Full
+    archived records live in security/archive/state-NNN.json parts;
+    load_state merges them back for the next run. Sizes are estimated
+    per entry/record (with headroom to the 6 MB hard limit) so packing
+    stays linear instead of re-serializing a growing doc per record.
+    """
+    docs = []
+    current = {"schema_version": 1, "generated_at": generated_at,
+               "part": 1, "apps": {}, "removed_apps": {}}
+    current_size = json_size(current)
+
+    def flush():
+        nonlocal current, current_size
+        if current["apps"] or current["removed_apps"]:
+            docs.append(current)
+        current = {"schema_version": 1, "generated_at": generated_at,
+                   "part": len(docs) + 1, "apps": {}, "removed_apps": {}}
+        current_size = json_size(current)
+
+    for section in ("apps", "removed_apps"):
+        for key in sorted(state.get(section, {}) or {}):
+            entry = state[section][key]
+            archived = entry.get("archived", []) or []
+            if not archived:
+                continue
+            meta = {k: v for k, v in entry.items()
+                    if k not in ("open", "archived")}
+            chunk_entry = dict(meta, archived=archived)
+            entry_size = json_nested_size(chunk_entry) + len(key)
+            if current_size + entry_size <= JSON_TARGET_BYTES:
+                current[section][key] = chunk_entry
+                current_size += entry_size
+                continue
+            if current["apps"] or current["removed_apps"]:
+                flush()
+            if current_size + entry_size <= JSON_TARGET_BYTES:
+                current[section][key] = chunk_entry
+                current_size += entry_size
+                continue
+            # One app's archive alone is too large: split its list.
+            start = 0
+            while start < len(archived):
+                part_entry = dict(meta, archived=[])
+                part_size = json_nested_size(part_entry) + len(key)
+                while start < len(archived):
+                    record_size = json_nested_size(archived[start])
+                    if part_entry["archived"] and \
+                            current_size + part_size + record_size > \
+                            JSON_TARGET_BYTES:
+                        break
+                    part_entry["archived"].append(archived[start])
+                    part_size += record_size
+                    start += 1
+                current[section][key] = part_entry
+                current_size += part_size
+                if start < len(archived):
+                    flush()
+    flush()
+    for i, doc in enumerate(docs, 1):
+        doc["part"] = i
+    return docs
+
+
+def latest_doc_from_state(state, generated_at, inventory_apps, summary):
+    docs = archive_state_docs(state, generated_at)
+    archive_files = [f"archive/state-{i:03d}.json"
+                     for i in range(1, len(docs) + 1)]
+    latest = {
+        "schema_version": 1,
+        "generated_at": generated_at,
+        "inventory": {"source": "config/releases.yml",
+                      "apps": inventory_apps},
+        "summary": summary,
+        "archive_files": archive_files,
+        "apps": {k: _entry_without_archived(state["apps"][k])
+                 for k in sorted(state["apps"])
+                 if state["apps"][k].get("open")
+                 or state["apps"][k].get("archived")},
+        "removed_apps": {k: _entry_without_archived(
+            state["removed_apps"][k])
+            for k in sorted(state["removed_apps"])},
+    }
+    return latest, docs
+
+
+def write_state(sec, latest_doc, archive_docs):
+    sec = Path(sec)
+    archive_dir = sec / "archive"
+    archive_dir.mkdir(parents=True, exist_ok=True)
+    keep = set()
+    for i, doc in enumerate(archive_docs, 1):
+        name = f"state-{i:03d}.json"
+        keep.add(name)
+        write_json(archive_dir / name, doc)
+    write_json(sec / "latest.json", latest_doc)
+    for old in archive_dir.glob("state-*.json"):
+        if old.name not in keep:
+            old.unlink()
 
 
 def load_state(sec):
+    sec = Path(sec)
     latest = load_json(sec / "latest.json", None)
     if not latest:
         return {"apps": {}, "removed_apps": {}}
-    return {"apps": latest.get("apps", {}) or {},
-            "removed_apps": latest.get("removed_apps", {}) or {}}
+    state = {"apps": latest.get("apps", {}) or {},
+             "removed_apps": latest.get("removed_apps", {}) or {}}
+    archive_files = latest.get("archive_files") or []
+    if not archive_files:
+        archive_files = [f"archive/{p.name}" for p in
+                         sorted((sec / "archive").glob("state-*.json"))]
+    for rel in archive_files:
+        doc = load_json(sec / rel, None)
+        if not isinstance(doc, dict):
+            raise ValueError(
+                f"archive part listed in latest.json is missing or "
+                f"malformed: {rel}; refusing to drop archived history")
+        for section in ("apps", "removed_apps"):
+            for key, chunk_entry in (doc.get(section, {}) or {}).items():
+                entry = state[section].setdefault(key, {})
+                for field, value in chunk_entry.items():
+                    if field != "archived" and field not in entry:
+                        entry[field] = value
+                entry.setdefault("open", [])
+                entry.setdefault("archived", []).extend(
+                    chunk_entry.get("archived", []) or [])
+    for section in ("apps", "removed_apps"):
+        for entry in state[section].values():
+            entry.setdefault("open", [])
+            entry.setdefault("archived", [])
+            entry.pop("archived_count", None)
+    return state
+
+
+def load_run_doc(sec, run_date):
+    doc = load_json(Path(sec) / "runs" / f"{run_date}.json", None)
+    if not doc:
+        return None
+    parts = doc.get("parts") or []
+    if not parts:
+        return doc
+    merged = dict(doc)
+    for field in ("new", "updated", "archived"):
+        merged[field] = list(doc.get(field, []) or [])
+    for rel in parts:
+        part = load_json(Path(sec) / rel, None)
+        if not isinstance(part, dict):
+            raise ValueError(
+                f"run part listed in {run_date}.json is missing or "
+                f"malformed: {rel}; refusing to drop audit records")
+        for field in ("new", "updated", "archived"):
+            merged[field].extend(part.get(field, []) or [])
+    return merged
+
+
+def write_run_doc(sec, run_date, run_doc):
+    sec = Path(sec)
+    runs_dir = sec / "runs"
+    runs_dir.mkdir(parents=True, exist_ok=True)
+    part_pattern = f"{run_date}-part-*.json"
+    if json_size(run_doc) <= JSON_TARGET_BYTES:
+        write_json(runs_dir / f"{run_date}.json", run_doc)
+        for old in runs_dir.glob(part_pattern):
+            old.unlink()
+        return []
+    parts = []
+    current = {"schema_version": 1, "date": run_date, "part": 1,
+               "new": [], "updated": [], "archived": []}
+    current_size = json_size(current)
+
+    def flush():
+        nonlocal current, current_size
+        if current["new"] or current["updated"] or current["archived"]:
+            parts.append(current)
+        current = {"schema_version": 1, "date": run_date,
+                   "part": len(parts) + 1,
+                   "new": [], "updated": [], "archived": []}
+        current_size = json_size(current)
+
+    for field in ("new", "updated", "archived"):
+        for record in run_doc.get(field, []) or []:
+            record_size = json_nested_size(record)
+            if current_size + record_size > JSON_TARGET_BYTES and (
+                    current["new"] or current["updated"]
+                    or current["archived"]):
+                flush()
+            current[field].append(record)
+            current_size += record_size
+    flush()
+    part_files = []
+    keep = set()
+    for i, part in enumerate(parts, 1):
+        part["part"] = i
+        name = f"{run_date}-part-{i:03d}.json"
+        keep.add(name)
+        part_files.append(f"runs/{name}")
+        write_json(runs_dir / name, part)
+    manifest = dict(run_doc)
+    manifest["new"] = []
+    manifest["updated"] = []
+    manifest["archived"] = []
+    manifest["parts"] = part_files
+    write_json(runs_dir / f"{run_date}.json", manifest)
+    for old in runs_dir.glob(part_pattern):
+        if old.name not in keep:
+            old.unlink()
+    return part_files
 
 
 def apps_by_key_map(apps):
@@ -2818,19 +3051,11 @@ def main() -> int:
     for r in review.values():
         by_reason[r.get("reason")] = by_reason.get(r.get("reason"), 0) + 1
 
-    latest_doc = {
-        "schema_version": 1,
-        "generated_at": stamp,
-        "inventory": {"source": "config/releases.yml", "apps": len(apps)},
-        "summary": {"open": total_open, "archived": total_archived,
-                    "new_today": len(new_entries),
-                    "critical_open": critical_open, "kev_open": kev_open},
-        "apps": {k: state["apps"][k] for k in sorted(state["apps"])
-                 if state["apps"][k].get("open")
-                 or state["apps"][k].get("archived")},
-        "removed_apps": {k: state["removed_apps"][k]
-                         for k in sorted(state["removed_apps"])},
-    }
+    latest_doc, archive_docs = latest_doc_from_state(
+        state, stamp, len(apps),
+        {"open": total_open, "archived": total_archived,
+         "new_today": len(new_entries),
+         "critical_open": critical_open, "kev_open": kev_open})
     run_doc = {
         "schema_version": 1,
         "date": run_date,
@@ -2879,7 +3104,7 @@ def main() -> int:
     # (the PR's live run covered only part of that day). The state,
     # not the run file, decides what is new, so the merge only ever
     # adds entries a previous execution of the same date recorded.
-    prev_run = load_json(sec / "runs" / f"{run_date}.json", None)
+    prev_run = load_run_doc(sec, run_date)
     if prev_run:
         def _merge(old, new):
             seen = {(x.get("id"), x.get("app_reference")) for x in old}
@@ -2922,8 +3147,8 @@ def main() -> int:
                                 ignore),
     }
 
-    write_json(sec / "latest.json", latest_doc)
-    write_json(sec / "runs" / f"{run_date}.json", run_doc)
+    write_state(sec, latest_doc, archive_docs)
+    write_run_doc(sec, run_date, run_doc)
     write_json(sec / "review" / "name-matches.json", review_doc)
 
     index_entries = []
