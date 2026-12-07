@@ -19605,220 +19605,316 @@
       "topic_id": 10825
     },
     {
+      "activated_at": "2026-12-07T01:12:45.170798+00:00",
       "app_reference": "notecontrol",
+      "category_id": 1628,
+      "discussion_topic_id": 10846,
       "groups": [
         "releases-notecontrol"
       ],
       "include_prereleases": false,
       "name": "NoteControl",
-      "repo": "slqdk/notecontrol"
+      "repo": "slqdk/notecontrol",
+      "topic_id": 10845
     },
     {
+      "activated_at": "2026-12-07T01:12:51.359051+00:00",
       "app_reference": "ultraviolet",
+      "category_id": 1629,
+      "discussion_topic_id": 10849,
       "groups": [
         "releases-ultraviolet"
       ],
       "include_prereleases": false,
       "name": "UltraViolet",
-      "repo": "yakushstanislav/ultraviolet"
+      "repo": "yakushstanislav/ultraviolet",
+      "topic_id": 10848
     },
     {
+      "activated_at": "2026-12-07T01:12:57.726564+00:00",
       "app_reference": "bock-media",
+      "category_id": 1630,
+      "discussion_topic_id": 10852,
       "groups": [
         "releases-bock-media"
       ],
       "include_prereleases": false,
       "name": "Bock Media",
-      "repo": "andystumpf/bock-media"
+      "repo": "andystumpf/bock-media",
+      "topic_id": 10851
     },
     {
+      "activated_at": "2026-12-07T01:13:38.992497+00:00",
       "app_reference": "freshdock",
+      "category_id": 1631,
+      "discussion_topic_id": 10855,
       "groups": [
         "releases-freshdock"
       ],
       "include_prereleases": false,
       "name": "freshdock",
-      "repo": "turbootzz/freshdock"
+      "repo": "turbootzz/freshdock",
+      "topic_id": 10854
     },
     {
+      "activated_at": "2026-12-07T01:13:45.960718+00:00",
       "app_reference": "immich-memories-notify",
+      "category_id": 1632,
+      "discussion_topic_id": 10858,
       "groups": [
         "releases-immich-memories-notify"
       ],
       "include_prereleases": false,
       "name": "Immich Memories Notify",
-      "repo": "ismaildakrory/immich-memories-notify"
+      "repo": "ismaildakrory/immich-memories-notify",
+      "topic_id": 10857
     },
     {
+      "activated_at": "2026-12-07T01:13:52.025844+00:00",
       "app_reference": "knitting-library",
+      "category_id": 1633,
+      "discussion_topic_id": 10861,
       "groups": [
         "releases-knitting-library"
       ],
       "include_prereleases": false,
       "name": "Knitting Library",
-      "repo": "zeetlex/knitting-library"
+      "repo": "zeetlex/knitting-library",
+      "topic_id": 10860
     },
     {
+      "activated_at": "2026-12-07T01:13:58.440763+00:00",
       "app_reference": "lime",
+      "category_id": 1634,
+      "discussion_topic_id": 10864,
       "groups": [
         "releases-lime"
       ],
       "include_prereleases": false,
       "name": "Lime",
-      "repo": "sumanbasuli/lime"
+      "repo": "sumanbasuli/lime",
+      "topic_id": 10863
     },
     {
+      "activated_at": "2026-12-07T01:14:39.366246+00:00",
       "app_reference": "liveboat",
+      "category_id": 1635,
+      "discussion_topic_id": 10867,
       "groups": [
         "releases-liveboat"
       ],
       "include_prereleases": false,
       "name": "Liveboat",
-      "repo": "exaroth/liveboat"
+      "repo": "exaroth/liveboat",
+      "topic_id": 10866
     },
     {
+      "activated_at": "2026-12-07T01:14:47.065540+00:00",
       "app_reference": "nimblist",
+      "category_id": 1636,
+      "discussion_topic_id": 10870,
       "groups": [
         "releases-nimblist"
       ],
       "include_prereleases": false,
       "name": "Nimblist",
-      "repo": "tmnrtn/nimblist-selfhost"
+      "repo": "tmnrtn/nimblist-selfhost",
+      "topic_id": 10869
     },
     {
+      "activated_at": "2026-12-07T01:14:53.166900+00:00",
       "app_reference": "ratelog",
+      "category_id": 1637,
+      "discussion_topic_id": 10873,
       "groups": [
         "releases-ratelog"
       ],
       "include_prereleases": false,
       "name": "Ratelog",
-      "repo": "golmenero/ratelog"
+      "repo": "golmenero/ratelog",
+      "topic_id": 10872
     },
     {
+      "activated_at": "2026-12-07T01:14:59.229754+00:00",
       "app_reference": "remotepower",
+      "category_id": 1638,
+      "discussion_topic_id": 10876,
       "groups": [
         "releases-remotepower"
       ],
       "include_prereleases": false,
       "name": "RemotePower",
-      "repo": "tyxak/remotepower"
+      "repo": "tyxak/remotepower",
+      "topic_id": 10875
     },
     {
+      "activated_at": "2026-12-07T01:15:40.093781+00:00",
       "app_reference": "serect",
+      "category_id": 1639,
+      "discussion_topic_id": 10879,
       "groups": [
         "releases-serect"
       ],
       "include_prereleases": false,
       "name": "Serect",
-      "repo": "unix/secret"
+      "repo": "unix/secret",
+      "topic_id": 10878
     },
     {
+      "activated_at": "2026-12-07T01:15:47.864465+00:00",
       "app_reference": "servedash",
+      "category_id": 1640,
+      "discussion_topic_id": 10882,
       "groups": [
         "releases-servedash"
       ],
       "include_prereleases": false,
       "name": "Servedash",
-      "repo": "destinyjazz/servedash"
+      "repo": "destinyjazz/servedash",
+      "topic_id": 10881
     },
     {
+      "activated_at": "2026-12-07T01:15:54.007527+00:00",
       "app_reference": "chimedeck",
+      "category_id": 1641,
+      "discussion_topic_id": 10885,
       "groups": [
         "releases-chimedeck"
       ],
       "include_prereleases": false,
       "name": "Chimedeck",
-      "repo": "chimedeck/chimedeck"
+      "repo": "chimedeck/chimedeck",
+      "topic_id": 10884
     },
     {
+      "activated_at": "2026-12-07T01:16:01.176152+00:00",
       "app_reference": "clovalink",
+      "category_id": 1642,
+      "discussion_topic_id": 10888,
       "groups": [
         "releases-clovalink"
       ],
       "include_prereleases": false,
       "name": "ClovaLink",
-      "repo": "clovalink/clovalink"
+      "repo": "clovalink/clovalink",
+      "topic_id": 10887
     },
     {
+      "activated_at": "2026-12-07T01:16:41.659529+00:00",
       "app_reference": "curator",
+      "category_id": 1643,
+      "discussion_topic_id": 10891,
       "groups": [
         "releases-curator"
       ],
       "include_prereleases": false,
       "name": "Curator",
-      "repo": "snippet-curator/curator"
+      "repo": "snippet-curator/curator",
+      "topic_id": 10890
     },
     {
+      "activated_at": "2026-12-07T01:16:48.991463+00:00",
       "app_reference": "databasement",
+      "category_id": 1644,
+      "discussion_topic_id": 10894,
       "groups": [
         "releases-databasement"
       ],
       "include_prereleases": false,
       "name": "Databasement",
-      "repo": "david-crty/databasement"
+      "repo": "david-crty/databasement",
+      "topic_id": 10893
     },
     {
+      "activated_at": "2026-12-07T01:16:55.187208+00:00",
       "app_reference": "emby-telegram-notifier",
+      "category_id": 1645,
+      "discussion_topic_id": 10897,
       "groups": [
         "releases-emby-telegram-notifier"
       ],
       "include_prereleases": false,
       "name": "Emby Telegram Notifier",
-      "repo": "yoas1/emby-telegram-notifier-"
+      "repo": "yoas1/emby-telegram-notifier-",
+      "topic_id": 10896
     },
     {
+      "activated_at": "2026-12-07T01:17:02.658578+00:00",
       "app_reference": "expiryguard",
+      "category_id": 1646,
+      "discussion_topic_id": 10900,
       "groups": [
         "releases-expiryguard"
       ],
       "include_prereleases": false,
       "name": "ExpiryGuard",
-      "repo": "sanjayselvaraj/expiryguard"
+      "repo": "sanjayselvaraj/expiryguard",
+      "topic_id": 10899
     },
     {
+      "activated_at": "2026-12-07T01:17:43.627369+00:00",
       "app_reference": "gotigram",
+      "category_id": 1647,
+      "discussion_topic_id": 10903,
       "groups": [
         "releases-gotigram"
       ],
       "include_prereleases": false,
       "name": "Gotigram",
-      "repo": "tiagura/gotigram"
+      "repo": "tiagura/gotigram",
+      "topic_id": 10902
     },
     {
+      "activated_at": "2026-12-07T01:17:51.178056+00:00",
       "app_reference": "hypermind",
+      "category_id": 1648,
+      "discussion_topic_id": 10906,
       "groups": [
         "releases-hypermind"
       ],
       "include_prereleases": false,
       "name": "Hypermind",
-      "repo": "lklynet/hypermind"
+      "repo": "lklynet/hypermind",
+      "topic_id": 10905
     },
     {
+      "activated_at": "2026-12-07T01:17:57.294802+00:00",
       "app_reference": "jellyfin-wireless-remote",
+      "category_id": 1649,
+      "discussion_topic_id": 10909,
       "groups": [
         "releases-jellyfin-wireless-remote"
       ],
       "include_prereleases": false,
       "name": "Jellyfin Wireless Remote",
-      "repo": "jnunez2301/jellyfin-wireless-remote"
+      "repo": "jnunez2301/jellyfin-wireless-remote",
+      "topic_id": 10908
     },
     {
+      "activated_at": "2026-12-07T01:18:04.183798+00:00",
       "app_reference": "openwa",
+      "category_id": 1650,
+      "discussion_topic_id": 10912,
       "groups": [
         "releases-openwa"
       ],
       "include_prereleases": false,
       "name": "OpenWA",
-      "repo": "rmyndharis/openwa"
+      "repo": "rmyndharis/openwa",
+      "topic_id": 10911
     },
     {
+      "activated_at": "2026-12-07T01:18:44.618852+00:00",
       "app_reference": "photo-clean-up",
+      "category_id": 1651,
+      "discussion_topic_id": 10915,
       "groups": [
         "releases-photo-clean-up"
       ],
       "include_prereleases": false,
       "name": "Photo Clean-Up",
-      "repo": "amal97/photo-clean-up"
+      "repo": "amal97/photo-clean-up",
+      "topic_id": 10914
     },
     {
       "app_reference": "plumio",

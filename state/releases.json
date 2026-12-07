@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 33,
-    "page_id": "70f582925275350c2db513ef7ff71194cfc216649167eb5660f2853b4d82dfad"
+    "next_page": 36,
+    "page_id": "9698e6f089e8a3158525e6cf1a94043b9257fad8e943d7ef3dc60a52aff1e507"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -47,7 +47,7 @@
     "alexbates/tamari": "v1.7.4",
     "alexgustafsson/cupdate": "v0.25.2",
     "alexjustesen/speedtest-tracker": "v1.15.3",
-    "alexta69/metube": "2026.11.24",
+    "alexta69/metube": "2026.12.07",
     "alextselegidis/easyappointments": "1.6.1",
     "algolia/sup3rs3cretmes5age": "v0.5.1",
     "aliasvault/aliasvault": "0.32.0",
@@ -387,7 +387,7 @@
     "fosrl/pangolin-node": "1.7.0",
     "fosrl/windows-linux#linux-": "linux-0.3.0",
     "fosrl/windows-linux#windows-": "windows-0.18.0",
-    "foxxmd/multi-scrobbler": "0.21.4",
+    "foxxmd/multi-scrobbler": "0.21.5",
     "frain-dev/convoy": "v26.10.0",
     "framagit.org/hubzilla/core": "12.0",
     "framagit.org/kaihuri/mobilizon": "5.3.0",
@@ -657,7 +657,7 @@
     "linkstackorg/linkstack": "v4.8.8",
     "linkwarden/linkwarden": "v2.17.0",
     "linuxserver/docker-swag": "5.10.0-ls505",
-    "linuxserver/docker-webtop": "f54a8399-ls332",
+    "linuxserver/docker-webtop": "f54a8399-ls333",
     "linuxserver/heimdall": "v2.8.5",
     "lissy93/dashy": "4.10.0",
     "lissy93/domain-locker": "v0.3.0",
@@ -749,7 +749,7 @@
     "mjl-/mox": "v0.0.17",
     "mkdocs/mkdocs": "1.6.1",
     "mkucej/i-librarian-free": "5.11.4",
-    "mnfst/llm-gateway": "manifest@6.31.0",
+    "mnfst/llm-gateway": "manifest@6.31.1",
     "modom-ofn/auth-portal": "v2.0.7",
     "moghtech/komodo": "v2.3.4",
     "monetr/monetr": "v1.22.4",
@@ -795,7 +795,7 @@
     "nextcloud/spreed": "v25.0.8",
     "nextcloud/tables": "v2.5.0",
     "nextcloud/tasks": "v0.18.1",
-    "nezhahq/nezha": "v2.11.0",
+    "nezhahq/nezha": "v2.11.1",
     "nezreka/soulsync": "3.7.1",
     "nginx-proxy/nginx-proxy": "1.11.8",
     "nicolargo/glances": "v5.0.0",
@@ -807,12 +807,12 @@
     "njic/medassist": "v0.16.2",
     "nkanaev/yarr": "v2.9",
     "nlnetlabs/unbound": "release-1.26.2",
-    "nocobase/nocobase": "v2.2.55",
+    "nocobase/nocobase": "v2.2.56",
     "nocodb/nocodb": "2026.11.0",
     "node-red/node-red": "5.0.10",
     "nodebb/nodebb": "v4.16.9",
     "nodemode-dev/form.md": "v0.63.0",
-    "norish-recipes/norish": "v0.27.0-beta",
+    "norish-recipes/norish": "v0.28.0-beta",
     "nosduco/nforwardauth": "v1.5.1",
     "nothing2obvi/pixelfin": "v1.1.2",
     "notifiarr/dockwatch": "v0.6.625",
@@ -834,7 +834,7 @@
     "olivierlambert/calrs": "v2.0.0",
     "ombi-app/ombi": "v4.53.10",
     "oneuptime/oneuptime": "18.3.0",
-    "onllm-dev/onwatch": "v2.14.18",
+    "onllm-dev/onwatch": "v2.14.19",
     "open-noodle/gallery": "v5.11.1",
     "open-uem/openuem-console": "v0.12.0",
     "open-wanderer/wanderer": "v0.21.2",
@@ -1134,7 +1134,7 @@
     "themartz90/jellydash": "v2.0.0",
     "themightytrex/starboard": "v0.42.0",
     "thenickoftime/handbrake-web": "v0.8.1",
-    "theonedev/onedev": "v17.2.8",
+    "theonedev/onedev": "v17.2.9",
     "thepersonalaicompany/amurex": "v1.0.27",
     "thespaghettidetective/obico-server": "2026.12.5",
     "thewicklowwolf/lidify": "v0.2.11",
@@ -1279,7 +1279,7 @@
     }
   },
   "polling": {
-    "next": "usekaneo/kaneo",
+    "next": "arpanghosh8453/open-dronelog",
     "pending": true
   },
   "tracking": {
@@ -4624,7 +4624,8 @@
         "270217729",
         "268527143",
         "267702424",
-        "266120317"
+        "266120317",
+        "471654830"
       ]
     },
     "alextselegidis/easyappointments": {
@@ -42422,7 +42423,8 @@
         "34179917",
         "34013993",
         "33941387",
-        "463618679"
+        "463618679",
+        "471408714"
       ]
     },
     "frain-dev/convoy": {
@@ -73410,7 +73412,8 @@
         "41857462",
         "464289165",
         "465676245",
-        "469922799"
+        "469922799",
+        "471333192"
       ]
     },
     "linuxserver/heimdall": {
@@ -82946,7 +82949,8 @@
         "115504215",
         "115504182",
         "462735875",
-        "469659124"
+        "469659124",
+        "471342517"
       ]
     },
     "modom-ofn/auth-portal": {
@@ -88738,7 +88742,8 @@
         "462907733",
         "470131505",
         "470499101",
-        "470842973"
+        "470842973",
+        "471193409"
       ]
     },
     "nezreka/soulsync": {
@@ -89984,7 +89989,8 @@
         "173218414",
         "173126699",
         "465820800",
-        "468567498"
+        "468567498",
+        "471081362"
       ]
     },
     "nocodb/nocodb": {
@@ -90704,7 +90710,8 @@
         "271806764",
         "270012415",
         "267691971",
-        "267485018"
+        "267485018",
+        "471519607"
       ]
     },
     "nosduco/nforwardauth": {
@@ -93381,7 +93388,8 @@
         "284015761",
         "284015010",
         "284005069",
-        "467806439"
+        "467806439",
+        "471135779"
       ]
     },
     "open-noodle/gallery": {
@@ -123890,7 +123898,8 @@
         "461971249",
         "462140610",
         "468674262",
-        "469888013"
+        "469888013",
+        "471612134"
       ]
     },
     "thepersonalaicompany/amurex": {
