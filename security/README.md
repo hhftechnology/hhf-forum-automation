@@ -449,3 +449,52 @@ PR is merged**; `workflow_dispatch` is enabled for manual runs.
   (Linux-kernel `ntfy` code identifiers, `gitea-mirror`, OpenShift
   Router vs HAProxy); the review file and `ignore.json` exist for the
   rest. See the run files' `name_matches_set_aside` counts.
+
+## ecosyste.ms advisory shadow pilot
+
+The pilot is a standalone comparison. It cannot write a feed, import an
+advisory, post to the forum, or advance an existing publisher checkpoint.
+The existing scheduled job and all source subscriptions are unchanged.
+
+Run credential-free against a captured advisory response for a closed UTC day:
+
+```sh
+python security/scripts/ecosystems_shadow.py \
+  --receipt security/runs/YYYY-MM-DD.json \
+  --capture /path/to/captured-pages
+```
+
+The capture directory holds `1.json`, `2.json`, etc., from the Advisories
+list API (100 per page, sorted ascending by `updated_at,uuid`, starting
+two hours before the closed day). Include the page crossing midnight UTC
+at the end of the day, or the explicit terminal `[]`. Splits declared
+in a legacy run manifest must be present alongside it. On older receipts
+without split files the whole receipt is read directly.
+
+For an **operator-run, single-host** read-only comparison, replace
+`--capture` with `--state-db /absolute/private/path/shadow.sqlite`.
+All invocations on that host must reuse the same state path. There is a
+60-request/rolling-hour security-lane ceiling, charged before each
+attempt, and public profile cooldowns persist in SQLite across processes.
+Choose an approved operational contact via `HHF_ECOSYSTEMS_CONTACT` for the
+Polite pool; omit it for Common. The pilot has no paid profile. It scans
+the bounded window twice and rejects drift, duplicate IDs, reversed
+timestamps, or incomplete pagination. Some upstream timestamps lose
+precision in JSON; distinct UUIDs may appear in either order at the same
+displayed time. Same-time UUID order alone is not considered drift.
+
+The report is aggregate-only: existing HHF events seen/not observed,
+High/Critical gaps and ecosyste.ms-only observations. Matches require a
+known forge/repo and supported CVE, GHSA or GO identifiers. Direct KEV
+events stay separate. A repo-only match is not proof that any particular
+component or version is vulnerable. `observed` verifies the bounded scan,
+not that upstream's index is fresh or that any supposed gap is safe.
+Malformed/partial receipts, rate limits, missing pages and transport
+errors produce `unavailable`, not a zero-result report.
+
+Run `python -m pytest -q tests/test_ecosystems_shadow.py` to verify the
+offline comparator and simulated outages. This pilot deliberately does
+not wire a production schedule or select a primary provider. A hosted
+staging run requires independently approved shared durable storage and
+quota reservations (not per-runner SQLite), package/CPE and version-range
+parity, and live coverage/lag measurement before any cutover.
