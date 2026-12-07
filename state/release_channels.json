@@ -14580,6 +14580,86 @@
       "topic_id": 10668
     },
     {
+      "category_id": 1580,
+      "discussion_topic_id": 10672,
+      "groups": [
+        "releases-texlite"
+      ],
+      "name": "TexLite",
+      "repo": "swufe-db-group/texlite",
+      "topic_id": 10671
+    },
+    {
+      "category_id": 1581,
+      "discussion_topic_id": 10675,
+      "groups": [
+        "releases-unback"
+      ],
+      "name": "Unback",
+      "repo": "davidebriscese/unback",
+      "topic_id": 10674
+    },
+    {
+      "category_id": 1582,
+      "discussion_topic_id": 10678,
+      "groups": [
+        "releases-accessflow"
+      ],
+      "name": "AccessFlow",
+      "repo": "pantanet96/accessflow",
+      "topic_id": 10677
+    },
+    {
+      "category_id": 1583,
+      "discussion_topic_id": 10681,
+      "groups": [
+        "releases-bookhoarder"
+      ],
+      "name": "Bookhoarder",
+      "repo": "bookhoard/bookhoarder",
+      "topic_id": 10680
+    },
+    {
+      "category_id": 1584,
+      "discussion_topic_id": 10684,
+      "groups": [
+        "releases-syncle"
+      ],
+      "name": "Syncle",
+      "repo": "osmanahmadxai/syncle",
+      "topic_id": 10683
+    },
+    {
+      "category_id": 1585,
+      "discussion_topic_id": 10687,
+      "groups": [
+        "releases-timeline"
+      ],
+      "name": "Timeline",
+      "repo": "besstiolle/timeline",
+      "topic_id": 10686
+    },
+    {
+      "category_id": 1586,
+      "discussion_topic_id": 10690,
+      "groups": [
+        "releases-attic"
+      ],
+      "name": "Attic",
+      "repo": "lmmendes/attic",
+      "topic_id": 10689
+    },
+    {
+      "category_id": 1587,
+      "discussion_topic_id": 10693,
+      "groups": [
+        "releases-ferry"
+      ],
+      "name": "Ferry",
+      "repo": "max1874/ferry",
+      "topic_id": 10692
+    },
+    {
       "category_id": 1425,
       "discussion_topic_id": 10167,
       "groups": [
@@ -14588,6 +14668,16 @@
       "name": "Free Games Claimer",
       "repo": "p-adamiec/free-games-claimer-remaster",
       "topic_id": 10166
+    },
+    {
+      "category_id": 1588,
+      "discussion_topic_id": 10696,
+      "groups": [
+        "releases-gigboy"
+      ],
+      "name": "Gigboy",
+      "repo": "blindpassasjer/gigboy",
+      "topic_id": 10695
     },
     {
       "category_id": 1426,
@@ -14600,6 +14690,126 @@
       "topic_id": 10169
     },
     {
+      "category_id": 1589,
+      "discussion_topic_id": 10699,
+      "groups": [
+        "releases-peanut-split"
+      ],
+      "name": "Peanut Split",
+      "repo": "peanutprotocol/peanutsplit",
+      "topic_id": 10698
+    },
+    {
+      "category_id": 1590,
+      "discussion_topic_id": 10702,
+      "groups": [
+        "releases-pipe-bomb"
+      ],
+      "name": "Pipe Bomb",
+      "repo": "pipe-bomb/server",
+      "topic_id": 10701
+    },
+    {
+      "category_id": 1591,
+      "discussion_topic_id": 10705,
+      "groups": [
+        "releases-paperwise"
+      ],
+      "name": "Paperwise",
+      "repo": "zellux/paperwise",
+      "topic_id": 10704
+    },
+    {
+      "category_id": 1592,
+      "discussion_topic_id": 10708,
+      "groups": [
+        "releases-sense-hive"
+      ],
+      "name": "Sense Hive",
+      "repo": "855princekumar/sense-hive",
+      "topic_id": 10707
+    },
+    {
+      "category_id": 1593,
+      "discussion_topic_id": 10711,
+      "groups": [
+        "releases-vcompose"
+      ],
+      "name": "VCompose",
+      "repo": "zbrave/vcompose",
+      "topic_id": 10710
+    },
+    {
+      "category_id": 1594,
+      "discussion_topic_id": 10714,
+      "groups": [
+        "releases-absorb"
+      ],
+      "name": "Absorb",
+      "repo": "pounat/absorb",
+      "topic_id": 10713
+    },
+    {
+      "category_id": 1595,
+      "discussion_topic_id": 10717,
+      "groups": [
+        "releases-discographic"
+      ],
+      "name": "Discographic",
+      "repo": "simonblancoe/discographic",
+      "topic_id": 10716
+    },
+    {
+      "category_id": 1596,
+      "discussion_topic_id": 10720,
+      "groups": [
+        "releases-einvault"
+      ],
+      "name": "EinVault",
+      "repo": "davefatkin/einvault",
+      "topic_id": 10719
+    },
+    {
+      "category_id": 1597,
+      "discussion_topic_id": 10723,
+      "groups": [
+        "releases-feedarium"
+      ],
+      "name": "Feedarium",
+      "repo": "kodorama/feedarium",
+      "topic_id": 10722
+    },
+    {
+      "category_id": 1598,
+      "discussion_topic_id": 10726,
+      "groups": [
+        "releases-invenicum"
+      ],
+      "name": "Invenicum",
+      "repo": "lopiv2/invenicum",
+      "topic_id": 10725
+    },
+    {
+      "category_id": 1599,
+      "discussion_topic_id": 10729,
+      "groups": [
+        "releases-lanlens"
+      ],
+      "name": "LanLens",
+      "repo": "alexrosbach/lanlens",
+      "topic_id": 10728
+    },
+    {
+      "category_id": 1600,
+      "discussion_topic_id": 10732,
+      "groups": [
+        "releases-obscura-browser"
+      ],
+      "name": "Obscura (Browser)",
+      "repo": "h4ckf0r0day/obscura",
+      "topic_id": 10731
+    },
+    {
       "category_id": 1427,
       "discussion_topic_id": 10173,
       "groups": [
@@ -14608,6 +14818,36 @@
       "name": "Reclaimerr",
       "repo": "jessielw/reclaimerr",
       "topic_id": 10172
+    },
+    {
+      "category_id": 1601,
+      "discussion_topic_id": 10735,
+      "groups": [
+        "releases-reisenotiz"
+      ],
+      "name": "Reisenotiz",
+      "repo": "mrmodest/reisenotiz",
+      "topic_id": 10734
+    },
+    {
+      "category_id": 1602,
+      "discussion_topic_id": 10738,
+      "groups": [
+        "releases-sharetab"
+      ],
+      "name": "ShareTab",
+      "repo": "sw-carlos-cristobal/sharetab",
+      "topic_id": 10737
+    },
+    {
+      "category_id": 1603,
+      "discussion_topic_id": 10741,
+      "groups": [
+        "releases-blackbox"
+      ],
+      "name": "Blackbox",
+      "repo": "maxjb-xyz/blackbox",
+      "topic_id": 10740
     }
   ]
 }

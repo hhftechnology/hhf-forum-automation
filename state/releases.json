@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 27,
-    "page_id": "9a3005b0f6df4b15722de02804ebcca68a378aebaa28c3c98f976a3343dfd637"
+    "next_page": 30,
+    "page_id": "1e757fdb91a2dfd5c36439903a0432720d4776be74531e7f71b426ccc2fdbd47"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -112,7 +112,7 @@
     "baptistearno/typebot.io": "v3.19.1",
     "basecamp/fizzy": "fizzy@b46f0fc",
     "baserow/baserow": "3.0.0",
-    "basicmachines-co/basic-memory": "v1.0.0",
+    "basicmachines-co/basic-memory": "v1.1.0",
     "battermanz/flaresync": "v2.2.0",
     "bayang/jelu": "v0.90.3",
     "benjaminjonard/koillection": "1.9.1",
@@ -177,7 +177,7 @@
     "chattocorp/chatto": "authling/v0.6.0",
     "chatwoot/chatwoot": "v4.20.3",
     "chevereto/chevereto": "4.5.9",
-    "chibisafe/chibisafe": "v6.7.0",
+    "chibisafe/chibisafe": "v7.0.0",
     "chnapy/pkvault": "v2.5.3",
     "chocobozzz/peertube": "v9.0.0",
     "chocomeow/vocard": "v2.7.3",
@@ -193,13 +193,13 @@
     "civilblur/youlag": "v4.6.0",
     "cleanuparr/cleanuparr": "v2.11.3",
     "clemcer/loggifly": "v2.2.0",
-    "clickhouse/clickhouse": "v26.9.47.10-stable",
+    "clickhouse/clickhouse": "v26.9.48.3-stable",
     "clidey/whodb": "0.142.0",
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.4",
     "cloudflare/cloudflared": "2026.12.0",
     "cloudpanel-io/cloudpanel-ce": "v2.5.4",
     "clusterzx/paperless-ai": "v4.9.1",
-    "cmintey/wishlist": "v0.69.0",
+    "cmintey/wishlist": "v0.70.0",
     "codeberg.org/bookstack/bookstack": "v26.09.3",
     "codeberg.org/danb/rss": "v2.2.5",
     "codeberg.org/flohmarkt/flohmarkt": "0.20.1",
@@ -214,7 +214,7 @@
     "codeberg.org/silverpill/mitra": "v6.1.0",
     "codeberg.org/superseriousbusiness/gotosocial": "v0.22.3",
     "codeberg.org/tony4dev/chorizard": "1.1.0",
-    "coder/code-server": "v4.146.0",
+    "coder/code-server": "v4.149.0",
     "coder/coder": "v2.40.0",
     "coderaiser/cloudcmd": "v19.25.1",
     "coderamp-labs/pad.ws": "v0.1.0",
@@ -258,7 +258,7 @@
     "dark-alex-17/managarr": "v0.8.2",
     "darkdragon14/volumevault": "v2.0.15",
     "darkrock-studios/hammer-editor": "v3.12.3+google-play",
-    "databasus/databasus": "v3.77.0",
+    "databasus/databasus": "v3.78.0",
     "datarhei/restreamer": "v2.12.0",
     "davideshay/groceries": "v1.1.9",
     "daya0576/beaverhabits": "v0.10.1",
@@ -307,7 +307,7 @@
     "dovecot/core": "2.4.5",
     "drakkan/sftpgo": "v2.7.6",
     "drawdb-io/drawdb": "v1.9.0",
-    "dreeveapp/dreeve": "v5.9.3",
+    "dreeveapp/dreeve": "v5.9.4",
     "drewpeifer/medialytics": "v2.6",
     "drewthomasson/ebook2audiobook": "v26.12.6",
     "dribdat/dribdat": "v0.9.5",
@@ -558,7 +558,7 @@
     "jesec/flood": "v4.16.4",
     "jessielw/reclaimerr": "0.6.23",
     "jez500/pricebuddy": "v1.1.2",
-    "jgraph/drawio": "v32.8.0",
+    "jgraph/drawio": "v32.8.2",
     "jhuckaby/cronicle": "v0.9.149",
     "jitsi/jitsi-meet": "stable/jitsi-meet_11509",
     "jittering/traefik-kop": "v0.21.0",
@@ -1082,7 +1082,7 @@
     "storybookjs/storybook": "v11.0.2",
     "stuffanthings/qbit_manage": "v5.0.0",
     "stumpapp/stump": "v0.1.14",
-    "successible/cleanslate": "v4.32.0",
+    "successible/cleanslate": "v4.33.0",
     "suitenumerique/docs": "v6.1.1",
     "suitenumerique/meet": "v1.38.0",
     "suitux/tagr": "v1.19.1",
@@ -1126,7 +1126,7 @@
     "thebigroomxxl/tinyfeed": "v1.5.2",
     "thecfu/scraparr": "v3.2.1",
     "thedevs-network/kutt": "v3.2.6",
-    "theduffman85/crowdsec-web-ui": "2026.12.1",
+    "theduffman85/crowdsec-web-ui": "2026.12.2",
     "theemeryverse/runr.sh": "MacOS",
     "thefranke/rss-librarian": "VersionTwo",
     "theimaginear/dynamix": "2.0.0",
@@ -1279,7 +1279,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "stffnb/edentext",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -10682,7 +10683,8 @@
         "200308933",
         "200294314",
         "200286758",
-        "199146812"
+        "199146812",
+        "471411715"
       ]
     },
     "battermanz/flaresync": {
@@ -19366,7 +19368,8 @@
         "7988400",
         "7818775",
         "5889562",
-        "5776884"
+        "5776884",
+        "471363412"
       ]
     },
     "chnapy/pkvault": {
@@ -21259,7 +21262,11 @@
         "470321659",
         "470383877",
         "470438750",
-        "470507801"
+        "470507801",
+        "471185835",
+        "471230449",
+        "471276701",
+        "471356804"
       ]
     },
     "clidey/whodb": {
@@ -21851,7 +21858,8 @@
         "93321164",
         "92284131",
         "91330431",
-        "91330344"
+        "91330344",
+        "471474702"
       ]
     },
     "codeberg.org/bookstack/bookstack": {
@@ -23036,7 +23044,8 @@
         "16072342",
         "15961079",
         "15910932",
-        "15904274"
+        "15904274",
+        "471330017"
       ]
     },
     "coder/coder": {
@@ -28010,7 +28019,8 @@
         "463793244",
         "466257041",
         "469212908",
-        "470553745"
+        "470553745",
+        "471601800"
       ]
     },
     "datarhei/restreamer": {
@@ -32109,7 +32119,8 @@
         "190942074",
         "190918889",
         "190836747",
-        "462604071"
+        "462604071",
+        "470931291"
       ]
     },
     "drewpeifer/medialytics": {
@@ -64071,7 +64082,8 @@
         "5957000",
         "5909611",
         "463774044",
-        "466864767"
+        "466864767",
+        "471522493"
       ]
     },
     "jhpyle/docassemble": {
@@ -119735,7 +119747,8 @@
         "139595996",
         "139594084",
         "139593517",
-        "139592604"
+        "139592604",
+        "471639460"
       ]
     },
     "suitenumerique/docs": {
@@ -123073,7 +123086,8 @@
         "286444497",
         "461904728",
         "464074196",
-        "465492013"
+        "465492013",
+        "471582240"
       ]
     },
     "theemeryverse/runr.sh": {
