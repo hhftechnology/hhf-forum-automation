@@ -187,6 +187,48 @@ def test_provisioning_and_polling_share_one_job_budget(tmp_path, monkeypatch):
     assert sum(budgets.values()) + 60 <= rf.JOB_BUDGET < 15 * 60
 
 
+@pytest.mark.parametrize("resume", [False, True])
+def test_deferred_provisioning_does_not_starve_existing_releases(tmp_path, monkeypatch, resume):
+    from hhf.discourse import DeadlineReached
+
+    config, state, channels = tmp_path / "releases.yml", tmp_path / "state.json", tmp_path / "channels.json"
+    config.write_text("releases:\n- {repo: o/r, category_id: 1, topic_id: 42}\n- {repo: o/new, app_reference: new-app}\n")
+    initial_state = {"last": {"o/r": "v1"}}
+    if resume:
+        initial_state["polling"] = {"next": "o/r", "pending": True}
+    state.write_text(json.dumps(initial_state))
+    client, clock, provision_deadlines = FakeClient(), [1000.0], []
+    monkeypatch.setattr(rf.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf.releases, "latest", fetcher([rel("v2"), rel("v1")]))
+    monkeypatch.setattr(rf, "configured", lambda *_: False)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_args, **_kwargs: pytest.fail("deferred provisioning must leave polling room"))
+
+    def provision(entries, worker, *, budget, limit, progress, **kwargs):
+        assert budget == rf.PROVISION_SHARE
+        assert limit == 7
+        entries[1].update(category_id=2, provisioning=True)
+        progress()
+        clock[0] += budget
+        provision_deadlines.append(worker.deadline)
+        raise DeadlineReached(429, "GET", "/categories.json", "fixture")
+
+    monkeypatch.setattr(rf, "bootstrap", provision)
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels), "--provision-limit", "7"]
+    if resume:
+        args += ["--bootstrap", "--continue-poll"]
+    assert rf.main(args) == 0
+    assert client.deadline == 1000.0 + rf.JOB_BUDGET
+    assert len(client.posts) == 1 and client.posts[0][0] == 42
+    assert provision_deadlines == [1000.0 + rf.PROVISION_SHARE]
+    saved = rf.load_json(state)
+    assert saved["last"] == {"o/r": "v2"} and saved["polling"] == {"pending": False}
+    assert [row["topic_id"] for row in rf.load_json(channels)["releases"]] == [42]
+    completed, partial = rf.load_json(tmp_path / "release_provisioning.json")["releases"]
+    assert completed["topic_id"] == 42 and partial["category_id"] == 2
+    assert partial["provisioning"] is True and "topic_id" not in partial
+
+
 def test_provision_only_run_keeps_the_full_provisioning_budget(tmp_path, monkeypatch):
     config, state, channels = tmp_path / "c.yml", tmp_path / "s.json", tmp_path / "channels.json"
     config.write_text("releases:\n- {repo: o/r, category_id: 1, topic_id: 42}\n")
@@ -322,3 +364,118 @@ def test_find_topic_by_title_accepts_discourse_capitalisation():
     assert client.find_topic_by_title(747, "mumble-voip/mumble discussion") == 6777
     topics.append({"id": 9, "title": "MUMBLE-VOIP/MUMBLE RELEASES"})  # ambiguous: no guess
     assert client.find_topic_by_title(747, "mumble-voip/mumble releases") is None
+
+
+def test_existing_posts_survive_nineteen_slow_activation_snapshots(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    fresh = [f"codeberg.org/o/new-{i}" for i in range(19)]
+    config.write_text("releases:\n- {repo: o/r, category_id: 1, topic_id: 42}\n" + "".join(
+        f"- {{repo: {repo}, app_reference: new-{i}}}\n" for i, repo in enumerate(fresh)
+    ))
+    state.write_text(json.dumps({"last": {"o/r": "v1"}}))
+    clock, client, calls = [1000.0], FakeClient(), []
+    monkeypatch.setattr(rf.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+
+    def bootstrap(entries, *_args, progress, **_kwargs):
+        for i, entry in enumerate(entries[1:]):
+            if not entry.get("topic_id"):
+                entry.update(category_id=100 + i, topic_id=200 + i, activated_at="2026-12-08T15:00:00Z")
+                progress()
+
+    def latest(repo, **kwargs):
+        calls.append(repo)
+        if repo == "o/r":
+            return [rel("v2"), rel("v1")]
+        clock[0] += 45
+        return []
+
+    monkeypatch.setattr(rf, "bootstrap", bootstrap)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_args, **_kwargs: [])
+    monkeypatch.setattr(rf.releases, "latest", latest)
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert rf.main(args) == 0
+    assert [post[0] for post in client.posts] == [42]
+    assert calls[0] == "o/r" and 0 < len(calls[1:]) < 19
+    completed, *queued = rf.load_json(channels)["releases"]
+    assert completed["topic_id"] == 42
+    assert 0 < len(queued) < 19
+    settled_repos = {entry["repo"] for entry in queued}
+    assert set(rf.load_json(state)["tracking"]) == settled_repos | {"o/r"}
+    progress = rf.load_json(tmp_path / "release_provisioning.json")["releases"]
+    assert {e["repo"] for e in progress if e.get("activation_pending")} == set(fresh) - settled_repos
+    assert all(e["provisioning"] for e in progress if e.get("activation_pending"))
+    assert rf.load_json(state)["polling"] == {"pending": False}
+
+    original_ids = {e["repo"]: e["topic_id"] for e in progress}
+    calls.clear()
+    assert rf.main([*args, "--bootstrap", "--continue-poll"]) == 0
+    assert calls and set(calls).isdisjoint(settled_repos | {"o/r"})
+    resumed = rf.load_json(channels)["releases"]
+    assert len(resumed) > len(queued) + 1
+    assert all(e["topic_id"] == original_ids[e["repo"]] for e in resumed)
+    assert rf.load_json(state)["polling"] == {"pending": False}
+
+
+
+
+def test_restart_after_activation_checkpoint_reuses_baseline_and_posts_only_new_release(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    repo = "codeberg.org/o/new"
+    config.write_text(f"releases:\n- {{repo: {repo}, app_reference: new-app}}\n")
+    state.write_text(json.dumps({"last": {repo: "v1"}, "tracking": {repo: {"seen": ["1"]}},
+                                 "polling": {"pending": True, "next": repo}}))
+    rf.save_json(tmp_path / "release_provisioning.json", {"releases": [{
+        "repo": repo, "category_id": 60, "topic_id": 61, "discussion_topic_id": 62,
+        "activated_at": "2026-12-08T15:00:00Z", "activation_pending": True, "provisioning": True,
+    }]})
+    client, calls = FakeClient(), []
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_args, **_kwargs: [])
+    def latest(repo, **kwargs):
+        calls.append(repo)
+        return [
+            {**rel("v2"), "id": 2, "repo": repo, "published_at": "2026-11-18T00:00:00Z"},
+            {**rel("v1"), "id": 1, "repo": repo, "published_at": "2026-11-19T00:00:00Z"},
+        ]
+    monkeypatch.setattr(rf.releases, "latest", latest)
+
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert not channels.exists()
+    assert rf.main(args) == 0
+    assert calls == [] and not client.posts
+    assert rf.load_json(channels)["releases"][0]["topic_id"] == 61
+    assert rf.load_json(channels)["releases"][0]["discussion_topic_id"] == 62
+    assert rf.load_json(state)["tracking"][repo]["seen"] == ["1"]
+
+    assert rf.main(args) == 0
+    assert len(client.posts) == 1 and client.posts[0][0] == 61 and "v2" in client.posts[0][1]
+    assert rf.load_json(state)["tracking"][repo]["seen"] == ["1", "2"]
+    assert rf.main(args) == 0
+    assert len(client.posts) == 1
+
+
+
+def test_parked_unpublished_activation_cannot_take_poll_budget_or_enter_discovery(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    pending = "codeberg.org/o/new"
+    config.write_text(
+        f"releases:\n- {{repo: o/r, category_id: 1, topic_id: 42}}\n- {{repo: {pending}, app_reference: new-app}}\n"
+    )
+    rf.save_json(tmp_path / "release_provisioning.json", {"releases": [{
+        "repo": pending, "category_id": 60, "topic_id": 61, "activation_pending": True,
+        "activation_retry_after": "2099-01-01T00:00:00Z", "activated_at": "2026-12-08T15:00:00Z",
+    }]})
+    client = FakeClient()
+    discovered, budgets = [], []
+    monkeypatch.setattr(rf.time, "monotonic", lambda: 1000.0)
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_args, **_kwargs: [])
+    monkeypatch.setattr(rf.release_lifecycle, "discover", lambda entries, *_a, **_kw:
+                        discovered.extend(e["repo"] for e in entries))
+    monkeypatch.setattr(rf, "run", lambda entries, *_a, budget, **_kw:
+                        budgets.append((budget, [e["repo"] for e in entries])))
+    monkeypatch.setattr(rf.releases, "latest", lambda *_a, **_kw: pytest.fail("parked release check"))
+    assert rf.main(["--config", str(config), "--state", str(state), "--channels", str(channels)]) == 0
+    assert discovered == ["o/r"] and budgets == [(rf.JOB_BUDGET, ["o/r"])]
+    assert [e["repo"] for e in rf.load_json(channels)["releases"]] == ["o/r"]
