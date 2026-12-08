@@ -1,5 +1,8 @@
 {
-  "group_repair": {},
+  "group_repair": {
+    "next_page": 3,
+    "page_id": "8aadb5cefbd28495ff3edd1f27ba6bff052df00a52ad694837f2264951863cef"
+  },
   "last": {
     "0pandadev/ziit": "v1.3.4",
     "0x101-cyber-security/netlock-rmm": "3.3.0.12",
@@ -18,7 +21,7 @@
     "7ritn/vaultls": "v1.4.1",
     "855princekumar/sense-hive": "v1.8.3",
     "9001/copyparty": "v1.20.29",
-    "AdguardTeam/AdGuardHome": "v1.0.1",
+    "AdguardTeam/AdGuardHome": "v1.0.2",
     "NginxProxyManager/nginx-proxy-manager": "v2.17.1",
     "abhinavxd/libredesk": "v2.10.0",
     "abrechen2/travstats": "v2.8.0",
@@ -80,7 +83,7 @@
     "anyesh/wardrowbe": "wardrowbe-v1.14.0",
     "apache/answer": "v2.0.3",
     "apache/superset": "superset-helm-chart-0.23.0",
-    "appflowy-io/appflowy": "0.15.1",
+    "appflowy-io/appflowy": "0.15.2",
     "appsmithorg/appsmith": "v2.7.3",
     "appwrite/appwrite": "1.9.11",
     "arabcoders/watchstate": "v1.11.1",
@@ -132,7 +135,7 @@
     "bewcloud/bewcloud": "v4.24.0",
     "biblioverse/biblioteca": "v0.18.0",
     "bifrost0x/webssh": "v3.5.2",
-    "bigbluebutton/bigbluebutton": "v3.0.43",
+    "bigbluebutton/bigbluebutton": "v4.0.6",
     "bigcapitalhq/bigcapital": "v0.25.52",
     "bijomaru78/eccm": "1.0.6",
     "billpwchan/flyprint": "v1.1.0",
@@ -140,8 +143,8 @@
     "biolend83/tubehaus": "v2.7.0",
     "birdnet-team/birdnet-analyzer": "v3.0.0",
     "bitmagnet-io/bitmagnet": "v0.10.0",
-    "bitwarden/server": "v2026.11.1",
-    "bknd-io/bknd": "v0.21.0",
+    "bitwarden/server": "v2026.11.2",
+    "bknd-io/bknd": "v0.22.0",
     "blackcandy-org/blackcandy": "v3.2.2",
     "blakeblackshear/frigate": "v0.18.4",
     "blindpassasjer/gigboy": "v0.4.0",
@@ -162,8 +165,8 @@
     "bscott/subtrackr": "v0.7.2",
     "bubka/2fauth": "v9.1.0",
     "budgetbee/budgetbee": "v0.17",
-    "budibase/budibase": "v4.3.0",
-    "bugsink/bugsink": "2.7.1",
+    "budibase/budibase": "v4.4.0",
+    "bugsink/bugsink": "2.7.2",
     "bulwarkmail/webmail": "1.22.2",
     "bunkeriot/bunkerm": "v2.0.0",
     "bunkerity/bunkerweb": "v1.6.19",
@@ -194,7 +197,7 @@
     "chattocorp/chatto": "authling/v0.6.0",
     "chatwoot/chatwoot": "v4.20.3",
     "chevereto/chevereto": "4.5.9",
-    "chibisafe/chibisafe": "v7.0.0",
+    "chibisafe/chibisafe": "v7.0.1",
     "chimedeck/chimedeck": "v2.0.0",
     "chnapy/pkvault": "v2.5.3",
     "chocobozzz/peertube": "v9.0.0",
@@ -214,7 +217,7 @@
     "clarkemedia/email-signature-generator": "v1.4.1",
     "cleanuparr/cleanuparr": "v2.11.3",
     "clemcer/loggifly": "v2.2.0",
-    "clickhouse/clickhouse": "v26.9.48.3-stable",
+    "clickhouse/clickhouse": "v26.9.49.6-stable",
     "clidey/whodb": "0.142.0",
     "clockwinder/rainwavediscordbot": "v1.0.3",
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.4",
@@ -267,7 +270,7 @@
     "crocodilestick/calibre-web-automated": "v4.0.8",
     "cronitorio/cronitor-cli": "33.16",
     "crosstalk-solutions/project-nomad": "v1.35.2",
-    "crowdsecurity/crowdsec": "v1.8.2",
+    "crowdsecurity/crowdsec": "v1.8.3",
     "cryptpad/cryptpad": "2026.10.2",
     "cshum/imagor-studio": "v1.2.5",
     "cu/silicon": "0.1.5",
@@ -424,19 +427,19 @@
     "forgejo.isvery.ninja/xrsh/xrsh": "0.142",
     "formbricks/formbricks": "6.1.9",
     "formsmith746/sketchforge-3d": "v1.0.3",
-    "fosrl/android": "0.11.0",
+    "fosrl/android": "0.12.0",
     "fosrl/apple#ios-": "ios-0.14.0",
-    "fosrl/apple#mac-": "mac-0.15.0",
+    "fosrl/apple#mac-": "mac-0.16.0",
     "fosrl/badger": "v1.8.0",
-    "fosrl/cli": "0.23.0",
+    "fosrl/cli": "0.24.0",
     "fosrl/gerbil": "1.6.0",
-    "fosrl/helm-charts": "pangolin-cli-0.1.1",
-    "fosrl/newt": "1.21.0",
-    "fosrl/olm": "1.10.2",
-    "fosrl/pangolin": "1.28.0-rc.0",
+    "fosrl/helm-charts": "pangolin-cli-0.2.0",
+    "fosrl/newt": "1.22.0",
+    "fosrl/olm": "1.11.0",
+    "fosrl/pangolin": "1.28.0",
     "fosrl/pangolin-node": "1.7.0",
-    "fosrl/windows-linux#linux-": "linux-0.3.0",
-    "fosrl/windows-linux#windows-": "windows-0.18.0",
+    "fosrl/windows-linux#linux-": "linux-0.4.0",
+    "fosrl/windows-linux#windows-": "windows-0.19.0",
     "foxxmd/multi-scrobbler": "0.21.5",
     "frain-dev/convoy": "v26.10.0",
     "framagit.org/hubzilla/core": "12.0",
@@ -557,7 +560,7 @@
     "higangssh/homebutler": "v1.12.0",
     "holyarrs/holyarrs": "1.3.28",
     "homarr-labs/homarr": "v2.16.0",
-    "home-assistant/core": "2026.12.0",
+    "home-assistant/core": "2026.12.1",
     "homer-dashboard/homer": "v26.11.4",
     "hook0/hook0": "frontend/v1.2.1",
     "hoshinosuzumi/chronoframe": "v1.3.1",
@@ -885,7 +888,7 @@
     "music-assistant/server": "2.10.15",
     "mxpv/podsync": "v2.8.0",
     "mylarcomics/mylar3": "v0.11.0",
-    "n8n-io/n8n#n8n@": "n8n@3.4.4",
+    "n8n-io/n8n#n8n@": "n8n@1.123.104",
     "nandyalu/trailarr": "v0.14.5",
     "nanocoai/nanoclaw": "v2026.11.0",
     "nasogaa/immich-drop": "v0.5.0-beta",
@@ -1099,7 +1102,7 @@
     "redlib-org/redlib": "v0.40.0",
     "redwoodstory/litkeeper": "v3.5.3",
     "relaticle/relaticle": "v3.14.2",
-    "release-argus/argus": "0.40.2",
+    "release-argus/argus": "0.41.1",
     "requarks/wiki": "3.8.1",
     "requestly/requestly": "changelog-2026.03.23",
     "restic/restic": "v0.20.0",
@@ -1129,7 +1132,7 @@
     "runs-on/runs-on": "v3.7.0",
     "runtipi/runtipi": "v4.12.0",
     "rustfs/rustfs": "1.0.7",
-    "rustmailer/bichon": "2.4.6",
+    "rustmailer/bichon": "2.4.8",
     "rusty4444/gatekeeper-ha": "v0.1.7",
     "ryanlelek/raneto": "0.18.1",
     "rybbit-io/rybbit": "v2.10.0",
@@ -1137,7 +1140,7 @@
     "s1t5/mail-archiver": "2611.3",
     "sablierapp/sablier": "v1.22.1",
     "sabnzbd/sabnzbd": "5.1.3",
-    "sabre-io/baikal": "0.13.0",
+    "sabre-io/baikal": "0.13.1",
     "sabre-io/dav": "4.7.1",
     "safebucket/safebucket": "v0.9.2",
     "saihgupr/homeassistanttimemachine": "v2.5.0",
@@ -1324,7 +1327,7 @@
     "traccar/traccar": "v6.18.1",
     "traceapps/nutritrace": "v1.4.0",
     "tracewayapp/traceway": "cli/v2.1.5",
-    "traefik/traefik": "v3.8.0",
+    "traefik/traefik": "v3.8.1",
     "traggo/server": "v0.8.3",
     "transmute-app/transmute": "v2.2.1",
     "triliumnext/trilium": "v0.108.0",
@@ -1464,7 +1467,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "countly/countly-server",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -2808,7 +2812,8 @@
         "14183318",
         "13507455",
         "13449362",
-        "466352411"
+        "466352411",
+        "472546556"
       ]
     },
     "NginxProxyManager/nginx-proxy-manager": {
@@ -7128,7 +7133,8 @@
         "63944292",
         "60011810",
         "53376921",
-        "53285510"
+        "53285510",
+        "467848589"
       ]
     },
     "appsmithorg/appsmith": {
@@ -11901,7 +11907,8 @@
         "12186143",
         "11824758",
         "464536383",
-        "469258466"
+        "469258466",
+        "470336209"
       ]
     },
     "bigcapitalhq/bigcapital": {
@@ -12641,7 +12648,8 @@
         "4496191",
         "4424563",
         "4385974",
-        "4329396"
+        "4329396",
+        "473116304"
       ]
     },
     "bknd-io/bknd": {
@@ -12683,7 +12691,8 @@
         "188749912",
         "188337086",
         "188079085",
-        "188010871"
+        "188010871",
+        "473299851"
       ]
     },
     "blackcandy-org/blackcandy": {
@@ -15000,7 +15009,8 @@
         "28531401",
         "28502811",
         "463072881",
-        "463563840"
+        "463563840",
+        "472052892"
       ]
     },
     "bugsink/bugsink": {
@@ -15059,7 +15069,8 @@
         "206271167",
         "205603833",
         "201836521",
-        "459582009"
+        "459582009",
+        "473004639"
       ]
     },
     "bulwarkmail/webmail": {
@@ -19975,7 +19986,8 @@
         "7818775",
         "5889562",
         "5776884",
-        "471363412"
+        "471363412",
+        "472473705"
       ]
     },
     "chimedeck/chimedeck": {
@@ -21909,7 +21921,11 @@
         "471185835",
         "471230449",
         "471276701",
-        "471356804"
+        "471356804",
+        "472323588",
+        "472406866",
+        "472503424",
+        "472629802"
       ]
     },
     "clidey/whodb": {
@@ -27302,7 +27318,8 @@
         "27037313",
         "26863239",
         "26792445",
-        "26552810"
+        "26552810",
+        "469718447"
       ]
     },
     "cryptpad/cryptpad": {
@@ -43648,7 +43665,8 @@
         "279128904",
         "452863306",
         "455883338",
-        "468453823"
+        "468453823",
+        "472961047"
       ]
     },
     "fosrl/apple#ios-": {
@@ -43697,7 +43715,8 @@
         "299241773",
         "289214225",
         "283936473",
-        "468384754"
+        "468384754",
+        "472952025"
       ]
     },
     "fosrl/badger": {
@@ -43762,7 +43781,8 @@
         "272333982",
         "270951652",
         "269696234",
-        "268445664"
+        "268445664",
+        "472924975"
       ]
     },
     "fosrl/gerbil": {
@@ -43802,7 +43822,10 @@
         "457032953",
         "457049827",
         "465335752",
-        "465335814"
+        "465335814",
+        "472994442",
+        "472994499",
+        "472994563"
       ]
     },
     "fosrl/newt": {
@@ -43859,7 +43882,8 @@
         "195041981",
         "193617714",
         "193185828",
-        "468351002"
+        "468351002",
+        "472898663"
       ]
     },
     "fosrl/olm": {
@@ -43889,7 +43913,8 @@
         "250367847",
         "243977585",
         "239822024",
-        "236151281"
+        "236151281",
+        "472906141"
       ]
     },
     "fosrl/pangolin": {
@@ -43999,7 +44024,8 @@
         "193222672",
         "453210444",
         "463937018",
-        "468415294"
+        "468415294",
+        "472965145"
       ]
     },
     "fosrl/pangolin-node": {
@@ -44025,7 +44051,8 @@
         "451531908",
         "439421181",
         "436998673",
-        "468374169"
+        "468374169",
+        "472934753"
       ]
     },
     "fosrl/windows-linux#windows-": {
@@ -44065,7 +44092,8 @@
         "272336016",
         "269692686",
         "268421979",
-        "468372702"
+        "468372702",
+        "472932910"
       ]
     },
     "foundryvtt/foundryvtt": {
@@ -59951,7 +59979,8 @@
         "1749364",
         "269955",
         "455979622",
-        "466741265"
+        "466741265",
+        "472740639"
       ]
     },
     "homer-dashboard/homer": {
@@ -89339,7 +89368,10 @@
         "466017032",
         "467482219",
         "468865301",
-        "468865684"
+        "468865684",
+        "471987033",
+        "471988391",
+        "472014028"
       ]
     },
     "nandyalu/trailarr": {
@@ -114134,7 +114166,9 @@
         "65154561",
         "65133398",
         "65001465",
-        "460216448"
+        "460216448",
+        "473122527",
+        "473218615"
       ]
     },
     "remvze/moodist": {
@@ -116874,7 +116908,8 @@
         "263690010",
         "263399704",
         "463268220",
-        "463445748"
+        "463445748",
+        "472373168"
       ]
     },
     "rusty4444/gatekeeper-ha": {
@@ -117217,7 +117252,8 @@
         "2683157",
         "2655443",
         "2645773",
-        "2512529"
+        "2512529",
+        "472878763"
       ]
     },
     "sabre-io/dav": {
@@ -131836,7 +131872,10 @@
         "3593597",
         "455545847",
         "455552038",
-        "455553478"
+        "455553478",
+        "471955531",
+        "471956496",
+        "471956997"
       ]
     },
     "traggo/server": {
