@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 3,
-    "page_id": "8aadb5cefbd28495ff3edd1f27ba6bff052df00a52ad694837f2264951863cef"
+    "next_page": 6,
+    "page_id": "81fd47ba36fbc74c2a382826c611c069c69bce0c08f622647d2908433af04954"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -335,14 +335,14 @@
     "docmost/docmost": "v0.98.1",
     "doctor-io/homeio": "v1.12.0",
     "documenso/documenso": "v2.22.0",
-    "docusealco/docuseal": "3.4.1",
+    "docusealco/docuseal": "3.4.2",
     "dodelidoo-labs/sonobarr": "0.13.0",
     "doen1el/calibre-web-companion": "v2.3.13",
     "dohsimpson/habittrove": "v0.2.31",
     "dohsimpson/tasktrove": "v0.12.4",
     "dokku/dokku": "v0.38.34",
     "dokploy/dokploy": "v0.31.8",
-    "dokuwiki/dokuwiki": "release-2026-07-14c",
+    "dokuwiki/dokuwiki": "release-2026-07-14d",
     "dolibarr/dolibarr": "24.0.4",
     "donetick/donetick": "v0.1.91",
     "dongdongbh/mindwtr": "v1.3.9",
@@ -384,7 +384,7 @@
     "emoncms/emoncms": "12.2.1",
     "enchant97/note-mark": "v1.1.2",
     "endurain-project/endurain": "v0.21.2",
-    "ente/ente": "ente-cli-v0.4.7",
+    "ente/ente": "ensu-v0.1.23",
     "epoupon/lms": "v3.83.1",
     "ergochat/ergo": "v2.19.1",
     "ericerkz/kept": "v1.9.9",
@@ -393,7 +393,7 @@
     "esphome/esphome": "2026.11.2",
     "espocrm/espocrm": "10.1.5",
     "ethanocurtis/multinotify": "v1.7",
-    "ether/etherpad": "v3.3.22",
+    "ether/etherpad": "v3.3.24",
     "evcc-io/evcc": "0.320.0",
     "event-catalog/eventcatalog": "@eventcatalog/core@5.21.1",
     "evershopcommerce/evershop": "v2.4.0",
@@ -420,7 +420,7 @@
     "floatpane/matcha": "v1.7.0",
     "flohoss/gocron": "v0.14.3",
     "florian-strasser/lokalboards": "v0.43.0",
-    "fluxerapp/fluxer": "fluxer-api@2026.1207.356",
+    "fluxerapp/fluxer": "fluxer-api@2026.1208.95206",
     "flyinpancake/yoink": "v0.1.7",
     "foldergram/foldergram": "v1.4.2",
     "forceu/gokapi": "v2.2.4",
@@ -466,7 +466,7 @@
     "gaseous-project/gaseous-server": "v1.7.14",
     "gauthiernelkinsky/shipshipship": "v1.3.5",
     "gavndev/codetta": "v0.18.2",
-    "gchq/cyberchef": "v11.6.0",
+    "gchq/cyberchef": "v11.7.0",
     "gelatinescreams/the-one-file": "V4.2.1-V2.1.1",
     "genebo98/tradetally": "v2.17.1",
     "gerbera/gerbera": "v3.3.0",
@@ -481,7 +481,7 @@
     "getwud/wud": "9.10.1",
     "ghjj123/brainrotguard": "v1.33.0",
     "ghostfolio/ghostfolio": "3.103.0",
-    "ghostwriters/dockstarter": "v1.20260831.1",
+    "ghostwriters/dockstarter": "v1.20261207.0",
     "gilbertchen/duplicacy": "v3.3.1",
     "gimanh/taskview-community": "v1.58.2",
     "gisiahq/gisia": "v1.5.2",
@@ -685,7 +685,7 @@
     "kiinami/vfd": "v1.1.0",
     "kikootwo/readmeabook": "v1.3.0",
     "kimai/kimai": "2.74.0",
-    "kimdre/doco-cd": "v0.140.0",
+    "kimdre/doco-cd": "v0.140.1",
     "kingdaniel4747/musicload": "v1.9",
     "kinto/kinto": "26.6.1",
     "kite-org/kite": "v0.20.0",
@@ -1187,7 +1187,7 @@
     "silverbulletmd/silverbullet": "3.0.1",
     "simjanos-dev/linguacafe": "v0.14.1",
     "simonblancoe/discographic": "v0.4.1",
-    "simonw/datasette": "0.65.6",
+    "simonw/datasette": "0.65.7",
     "simonwep/ocular": "v2.4.1",
     "simounet/flox": "2.7.1",
     "simple-login/app": "v4.83.9",
@@ -1287,7 +1287,7 @@
     "thebigroomxxl/tinyfeed": "v1.5.2",
     "thecfu/scraparr": "v3.2.1",
     "thedevs-network/kutt": "v3.2.6",
-    "theduffman85/crowdsec-web-ui": "2026.12.2",
+    "theduffman85/crowdsec-web-ui": "2026.12.3",
     "theduffman85/linux-update-dashboard": "2026.12.3",
     "theemeryverse/runr.sh": "MacOS",
     "thefranke/rss-librarian": "VersionTwo",
@@ -1376,7 +1376,7 @@
     "warp-tech/warpgate": "v0.31.1",
     "waveringana/simplelink": "v2.2.2",
     "we-promise/sure": "v2026.11.30",
-    "webdecoy/fcaptcha": "v1.54.1",
+    "webdecoy/fcaptcha": "v1.55.0",
     "weblateorg/weblate": "weblate-2026.12.1",
     "webmin/webmin": "2.680",
     "webreaper/damselfly": "4.5.3",
@@ -1467,7 +1467,7 @@
     }
   },
   "polling": {
-    "next": "countly/countly-server",
+    "next": "fluxerapp/fluxer",
     "pending": true
   },
   "tracking": {
@@ -32153,7 +32153,8 @@
         "112559416",
         "111871690",
         "111706888",
-        "463386862"
+        "463386862",
+        "472151347"
       ]
     },
     "dodelidoo-labs/sonobarr": {
@@ -32854,7 +32855,8 @@
         "141606614",
         "140086862",
         "103039415",
-        "98066346"
+        "98066346",
+        "473535282"
       ]
     },
     "dolibarr/dolibarr": {
@@ -35706,7 +35708,9 @@
         "81672043",
         "81657538",
         "458956779",
-        "466152452"
+        "466152452",
+        "466367648",
+        "467480884"
       ]
     },
     "eodowd/libresail": {
@@ -36898,7 +36902,9 @@
         "883592",
         "818834",
         "556486",
-        "247668"
+        "247668",
+        "472827578",
+        "472920377"
       ]
     },
     "evcc-io/evcc": {
@@ -43338,7 +43344,63 @@
         "471615839",
         "471637082",
         "471639133",
-        "471651376"
+        "471651376",
+        "471699714",
+        "471700433",
+        "471700706",
+        "471700742",
+        "471701192",
+        "471702040",
+        "471703063",
+        "471707918",
+        "471726264",
+        "471748074",
+        "471750924",
+        "471753859",
+        "471773895",
+        "471816849",
+        "471818455",
+        "471824583",
+        "471833823",
+        "471848725",
+        "471897941",
+        "472422808",
+        "472505992",
+        "472560133",
+        "472610075",
+        "472658211",
+        "472660793",
+        "472675803",
+        "472702265",
+        "472730565",
+        "472752741",
+        "472773622",
+        "472798096",
+        "472810437",
+        "472884003",
+        "473044342",
+        "473083669",
+        "473118798",
+        "473132167",
+        "473163245",
+        "473182802",
+        "473187324",
+        "473201724",
+        "473239132",
+        "473248682",
+        "473262106",
+        "473276780",
+        "473280170",
+        "473307568",
+        "473340991",
+        "473341813",
+        "473346518",
+        "473352600",
+        "473367856",
+        "473410124",
+        "473436077",
+        "473507722",
+        "473529389"
       ]
     },
     "flyinpancake/yoink": {
@@ -48733,7 +48795,8 @@
         "6017840",
         "5991904",
         "5938546",
-        "5928415"
+        "5928415",
+        "472200593"
       ]
     },
     "gelatinescreams/the-one-file": {
@@ -50746,7 +50809,8 @@
         "231518360",
         "231321292",
         "231318780",
-        "231287776"
+        "231287776",
+        "472583508"
       ]
     },
     "gilbertchen/duplicacy": {
@@ -71339,7 +71403,8 @@
         "167736761",
         "167735831",
         "463161168",
-        "470648181"
+        "470648181",
+        "471956936"
       ]
     },
     "kingdaniel4747/musicload": {
@@ -120389,7 +120454,8 @@
         "10458641",
         "8841695",
         "8652546",
-        "8546575"
+        "8546575",
+        "473200356"
       ]
     },
     "simonwep/ocular": {
@@ -128513,7 +128579,8 @@
         "461904728",
         "464074196",
         "465492013",
-        "471582240"
+        "471582240",
+        "473040037"
       ]
     },
     "theduffman85/linux-update-dashboard": {
@@ -137739,7 +137806,8 @@
         "273131064",
         "459782665",
         "470727858",
-        "470834353"
+        "470834353",
+        "471720369"
       ]
     },
     "weblateorg/weblate": {
