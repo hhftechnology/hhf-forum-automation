@@ -98,7 +98,16 @@ def _github_redirect(url: str, location: str | None) -> str | None:
     return urlunsplit(("https", "api.github.com", target.path, "", ""))
 
 
-def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
+def _request_window(deadline: float | None, wait: float = 0.0) -> float:
+    if deadline is None:
+        return 20.0
+    remaining = deadline - time.monotonic() - wait
+    if remaining <= 0:
+        raise ReleaseFetchError("activation snapshot deadline reached")
+    return min(20.0, remaining / 4)
+
+
+def _get(url: str, params: dict, headers: dict, label: str, *, deadline: float | None = None) -> httpx.Response:
     # Provider adapters already construct URLs from reviewed hosts. Enforce this
     # again at the transport boundary before attaching provider credentials.
     try:
@@ -113,7 +122,8 @@ def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
     for attempt in range(5):
         try:
             for hop in range(3):
-                r = httpx.get(url, params=params, headers=headers, timeout=20.0, follow_redirects=False)
+                timeout = _request_window(deadline)
+                r = httpx.get(url, params=params, headers=headers, timeout=timeout, follow_redirects=False)
                 if not r.is_redirect:
                     break
                 target = _github_redirect(url, r.headers.get("location"))
@@ -123,10 +133,12 @@ def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
         except httpx.TransportError:
             if attempt >= 2:
                 raise
+            _request_window(deadline, wait=2 ** attempt)
             time.sleep(2 ** attempt)
             continue
         if r.status_code >= 500 and attempt < 2:
             # GitHub answers a release list with an occasional 502/504; one or two retries pass.
+            _request_window(deadline, wait=2 ** attempt)
             time.sleep(2 ** attempt)
             continue
         limited = r.status_code == 429 or (r.status_code == 403 and
@@ -142,6 +154,7 @@ def _get(url: str, params: dict, headers: dict, label: str) -> httpx.Response:
                     float(r.headers.get("x-ratelimit-reset", 0)) - time.time(), 0)
         if delay > 60:
             break
+        _request_window(deadline, wait=delay)
         time.sleep(delay)
     raise ReleaseRateLimit(f"{label}; resume later")
 
@@ -188,14 +201,15 @@ def _github(repo: str, per_page: int, *, max_pages: int | None = None,
         page += 1
 
 
-def _gitlab(repo: str, host: str, path: str, per_page: int, *, evidence: bool = False) -> list[dict]:
+def _gitlab(repo: str, host: str, path: str, per_page: int, *, evidence: bool = False,
+            deadline: float | None = None) -> list[dict]:
     # GitLab releases carry no id and no pre-release flag: the tag is the identity, and an
     # "upcoming" release (released_at in the future) is not out yet.
     url = f"https://{host}/api/v4/projects/{quote(path, safe='')}/releases"
     result, page = [], 1
     while True:
         r = _get(url, {"per_page": min(per_page, 100), "page": page, "order_by": "released_at", "sort": "desc"},
-                 {"Accept": "application/json"}, f"{host} rate limit for {repo}")
+                 {"Accept": "application/json"}, f"{host} rate limit for {repo}", deadline=deadline)
         for x in _list(r):
             tag = x.get("tag_name")
             if x.get("upcoming_release") or not tag:
@@ -216,13 +230,13 @@ def _gitlab(repo: str, host: str, path: str, per_page: int, *, evidence: bool = 
         page += 1
 
 
-def _forgejo(repo: str, host: str, path: str, per_page: int) -> list[dict]:
+def _forgejo(repo: str, host: str, path: str, per_page: int, *, deadline: float | None = None) -> list[dict]:
     url = f"https://{host}/api/v1/repos/{path}/releases"
     result, page = [], 1
     while True:
         # Codeberg serves at most 50 items a page.
         r = _get(url, {"limit": min(per_page, 50), "page": page}, {"Accept": "application/json"},
-                 f"{host} rate limit for {repo}")
+                 f"{host} rate limit for {repo}", deadline=deadline)
         rows = _list(r)
         for x in rows:
             tag = x.get("tag_name")
@@ -240,15 +254,16 @@ def _forgejo(repo: str, host: str, path: str, per_page: int) -> list[dict]:
         page += 1
 
 
-def latest(repo: str, per_page: int = 100, *, evidence: bool = False) -> list[dict]:
+def latest(repo: str, per_page: int = 100, *, evidence: bool = False,
+           deadline: float | None = None) -> list[dict]:
     """Read all release pages. Failure is distinct from a repository with no releases."""
     kind, host, path = forge(repo)
     try:
         if kind == "github":
             return _github(repo, per_page, evidence=evidence)
         if kind == "gitlab":
-            return _gitlab(repo, host, path, per_page, evidence=evidence)
-        return _forgejo(repo, host, path, per_page)
+            return _gitlab(repo, host, path, per_page, evidence=evidence, deadline=deadline)
+        return _forgejo(repo, host, path, per_page, deadline=deadline)
     except ReleaseRateLimit:
         raise
     except ReleaseChannelUnavailable as exc:

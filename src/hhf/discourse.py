@@ -294,8 +294,15 @@ class DiscourseClient:
 
     # -- groups / defaults ----------------------------------------------------
     def get_group(self, name: str) -> dict | None:
-        found = self.request("GET", f"/groups/{name}.json", allow_404=True)
-        return found["group"] if found else None
+        path = f"/groups/{name}.json"
+        found = self.request("GET", path, allow_404=True)
+        if found is None:
+            return None
+        group = found.get("group") if isinstance(found, dict) else None
+        group_id = group.get("id") if isinstance(group, dict) else None
+        if type(group_id) is not int or group_id <= 0:
+            raise DiscourseError(502, "GET", path, "invalid group lookup response")
+        return group
 
     def get_app_icon(self, reference: str) -> str | None:
         app = self.request("GET", f"/hhf-apps/apps/{reference}.json", allow_404=True)

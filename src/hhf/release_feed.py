@@ -319,13 +319,12 @@ def _park(record, reason: str) -> dict:
             "retry_after": (datetime.now(timezone.utc) + delay).isoformat()}
 
 
-def seed_baselines(entries: list[dict], state: dict, *, fetch=None) -> None:
-    """Record what a newly activated non-GitHub channel already shows, at activation.
+def seed_baselines(entries: list[dict], state: dict, *, fetch=None, cutoff=None) -> None:
+    """Capture existing release identities before exposing a new subscription surface.
 
-    Forgejo reports a release made from an existing tag with the tag's older time, and GitLab lets
-    a release be back-dated, so the first poll's activated_at cut-off would file a release published
-    after activation as history. A snapshot taken now has no such gap. A failed fetch leaves the
-    channel to the time-based baseline of its first poll."""
+    For an already-exposed legacy activation, accept only verified publication evidence
+    and leave later releases unseen so normal polling can deliver them.
+    """
     fetch = fetch or releases.latest
     for e in entries:
         k = key(e)
@@ -336,6 +335,12 @@ def seed_baselines(entries: list[dict], state: dict, *, fetch=None) -> None:
         except releases.ReleaseFetchError as exc:
             print(f"warning: no activation baseline for {k}: {exc}", file=sys.stderr)
             continue
+        if cutoff is not None:
+            timestamps = [moment(row.get("verified_published_at")) for row in rows]
+            if any(stamp is None for stamp in timestamps):
+                print(f"warning: ambiguous publication dates for activation {k}", file=sys.stderr)
+                continue
+            rows = [row for row, stamp in zip(rows, timestamps) if stamp <= cutoff]
         state.setdefault("tracking", {})[k] = {"seen": [str(row.get("id", row["tag"])) for row in rows]}
         if rows:
             state["last"][k] = rows[0]["tag"]
@@ -670,6 +675,84 @@ JOB_BUDGET = 720
 # the poll gets whatever is left.
 PROVISION_SHARE = 360
 REPAIR_UNTIL = 480
+ACTIVATION_SHARE = 90
+ACTIVATION_RETRY = timedelta(minutes=15)
+
+
+def _has_checkpoint(entry, state):
+    k = key(entry)
+    return k in state.get("tracking", {}) or k in state["last"]
+
+
+def _has_release_group(entry, get_group, deadline):
+    for name in entry.get("groups") or [_group(entry)]:
+        if time.monotonic() >= deadline:
+            raise DeadlineReached(0, "GET", f"/groups/{name}.json", "activation budget exhausted")
+        # A group can have been joinable earlier even if it is private now.
+        if get_group(name) is not None:
+            return True
+    return False
+
+
+def _initialize_pending(entries, state, *, deadline, limit, get_group, save_state, save_progress):
+    """Save new baselines for the next run, or recover an already-exposed legacy track."""
+    # Stable key order keeps rotation fair even if the config is reordered or the cursor's track is removed.
+    ordered = sorted(entries, key=key)
+    cursor = state.get("activation_cursor")
+    start = next((i for i, entry in enumerate(ordered) if key(entry) > cursor), 0) if isinstance(cursor, str) else 0
+    attempts = 0
+    for entry in ordered[start:] + ordered[:start]:
+        has_topic = bool(entry.get("topic_id"))
+        # A public group is created before the category and topic. A saved category is already evidence
+        # of possible exposure; configured group names alone are not.
+        exposed = has_topic or bool(entry.get("category_id") or entry.get("discussion_topic_id"))
+        if not _has_checkpoint(entry, state):
+            if time.monotonic() >= deadline or attempts >= limit:
+                break
+            if _parked({"retry_after": entry.get("activation_retry_after")}):
+                continue
+            if not exposed and entry.get("activation_error") == "activation_history_ambiguous":
+                continue  # A deleted group does not make its history safe to baseline.
+            cutoff = moment(entry.get("activated_at"))
+            forge = releases.forge(entry["repo"])[0]
+            needs_review = exposed and (not has_topic or forge != "gitlab" or cutoff is None)
+            if not needs_review:
+                attempts += 1
+                try:
+                    needs_review = not exposed and _has_release_group(entry, get_group, deadline)
+                except DiscourseError as exc:
+                    if exc.status in {401, 403}:
+                        raise
+                    # Unknown is not absence. Use the normal retry path without fetching a baseline.
+                    print(f"warning: group lookup deferred for {key(entry)} (HTTP {exc.status})", file=sys.stderr)
+                else:
+                    if not needs_review and time.monotonic() < deadline:
+                        seed_baselines([entry], state, cutoff=cutoff if exposed else None,
+                                       fetch=lambda repo, per_page: releases.latest(
+                                           repo, per_page=per_page, deadline=deadline,
+                                           **({"evidence": True} if exposed else {})))
+                state["activation_cursor"] = key(entry)
+                save_state()
+            if needs_review:
+                # No reliable way to tell old tags from releases published after exposure.
+                if entry.get("activation_error") != "activation_history_ambiguous":
+                    entry["activation_error"] = "activation_history_ambiguous"
+                    save_progress()
+                    print(f"warning: activation history requires review for {key(entry)}", file=sys.stderr)
+                continue
+            if not _has_checkpoint(entry, state):
+                entry["activation_retry_after"] = (datetime.now(timezone.utc) + ACTIVATION_RETRY).isoformat()
+                save_progress()
+                continue
+        entry.pop("activation_pending", None)
+        entry.pop("activation_retry_after", None)
+        entry.pop("activation_error", None)
+        # Bootstrap saves the release topic before discussion and Watching are ready.
+        if has_topic and moment(entry.get("activated_at")) is not None:
+            entry.pop("provisioning", None)
+        # A fresh track stays in provisioning and cannot expose forum resources until
+        # another run loads this checkpoint from the previous run's committed state.
+        save_progress()
 
 
 class ProvisioningFailed(RuntimeError):
@@ -686,13 +769,13 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
     In dry-run, ``client`` is not used (may be None).
     """
     now = datetime.now(timezone.utc)
-    entries = [e for e in entries if (
+    entries = [e for e in entries if not e.get("activation_pending") and (
                    e.get("provisioning_error") == "icon_redirect_blocked" or
                    not _parked(e.get("provisioning_retry"), now)
                ) and
                not (e.get("category_id") and e.get("topic_id") and not e.get("provisioning"))][:limit]
     deadline = time.monotonic() + budget
-    # shortcut: deadline is checked between channels; add per-request deadlines if a channel exceeds the workflow budget.
+    # The client also bounds its retry waits; the phase boundary here is between channels.
     if not entries:
         return
     if dry_run:
@@ -716,9 +799,12 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
         for pn in dict.fromkeys(_parent(e) for e in entries)}
     watch: list[tuple[str, int]] = []
     failed = []
+    deferred = False
     for e in entries:
         repo, name, pn = e["repo"], _sub(e), _parent(e)
         if time.monotonic() >= deadline:
+            deferred = True
+            print(f"provisioning deferred at {key(e)}; continuing next run")
             break
         try:
             e["provisioning"] = True
@@ -829,8 +915,8 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
                 progress()
             print(f"error: provisioning {key(e)}: {_describe(exc)}", file=sys.stderr)
     if failed:
-        raise ProvisioningFailed(failed)
-    return None
+        raise ProvisioningFailed(failed, deferred=deferred)
+    return True if deferred else None
 
 
 GROUP_REPAIR_PAGES = 3
@@ -977,15 +1063,24 @@ def main(argv: list[str] | None = None) -> int:
         ap.error("--provision-limit must be between 1 and 50")
 
     entries = (yaml.safe_load(args.config.read_text(encoding="utf-8")) or {}).get("releases") or []
-    _merge_channels(entries, _load_channels(args.channels))
+    published = _load_channels(args.channels)
+    published_keys = {_channel_key(row) for row in published}
+    _merge_channels(entries, published)
     progress_path = args.channels.with_name("release_provisioning.json")
     if progress_path.exists():
         progress_rows = json.loads(progress_path.read_text(encoding="utf-8"))["releases"]
         _merge_channels(entries, progress_rows)
         pending_keys = {_channel_key(row) for row in progress_rows if row.get("provisioning")}
+        activation = {_channel_key(row): row for row in progress_rows if row.get("activation_pending")}
         for entry in entries:
-            if _channel_key(entry) in pending_keys:
+            track = _channel_key(entry)
+            if track in pending_keys:
                 entry["provisioning"] = True
+            if track in activation and track not in published_keys:
+                entry["activation_pending"] = True
+                for field in ("activation_retry_after", "activation_error"):
+                    if value := activation[track].get(field):
+                        entry[field] = value
     validate(entries)
     if args.validate_only:
         print(f"validated {len(entries)} release channels")
@@ -1024,19 +1119,51 @@ def main(argv: list[str] | None = None) -> int:
         else:
             print("group repair scan complete")
         return 1 if failed else 0
+    def ready(entry):
+        return entry.get("topic_id") and not entry.get("provisioning") and not entry.get("activation_pending")
+
+    if not args.dry_run:
+        for entry in active_entries:
+            if _channel_key(entry) in published_keys or releases.forge(entry["repo"])[0] == "github":
+                continue
+            if entry.get("activation_pending") and not entry.get("topic_id") and _has_checkpoint(entry, state):
+                # Recovery after the state file was saved but before the progress file.
+                entry.pop("activation_pending")
+                entry.pop("activation_retry_after", None)
+                entry.pop("activation_error", None)
+            elif not _has_checkpoint(entry, state) and not (
+                entry.get("category_id") and ready(entry)
+            ):
+                entry["activation_pending"] = True
+                entry["provisioning"] = True
+
     def progress():
         save_json(progress_path, {"releases": entries})
-        _save_channels(args.channels, [entry for entry in entries if not entry.get("provisioning")])
+        _save_channels(args.channels, [entry for entry in entries if ready(entry)])
+
+    def save_state():
+        save_json(args.state, state)
+
     polls = not args.bootstrap or (args.continue_poll and state.get("polling", {}).get("pending"))
-    activated_before = {key(e) for e in active_entries if e.get("activated_at")}
     provisioning_error = None
     provisioning_deferred = False
+    job_deadline = client.deadline if client is not None else None
+    provision_until = started + PROVISION_SHARE
+    provision_budget = max(0.0, provision_until - time.monotonic()) if polls else 600
+    if polls and client is not None:
+        # A provisioning retry must not spend the time reserved for delivery.
+        client.deadline = min(job_deadline, provision_until)
     try:
-        provisioning_deferred = bootstrap(active_entries, client, dry_run=args.dry_run, limit=args.provision_limit,
-                  progress=None if args.dry_run else progress,
-                  budget=PROVISION_SHARE if polls else 600)
+        if provision_budget or args.dry_run:
+            provisioning_deferred = bootstrap(
+                active_entries, client, dry_run=args.dry_run, limit=args.provision_limit,
+                progress=None if args.dry_run else progress, budget=provision_budget,
+            )
+        else:
+            print("provisioning deferred: provisioning budget exhausted; continuing next run")
+            provisioning_deferred = True
     except DeadlineReached:  # e.g. during category discovery: nothing failed, the next run resumes
-        print("provisioning deferred: forum rate limit at the run deadline; continuing next run")
+        print("provisioning deferred at its deadline; continuing next run")
         provisioning_deferred = True
     except ProvisioningFailed as exc:
         provisioning_error = exc
@@ -1044,27 +1171,41 @@ def main(argv: list[str] | None = None) -> int:
     except RuntimeError as exc:
         provisioning_error = exc
     finally:
+        if client is not None:
+            client.deadline = job_deadline
         if not args.dry_run:
             progress()
-    if not args.dry_run:
-        activated = [e for e in active_entries if e.get("activated_at") and key(e) not in activated_before]
-        if activated:
-            seed_baselines(activated, state)
-            save_json(args.state, state)
     if isinstance(provisioning_error, DiscourseError) and provisioning_error.status in {401, 403}:
         raise provisioning_error
-    if provisioning_deferred and polls and not args.dry_run:
-        state.setdefault("polling", {})["pending"] = True
-        save_json(args.state, state)
-        if provisioning_error:
-            raise provisioning_error
-        return 0
+    job_until = started + JOB_BUDGET
+    pending = [] if args.dry_run else [e for e in active_entries if e.get("activation_pending")]
+    due_baseline = any(
+        not _has_checkpoint(e, state) and not e.get("activation_error")
+        and not _parked({"retry_after": e.get("activation_retry_after")})
+        for e in pending
+    )
+    poll_until = job_until - ACTIVATION_SHARE if due_baseline else job_until
+
+    def initialize_pending():
+        if not pending:
+            return
+        deadline = min(job_until, time.monotonic() + ACTIVATION_SHARE)
+        previous_deadline = client.deadline
+        client.deadline = deadline
+        try:
+            _initialize_pending(pending, state, deadline=deadline, limit=args.provision_limit,
+                                get_group=client.get_group, save_state=save_state, save_progress=progress)
+        finally:
+            client.deadline = previous_deadline
+
     if not polls:
+        initialize_pending()
         if provisioning_error:
             raise provisioning_error
         return 0
-    if not args.dry_run:
-        # Full runs keep group names and icons right; a failure is logged and retried next run.
+    if not args.dry_run and not provisioning_deferred:
+        # Full runs repair groups when possible, but after a provisioning deferral
+        # the rest of the run goes to delivery rather than optional maintenance.
         try:
             repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                           pagination=state.setdefault("group_repair", {}))
@@ -1080,8 +1221,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"error: repairing release groups: {_describe(exc)}", file=sys.stderr)
         except Exception as exc:
             print(f"error: repairing release groups: {_describe(exc)}", file=sys.stderr)
-    active_repos = {entry["repo"].lower() for entry in active_entries
-                    if entry.get("topic_id") and not entry.get("provisioning")}
+    active_repos = {entry["repo"].lower() for entry in active_entries if ready(entry)}
     mixed_repos = active_repos & {entry["repo"].lower() for entry in entries
                                   if release_lifecycle.sleeping(entry, lifecycle)}
 
@@ -1099,24 +1239,34 @@ def main(argv: list[str] | None = None) -> int:
         return releases.discovery(repo)
 
     discovery_error = None
+    poll_error = None
     try:
         if not args.dry_run:
             try:
-                release_lifecycle.discover(entries, lifecycle, client, fetch=discovery_fetch,
-                                           deadline=min(time.monotonic() + 45, started + JOB_BUDGET - 60),
+                discovery_entries = [entry for entry in entries if not entry.get("activation_pending")]
+                release_lifecycle.discover(discovery_entries, lifecycle, client, fetch=discovery_fetch,
+                                           deadline=min(time.monotonic() + 45, poll_until - 60),
                                            checkpoint=lambda: save_json(args.state, state),
                                            refresh_policy=lambda: release_lifecycle.refresh(client, entries, state),
                                            interval=timedelta(hours=args.sleeping_poll_hours))
             except DiscourseError as exc:
                 discovery_error = exc
                 print(f"error: release candidate delivery: {_describe(exc)}", file=sys.stderr)
-        ready = [entry for entry in active_entries if entry.get("topic_id") and not entry.get("provisioning")]
-        run(ready, state, client, dry_run=args.dry_run, lifecycle=lifecycle, fetch=active_fetch,
-            checkpoint=lambda: save_json(args.state, state),
-            budget=max(0.0, JOB_BUDGET - (time.monotonic() - started)))
+        if pending:
+            client.deadline = poll_until
+        run([entry for entry in active_entries if ready(entry)], state, client,
+            dry_run=args.dry_run, lifecycle=lifecycle, fetch=active_fetch,
+            checkpoint=save_state, budget=max(0.0, poll_until - time.monotonic()))
+    except DiscourseError:
+        raise  # do not proceed after a systemic forum/authentication failure
+    except RuntimeError as exc:
+        poll_error = exc
     finally:  # keep tags of posts already made even if a later post fails
         if not args.dry_run:
             save_json(args.state, state)
+    initialize_pending()
+    if poll_error:
+        raise poll_error
     if provisioning_error:
         raise provisioning_error
     if discovery_error:
