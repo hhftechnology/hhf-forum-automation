@@ -319,13 +319,12 @@ def _park(record, reason: str) -> dict:
             "retry_after": (datetime.now(timezone.utc) + delay).isoformat()}
 
 
-def seed_baselines(entries: list[dict], state: dict, *, fetch=None) -> None:
-    """Record what a newly activated non-GitHub channel already shows, at activation.
+def seed_baselines(entries: list[dict], state: dict, *, fetch=None, cutoff=None) -> None:
+    """Capture existing release identities before exposing a new subscription surface.
 
-    Forgejo reports a release made from an existing tag with the tag's older time, and GitLab lets
-    a release be back-dated, so the first poll's activated_at cut-off would file a release published
-    after activation as history. A snapshot taken now has no such gap. A failed fetch leaves the
-    its checkpoint untouched."""
+    For an already-exposed legacy activation, accept only verified publication evidence
+    and leave later releases unseen so normal polling can deliver them.
+    """
     fetch = fetch or releases.latest
     for e in entries:
         k = key(e)
@@ -336,6 +335,12 @@ def seed_baselines(entries: list[dict], state: dict, *, fetch=None) -> None:
         except releases.ReleaseFetchError as exc:
             print(f"warning: no activation baseline for {k}: {exc}", file=sys.stderr)
             continue
+        if cutoff is not None:
+            timestamps = [moment(row.get("verified_published_at")) for row in rows]
+            if any(stamp is None for stamp in timestamps):
+                print(f"warning: ambiguous publication dates for activation {k}", file=sys.stderr)
+                continue
+            rows = [row for row, stamp in zip(rows, timestamps) if stamp <= cutoff]
         state.setdefault("tracking", {})[k] = {"seen": [str(row.get("id", row["tag"])) for row in rows]}
         if rows:
             state["last"][k] = rows[0]["tag"]
@@ -674,29 +679,47 @@ ACTIVATION_SHARE = 90
 ACTIVATION_RETRY = timedelta(minutes=15)
 
 
-def _initialize_pending(entries, state, *, deadline, save_state, save_progress):
-    """Snapshot a not-yet-active track before publishing its completed mapping."""
+def _has_checkpoint(entry, state):
+    k = key(entry)
+    return k in state.get("tracking", {}) or k in state["last"]
+
+
+def _initialize_pending(entries, state, *, deadline, limit, save_state, save_progress):
+    """Save new baselines for the next run, or recover an already-exposed legacy track."""
+    attempts = 0
     for entry in entries:
-        if not entry.get("activation_pending"):
-            continue
-        k = key(entry)
-        reason = {"retry_after": entry.get("activation_retry_after")}
-        if k not in state.get("tracking", {}) and k not in state["last"]:
-            if time.monotonic() >= deadline:
+        exposed = bool(entry.get("topic_id"))
+        if not _has_checkpoint(entry, state):
+            if time.monotonic() >= deadline or attempts >= limit:
                 break
-            if _parked(reason):
+            if _parked({"retry_after": entry.get("activation_retry_after")}):
                 continue
-            seed_baselines([entry], state, fetch=lambda repo, per_page: releases.latest(
-                repo, per_page=per_page, deadline=deadline))
-            if k not in state.get("tracking", {}):
+            cutoff = moment(entry.get("activated_at"))
+            forge = releases.forge(entry["repo"])[0]
+            if exposed and (forge != "gitlab" or cutoff is None):
+                # No reliable way to tell old tags from releases published after exposure.
+                if entry.get("activation_error") != "activation_history_ambiguous":
+                    entry["activation_error"] = "activation_history_ambiguous"
+                    save_progress()
+                    print(f"warning: activation history requires review for {key(entry)}", file=sys.stderr)
+                continue
+            attempts += 1
+            seed_baselines([entry], state, cutoff=cutoff if exposed else None,
+                           fetch=lambda repo, per_page: releases.latest(
+                               repo, per_page=per_page, deadline=deadline, **({"evidence": True} if exposed else {})))
+            if not _has_checkpoint(entry, state):
                 entry["activation_retry_after"] = (datetime.now(timezone.utc) + ACTIVATION_RETRY).isoformat()
                 save_progress()
                 continue
-            save_state()  # Before the public mapping; a restart can finish without rebaselining.
+            save_state()
         entry.pop("activation_pending", None)
         entry.pop("activation_retry_after", None)
-        entry.pop("provisioning", None)
-        entry["activated_at"] = datetime.now(timezone.utc).isoformat()
+        entry.pop("activation_error", None)
+        # Bootstrap saves the release topic before discussion and Watching are ready.
+        if exposed and moment(entry.get("activated_at")) is not None:
+            entry.pop("provisioning", None)
+        # A fresh track stays in provisioning and cannot expose forum resources until
+        # another run loads this checkpoint from the previous run's committed state.
         save_progress()
 
 
@@ -1023,8 +1046,9 @@ def main(argv: list[str] | None = None) -> int:
                 entry["provisioning"] = True
             if track in activation and track not in published_keys:
                 entry["activation_pending"] = True
-                if retry_at := activation[track].get("activation_retry_after"):
-                    entry["activation_retry_after"] = retry_at
+                for field in ("activation_retry_after", "activation_error"):
+                    if value := activation[track].get(field):
+                        entry[field] = value
     validate(entries)
     if args.validate_only:
         print(f"validated {len(entries)} release channels")
@@ -1063,22 +1087,24 @@ def main(argv: list[str] | None = None) -> int:
         else:
             print("group repair scan complete")
         return 1 if failed else 0
-    established = {_channel_key(e) for e in entries
-                   if e.get("category_id") and e.get("topic_id") and not e.get("provisioning")
-                   and not e.get("activation_pending")} | published_keys
-
     def ready(entry):
         return entry.get("topic_id") and not entry.get("provisioning") and not entry.get("activation_pending")
 
+    if not args.dry_run:
+        for entry in active_entries:
+            if _channel_key(entry) in published_keys or releases.forge(entry["repo"])[0] == "github":
+                continue
+            if entry.get("activation_pending") and not entry.get("topic_id") and _has_checkpoint(entry, state):
+                # Recovery after the state file was saved but before the progress file.
+                entry.pop("activation_pending")
+                entry.pop("activation_retry_after", None)
+            elif not _has_checkpoint(entry, state) and not (
+                entry.get("category_id") and ready(entry)
+            ):
+                entry["activation_pending"] = True
+                entry["provisioning"] = True
+
     def progress():
-        for e in active_entries:
-            if (e.get("activated_at") and ready(e) and _channel_key(e) not in established
-                    and releases.forge(e["repo"])[0] != "github"
-                    and key(e) not in state.get("tracking", {}) and key(e) not in state["last"]):
-                # Older consumers still see this as provisioning. New code will
-                # only initialize the baseline, never recreate its resources.
-                e["activation_pending"] = True
-                e["provisioning"] = True
         save_json(progress_path, {"releases": entries})
         _save_channels(args.channels, [entry for entry in entries if ready(entry)])
 
@@ -1121,7 +1147,7 @@ def main(argv: list[str] | None = None) -> int:
     job_until = started + JOB_BUDGET
     pending = [] if args.dry_run else [e for e in active_entries if e.get("activation_pending")]
     due_baseline = any(
-        key(e) not in state.get("tracking", {}) and key(e) not in state["last"]
+        not _has_checkpoint(e, state) and not e.get("activation_error")
         and not _parked({"retry_after": e.get("activation_retry_after")})
         for e in pending
     )
@@ -1129,7 +1155,7 @@ def main(argv: list[str] | None = None) -> int:
 
     def initialize_pending():
         _initialize_pending(pending, state, deadline=min(job_until, time.monotonic() + ACTIVATION_SHARE),
-                            save_state=save_state, save_progress=progress)
+                            limit=args.provision_limit, save_state=save_state, save_progress=progress)
 
     if not polls:
         initialize_pending()
@@ -1172,6 +1198,7 @@ def main(argv: list[str] | None = None) -> int:
         return releases.discovery(repo)
 
     discovery_error = None
+    poll_error = None
     try:
         if not args.dry_run:
             try:
@@ -1189,10 +1216,16 @@ def main(argv: list[str] | None = None) -> int:
         run([entry for entry in active_entries if ready(entry)], state, client,
             dry_run=args.dry_run, lifecycle=lifecycle, fetch=active_fetch,
             checkpoint=save_state, budget=max(0.0, poll_until - time.monotonic()))
+    except DiscourseError:
+        raise  # do not proceed after a systemic forum/authentication failure
+    except RuntimeError as exc:
+        poll_error = exc
     finally:  # keep tags of posts already made even if a later post fails
         if not args.dry_run:
             save_json(args.state, state)
     initialize_pending()
+    if poll_error:
+        raise poll_error
     if provisioning_error:
         raise provisioning_error
     if discovery_error:
