@@ -21669,364 +21669,524 @@
       "topic_id": 11388
     },
     {
+      "activated_at": "2026-12-07T23:50:29.427410+00:00",
       "app_reference": "tool-tracker",
+      "category_id": 1788,
+      "discussion_topic_id": 11392,
       "groups": [
         "releases-tool-tracker"
       ],
       "include_prereleases": false,
       "name": "Tool Tracker",
-      "repo": "d-kholin/tooltracker"
+      "repo": "d-kholin/tooltracker",
+      "topic_id": 11391
     },
     {
+      "activated_at": "2026-12-07T23:50:35.036743+00:00",
       "app_reference": "arrqueuecleaner",
+      "category_id": 1789,
+      "discussion_topic_id": 11395,
       "groups": [
         "releases-arrqueuecleaner"
       ],
       "include_prereleases": false,
       "name": "ArrQueueCleaner",
-      "repo": "thelegendtubaguy/arrqueuecleaner"
+      "repo": "thelegendtubaguy/arrqueuecleaner",
+      "topic_id": 11394
     },
     {
+      "activated_at": "2026-12-07T23:50:40.919509+00:00",
       "app_reference": "lrclib-fetcher",
+      "category_id": 1790,
+      "discussion_topic_id": 11398,
       "groups": [
         "releases-lrclib-fetcher"
       ],
       "include_prereleases": false,
       "name": "LRCLib Fetcher",
-      "repo": "leshicodes/lrclib-fetcher-ts"
+      "repo": "leshicodes/lrclib-fetcher-ts",
+      "topic_id": 11397
     },
     {
+      "activated_at": "2026-12-07T23:51:24.033747+00:00",
       "app_reference": "markdown-to-epub-converter",
+      "category_id": 1791,
+      "discussion_topic_id": 11401,
       "groups": [
         "releases-markdown-to-epub-converter"
       ],
       "include_prereleases": false,
       "name": "Markdown to ePub Converter",
-      "repo": "dakoller/markdown-epub-converter"
+      "repo": "dakoller/markdown-epub-converter",
+      "topic_id": 11400
     },
     {
+      "activated_at": "2026-12-07T23:51:30.612917+00:00",
       "app_reference": "matchexec",
+      "category_id": 1792,
+      "discussion_topic_id": 11404,
       "groups": [
         "releases-matchexec"
       ],
       "include_prereleases": false,
       "name": "MatchExec",
-      "repo": "slamanna212/matchexec"
+      "repo": "slamanna212/matchexec",
+      "topic_id": 11403
     },
     {
+      "activated_at": "2026-12-07T23:51:36.132813+00:00",
       "app_reference": "mediqux",
+      "category_id": 1793,
+      "discussion_topic_id": 11407,
       "groups": [
         "releases-mediqux"
       ],
       "include_prereleases": false,
       "name": "Mediqux",
-      "repo": "dmjoh/mediqux"
+      "repo": "dmjoh/mediqux",
+      "topic_id": 11406
     },
     {
+      "activated_at": "2026-12-07T23:51:41.620440+00:00",
       "app_reference": "giftflow",
+      "category_id": 1794,
+      "discussion_topic_id": 11410,
       "groups": [
         "releases-giftflow"
       ],
       "include_prereleases": false,
       "name": "GiftFlow",
-      "repo": "garnajee/giftflow"
+      "repo": "garnajee/giftflow",
+      "topic_id": 11409
     },
     {
+      "activated_at": "2026-12-07T23:52:24.220623+00:00",
       "app_reference": "homepage-lite",
+      "category_id": 1795,
+      "discussion_topic_id": 11413,
       "groups": [
         "releases-homepage-lite"
       ],
       "include_prereleases": false,
       "name": "Homepage-lite",
-      "repo": "jkerdreux-imt/homepage-lite"
+      "repo": "jkerdreux-imt/homepage-lite",
+      "topic_id": 11412
     },
     {
+      "activated_at": "2026-12-07T23:52:31.517343+00:00",
       "app_reference": "jellarr",
+      "category_id": 1796,
+      "discussion_topic_id": 11416,
       "groups": [
         "releases-jellarr"
       ],
       "include_prereleases": false,
       "name": "Jellarr",
-      "repo": "venkyr77/jellarr"
+      "repo": "venkyr77/jellarr",
+      "topic_id": 11415
     },
     {
+      "activated_at": "2026-12-07T23:52:38.513146+00:00",
       "app_reference": "kaunta",
+      "category_id": 1797,
+      "discussion_topic_id": 11419,
       "groups": [
         "releases-kaunta"
       ],
       "include_prereleases": false,
       "name": "Kaunta",
-      "repo": "seuros/kaunta"
+      "repo": "seuros/kaunta",
+      "topic_id": 11418
     },
     {
+      "activated_at": "2026-12-07T23:52:44.169054+00:00",
       "app_reference": "librarydownloadarr",
+      "category_id": 1798,
+      "discussion_topic_id": 11422,
       "groups": [
         "releases-librarydownloadarr"
       ],
       "include_prereleases": false,
       "name": "LibraryDownloadarr",
-      "repo": "kikootwo/librarydownloadarr"
+      "repo": "kikootwo/librarydownloadarr",
+      "topic_id": 11421
     },
     {
+      "activated_at": "2026-12-07T23:53:24.811565+00:00",
       "app_reference": "secretapi",
+      "category_id": 1799,
+      "discussion_topic_id": 11425,
       "groups": [
         "releases-secretapi"
       ],
       "include_prereleases": false,
       "name": "SecretAPI",
-      "repo": "smallwat3r/secretapi"
+      "repo": "smallwat3r/secretapi",
+      "topic_id": 11424
     },
     {
+      "activated_at": "2026-12-07T23:53:33.215190+00:00",
       "app_reference": "secret-santa",
+      "category_id": 1800,
+      "discussion_topic_id": 11428,
       "groups": [
         "releases-secret-santa"
       ],
       "include_prereleases": false,
       "name": "Secret Santa",
-      "repo": "richard1912/secretsanta"
+      "repo": "richard1912/secretsanta",
+      "topic_id": 11427
     },
     {
+      "activated_at": "2026-12-07T23:53:38.976769+00:00",
       "app_reference": "stegodon",
+      "category_id": 1801,
+      "discussion_topic_id": 11431,
       "groups": [
         "releases-stegodon"
       ],
       "include_prereleases": false,
       "name": "stegodon",
-      "repo": "deemkeen/stegodon"
+      "repo": "deemkeen/stegodon",
+      "topic_id": 11430
     },
     {
+      "activated_at": "2026-12-07T23:53:44.722200+00:00",
       "app_reference": "abackend",
+      "category_id": 1802,
+      "discussion_topic_id": 11434,
       "groups": [
         "releases-abackend"
       ],
       "include_prereleases": false,
       "name": "abackend",
-      "repo": "nreexy/abackend"
+      "repo": "nreexy/abackend",
+      "topic_id": 11433
     },
     {
+      "activated_at": "2026-12-07T23:54:25.103969+00:00",
       "app_reference": "automn",
+      "category_id": 1803,
+      "discussion_topic_id": 11437,
       "groups": [
         "releases-automn"
       ],
       "include_prereleases": false,
       "name": "Automn",
-      "repo": "automnexus/automn"
+      "repo": "automnexus/automn",
+      "topic_id": 11436
     },
     {
+      "activated_at": "2026-12-07T23:54:33.736817+00:00",
       "app_reference": "dynos",
+      "category_id": 1804,
+      "discussion_topic_id": 11440,
       "groups": [
         "releases-dynos"
       ],
       "include_prereleases": false,
       "name": "Dynos",
-      "repo": "honklam/dynos"
+      "repo": "honklam/dynos",
+      "topic_id": 11439
     },
     {
+      "activated_at": "2026-12-07T23:54:39.431521+00:00",
       "app_reference": "go-notes",
+      "category_id": 1805,
+      "discussion_topic_id": 11443,
       "groups": [
         "releases-go-notes"
       ],
       "include_prereleases": false,
       "name": "go-notes",
-      "repo": "thefozid/go-notes"
+      "repo": "thefozid/go-notes",
+      "topic_id": 11442
     },
     {
+      "activated_at": "2026-12-07T23:54:45.089293+00:00",
       "app_reference": "localnvr",
+      "category_id": 1806,
+      "discussion_topic_id": 11446,
       "groups": [
         "releases-localnvr"
       ],
       "include_prereleases": false,
       "name": "LocalNVR",
-      "repo": "feriman22/localnvr"
+      "repo": "feriman22/localnvr",
+      "topic_id": 11445
     },
     {
+      "activated_at": "2026-12-07T23:55:25.437324+00:00",
       "app_reference": "podcast-ad-removal-server",
+      "category_id": 1807,
+      "discussion_topic_id": 11449,
       "groups": [
         "releases-podcast-ad-removal-server"
       ],
       "include_prereleases": false,
       "name": "Podcast Ad Removal Server",
-      "repo": "hemant6488/podcast-server"
+      "repo": "hemant6488/podcast-server",
+      "topic_id": 11448
     },
     {
+      "activated_at": "2026-12-07T23:55:34.597360+00:00",
       "app_reference": "robinson",
+      "category_id": 1808,
+      "discussion_topic_id": 11452,
       "groups": [
         "releases-robinson"
       ],
       "include_prereleases": false,
       "name": "Robinson",
-      "repo": "ryanmccartney/robinson"
+      "repo": "ryanmccartney/robinson",
+      "topic_id": 11451
     },
     {
+      "activated_at": "2026-12-07T23:55:41.407165+00:00",
       "app_reference": "scatola-magica",
+      "category_id": 1809,
+      "discussion_topic_id": 11455,
       "groups": [
         "releases-scatola-magica"
       ],
       "include_prereleases": false,
       "name": "Scatola Magica",
-      "repo": "fccview/scatola-magica"
+      "repo": "fccview/scatola-magica",
+      "topic_id": 11454
     },
     {
+      "activated_at": "2026-12-07T23:55:46.947203+00:00",
       "app_reference": "selfdb-mini",
+      "category_id": 1810,
+      "discussion_topic_id": 11458,
       "groups": [
         "releases-selfdb-mini"
       ],
       "include_prereleases": false,
       "name": "SelfDB-mini",
-      "repo": "selfdb-io/selfdb-mini"
+      "repo": "selfdb-io/selfdb-mini",
+      "topic_id": 11457
     },
     {
+      "activated_at": "2026-12-07T23:56:27.334972+00:00",
       "app_reference": "single-file-php-ai-chat",
+      "category_id": 1811,
+      "discussion_topic_id": 11461,
       "groups": [
         "releases-single-file-php-ai-chat"
       ],
       "include_prereleases": false,
       "name": "Single-File PHP AI Chat",
-      "repo": "mariorazo97/single-file-php-ai"
+      "repo": "mariorazo97/single-file-php-ai",
+      "topic_id": 11460
     },
     {
+      "activated_at": "2026-12-07T23:56:36.358983+00:00",
       "app_reference": "video-download-to-nas",
+      "category_id": 1812,
+      "discussion_topic_id": 11464,
       "groups": [
         "releases-video-download-to-nas"
       ],
       "include_prereleases": false,
       "name": "Video Download to NAS",
-      "repo": "sruinz/video-download-to-nas"
+      "repo": "sruinz/video-download-to-nas",
+      "topic_id": 11463
     },
     {
+      "activated_at": "2026-12-07T23:56:42.153826+00:00",
       "app_reference": "atsameage",
+      "category_id": 1813,
+      "discussion_topic_id": 11467,
       "groups": [
         "releases-atsameage"
       ],
       "include_prereleases": false,
       "name": "AtSameAge",
-      "repo": "thekampany/atsameage"
+      "repo": "thekampany/atsameage",
+      "topic_id": 11466
     },
     {
+      "activated_at": "2026-12-07T23:56:47.911987+00:00",
       "app_reference": "auto3t",
+      "category_id": 1814,
+      "discussion_topic_id": 11470,
       "groups": [
         "releases-auto3t"
       ],
       "include_prereleases": false,
       "name": "Auto3T",
-      "repo": "auto3t/auto3t"
+      "repo": "auto3t/auto3t",
+      "topic_id": 11469
     },
     {
+      "activated_at": "2026-12-07T23:57:27.459471+00:00",
       "app_reference": "autoredact",
+      "category_id": 1815,
+      "discussion_topic_id": 11473,
       "groups": [
         "releases-autoredact"
       ],
       "include_prereleases": false,
       "name": "AutoRedact",
-      "repo": "karant-dev/autoredact"
+      "repo": "karant-dev/autoredact",
+      "topic_id": 11472
     },
     {
+      "activated_at": "2026-12-07T23:57:36.949316+00:00",
       "app_reference": "clbre",
+      "category_id": 1816,
+      "discussion_topic_id": 11476,
       "groups": [
         "releases-clbre"
       ],
       "include_prereleases": false,
       "name": "clbre",
-      "repo": "grimthorpe/clbre"
+      "repo": "grimthorpe/clbre",
+      "topic_id": 11475
     },
     {
+      "activated_at": "2026-12-07T23:57:42.693366+00:00",
       "app_reference": "deq",
+      "category_id": 1817,
+      "discussion_topic_id": 11479,
       "groups": [
         "releases-deq"
       ],
       "include_prereleases": false,
       "name": "DeQ",
-      "repo": "deqrocks/deq"
+      "repo": "deqrocks/deq",
+      "topic_id": 11478
     },
     {
+      "activated_at": "2026-12-07T23:57:48.285906+00:00",
       "app_reference": "homebox-companion",
+      "category_id": 1818,
+      "discussion_topic_id": 11482,
       "groups": [
         "releases-homebox-companion"
       ],
       "include_prereleases": false,
       "name": "Homebox Companion",
-      "repo": "duelion/homebox-companion"
+      "repo": "duelion/homebox-companion",
+      "topic_id": 11481
     },
     {
+      "activated_at": "2026-12-07T23:58:27.691837+00:00",
       "app_reference": "imagemagick-webgui",
+      "category_id": 1819,
+      "discussion_topic_id": 11485,
       "groups": [
         "releases-imagemagick-webgui"
       ],
       "include_prereleases": false,
       "name": "ImageMagick WebGUI",
-      "repo": "przemekskw/imagemagick-webui"
+      "repo": "przemekskw/imagemagick-webui",
+      "topic_id": 11484
     },
     {
+      "activated_at": "2026-12-07T23:58:36.954471+00:00",
       "app_reference": "soundbored",
+      "category_id": 1820,
+      "discussion_topic_id": 11488,
       "groups": [
         "releases-soundbored"
       ],
       "include_prereleases": false,
       "name": "Soundbored",
-      "repo": "christomitov/soundbored"
+      "repo": "christomitov/soundbored",
+      "topic_id": 11487
     },
     {
+      "activated_at": "2026-12-07T23:58:43.650418+00:00",
       "app_reference": "streak-calendar",
+      "category_id": 1821,
+      "discussion_topic_id": 11491,
       "groups": [
         "releases-streak-calendar"
       ],
       "include_prereleases": false,
       "name": "Streak Calendar",
-      "repo": "ilyaizen/streak-calendar"
+      "repo": "ilyaizen/streak-calendar",
+      "topic_id": 11490
     },
     {
+      "activated_at": "2026-12-07T23:58:49.391395+00:00",
       "app_reference": "airbroke",
+      "category_id": 1822,
+      "discussion_topic_id": 11494,
       "groups": [
         "releases-airbroke"
       ],
       "include_prereleases": false,
       "name": "Airbroke",
-      "repo": "icoretech/airbroke"
+      "repo": "icoretech/airbroke",
+      "topic_id": 11493
     },
     {
+      "activated_at": "2026-12-07T23:59:28.254062+00:00",
       "app_reference": "asr2clip",
+      "category_id": 1823,
+      "discussion_topic_id": 11497,
       "groups": [
         "releases-asr2clip"
       ],
       "include_prereleases": false,
       "name": "asr2clip",
-      "repo": "oaklight/asr2clip"
+      "repo": "oaklight/asr2clip",
+      "topic_id": 11496
     },
     {
+      "activated_at": "2026-12-07T23:59:37.772079+00:00",
       "app_reference": "bifrost",
+      "category_id": 1824,
+      "discussion_topic_id": 11500,
       "groups": [
         "releases-bifrost"
       ],
       "include_prereleases": false,
       "name": "Bifrost",
-      "repo": "chrivers/bifrost"
+      "repo": "chrivers/bifrost",
+      "topic_id": 11499
     },
     {
+      "activated_at": "2026-12-07T23:59:44.543408+00:00",
       "app_reference": "omnipoly",
+      "category_id": 1825,
+      "discussion_topic_id": 11503,
       "groups": [
         "releases-omnipoly"
       ],
       "include_prereleases": false,
       "name": "OmniPoly",
-      "repo": "kweglinski/omnipoly"
+      "repo": "kweglinski/omnipoly",
+      "topic_id": 11502
     },
     {
+      "activated_at": "2026-12-07T23:59:50.508109+00:00",
       "app_reference": "penify",
+      "category_id": 1826,
+      "discussion_topic_id": 11506,
       "groups": [
         "releases-penify"
       ],
       "include_prereleases": false,
       "name": "Penify",
-      "repo": "scrumbuiss/penify"
+      "repo": "scrumbuiss/penify",
+      "topic_id": 11505
     },
     {
+      "activated_at": "2026-12-08T00:00:29.048707+00:00",
       "app_reference": "reddit-fetch",
+      "category_id": 1827,
+      "discussion_topic_id": 11509,
       "groups": [
         "releases-reddit-fetch"
       ],
       "include_prereleases": false,
       "name": "Reddit-Fetch",
-      "repo": "akashpandey/reddit-fetch"
+      "repo": "akashpandey/reddit-fetch",
+      "topic_id": 11508
     },
     {
       "app_reference": "scrapeserv",
