@@ -379,8 +379,10 @@ def test_existing_posts_survive_nineteen_slow_activation_snapshots(tmp_path, mon
 
     def bootstrap(entries, *_args, progress, **_kwargs):
         for i, entry in enumerate(entries[1:]):
-            if not entry.get("topic_id"):
+            if not entry.get("topic_id") and not entry.get("activation_pending"):
+                assert entry["repo"] in rf.load_json(state)["tracking"]
                 entry.update(category_id=100 + i, topic_id=200 + i, activated_at="2026-12-08T15:00:00Z")
+                entry.pop("provisioning", None)
                 progress()
 
     def latest(repo, **kwargs):
@@ -397,26 +399,19 @@ def test_existing_posts_survive_nineteen_slow_activation_snapshots(tmp_path, mon
     assert rf.main(args) == 0
     assert [post[0] for post in client.posts] == [42]
     assert calls[0] == "o/r" and 0 < len(calls[1:]) < 19
-    completed, *queued = rf.load_json(channels)["releases"]
-    assert completed["topic_id"] == 42
-    assert 0 < len(queued) < 19
-    settled_repos = {entry["repo"] for entry in queued}
-    assert set(rf.load_json(state)["tracking"]) == settled_repos | {"o/r"}
+    assert [e["topic_id"] for e in rf.load_json(channels)["releases"]] == [42]
+    prepared = set(calls[1:])
+    assert set(rf.load_json(state)["tracking"]) == prepared | {"o/r"}
     progress = rf.load_json(tmp_path / "release_provisioning.json")["releases"]
-    assert {e["repo"] for e in progress if e.get("activation_pending")} == set(fresh) - settled_repos
-    assert all(e["provisioning"] for e in progress if e.get("activation_pending"))
-    assert rf.load_json(state)["polling"] == {"pending": False}
+    assert {e["repo"] for e in progress if e.get("activation_pending")} == set(fresh) - prepared
+    assert all(e["provisioning"] and "topic_id" not in e for e in progress[1:])
 
-    original_ids = {e["repo"]: e["topic_id"] for e in progress}
     calls.clear()
     assert rf.main([*args, "--bootstrap", "--continue-poll"]) == 0
-    assert calls and set(calls).isdisjoint(settled_repos | {"o/r"})
-    resumed = rf.load_json(channels)["releases"]
-    assert len(resumed) > len(queued) + 1
-    assert all(e["topic_id"] == original_ids[e["repo"]] for e in resumed)
+    assert calls and set(calls).isdisjoint(prepared | {"o/r"})
+    mapped = rf.load_json(channels)["releases"]
+    assert {e["repo"] for e in mapped} == prepared | {"o/r"}
     assert rf.load_json(state)["polling"] == {"pending": False}
-
-
 
 
 def test_restart_after_activation_checkpoint_reuses_baseline_and_posts_only_new_release(tmp_path, monkeypatch):
@@ -479,3 +474,113 @@ def test_parked_unpublished_activation_cannot_take_poll_budget_or_enter_discover
     assert rf.main(["--config", str(config), "--state", str(state), "--channels", str(channels)]) == 0
     assert discovered == ["o/r"] and budgets == [(rf.JOB_BUDGET, ["o/r"])]
     assert [e["repo"] for e in rf.load_json(channels)["releases"]] == ["o/r"]
+
+
+@pytest.mark.parametrize("repo", ["gitlab.com/o/new", "codeberg.org/o/new"])
+def test_new_channel_checkpoints_before_first_forum_write(tmp_path, monkeypatch, repo):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    config.write_text(f"releases:\n- {{repo: {repo}, app_reference: new-app}}\n")
+    client, events = FakeClient(), []
+    available = [{**rel("old"), "id": 1, "repo": repo}]
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_a, **_kw: [])
+
+    def bootstrap(entries, *_a, progress, **_kw):
+        for entry in entries:
+            if entry.get("topic_id") or entry.get("activation_pending"):
+                continue
+            events.append("opened")
+            assert rf.load_json(state)["tracking"][repo]["seen"] == ["1"]
+            entry.update(category_id=20, topic_id=21, activated_at="2026-12-08T12:00:00Z")
+            entry.pop("provisioning", None)
+            progress()
+            available.insert(0, {**rel("new"), "id": 2, "repo": repo,
+                                 "published_at": "2020-01-01T00:00:00Z"})
+
+    def latest(_repo, **kwargs):
+        events.append("snapshot" if kwargs.get("deadline") is not None else "poll")
+        return list(available)
+
+    monkeypatch.setattr(rf, "bootstrap", bootstrap)
+    monkeypatch.setattr(rf.releases, "latest", latest)
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert rf.main(args) == 0
+    assert events == ["snapshot"] and not rf.load_json(channels)["releases"]
+    assert rf.main(args) == 0
+    assert events == ["snapshot", "opened", "poll"]
+    assert len(client.posts) == 1 and client.posts[0][0] == 21 and "new" in client.posts[0][1]
+    assert rf.main(args) == 0
+    assert len(client.posts) == 1
+
+
+def test_already_exposed_gitlab_activation_preserves_verified_new_release(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    repo = "gitlab.com/o/new"
+    config.write_text(f"releases:\n- {{repo: {repo}, app_reference: new-app}}\n")
+    rf.save_json(tmp_path / "release_provisioning.json", {"releases": [{
+        "repo": repo, "category_id": 20, "topic_id": 21, "provisioning": True,
+        "activated_at": "2026-12-08T12:00:00Z", "activation_pending": True,
+    }]})
+    client = FakeClient()
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_a, **_kw: [])
+    rows = [
+        {**rel("new"), "id": 2, "repo": repo, "published_at": "2020-01-01T00:00:00Z",
+         "verified_published_at": "2026-12-08T12:05:00Z"},
+        {**rel("old"), "id": 1, "repo": repo, "verified_published_at": "2026-12-08T11:55:00Z"},
+    ]
+
+    def latest(_repo, **kwargs):
+        if kwargs.get("evidence"):
+            return rows
+        return [{k: v for k, v in row.items() if k != "verified_published_at"} for row in rows]
+
+    monkeypatch.setattr(rf.releases, "latest", latest)
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert rf.main(args) == 0
+    assert rf.load_json(state)["tracking"][repo]["seen"] == ["1"]
+    assert rf.main(args) == 0
+    assert len(client.posts) == 1 and client.posts[0][0] == 21 and "new" in client.posts[0][1]
+    assert rf.main(args) == 0
+    assert len(client.posts) == 1
+
+
+def test_poll_failure_preserves_failure_status_but_saves_activation_checkpoint(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    repo = "codeberg.org/o/new"
+    config.write_text(
+        f"releases:\n- {{repo: o/r, category_id: 1, topic_id: 42}}\n- {{repo: {repo}, app_reference: new-app}}\n"
+    )
+    monkeypatch.setattr(rf, "DiscourseClient", FakeClient)
+    monkeypatch.setattr(rf, "bootstrap", lambda *_a, **_kw: None)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_a, **_kw: [])
+    monkeypatch.setattr(rf.releases, "latest", lambda *_a, **_kw: [])
+    def fail(*_args, **_kwargs):
+        raise RuntimeError("posting failed for: o/r")
+    monkeypatch.setattr(rf, "run", fail)
+    with pytest.raises(RuntimeError, match="posting failed"):
+        rf.main(["--config", str(config), "--state", str(state), "--channels", str(channels)])
+    assert rf.load_json(state)["tracking"][repo] == {"seen": []}
+
+
+def test_exposed_forgejo_without_checkpoint_is_held_for_review(tmp_path, monkeypatch, capsys):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    repo = "codeberg.org/o/new"
+    config.write_text(f"releases:\n- {{repo: {repo}, app_reference: new-app}}\n")
+    progress = tmp_path / "release_provisioning.json"
+    rf.save_json(progress, {"releases": [{
+        "repo": repo, "category_id": 20, "topic_id": 21, "provisioning": True,
+        "activated_at": "2026-12-08T12:00:00Z", "activation_pending": True,
+    }]})
+    monkeypatch.setattr(rf, "DiscourseClient", FakeClient)
+    monkeypatch.setattr(rf.releases, "latest", lambda *_a, **_kw: pytest.fail("ambiguous baseline"))
+    args = ["--bootstrap", "--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert rf.main(args) == 0
+    [entry] = rf.load_json(progress)["releases"]
+    assert entry["activation_error"] == "activation_history_ambiguous"
+    assert entry["topic_id"] == 21 and entry["provisioning"]
+    assert repo not in rf.load_json(state).get("tracking", {})
+    assert not rf.load_json(channels)["releases"]
+    assert "requires review" in capsys.readouterr().err
+    assert rf.main(args) == 0
+    assert "requires review" not in capsys.readouterr().err
