@@ -5989,7 +5989,7 @@
         }
       ],
       "latest_release": "2.7.3",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "HIGH",
       "name": "Appsmith",
       "open_count": 1,
@@ -6750,7 +6750,7 @@
         }
       ],
       "latest_release": "3.2.1",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "HIGH",
       "name": "Arcane",
       "open_count": 2,
@@ -6936,7 +6936,7 @@
         }
       ],
       "latest_release": "601",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "CRITICAL",
       "name": "Atheos",
       "open_count": 2,
@@ -10437,7 +10437,7 @@
         }
       ],
       "latest_release": "0.24.1",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "HIGH",
       "name": "AzuraCast",
       "open_count": 23,
@@ -10493,6 +10493,82 @@
     "bar-assistant": {
       "app_reference": "bar-assistant",
       "archived": [
+        {
+          "affected": "<= 6.15.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "6.16.0"
+          ],
+          "fixed_in": "6.16.0",
+          "id": "GHSA-34r6-399p-49fx",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "6.16.0",
+          "published": "2026-12-05",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-34R6-399P-49FX",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-34R6-399P-49FX"
+            ],
+            "text": "Upgrade to 6.16.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Summary: Any authenticated user (registration is open by default, ALLOW_REGISTRATION defaults to true, and any user can create their own bar) can make the Bar Assistant server issue HTTP GET requests to arbitrary hosts through two endpoints that fetch image URLs with file_get_contents() and no\u2026",
+          "title": "bar-assistant 6.15.0: authenticated SSRF via image URL in POST /images and POST /import/cocktail"
+        },
+        {
+          "affected": "< 6.16.0",
+          "aliases": [
+            "GHSA-34R6-399P-49FX"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "text",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "6.16.0"
+          ],
+          "fixed_in": "6.16.0",
+          "id": "CVE-2026-146577",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "6.16.0",
+          "published": "2026-12-07",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-34R6-399P-49FX",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-146577"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-146577",
+              "https://github.com/advisories/GHSA-34R6-399P-49FX"
+            ],
+            "text": "Upgrade to 6.16.0 or later.",
+            "workaround": null
+          },
+          "score": 5.3,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Bar Assistant before 6.16.0 contains a server-side request forgery vulnerability that allows authenticated users to make the server fetch arbitrary URLs via POST /images and POST /import/cocktail image fields. Attackers can supply image URLs or redirects targeting loopback, private network, or\u2026",
+          "title": "Bar Assistant before 6.16.0 contains a server-side request forgery vulnerability that allows authenticated users to make the server fetch\u2026"
+        },
         {
           "affected": ">= 3.0.0, < 6.11.0",
           "aliases": [],
@@ -10568,7 +10644,7 @@
         }
       ],
       "latest_release": "6.16.0",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "LOW",
       "name": "Bar Assistant",
       "open_count": 1,
@@ -10867,7 +10943,7 @@
         }
       ],
       "latest_release": "3.0.0",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "HIGH",
       "name": "Baserow",
       "open_count": 1,
@@ -11225,7 +11301,7 @@
         }
       ],
       "latest_release": "1.6.2",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "CRITICAL",
       "name": "Bazarr",
       "open_count": 3,
@@ -11269,11 +11345,11 @@
           "title": "In the Linux kernel, the following vulnerability has been resolved: wifi: mac80211: fix use-after-free on TTLM disconnect If\u2026"
         }
       ],
-      "latest_release": "1.9.1",
-      "latest_release_checked": "2026-12-06",
-      "max_severity": "UNKNOWN",
+      "latest_release": "2.0.0",
+      "latest_release_checked": "2026-12-07",
+      "max_severity": "MEDIUM",
       "name": "Beacon",
-      "open_count": 1,
+      "open_count": 2,
       "repo": "melosso/beacon"
     },
     "bentopdf": {
@@ -11435,7 +11511,7 @@
         }
       ],
       "latest_release": "2.8.12",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "MEDIUM",
       "name": "BentoPDF",
       "open_count": 2,
@@ -11444,6 +11520,43 @@
     "beszel": {
       "app_reference": "beszel",
       "archived": [
+        {
+          "affected": ">= 0.9.0, < 0.20.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "0.20.0"
+          ],
+          "fixed_in": "0.20.0",
+          "id": "GHSA-cf78-x7wp-68mf",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "0.21.2",
+          "published": "2026-12-03",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-CF78-X7WP-68MF",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-CF78-X7WP-68MF"
+            ],
+            "text": "Upgrade to 0.20.0 or later.",
+            "workaround": null
+          },
+          "score": 7.5,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary An unauthenticated time-of-check/time-of-use vulnerability in Beszel Hub's first-user bootstrap allows a remote attacker to obtain a second, persistent PocketBase superuser account while the legitimate operator successfully completes setup. The handler validates that there are zero\u2026",
+          "title": "Race in first-user bootstrap allows deterministic creation of a second persistent superuser"
+        },
         {
           "affected": ">= 0.9.0, <= 1.19.0",
           "aliases": [],
@@ -11600,7 +11713,7 @@
         }
       ],
       "latest_release": "0.21.2",
-      "latest_release_checked": "2026-12-02",
+      "latest_release_checked": "2026-12-07",
       "max_severity": null,
       "name": "Beszel",
       "open_count": 0,
@@ -14275,8 +14388,8 @@
           "title": "Improper enforcement of moderator-only webcams setting"
         }
       ],
-      "latest_release": "4.0.5",
-      "latest_release_checked": "2026-12-06",
+      "latest_release": "4.0.6",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "MEDIUM",
       "name": "BigBlueButton",
       "open_count": 1,
@@ -14322,7 +14435,7 @@
         }
       ],
       "latest_release": "0.25.52",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "MEDIUM",
       "name": "Bigcapital",
       "open_count": 1,
@@ -14368,8 +14481,8 @@
           "title": "Bitwarden browser extension before 2026.2.0 contains an origin validation error in isValidRpId() in\u2026"
         }
       ],
-      "latest_release": "2026.11.1",
-      "latest_release_checked": "2026-12-06",
+      "latest_release": "2026.11.2",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "MEDIUM",
       "name": "Bitwarden",
       "open_count": 1,
@@ -16688,6 +16801,178 @@
       "name": "Borg UI",
       "open_count": 0,
       "repo": "karanhudia/borg-ui"
+    },
+    "boxbox": {
+      "app_reference": "boxbox",
+      "archived": [
+        {
+          "affected": ">= 0.1.0, < 0.3.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "0.3.1"
+          ],
+          "fixed_in": "0.3.1",
+          "id": "GHSA-jj9r-xc63-6c4p",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "0.4.1",
+          "published": "2026-10-12",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-JJ9R-XC63-6C4P",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-JJ9R-XC63-6C4P"
+            ],
+            "text": "Upgrade to 0.3.1 or later.",
+            "workaround": null
+          },
+          "score": 7.5,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Patched binary downloads BoxBox v0.3.1 is the first patched release. Download the archive for your architecture and verify it against the checksums: - [Linux x86-64 binary archive](https://github.com/jR4dh3y/BoxBox/releases/download/v0.3.1/boxbox-v0.3.1-linux-amd64.tar.gz) - [Linux ARM64 binary\u2026",
+          "title": "BoxBox v0.3.0: Revoked Access and Refresh Tokens Become Valid Again After Server Restart, Enabling Unauthorized File Access"
+        },
+        {
+          "affected": "<= 0.3.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "0.3.2"
+          ],
+          "fixed_in": "0.3.2",
+          "id": "GHSA-5x8j-9rww-9w52",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "0.4.1",
+          "published": "2026-10-30",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-5X8J-9RWW-9W52",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-5X8J-9RWW-9W52"
+            ],
+            "text": "Upgrade to 0.3.2 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary BoxBox's application-level `read_only: true` restriction can be bypassed when the same filesystem location is reachable through another writable mount, including a writable parent mount. An authenticated user can modify protected files through the writable mount's virtual path. A\u2026",
+          "title": "Read-only mount bypass through a parent mount, including writes by anonymous share-link recipients"
+        },
+        {
+          "affected": "<= 0.2.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "0.2.2"
+          ],
+          "fixed_in": "0.2.2",
+          "id": "GHSA-5ppf-98g3-m5p6",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "0.4.1",
+          "published": "2026-10-12",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-5PPF-98G3-M5P6",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-5PPF-98G3-M5P6"
+            ],
+            "text": "Upgrade to 0.2.2 or later.",
+            "workaround": null
+          },
+          "score": 8.0,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary The file preview endpoint (`GET /api/v1/stream/preview/*path`) determines the HTTP `Content-Type` purely from the requested file's extension and always sets `Content-Disposition: inline`. For extensions like `.html`, `.htm`, `.xml`, and `.svg`, this causes the browser to parse and\u2026",
+          "title": "Stored XSS via file preview: uploaded HTML/SVG files are served inline on the app's own origin, allowing theft of another user's JWT tokens from `localStorage`"
+        }
+      ],
+      "latest_release": "0.4.1",
+      "latest_release_checked": "2026-12-07",
+      "max_severity": null,
+      "name": "BoxBox",
+      "open_count": 0,
+      "repo": "jr4dh3y/boxbox"
+    },
+    "budget-board": {
+      "app_reference": "budget-board",
+      "archived": [
+        {
+          "affected": "< 3.9.4",
+          "aliases": [
+            "GHSA-FPPH-9C8P-CF2G"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "text",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "3.9.4"
+          ],
+          "fixed_in": "3.9.4",
+          "id": "CVE-2026-146576",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "3.9.4",
+          "published": "2026-12-07",
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-FPPH-9C8P-CF2G",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-146576"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-146576",
+              "https://github.com/advisories/GHSA-FPPH-9C8P-CF2G"
+            ],
+            "text": "Upgrade to 3.9.4 or later.",
+            "workaround": null
+          },
+          "score": 5.3,
+          "severity": "MEDIUM",
+          "source": "nvd",
+          "status": "archived",
+          "summary": "Budget Board before 3.9.4 contains a server-side request forgery vulnerability that allows authenticated users to make the server request internal hosts by supplying a crafted base64-encoded setupToken to PUT /api/SimpleFin/UpdateAccessToken. Attackers can trigger blind POST and GET requests to\u2026",
+          "title": "Budget Board before 3.9.4 contains a server-side request forgery vulnerability that allows authenticated users to make the server request\u2026"
+        }
+      ],
+      "latest_release": "3.9.4",
+      "latest_release_checked": "2026-12-07",
+      "max_severity": null,
+      "name": "Budget Board",
+      "open_count": 0,
+      "repo": "teelur/budget-board"
     },
     "budibase": {
       "app_reference": "budibase",
@@ -21778,7 +22063,7 @@
         }
       ],
       "latest_release": "4.4.0",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "CRITICAL",
       "name": "Budibase",
       "open_count": 5,
@@ -24766,7 +25051,7 @@
         }
       ],
       "latest_release": "1.6.2",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "MEDIUM",
       "name": "ByteStash",
       "open_count": 1,
@@ -25690,6 +25975,94 @@
       "open_count": 0,
       "repo": "caddyserver/caddy"
     },
+    "caddy-defender": {
+      "app_reference": "caddy-defender",
+      "archived": [
+        {
+          "affected": ">= 0.7.0, <= 0.10.1",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "0.10.2"
+          ],
+          "fixed_in": "0.10.2",
+          "id": "GHSA-86w8-gf45-vqmq",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "0.10.2",
+          "published": "2026-10-12",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-86W8-GF45-VQMQ",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-86W8-GF45-VQMQ"
+            ],
+            "text": "Upgrade to 0.10.2 or later.",
+            "workaround": null
+          },
+          "score": 5.3,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Summary When a client disconnects from a tarpit response, the request handler remains active until the configured tarpit timeout. Repeated requests and disconnects from blocked clients may cause avoidable resource consumption and degrade availability. ### Details Tested at commit\u2026",
+          "title": "Tarpit handler remains active after client disconnect"
+        },
+        {
+          "affected": "<v0.10.1",
+          "aliases": [
+            "GHSA-3h23-rrpc-3p87"
+          ],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "v0.10.1"
+          ],
+          "fixed_in": "v0.10.1",
+          "id": "CVE-2026-46415",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "0.10.2",
+          "published": "2026-05-14",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-3H23-RRPC-3P87",
+            "kev": null,
+            "nvd": "https://nvd.nist.gov/vuln/detail/CVE-2026-46415"
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-3H23-RRPC-3P87",
+              "https://nvd.nist.gov/vuln/detail/CVE-2026-46415"
+            ],
+            "text": "Upgrade to v0.10.1 or later.",
+            "workaround": null
+          },
+          "score": 8.2,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "### Impact Caddy Defender used `r.RemoteAddr` when evaluating whether a request should be blocked. `RemoteAddr` is the address of the immediate peer connected to Caddy. In deployments where Caddy is behind a trusted proxy, CDN, or load balancer, the immediate peer is usually the proxy, not the\u2026",
+          "title": "Caddy Defender trusted proxy client IP bypass"
+        }
+      ],
+      "latest_release": "0.10.2",
+      "latest_release_checked": "2026-12-07",
+      "max_severity": null,
+      "name": "Caddy Defender",
+      "open_count": 0,
+      "repo": "jasonlovesdoggo/caddy-defender"
+    },
     "caddy-proxy-manager": {
       "app_reference": "caddy-proxy-manager",
       "archived": [
@@ -25763,10 +26136,10 @@
         }
       ],
       "latest_release": "3.8.1",
-      "latest_release_checked": "2026-12-05",
-      "max_severity": null,
+      "latest_release_checked": "2026-12-07",
+      "max_severity": "UNKNOWN",
       "name": "Caddy Proxy Manager",
-      "open_count": 0,
+      "open_count": 2,
       "repo": "tomaszmek/cpm"
     },
     "caddy-waf": {
@@ -26048,7 +26421,7 @@
         }
       ],
       "latest_release": "6.2.0",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "CRITICAL",
       "name": "Cal.com",
       "open_count": 2,
@@ -27178,7 +27551,7 @@
         }
       ],
       "latest_release": "0.71.1",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "MEDIUM",
       "name": "ChangeDetection",
       "open_count": 3,
@@ -29912,7 +30285,7 @@
         }
       ],
       "latest_release": "4.2.1",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "HIGH",
       "name": "Checkmate",
       "open_count": 1,
@@ -31717,7 +32090,7 @@
         }
       ],
       "latest_release": "1.2.25",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "MEDIUM",
       "name": "circled.me",
       "open_count": 1,
@@ -32483,8 +32856,8 @@
           "title": "Heap buffer overflow in T64 codec decompression"
         }
       ],
-      "latest_release": "26.9.48.3-stable",
-      "latest_release_checked": "2026-12-06",
+      "latest_release": "26.10.25.11-stable",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "CRITICAL",
       "name": "ClickHouse",
       "open_count": 1,
@@ -40584,10 +40957,10 @@
         }
       ],
       "latest_release": "6.0.7",
-      "latest_release_checked": "2026-12-02",
-      "max_severity": null,
+      "latest_release_checked": "2026-12-07",
+      "max_severity": "HIGH",
       "name": "Contao",
-      "open_count": 0,
+      "open_count": 4,
       "repo": "contao/contao"
     },
     "continuwuity": {
@@ -41010,7 +41383,7 @@
       "latest_release_error": "unparseable_tag",
       "max_severity": "MEDIUM",
       "name": "Convert to it!",
-      "open_count": 4,
+      "open_count": 6,
       "repo": "p2r3/convert"
     },
     "convertx": {
@@ -46426,8 +46799,8 @@
           "title": "CrowdSec LAPI: Denial of Service via Unbounded Gzip Decompression"
         }
       ],
-      "latest_release": "1.8.2",
-      "latest_release_checked": "2026-12-06",
+      "latest_release": "1.8.3",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "LOW",
       "name": "CrowdSec",
       "open_count": 1,
@@ -48757,11 +49130,281 @@
         }
       ],
       "latest_release": "7.3.7",
-      "latest_release_checked": "2026-12-06",
+      "latest_release_checked": "2026-12-07",
       "max_severity": "HIGH",
       "name": "DbGate",
       "open_count": 2,
       "repo": "dbgate/dbgate"
+    },
+    "digarr": {
+      "app_reference": "digarr",
+      "archived": [
+        {
+          "affected": "<= 2.2.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "2.2.1"
+          ],
+          "fixed_in": "2.2.1",
+          "id": "GHSA-wrqm-qmgp-8w3w",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "2.4.0",
+          "published": "2026-11-06",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-WRQM-QMGP-8W3W",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-WRQM-QMGP-8W3W"
+            ],
+            "text": "Upgrade to 2.2.1 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Found during an internal audit of `develop` at 46d4c81c (v2.2.0). Tracked privately; fix on a branch before publishing. ## What happens POST /api/v1/auth/login is public. Every attempt with a non-empty username and password runs verifyPassword (for unknown users against DUMMY_PASSWORD_HASH), which\u2026",
+          "title": "Unauthenticated failed logins block the event loop with synchronous scrypt"
+        },
+        {
+          "affected": "<= 1.10.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "1.11.0"
+          ],
+          "fixed_in": "1.11.0",
+          "id": "GHSA-w643-583p-vm6m",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "2.4.0",
+          "published": "2026-07-01",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-W643-583P-VM6M",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-W643-583P-VM6M"
+            ],
+            "text": "Upgrade to 1.11.0 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "HIGH",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "## RESOLVED on develop (commits 1e5bada8, 0cd24453) -- pending v1.11.0 release + advisory publish - Z1: OIDC matching is now by issuer subject ONLY; email auto-link removed entirely (went beyond the original 'gate on verified source' plan). OIDC_TRUST_EMAIL_VERIFIED toggle removed. - F1: PATCH\u2026",
+          "title": "OIDC auto-link account takeover via attacker-controlled email + self-service email weaknesses"
+        },
+        {
+          "affected": "<= 2.2.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "2.2.1"
+          ],
+          "fixed_in": "2.2.1",
+          "id": "GHSA-m29f-2ffm-rf44",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "2.4.0",
+          "published": "2026-11-06",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-M29F-2FFM-RF44",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-M29F-2FFM-RF44"
+            ],
+            "text": "Upgrade to 2.2.1 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Found during an internal audit of `develop` at 46d4c81c (v2.2.0). Tracked privately; fix on a branch before publishing. ## What happens Any authenticated user can store plexUrl/plexToken or jellyfinUrl/jellyfinApiKey/jellyfinUserId on their own account through PATCH /api/v1/settings. The library\u2026",
+          "title": "Unbounded Plex/Jellyfin library paging from a user-controlled server in background sync"
+        },
+        {
+          "affected": "<= 2.2.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "2.2.1"
+          ],
+          "fixed_in": "2.2.1",
+          "id": "GHSA-f623-q4q5-3wwc",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "2.4.0",
+          "published": "2026-11-06",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-F623-Q4Q5-3WWC",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-F623-Q4Q5-3WWC"
+            ],
+            "text": "Upgrade to 2.2.1 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Found during an internal audit of `develop` at 46d4c81c (v2.2.0). Tracked privately; fix on a branch before publishing. ## What happens parseXspfEntries extracts <track> and <creator> bodies with unanchored global regexes of the form /<tag\\b[^>]*>([\\s\\S]*?)<\\/tag\\s*>/. When the input contains many\u2026",
+          "title": "Quadratic XSPF import regex lets any user block the event loop"
+        },
+        {
+          "affected": "<= 2.2.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "2.2.1"
+          ],
+          "fixed_in": "2.2.1",
+          "id": "GHSA-cj7v-hvcc-7368",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "2.4.0",
+          "published": "2026-11-06",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-CJ7V-HVCC-7368",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-CJ7V-HVCC-7368"
+            ],
+            "text": "Upgrade to 2.2.1 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Found during an internal audit of `develop` at 46d4c81c (v2.2.0). Tracked privately; fix on a branch before publishing. ## What happens All MusicBrainz traffic in the process goes through one PQueue limited to one request per interval (at least 1 s against public MusicBrainz). Route clients all use\u2026",
+          "title": "One user can monopolize the shared MusicBrainz queue via album lookups"
+        },
+        {
+          "affected": "<= 2.2.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "2.2.1"
+          ],
+          "fixed_in": "2.2.1",
+          "id": "GHSA-7fh5-q249-2h8p",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "2.4.0",
+          "published": "2026-11-06",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-7FH5-Q249-2H8P",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-7FH5-Q249-2H8P"
+            ],
+            "text": "Upgrade to 2.2.1 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "LOW",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Found during an internal audit of `develop` at 46d4c81c (v2.2.0). Tracked privately; fix on a branch before publishing. ## What happens POST /api/v1/setup/complete is in both PUBLIC_PATHS and OPTIONAL_AUTH_PATHS. With no credential, authGuard reaches 'if (publicPath) return next()' before it\u2026",
+          "title": "Anonymous setup completion can overwrite global AI and TLS settings after the owner account exists"
+        },
+        {
+          "affected": "<= 2.2.0",
+          "aliases": [],
+          "archive_reason": "fixed_in_latest",
+          "archived_at": "2026-12-07",
+          "confidence": "ghsa",
+          "first_seen": "2026-12-07",
+          "fixed_branches": [
+            "2.2.1"
+          ],
+          "fixed_in": "2.2.1",
+          "id": "GHSA-64hg-3rfc-3j7m",
+          "kev": false,
+          "last_seen": "2026-12-07",
+          "latest_release": "2.4.0",
+          "published": "2026-11-06",
+          "ranges_complete": true,
+          "references": {
+            "ghsa": "https://github.com/advisories/GHSA-64HG-3RFC-3J7M",
+            "kev": null,
+            "nvd": null
+          },
+          "remediation": {
+            "action": "upgrade",
+            "links": [
+              "https://github.com/advisories/GHSA-64HG-3RFC-3J7M"
+            ],
+            "text": "Upgrade to 2.2.1 or later.",
+            "workaround": null
+          },
+          "score": null,
+          "severity": "MEDIUM",
+          "source": "ghsa",
+          "status": "archived",
+          "summary": "Found during an internal audit of `develop` at 46d4c81c (v2.2.0). Tracked privately; fix on a branch before publishing. ## What happens POST /api/v1/settings/test/plex is the only settings probe exempted from the admin check. It builds a Plex client from the caller-supplied body.url and fetches it\u2026",
+          "title": "Non-admin SSRF with response reflection via the Plex settings probe"
+        }
+      ],
+      "latest_release": "2.4.0",
+      "latest_release_checked": "2026-12-07",
+      "max_severity": null,
+      "name": "Digarr",
+      "open_count": 0,
+      "repo": "iuliandita/digarr"
     },
     "directus": {
       "app_reference": "directus",
@@ -52158,7 +52801,7 @@
       "repo": "directus/directus"
     }
   },
-  "generated_at": "2026-12-07T11:52:35Z",
+  "generated_at": "2026-12-08T13:31:09Z",
   "part": 1,
   "removed_apps": {},
   "schema_version": 1
