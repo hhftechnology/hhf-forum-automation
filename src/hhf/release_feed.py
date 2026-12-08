@@ -686,9 +686,16 @@ def _has_checkpoint(entry, state):
 
 def _initialize_pending(entries, state, *, deadline, limit, save_state, save_progress):
     """Save new baselines for the next run, or recover an already-exposed legacy track."""
+    # Stable key order keeps rotation fair even if the config is reordered or the cursor's track is removed.
+    ordered = sorted(entries, key=key)
+    cursor = state.get("activation_cursor")
+    start = next((i for i, entry in enumerate(ordered) if key(entry) > cursor), 0) if isinstance(cursor, str) else 0
     attempts = 0
-    for entry in entries:
-        exposed = bool(entry.get("topic_id"))
+    for entry in ordered[start:] + ordered[:start]:
+        has_topic = bool(entry.get("topic_id"))
+        # A public group is created before the category and topic. A saved category is already evidence
+        # of possible exposure; configured group names alone are not.
+        exposed = has_topic or bool(entry.get("category_id") or entry.get("discussion_topic_id"))
         if not _has_checkpoint(entry, state):
             if time.monotonic() >= deadline or attempts >= limit:
                 break
@@ -696,7 +703,7 @@ def _initialize_pending(entries, state, *, deadline, limit, save_state, save_pro
                 continue
             cutoff = moment(entry.get("activated_at"))
             forge = releases.forge(entry["repo"])[0]
-            if exposed and (forge != "gitlab" or cutoff is None):
+            if exposed and (not has_topic or forge != "gitlab" or cutoff is None):
                 # No reliable way to tell old tags from releases published after exposure.
                 if entry.get("activation_error") != "activation_history_ambiguous":
                     entry["activation_error"] = "activation_history_ambiguous"
@@ -707,16 +714,17 @@ def _initialize_pending(entries, state, *, deadline, limit, save_state, save_pro
             seed_baselines([entry], state, cutoff=cutoff if exposed else None,
                            fetch=lambda repo, per_page: releases.latest(
                                repo, per_page=per_page, deadline=deadline, **({"evidence": True} if exposed else {})))
+            state["activation_cursor"] = key(entry)
+            save_state()  # Preserve rotation even when the snapshot failed or used the remaining budget.
             if not _has_checkpoint(entry, state):
                 entry["activation_retry_after"] = (datetime.now(timezone.utc) + ACTIVATION_RETRY).isoformat()
                 save_progress()
                 continue
-            save_state()
         entry.pop("activation_pending", None)
         entry.pop("activation_retry_after", None)
         entry.pop("activation_error", None)
         # Bootstrap saves the release topic before discussion and Watching are ready.
-        if exposed and moment(entry.get("activated_at")) is not None:
+        if has_topic and moment(entry.get("activated_at")) is not None:
             entry.pop("provisioning", None)
         # A fresh track stays in provisioning and cannot expose forum resources until
         # another run loads this checkpoint from the previous run's committed state.
@@ -1098,6 +1106,7 @@ def main(argv: list[str] | None = None) -> int:
                 # Recovery after the state file was saved but before the progress file.
                 entry.pop("activation_pending")
                 entry.pop("activation_retry_after", None)
+                entry.pop("activation_error", None)
             elif not _has_checkpoint(entry, state) and not (
                 entry.get("category_id") and ready(entry)
             ):

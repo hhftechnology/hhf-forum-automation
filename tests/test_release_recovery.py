@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timezone
 
 import httpx
 import pytest
@@ -563,14 +564,17 @@ def test_poll_failure_preserves_failure_status_but_saves_activation_checkpoint(t
     assert rf.load_json(state)["tracking"][repo] == {"seen": []}
 
 
-def test_exposed_forgejo_without_checkpoint_is_held_for_review(tmp_path, monkeypatch, capsys):
+@pytest.mark.parametrize(
+    ("repo", "topic_id"),
+    [("codeberg.org/o/new", 21), ("codeberg.org/o/new", None), ("gitlab.com/o/new", None)],
+)
+def test_exposed_activation_without_trustworthy_checkpoint_is_held(tmp_path, monkeypatch, capsys, repo, topic_id):
     config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
-    repo = "codeberg.org/o/new"
     config.write_text(f"releases:\n- {{repo: {repo}, app_reference: new-app}}\n")
     progress = tmp_path / "release_provisioning.json"
     rf.save_json(progress, {"releases": [{
-        "repo": repo, "category_id": 20, "topic_id": 21, "provisioning": True,
-        "activated_at": "2026-12-08T12:00:00Z", "activation_pending": True,
+        "repo": repo, "category_id": 20, "provisioning": True, "activation_pending": True,
+        **({"topic_id": topic_id, "activated_at": "2026-12-08T12:00:00Z"} if topic_id else {}),
     }]})
     monkeypatch.setattr(rf, "DiscourseClient", FakeClient)
     monkeypatch.setattr(rf.releases, "latest", lambda *_a, **_kw: pytest.fail("ambiguous baseline"))
@@ -578,7 +582,8 @@ def test_exposed_forgejo_without_checkpoint_is_held_for_review(tmp_path, monkeyp
     assert rf.main(args) == 0
     [entry] = rf.load_json(progress)["releases"]
     assert entry["activation_error"] == "activation_history_ambiguous"
-    assert entry["topic_id"] == 21 and entry["provisioning"]
+    assert entry["category_id"] == 20 and entry.get("topic_id") == topic_id
+    assert entry["provisioning"] and entry["activation_pending"]
     assert repo not in rf.load_json(state).get("tracking", {})
     assert not rf.load_json(channels)["releases"]
     assert "requires review" in capsys.readouterr().err
@@ -586,15 +591,17 @@ def test_exposed_forgejo_without_checkpoint_is_held_for_review(tmp_path, monkeyp
     assert "requires review" not in capsys.readouterr().err
 
 
-def test_restored_checkpoint_resumes_partial_forum_setup(tmp_path, monkeypatch):
+@pytest.mark.parametrize("topic_id", [None, 21])
+def test_restored_checkpoint_resumes_partial_forum_setup(tmp_path, monkeypatch, topic_id):
     config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
     repo = "codeberg.org/o/new"
     group = "releases-new-app"
     config.write_text(f"releases:\n- {{repo: {repo}, app_reference: new-app, groups: [{group}]}}\n")
     progress = tmp_path / "release_provisioning.json"
     rf.save_json(progress, {"releases": [{
-        "repo": repo, "category_id": 20, "topic_id": 21, "provisioning": True,
+        "repo": repo, "category_id": 20, "provisioning": True,
         "activation_pending": True, "activation_error": "activation_history_ambiguous",
+        **({"topic_id": topic_id} if topic_id else {}),
     }]})
     rf.save_json(state, {"last": {}, "tracking": {repo: {"seen": ["old"]}}})
 
@@ -613,6 +620,8 @@ def test_restored_checkpoint_resumes_partial_forum_setup(tmp_path, monkeypatch):
 
         def find_topic_by_title(self, category_id, title):
             assert category_id == 20
+            if title == rf._title({"repo": repo, "app_reference": "new-app"}):
+                return 21  # Reuse the forum topic even if its ID was not saved.
             assert title == rf.discussion_title({"repo": repo, "app_reference": "new-app"})
             return 22 if "discussion" in self.calls else None
 
@@ -621,6 +630,9 @@ def test_restored_checkpoint_resumes_partial_forum_setup(tmp_path, monkeypatch):
             assert title == rf.discussion_title({"repo": repo, "app_reference": "new-app"})
             self.calls.append("discussion")
             return {"topic_id": 22}
+
+        def set_topic_status(self, topic, status, value):
+            assert topic == 21 and status in {"pinned", "closed"} and value
 
         def watch_category_for_group(self, name, category):
             assert (name, category) == (group, 20)
@@ -637,10 +649,11 @@ def test_restored_checkpoint_resumes_partial_forum_setup(tmp_path, monkeypatch):
     assert rf.main(args) == 0
     assert not rf.load_json(channels)["releases"]
     assert rf.load_json(progress)["releases"][0]["provisioning"]
-    assert client.calls == []
-
-    assert rf.main(args) == 0
-    assert not rf.load_json(channels)["releases"]
+    assert "activation_error" not in rf.load_json(progress)["releases"][0]
+    if topic_id:
+        assert client.calls == []
+        assert rf.main(args) == 0
+        assert not rf.load_json(channels)["releases"]
     assert client.calls == ["discussion", "watch"]
     assert rf.load_json(progress)["releases"][0]["provisioning"]
 
@@ -652,3 +665,79 @@ def test_restored_checkpoint_resumes_partial_forum_setup(tmp_path, monkeypatch):
 
     assert rf.main(args) == 0
     assert client.calls == ["discussion", "watch", "watch"]
+
+
+@pytest.mark.parametrize("remove_last_attempted", [False, True])
+def test_activation_cursor_restarts_after_failures_even_when_config_changes(tmp_path, monkeypatch, remove_last_attempted):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    a, b, c = ("codeberg.org/o/" + name for name in ("a", "b", "c"))
+    now = datetime(2026, 12, 8, 12, tzinfo=timezone.utc)
+
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return now
+
+    def set_config(*repos):
+        rf.save_json(config, {"releases": [{"repo": repo, "app_reference": f"app-{repo[-1]}"} for repo in repos]})
+
+    calls = []
+
+    def latest(repo, **kwargs):
+        calls.append(repo)
+        if repo != c:
+            raise releases.ReleaseFetchError("temporary refetch failure")
+        return []
+
+    monkeypatch.setattr(rf, "datetime", Clock)
+    monkeypatch.setattr(rf, "DiscourseClient", FakeClient)
+    monkeypatch.setattr(rf, "bootstrap", lambda *_a, **_kw: None)
+    monkeypatch.setattr(rf.releases, "latest", latest)
+    rf.save_json(state, {"last": {}, "polling": {"pending": True, "next": "o/active"}})
+    args = ["--bootstrap", "--provision-limit", "1", "--config", str(config),
+            "--state", str(state), "--channels", str(channels)]
+
+    set_config(a, b, c)
+    assert rf.main(args) == 0
+    assert calls == [a]
+    if remove_last_attempted:
+        set_config(c, b)
+    now += 2 * rf.ACTIVATION_RETRY
+    assert rf.main(args) == 0
+    assert calls == [a, b]
+    now += 2 * rf.ACTIVATION_RETRY
+    assert rf.main(args) == 0
+    assert calls == [a, b, c]
+    assert rf.load_json(state)["tracking"][c] == {"seen": []}
+    assert rf.load_json(state)["polling"] == {"pending": True, "next": "o/active"}
+
+    now += 2 * rf.ACTIVATION_RETRY
+    assert rf.main(args) == 0
+    assert calls[-1] == (b if remove_last_attempted else a)
+
+
+def test_activation_cursor_survives_a_snapshot_using_the_remaining_budget(tmp_path, monkeypatch):
+    a, b = ("codeberg.org/o/" + name for name in ("a", "b"))
+    entries = [{"repo": repo, "activation_pending": True, "provisioning": True} for repo in (a, b)]
+    path = tmp_path / "state.json"
+    state, clock, calls = {"last": {}}, [100], []
+
+    def latest(repo, *, per_page, deadline):
+        calls.append((repo, deadline))
+        if repo == a:
+            clock[0] = deadline
+            raise releases.ReleaseFetchError("activation budget exhausted")
+        return []
+
+    monkeypatch.setattr(rf.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(rf.releases, "latest", latest)
+    rf._initialize_pending(entries, state, deadline=110, limit=2,
+                           save_state=lambda: rf.save_json(path, state), save_progress=lambda: None)
+    assert calls == [(a, 110)]
+    assert entries[0]["activation_retry_after"]
+    del entries[0]["activation_retry_after"]  # simulate a restart after the retry window has expired
+    state = rf.load_json(path)
+    rf._initialize_pending(entries, state, deadline=120, limit=1,
+                           save_state=lambda: rf.save_json(path, state), save_progress=lambda: None)
+    assert calls == [(a, 110), (b, 120)]
+    assert rf.load_json(path)["tracking"][b] == {"seen": []}
