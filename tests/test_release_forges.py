@@ -216,3 +216,21 @@ def test_describe_names_the_status_of_an_icon_download():
     request = httpx.Request("GET", "https://r2.hhf.technology/v1/icons/a.png")
     exc = httpx.HTTPStatusError("forbidden", request=request, response=httpx.Response(403, request=request))
     assert rf._describe(exc) == "HTTPStatusError 403 on GET r2.hhf.technology"
+
+
+
+def test_activation_snapshot_checks_deadline_before_fetching_a_second_page(monkeypatch):
+    clock, calls = [20.0], []
+    monkeypatch.setattr(releases.time, "monotonic", lambda: clock[0])
+
+    def get(url, **kwargs):
+        calls.append((kwargs["params"]["page"], kwargs["timeout"]))
+        clock[0] = 24.0
+        return httpx.Response(200, json=[{"id": 1, "tag_name": "v1"}],
+                              headers={"Link": '<https://codeberg.org/page2>; rel="next"'},
+                              request=httpx.Request("GET", url))
+
+    monkeypatch.setattr(releases.httpx, "get", get)
+    with pytest.raises(releases.ReleaseFetchError, match="activation snapshot deadline"):
+        releases.latest("codeberg.org/o/r", deadline=24.0)
+    assert calls == [(1, 1.0)]
