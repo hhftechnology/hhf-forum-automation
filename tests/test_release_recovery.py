@@ -584,3 +584,71 @@ def test_exposed_forgejo_without_checkpoint_is_held_for_review(tmp_path, monkeyp
     assert "requires review" in capsys.readouterr().err
     assert rf.main(args) == 0
     assert "requires review" not in capsys.readouterr().err
+
+
+def test_restored_checkpoint_resumes_partial_forum_setup(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    repo = "codeberg.org/o/new"
+    group = "releases-new-app"
+    config.write_text(f"releases:\n- {{repo: {repo}, app_reference: new-app, groups: [{group}]}}\n")
+    progress = tmp_path / "release_provisioning.json"
+    rf.save_json(progress, {"releases": [{
+        "repo": repo, "category_id": 20, "topic_id": 21, "provisioning": True,
+        "activation_pending": True, "activation_error": "activation_history_ambiguous",
+    }]})
+    rf.save_json(state, {"last": {}, "tracking": {repo: {"seen": ["old"]}}})
+
+    class Client:
+        calls = []
+
+        def list_categories(self):
+            return [{"id": 10, "name": rf.PARENT_NAME}]
+
+        def get_group(self, name):
+            assert name == group
+            return {"id": 5}
+
+        def mute_categories_by_default(self, ids):
+            assert ids == [10, 20]
+
+        def find_topic_by_title(self, category_id, title):
+            assert category_id == 20
+            assert title == rf.discussion_title({"repo": repo, "app_reference": "new-app"})
+            return 22 if "discussion" in self.calls else None
+
+        def create_topic(self, *, category, title, raw):
+            assert category == 20
+            assert title == rf.discussion_title({"repo": repo, "app_reference": "new-app"})
+            self.calls.append("discussion")
+            return {"topic_id": 22}
+
+        def watch_category_for_group(self, name, category):
+            assert (name, category) == (group, 20)
+            assert not rf.load_json(channels)["releases"]
+            self.calls.append("watch")
+            if self.calls.count("watch") == 1:
+                raise rf.DeadlineReached(429, "POST", "/test", "")
+
+    client = Client()
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf.releases, "latest", lambda *_a, **_kw: pytest.fail("rebaseline on recovery"))
+    args = ["--bootstrap", "--config", str(config), "--state", str(state), "--channels", str(channels)]
+
+    assert rf.main(args) == 0
+    assert not rf.load_json(channels)["releases"]
+    assert rf.load_json(progress)["releases"][0]["provisioning"]
+    assert client.calls == []
+
+    assert rf.main(args) == 0
+    assert not rf.load_json(channels)["releases"]
+    assert client.calls == ["discussion", "watch"]
+    assert rf.load_json(progress)["releases"][0]["provisioning"]
+
+    assert rf.main(args) == 0
+    [mapped] = rf.load_json(channels)["releases"]
+    assert (mapped["category_id"], mapped["topic_id"], mapped["discussion_topic_id"]) == (20, 21, 22)
+    assert client.calls == ["discussion", "watch", "watch"]
+    assert rf.load_json(state)["tracking"][repo]["seen"] == ["old"]
+
+    assert rf.main(args) == 0
+    assert client.calls == ["discussion", "watch", "watch"]

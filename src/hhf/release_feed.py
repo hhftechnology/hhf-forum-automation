@@ -715,7 +715,8 @@ def _initialize_pending(entries, state, *, deadline, limit, save_state, save_pro
         entry.pop("activation_pending", None)
         entry.pop("activation_retry_after", None)
         entry.pop("activation_error", None)
-        if exposed:
+        # Bootstrap saves the release topic before discussion and Watching are ready.
+        if exposed and moment(entry.get("activated_at")) is not None:
             entry.pop("provisioning", None)
         # A fresh track stays in provisioning and cannot expose forum resources until
         # another run loads this checkpoint from the previous run's committed state.
