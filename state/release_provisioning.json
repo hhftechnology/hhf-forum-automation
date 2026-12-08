@@ -23437,220 +23437,316 @@
       "topic_id": 11883
     },
     {
+      "activated_at": "2026-12-08T22:54:56.999066+00:00",
       "app_reference": "night-routine-scheduler",
+      "category_id": 1924,
+      "discussion_topic_id": 11915,
       "groups": [
         "releases-night-routine-scheduler"
       ],
       "include_prereleases": false,
       "name": "Night Routine Scheduler",
-      "repo": "belphemur/night-routine"
+      "repo": "belphemur/night-routine",
+      "topic_id": 11914
     },
     {
+      "activated_at": "2026-12-08T22:55:03.438427+00:00",
       "app_reference": "autosubsync",
+      "category_id": 1925,
+      "discussion_topic_id": 11918,
       "groups": [
         "releases-autosubsync"
       ],
       "include_prereleases": false,
       "name": "AutoSubSync",
-      "repo": "denizsafak/autosubsync"
+      "repo": "denizsafak/autosubsync",
+      "topic_id": 11917
     },
     {
+      "activated_at": "2026-12-08T22:55:09.637906+00:00",
       "app_reference": "calendarr",
+      "category_id": 1926,
+      "discussion_topic_id": 11921,
       "groups": [
         "releases-calendarr"
       ],
       "include_prereleases": false,
       "name": "Calendarr",
-      "repo": "jordanlambrecht/calendarr"
+      "repo": "jordanlambrecht/calendarr",
+      "topic_id": 11920
     },
     {
+      "activated_at": "2026-12-08T22:55:51.132107+00:00",
       "app_reference": "deceptifeed",
+      "category_id": 1927,
+      "discussion_topic_id": 11924,
       "groups": [
         "releases-deceptifeed"
       ],
       "include_prereleases": false,
       "name": "Deceptifeed",
-      "repo": "r-smith/deceptifeed"
+      "repo": "r-smith/deceptifeed",
+      "topic_id": 11923
     },
     {
+      "activated_at": "2026-12-08T22:55:57.718577+00:00",
       "app_reference": "dex",
+      "category_id": 1928,
+      "discussion_topic_id": 11927,
       "groups": [
         "releases-dex"
       ],
       "include_prereleases": false,
       "name": "Dex",
-      "repo": "symkat/dex"
+      "repo": "symkat/dex",
+      "topic_id": 11926
     },
     {
+      "activated_at": "2026-12-08T22:56:03.995185+00:00",
       "app_reference": "dockerfmt",
+      "category_id": 1929,
+      "discussion_topic_id": 11930,
       "groups": [
         "releases-dockerfmt"
       ],
       "include_prereleases": false,
       "name": "dockerfmt",
-      "repo": "reteps/dockerfmt"
+      "repo": "reteps/dockerfmt",
+      "topic_id": 11929
     },
     {
+      "activated_at": "2026-12-08T22:56:10.176440+00:00",
       "app_reference": "mybangs",
+      "category_id": 1930,
+      "discussion_topic_id": 11933,
       "groups": [
         "releases-mybangs"
       ],
       "include_prereleases": false,
       "name": "MyBangs",
-      "repo": "kilianjpo/mybangs"
+      "repo": "kilianjpo/mybangs",
+      "topic_id": 11932
     },
     {
+      "activated_at": "2026-12-08T22:56:52.266698+00:00",
       "app_reference": "renamed",
+      "category_id": 1931,
+      "discussion_topic_id": 11936,
       "groups": [
         "releases-renamed"
       ],
       "include_prereleases": false,
       "name": "ReNamed",
-      "repo": "panonim/renamed"
+      "repo": "panonim/renamed",
+      "topic_id": 11935
     },
     {
+      "activated_at": "2026-12-08T22:56:58.661562+00:00",
       "app_reference": "tailscale-healthcheck",
+      "category_id": 1932,
+      "discussion_topic_id": 11939,
       "groups": [
         "releases-tailscale-healthcheck"
       ],
       "include_prereleases": false,
       "name": "Tailscale Healthcheck",
-      "repo": "laitco/tailscale-healthcheck"
+      "repo": "laitco/tailscale-healthcheck",
+      "topic_id": 11938
     },
     {
+      "activated_at": "2026-12-08T22:57:04.890967+00:00",
       "app_reference": "versionvault",
+      "category_id": 1933,
+      "discussion_topic_id": 11942,
       "groups": [
         "releases-versionvault"
       ],
       "include_prereleases": false,
       "name": "VersionVault",
-      "repo": "gezuka77/versionvault"
+      "repo": "gezuka77/versionvault",
+      "topic_id": 11941
     },
     {
+      "activated_at": "2026-12-08T22:57:11.010716+00:00",
       "app_reference": "vigilant",
+      "category_id": 1934,
+      "discussion_topic_id": 11945,
       "groups": [
         "releases-vigilant"
       ],
       "include_prereleases": false,
       "name": "Vigilant",
-      "repo": "govigilant/vigilant"
+      "repo": "govigilant/vigilant",
+      "topic_id": 11944
     },
     {
+      "activated_at": "2026-12-08T22:57:53.125256+00:00",
       "app_reference": "audiforge",
+      "category_id": 1935,
+      "discussion_topic_id": 11948,
       "groups": [
         "releases-audiforge"
       ],
       "include_prereleases": false,
       "name": "Audiforge",
-      "repo": "nirmata-1/audiforge"
+      "repo": "nirmata-1/audiforge",
+      "topic_id": 11947
     },
     {
+      "activated_at": "2026-12-08T22:57:59.887227+00:00",
       "app_reference": "dead-man-hand",
+      "category_id": 1936,
+      "discussion_topic_id": 11951,
       "groups": [
         "releases-dead-man-hand"
       ],
       "include_prereleases": false,
       "name": "Dead Man Hand",
-      "repo": "bkupidura/dead-man-hand"
+      "repo": "bkupidura/dead-man-hand",
+      "topic_id": 11950
     },
     {
+      "activated_at": "2026-12-08T22:58:06.083448+00:00",
       "app_reference": "docker-port-viewer",
+      "category_id": 1937,
+      "discussion_topic_id": 11954,
       "groups": [
         "releases-docker-port-viewer"
       ],
       "include_prereleases": false,
       "name": "Docker Port Viewer",
-      "repo": "hollowpnt92/docker-port-viewer"
+      "repo": "hollowpnt92/docker-port-viewer",
+      "topic_id": 11953
     },
     {
+      "activated_at": "2026-12-08T22:58:12.363488+00:00",
       "app_reference": "one-time-information",
+      "category_id": 1938,
+      "discussion_topic_id": 11957,
       "groups": [
         "releases-one-time-information"
       ],
       "include_prereleases": false,
       "name": "One Time Information",
-      "repo": "oguzhankrcb/oti"
+      "repo": "oguzhankrcb/oti",
+      "topic_id": 11956
     },
     {
+      "activated_at": "2026-12-08T22:58:54.004029+00:00",
       "app_reference": "opnsense-gateway-healthcheck",
+      "category_id": 1939,
+      "discussion_topic_id": 11960,
       "groups": [
         "releases-opnsense-gateway-healt-bec2"
       ],
       "include_prereleases": false,
       "name": "OPNsense Gateway Healthcheck",
-      "repo": "laitco/opnsense-gateway-healthcheck"
+      "repo": "laitco/opnsense-gateway-healthcheck",
+      "topic_id": 11959
     },
     {
+      "activated_at": "2026-12-08T22:59:02.488797+00:00",
       "app_reference": "kostos",
+      "category_id": 1940,
+      "discussion_topic_id": 11963,
       "groups": [
         "releases-kostos"
       ],
       "include_prereleases": false,
       "name": "Kostos",
-      "repo": "shynewt/kostos"
+      "repo": "shynewt/kostos",
+      "topic_id": 11962
     },
     {
+      "activated_at": "2026-12-08T22:59:09.288514+00:00",
       "app_reference": "notice-screen",
+      "category_id": 1941,
+      "discussion_topic_id": 11966,
       "groups": [
         "releases-notice-screen"
       ],
       "include_prereleases": false,
       "name": "Notice Screen",
-      "repo": "hollowpnt92/notice-screen"
+      "repo": "hollowpnt92/notice-screen",
+      "topic_id": 11965
     },
     {
+      "activated_at": "2026-12-08T22:59:16.013866+00:00",
       "app_reference": "opdshelf",
+      "category_id": 1942,
+      "discussion_topic_id": 11969,
       "groups": [
         "releases-opdshelf"
       ],
       "include_prereleases": false,
       "name": "OPDShelf",
-      "repo": "danielpereod/opdshelf"
+      "repo": "danielpereod/opdshelf",
+      "topic_id": 11968
     },
     {
+      "activated_at": "2026-12-08T22:59:55.801156+00:00",
       "app_reference": "openleaf",
+      "category_id": 1943,
+      "discussion_topic_id": 11972,
       "groups": [
         "releases-openleaf"
       ],
       "include_prereleases": false,
       "name": "OpenLeaf",
-      "repo": "aashishrichhariya/openleaf"
+      "repo": "aashishrichhariya/openleaf",
+      "topic_id": 11971
     },
     {
+      "activated_at": "2026-12-08T23:00:03.729477+00:00",
       "app_reference": "plex-tv-logo-updater",
+      "category_id": 1944,
+      "discussion_topic_id": 11975,
       "groups": [
         "releases-plex-tv-logo-updater"
       ],
       "include_prereleases": false,
       "name": "Plex TV Logo Updater",
-      "repo": "jl94x4/clearlogo-updater"
+      "repo": "jl94x4/clearlogo-updater",
+      "topic_id": 11974
     },
     {
+      "activated_at": "2026-12-08T23:00:10.062982+00:00",
       "app_reference": "privateglue",
+      "category_id": 1945,
+      "discussion_topic_id": 11978,
       "groups": [
         "releases-privateglue"
       ],
       "include_prereleases": false,
       "name": "PrivateGlue",
-      "repo": "marcmylemans/privateglue-public"
+      "repo": "marcmylemans/privateglue-public",
+      "topic_id": 11977
     },
     {
+      "activated_at": "2026-12-08T23:00:16.433721+00:00",
       "app_reference": "self-hosted-instance-checker",
+      "category_id": 1946,
+      "discussion_topic_id": 11981,
       "groups": [
         "releases-self-hosted-instance-c-ad6b"
       ],
       "include_prereleases": false,
       "name": "Self-Hosted Instance Checker",
-      "repo": "kenwetech/self-hosted-instance-checker"
+      "repo": "kenwetech/self-hosted-instance-checker",
+      "topic_id": 11980
     },
     {
+      "activated_at": "2026-12-08T23:00:56.308275+00:00",
       "app_reference": "vidva",
+      "category_id": 1947,
+      "discussion_topic_id": 11984,
       "groups": [
         "releases-vidva"
       ],
       "include_prereleases": false,
       "name": "VIDVA",
-      "repo": "vanshady/vidva"
+      "repo": "vanshady/vidva",
+      "topic_id": 11983
     },
     {
       "app_reference": "abogen",

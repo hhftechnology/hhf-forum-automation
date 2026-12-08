@@ -18048,6 +18048,246 @@
       "name": "Museum Visitor Guestbook",
       "repo": "tmdinosaurcenter/kiosk-guestbook",
       "topic_id": 11883
+    },
+    {
+      "category_id": 1924,
+      "discussion_topic_id": 11915,
+      "groups": [
+        "releases-night-routine-scheduler"
+      ],
+      "name": "Night Routine Scheduler",
+      "repo": "belphemur/night-routine",
+      "topic_id": 11914
+    },
+    {
+      "category_id": 1925,
+      "discussion_topic_id": 11918,
+      "groups": [
+        "releases-autosubsync"
+      ],
+      "name": "AutoSubSync",
+      "repo": "denizsafak/autosubsync",
+      "topic_id": 11917
+    },
+    {
+      "category_id": 1926,
+      "discussion_topic_id": 11921,
+      "groups": [
+        "releases-calendarr"
+      ],
+      "name": "Calendarr",
+      "repo": "jordanlambrecht/calendarr",
+      "topic_id": 11920
+    },
+    {
+      "category_id": 1927,
+      "discussion_topic_id": 11924,
+      "groups": [
+        "releases-deceptifeed"
+      ],
+      "name": "Deceptifeed",
+      "repo": "r-smith/deceptifeed",
+      "topic_id": 11923
+    },
+    {
+      "category_id": 1928,
+      "discussion_topic_id": 11927,
+      "groups": [
+        "releases-dex"
+      ],
+      "name": "Dex",
+      "repo": "symkat/dex",
+      "topic_id": 11926
+    },
+    {
+      "category_id": 1929,
+      "discussion_topic_id": 11930,
+      "groups": [
+        "releases-dockerfmt"
+      ],
+      "name": "dockerfmt",
+      "repo": "reteps/dockerfmt",
+      "topic_id": 11929
+    },
+    {
+      "category_id": 1930,
+      "discussion_topic_id": 11933,
+      "groups": [
+        "releases-mybangs"
+      ],
+      "name": "MyBangs",
+      "repo": "kilianjpo/mybangs",
+      "topic_id": 11932
+    },
+    {
+      "category_id": 1931,
+      "discussion_topic_id": 11936,
+      "groups": [
+        "releases-renamed"
+      ],
+      "name": "ReNamed",
+      "repo": "panonim/renamed",
+      "topic_id": 11935
+    },
+    {
+      "category_id": 1932,
+      "discussion_topic_id": 11939,
+      "groups": [
+        "releases-tailscale-healthcheck"
+      ],
+      "name": "Tailscale Healthcheck",
+      "repo": "laitco/tailscale-healthcheck",
+      "topic_id": 11938
+    },
+    {
+      "category_id": 1933,
+      "discussion_topic_id": 11942,
+      "groups": [
+        "releases-versionvault"
+      ],
+      "name": "VersionVault",
+      "repo": "gezuka77/versionvault",
+      "topic_id": 11941
+    },
+    {
+      "category_id": 1934,
+      "discussion_topic_id": 11945,
+      "groups": [
+        "releases-vigilant"
+      ],
+      "name": "Vigilant",
+      "repo": "govigilant/vigilant",
+      "topic_id": 11944
+    },
+    {
+      "category_id": 1935,
+      "discussion_topic_id": 11948,
+      "groups": [
+        "releases-audiforge"
+      ],
+      "name": "Audiforge",
+      "repo": "nirmata-1/audiforge",
+      "topic_id": 11947
+    },
+    {
+      "category_id": 1936,
+      "discussion_topic_id": 11951,
+      "groups": [
+        "releases-dead-man-hand"
+      ],
+      "name": "Dead Man Hand",
+      "repo": "bkupidura/dead-man-hand",
+      "topic_id": 11950
+    },
+    {
+      "category_id": 1937,
+      "discussion_topic_id": 11954,
+      "groups": [
+        "releases-docker-port-viewer"
+      ],
+      "name": "Docker Port Viewer",
+      "repo": "hollowpnt92/docker-port-viewer",
+      "topic_id": 11953
+    },
+    {
+      "category_id": 1938,
+      "discussion_topic_id": 11957,
+      "groups": [
+        "releases-one-time-information"
+      ],
+      "name": "One Time Information",
+      "repo": "oguzhankrcb/oti",
+      "topic_id": 11956
+    },
+    {
+      "category_id": 1939,
+      "discussion_topic_id": 11960,
+      "groups": [
+        "releases-opnsense-gateway-healt-bec2"
+      ],
+      "name": "OPNsense Gateway Healthcheck",
+      "repo": "laitco/opnsense-gateway-healthcheck",
+      "topic_id": 11959
+    },
+    {
+      "category_id": 1940,
+      "discussion_topic_id": 11963,
+      "groups": [
+        "releases-kostos"
+      ],
+      "name": "Kostos",
+      "repo": "shynewt/kostos",
+      "topic_id": 11962
+    },
+    {
+      "category_id": 1941,
+      "discussion_topic_id": 11966,
+      "groups": [
+        "releases-notice-screen"
+      ],
+      "name": "Notice Screen",
+      "repo": "hollowpnt92/notice-screen",
+      "topic_id": 11965
+    },
+    {
+      "category_id": 1942,
+      "discussion_topic_id": 11969,
+      "groups": [
+        "releases-opdshelf"
+      ],
+      "name": "OPDShelf",
+      "repo": "danielpereod/opdshelf",
+      "topic_id": 11968
+    },
+    {
+      "category_id": 1943,
+      "discussion_topic_id": 11972,
+      "groups": [
+        "releases-openleaf"
+      ],
+      "name": "OpenLeaf",
+      "repo": "aashishrichhariya/openleaf",
+      "topic_id": 11971
+    },
+    {
+      "category_id": 1944,
+      "discussion_topic_id": 11975,
+      "groups": [
+        "releases-plex-tv-logo-updater"
+      ],
+      "name": "Plex TV Logo Updater",
+      "repo": "jl94x4/clearlogo-updater",
+      "topic_id": 11974
+    },
+    {
+      "category_id": 1945,
+      "discussion_topic_id": 11978,
+      "groups": [
+        "releases-privateglue"
+      ],
+      "name": "PrivateGlue",
+      "repo": "marcmylemans/privateglue-public",
+      "topic_id": 11977
+    },
+    {
+      "category_id": 1946,
+      "discussion_topic_id": 11981,
+      "groups": [
+        "releases-self-hosted-instance-c-ad6b"
+      ],
+      "name": "Self-Hosted Instance Checker",
+      "repo": "kenwetech/self-hosted-instance-checker",
+      "topic_id": 11980
+    },
+    {
+      "category_id": 1947,
+      "discussion_topic_id": 11984,
+      "groups": [
+        "releases-vidva"
+      ],
+      "name": "VIDVA",
+      "repo": "vanshady/vidva",
+      "topic_id": 11983
     }
   ]
 }
