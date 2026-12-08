@@ -29,6 +29,9 @@ class FakeClient:
     def create_post(self, topic_id, raw):
         self.posts.append((topic_id, raw))
 
+    def get_group(self, _name):
+        return None
+
 
 ENTRY = {"repo": "o/r", "category_id": 1, "topic_id": 42, "groups": [], "include_prereleases": False}
 

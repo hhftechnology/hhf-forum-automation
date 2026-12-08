@@ -731,13 +731,111 @@ def test_activation_cursor_survives_a_snapshot_using_the_remaining_budget(tmp_pa
 
     monkeypatch.setattr(rf.time, "monotonic", lambda: clock[0])
     monkeypatch.setattr(rf.releases, "latest", latest)
-    rf._initialize_pending(entries, state, deadline=110, limit=2,
+    rf._initialize_pending(entries, state, deadline=110, limit=2, get_group=FakeClient().get_group,
                            save_state=lambda: rf.save_json(path, state), save_progress=lambda: None)
     assert calls == [(a, 110)]
     assert entries[0]["activation_retry_after"]
     del entries[0]["activation_retry_after"]  # simulate a restart after the retry window has expired
     state = rf.load_json(path)
-    rf._initialize_pending(entries, state, deadline=120, limit=1,
+    rf._initialize_pending(entries, state, deadline=120, limit=1, get_group=FakeClient().get_group,
                            save_state=lambda: rf.save_json(path, state), save_progress=lambda: None)
     assert calls == [(a, 110), (b, 120)]
     assert rf.load_json(path)["tracking"][b] == {"seen": []}
+
+
+def test_legacy_group_only_activation_holds_release_published_before_recovery(tmp_path, monkeypatch):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    progress = tmp_path / "release_provisioning.json"
+    repo = "codeberg.org/o/new"
+    legacy = {"repo": repo, "app_reference": "new-app", "groups": ["releases-new-app"]}
+    rf.save_json(config, {"releases": [legacy]})
+
+    class Client(FakeClient):
+        group = None
+
+        def list_categories(self):
+            return [{"id": 10, "name": rf.PARENT_NAME}]
+
+        def get_group(self, name):
+            assert name == "releases-new-app"
+            return self.group
+
+        def ensure_group(self, name, title, **kwargs):
+            self.group = {"id": 50, "name": name, "public_admission": True}
+            return self.group
+
+        def create_category(self, *args, **kwargs):
+            assert self.group["public_admission"] is True
+            raise DiscourseError(422, "POST", "/categories.json", "{}")
+
+        def find_category(self, *args):
+            return None
+
+    client = Client()
+    monkeypatch.setattr(rf, "_icon_bytes", lambda *_a: None)
+    rf.bootstrap([legacy], client, dry_run=False,
+                 progress=lambda: rf.save_json(progress, {"releases": [legacy]}))
+    [partial] = rf.load_json(progress)["releases"]
+    assert partial["provisioning_error"] == "forum_validation"
+    assert {"topic_id", "category_id"}.isdisjoint(partial)
+    assert client.group["id"] == 50
+
+    # A release becomes available while only the public group exists.
+    fetches = []
+
+    def latest(requested, **kwargs):
+        fetches.append(requested)
+        return [{**rel("v2"), "id": 2, "repo": repo}]
+
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf.releases, "latest", latest)
+    args = ["--bootstrap", "--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert rf.main(args) == 0
+    # A subsequently removed group does not erase known exposure.
+    client.group = None
+    assert rf.main(args) == 0
+    [held] = rf.load_json(progress)["releases"]
+    assert held["activation_error"] == "activation_history_ambiguous"
+    assert held["provisioning"] and held["activation_pending"]
+    assert not fetches and not client.posts
+    assert repo not in rf.load_json(state).get("tracking", {})
+    assert not rf.load_json(channels)["releases"]
+
+
+@pytest.mark.parametrize(("status", "body"), [(503, {}), (200, {}), (200, {"group": {}})])
+def test_unverified_group_lookup_retries_without_taking_fresh_snapshot(tmp_path, monkeypatch, status, body):
+    config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
+    repo = "gitlab.com/o/new"
+    rf.save_json(config, {"releases": [{"repo": repo, "app_reference": "new-app", "groups": ["releases-new-app"]}]})
+    progress = tmp_path / "release_provisioning.json"
+    now = datetime(2026, 12, 8, 12, tzinfo=timezone.utc)
+    checks, snapshots = [], []
+
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return now
+
+    def handler(request):
+        assert request.method == "GET" and request.url.path == "/groups/releases-new-app.json"
+        checks.append(request.url.path)
+        return httpx.Response(status, json=body)
+
+    client = DiscourseClient("https://forum.example", "fixture-key", transport=httpx.MockTransport(handler))
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf, "datetime", Clock)
+    monkeypatch.setattr(rf.releases, "latest", lambda repo, **_kw: snapshots.append(repo) or [])
+    args = ["--bootstrap", "--config", str(config), "--state", str(state), "--channels", str(channels)]
+    assert rf.main(args) == 0
+    [pending] = rf.load_json(progress)["releases"]
+    assert pending["activation_retry_after"] and "activation_error" not in pending
+    assert snapshots == []
+    assert repo not in rf.load_json(state).get("tracking", {})
+    assert rf.main(args) == 0 and len(checks) == 1  # backoff suppresses another lookup
+
+    status, body = 404, {}
+    now += 2 * rf.ACTIVATION_RETRY
+    assert rf.main(args) == 0
+    assert len(checks) == 2 and snapshots == [repo]
+    assert rf.load_json(state)["tracking"][repo] == {"seen": []}
+    assert not rf.load_json(channels)["releases"]  # no forum resources created during snapshot
