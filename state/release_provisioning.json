@@ -22813,220 +22813,316 @@
       "topic_id": 11685
     },
     {
+      "activated_at": "2026-12-08T11:23:57.548386+00:00",
       "app_reference": "slowedlab",
+      "category_id": 1876,
+      "discussion_topic_id": 11714,
       "groups": [
         "releases-slowedlab"
       ],
       "include_prereleases": false,
       "name": "SlowedLab",
-      "repo": "anasfik/slowedlab"
+      "repo": "anasfik/slowedlab",
+      "topic_id": 11713
     },
     {
+      "activated_at": "2026-12-08T11:24:04.075349+00:00",
       "app_reference": "git-sweaty",
+      "category_id": 1877,
+      "discussion_topic_id": 11717,
       "groups": [
         "releases-git-sweaty"
       ],
       "include_prereleases": false,
       "name": "Git Sweaty",
-      "repo": "aspain/git-sweaty"
+      "repo": "aspain/git-sweaty",
+      "topic_id": 11716
     },
     {
+      "activated_at": "2026-12-08T11:24:10.399784+00:00",
       "app_reference": "goop2",
+      "category_id": 1878,
+      "discussion_topic_id": 11720,
       "groups": [
         "releases-goop2"
       ],
       "include_prereleases": false,
       "name": "Goop2",
-      "repo": "petervdpas/goop2"
+      "repo": "petervdpas/goop2",
+      "topic_id": 11719
     },
     {
+      "activated_at": "2026-12-08T11:24:51.975394+00:00",
       "app_reference": "gospeak",
+      "category_id": 1879,
+      "discussion_topic_id": 11723,
       "groups": [
         "releases-gospeak"
       ],
       "include_prereleases": false,
       "name": "GoSpeak",
-      "repo": "nicolashaas/gospeak"
+      "repo": "nicolashaas/gospeak",
+      "topic_id": 11722
     },
     {
+      "activated_at": "2026-12-08T11:24:58.409845+00:00",
       "app_reference": "hs5",
+      "category_id": 1880,
+      "discussion_topic_id": 11726,
       "groups": [
         "releases-hs5"
       ],
       "include_prereleases": false,
       "name": "HS5",
-      "repo": "uroni/hs5"
+      "repo": "uroni/hs5",
+      "topic_id": 11725
     },
     {
+      "activated_at": "2026-12-08T11:25:04.485712+00:00",
       "app_reference": "itsyhome",
+      "category_id": 1881,
+      "discussion_topic_id": 11729,
       "groups": [
         "releases-itsyhome"
       ],
       "include_prereleases": false,
       "name": "Itsyhome",
-      "repo": "nickustinov/itsyhome-macos"
+      "repo": "nickustinov/itsyhome-macos",
+      "topic_id": 11728
     },
     {
+      "activated_at": "2026-12-08T11:25:14.091112+00:00",
       "app_reference": "kiroshi",
+      "category_id": 1882,
+      "discussion_topic_id": 11732,
       "groups": [
         "releases-kiroshi"
       ],
       "include_prereleases": false,
       "name": "Kiroshi",
-      "repo": "bartmoss22/kiroshi"
+      "repo": "bartmoss22/kiroshi",
+      "topic_id": 11731
     },
     {
+      "activated_at": "2026-12-08T11:25:54.472659+00:00",
       "app_reference": "launcharr",
+      "category_id": 1883,
+      "discussion_topic_id": 11735,
       "groups": [
         "releases-launcharr"
       ],
       "include_prereleases": false,
       "name": "Launcharr",
-      "repo": "mickygx/launcharr"
+      "repo": "mickygx/launcharr",
+      "topic_id": 11734
     },
     {
+      "activated_at": "2026-12-08T11:26:01.942666+00:00",
       "app_reference": "onyka",
+      "category_id": 1884,
+      "discussion_topic_id": 11738,
       "groups": [
         "releases-onyka"
       ],
       "include_prereleases": false,
       "name": "Onyka",
-      "repo": "karl-cta/onyka"
+      "repo": "karl-cta/onyka",
+      "topic_id": 11737
     },
     {
+      "activated_at": "2026-12-08T11:26:08.240547+00:00",
       "app_reference": "sunburn",
+      "category_id": 1885,
+      "discussion_topic_id": 11741,
       "groups": [
         "releases-sunburn"
       ],
       "include_prereleases": false,
       "name": "Sunburn",
-      "repo": "sunburnco/sunburn"
+      "repo": "sunburnco/sunburn",
+      "topic_id": 11740
     },
     {
+      "activated_at": "2026-12-08T11:26:15.635416+00:00",
       "app_reference": "tuneboss",
+      "category_id": 1886,
+      "discussion_topic_id": 11744,
       "groups": [
         "releases-tuneboss"
       ],
       "include_prereleases": false,
       "name": "TuneBoss",
-      "repo": "pacificsky/tuneboss"
+      "repo": "pacificsky/tuneboss",
+      "topic_id": 11743
     },
     {
+      "activated_at": "2026-12-08T11:26:54.774924+00:00",
       "app_reference": "wootty",
+      "category_id": 1887,
+      "discussion_topic_id": 11747,
       "groups": [
         "releases-wootty"
       ],
       "include_prereleases": false,
       "name": "WooTTY",
-      "repo": "icoretech/wootty"
+      "repo": "icoretech/wootty",
+      "topic_id": 11746
     },
     {
+      "activated_at": "2026-12-08T11:27:02.479432+00:00",
       "app_reference": "yarnl",
+      "category_id": 1888,
+      "discussion_topic_id": 11750,
       "groups": [
         "releases-yarnl"
       ],
       "include_prereleases": false,
       "name": "Yarnl",
-      "repo": "titandrive/yarnl"
+      "repo": "titandrive/yarnl",
+      "topic_id": 11749
     },
     {
+      "activated_at": "2026-12-08T11:27:08.950334+00:00",
       "app_reference": "bindery",
+      "category_id": 1889,
+      "discussion_topic_id": 11753,
       "groups": [
         "releases-bindery"
       ],
       "include_prereleases": false,
       "name": "Bindery",
-      "repo": "jarynclouatre/bindery"
+      "repo": "jarynclouatre/bindery",
+      "topic_id": 11752
     },
     {
+      "activated_at": "2026-12-08T11:27:16.187729+00:00",
       "app_reference": "crikket",
+      "category_id": 1890,
+      "discussion_topic_id": 11756,
       "groups": [
         "releases-crikket"
       ],
       "include_prereleases": false,
       "name": "Crikket",
-      "repo": "redpangilinan/crikket"
+      "repo": "redpangilinan/crikket",
+      "topic_id": 11755
     },
     {
+      "activated_at": "2026-12-08T11:27:56.455262+00:00",
       "app_reference": "dashcord",
+      "category_id": 1891,
+      "discussion_topic_id": 11759,
       "groups": [
         "releases-dashcord"
       ],
       "include_prereleases": false,
       "name": "DashCord",
-      "repo": "nextgearslab/dashcord"
+      "repo": "nextgearslab/dashcord",
+      "topic_id": 11758
     },
     {
+      "activated_at": "2026-12-08T11:28:04.529799+00:00",
       "app_reference": "daylog",
+      "category_id": 1892,
+      "discussion_topic_id": 11762,
       "groups": [
         "releases-daylog"
       ],
       "include_prereleases": false,
       "name": "daylog",
-      "repo": "artifacts-oss/daylog"
+      "repo": "artifacts-oss/daylog",
+      "topic_id": 11761
     },
     {
+      "activated_at": "2026-12-08T11:28:10.709741+00:00",
       "app_reference": "dropmind",
+      "category_id": 1893,
+      "discussion_topic_id": 11765,
       "groups": [
         "releases-dropmind"
       ],
       "include_prereleases": false,
       "name": "DropMind",
-      "repo": "oldany/dropmind"
+      "repo": "oldany/dropmind",
+      "topic_id": 11764
     },
     {
+      "activated_at": "2026-12-08T11:28:16.894811+00:00",
       "app_reference": "file-hunter",
+      "category_id": 1894,
+      "discussion_topic_id": 11768,
       "groups": [
         "releases-file-hunter"
       ],
       "include_prereleases": false,
       "name": "File Hunter",
-      "repo": "zen-logic/file-hunter"
+      "repo": "zen-logic/file-hunter",
+      "topic_id": 11767
     },
     {
+      "activated_at": "2026-12-08T11:28:58.259190+00:00",
       "app_reference": "garage-admin-console",
+      "category_id": 1895,
+      "discussion_topic_id": 11771,
       "groups": [
         "releases-garage-admin-console"
       ],
       "include_prereleases": false,
       "name": "Garage Admin Console",
-      "repo": "eyebrowkang/garage-admin-console"
+      "repo": "eyebrowkang/garage-admin-console",
+      "topic_id": 11770
     },
     {
+      "activated_at": "2026-12-08T11:29:04.548452+00:00",
       "app_reference": "dropsync",
+      "category_id": 1896,
+      "discussion_topic_id": 11774,
       "groups": [
         "releases-dropsync"
       ],
       "include_prereleases": false,
       "name": "DropSync",
-      "repo": "ivucicev/dropsync"
+      "repo": "ivucicev/dropsync",
+      "topic_id": 11773
     },
     {
+      "activated_at": "2026-12-08T11:29:10.483459+00:00",
       "app_reference": "easypodcast",
+      "category_id": 1897,
+      "discussion_topic_id": 11777,
       "groups": [
         "releases-easypodcast"
       ],
       "include_prereleases": false,
       "name": "EasyPodcast",
-      "repo": "educollado/easypodcast"
+      "repo": "educollado/easypodcast",
+      "topic_id": 11776
     },
     {
+      "activated_at": "2026-12-08T11:29:17.905678+00:00",
       "app_reference": "f1-replay-timing",
+      "category_id": 1898,
+      "discussion_topic_id": 11780,
       "groups": [
         "releases-f1-replay-timing"
       ],
       "include_prereleases": false,
       "name": "F1 Replay Timing",
-      "repo": "adn8naiagent/f1replaytiming"
+      "repo": "adn8naiagent/f1replaytiming",
+      "topic_id": 11779
     },
     {
+      "activated_at": "2026-12-08T11:29:59.240053+00:00",
       "app_reference": "fetcharr",
+      "category_id": 1899,
+      "discussion_topic_id": 11783,
       "groups": [
         "releases-fetcharr"
       ],
       "include_prereleases": false,
       "name": "Fetcharr",
-      "repo": "egg82/fetcharr"
+      "repo": "egg82/fetcharr",
+      "topic_id": 11782
     },
     {
       "app_reference": "oksskolten",
