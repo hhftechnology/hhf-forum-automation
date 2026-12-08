@@ -684,7 +684,17 @@ def _has_checkpoint(entry, state):
     return k in state.get("tracking", {}) or k in state["last"]
 
 
-def _initialize_pending(entries, state, *, deadline, limit, save_state, save_progress):
+def _has_release_group(entry, get_group, deadline):
+    for name in entry.get("groups") or [_group(entry)]:
+        if time.monotonic() >= deadline:
+            raise DeadlineReached(0, "GET", f"/groups/{name}.json", "activation budget exhausted")
+        # A group can have been joinable earlier even if it is private now.
+        if get_group(name) is not None:
+            return True
+    return False
+
+
+def _initialize_pending(entries, state, *, deadline, limit, get_group, save_state, save_progress):
     """Save new baselines for the next run, or recover an already-exposed legacy track."""
     # Stable key order keeps rotation fair even if the config is reordered or the cursor's track is removed.
     ordered = sorted(entries, key=key)
@@ -701,21 +711,35 @@ def _initialize_pending(entries, state, *, deadline, limit, save_state, save_pro
                 break
             if _parked({"retry_after": entry.get("activation_retry_after")}):
                 continue
+            if not exposed and entry.get("activation_error") == "activation_history_ambiguous":
+                continue  # A deleted group does not make its history safe to baseline.
             cutoff = moment(entry.get("activated_at"))
             forge = releases.forge(entry["repo"])[0]
-            if exposed and (not has_topic or forge != "gitlab" or cutoff is None):
+            needs_review = exposed and (not has_topic or forge != "gitlab" or cutoff is None)
+            if not needs_review:
+                attempts += 1
+                try:
+                    needs_review = not exposed and _has_release_group(entry, get_group, deadline)
+                except DiscourseError as exc:
+                    if exc.status in {401, 403}:
+                        raise
+                    # Unknown is not absence. Use the normal retry path without fetching a baseline.
+                    print(f"warning: group lookup deferred for {key(entry)} (HTTP {exc.status})", file=sys.stderr)
+                else:
+                    if not needs_review and time.monotonic() < deadline:
+                        seed_baselines([entry], state, cutoff=cutoff if exposed else None,
+                                       fetch=lambda repo, per_page: releases.latest(
+                                           repo, per_page=per_page, deadline=deadline,
+                                           **({"evidence": True} if exposed else {})))
+                state["activation_cursor"] = key(entry)
+                save_state()
+            if needs_review:
                 # No reliable way to tell old tags from releases published after exposure.
                 if entry.get("activation_error") != "activation_history_ambiguous":
                     entry["activation_error"] = "activation_history_ambiguous"
                     save_progress()
                     print(f"warning: activation history requires review for {key(entry)}", file=sys.stderr)
                 continue
-            attempts += 1
-            seed_baselines([entry], state, cutoff=cutoff if exposed else None,
-                           fetch=lambda repo, per_page: releases.latest(
-                               repo, per_page=per_page, deadline=deadline, **({"evidence": True} if exposed else {})))
-            state["activation_cursor"] = key(entry)
-            save_state()  # Preserve rotation even when the snapshot failed or used the remaining budget.
             if not _has_checkpoint(entry, state):
                 entry["activation_retry_after"] = (datetime.now(timezone.utc) + ACTIVATION_RETRY).isoformat()
                 save_progress()
@@ -1163,8 +1187,16 @@ def main(argv: list[str] | None = None) -> int:
     poll_until = job_until - ACTIVATION_SHARE if due_baseline else job_until
 
     def initialize_pending():
-        _initialize_pending(pending, state, deadline=min(job_until, time.monotonic() + ACTIVATION_SHARE),
-                            limit=args.provision_limit, save_state=save_state, save_progress=progress)
+        if not pending:
+            return
+        deadline = min(job_until, time.monotonic() + ACTIVATION_SHARE)
+        previous_deadline = client.deadline
+        client.deadline = deadline
+        try:
+            _initialize_pending(pending, state, deadline=deadline, limit=args.provision_limit,
+                                get_group=client.get_group, save_state=save_state, save_progress=progress)
+        finally:
+            client.deadline = previous_deadline
 
     if not polls:
         initialize_pending()
