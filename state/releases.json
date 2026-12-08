@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 9,
-    "page_id": "9f2ac7697ca96c5a58da2e63e2801221db33c465be4447b802bf668ffcbca7b0"
+    "next_page": 12,
+    "page_id": "a6815c7b89702e6bcdb3bcf2dcd7f91200844e782ee34b8d172a2850a718c69b"
   },
   "last": {
     "0pandadev/ziit": "v1.3.4",
@@ -38,7 +38,7 @@
     "adnanh/webhook": "2.8.3",
     "advplyr/audiobookshelf": "v2.38.0",
     "afairgiant/medikeep": "v0.75.0",
-    "afaneca/myfin": "10.7.1",
+    "afaneca/myfin": "10.10.0",
     "agersant/polaris": "0.16.1",
     "agregarr/agregarr": "v2.4.2",
     "ahmadfarhan1981/linkstash": "v1.1.2",
@@ -56,7 +56,7 @@
     "alexjustesen/speedtest-tracker": "v1.15.3",
     "alexrosbach/lanlens": "v1.7.0",
     "alexrosbach/replibook": "v1.1.0",
-    "alexta69/metube": "2026.12.07",
+    "alexta69/metube": "2026.12.08",
     "alextselegidis/easyappointments": "1.6.1",
     "algolia/sup3rs3cretmes5age": "v0.5.1",
     "aliasvault/aliasvault": "0.32.0",
@@ -161,7 +161,7 @@
     "bradgroux/veritas-kanban": "v6.3.0",
     "brandawg93/peanut": "v6.2.0",
     "bretzel-app/crumbs": "v0.38.0",
-    "brufdev/many-notes": "v0.18.1",
+    "brufdev/many-notes": "v0.19.0",
     "bscott/subtrackr": "v0.7.2",
     "bubka/2fauth": "v9.1.0",
     "budgetbee/budgetbee": "v0.17",
@@ -440,7 +440,7 @@
     "fosrl/pangolin-node": "1.7.0",
     "fosrl/windows-linux#linux-": "linux-0.4.0",
     "fosrl/windows-linux#windows-": "windows-0.19.0",
-    "foxxmd/multi-scrobbler": "0.21.5",
+    "foxxmd/multi-scrobbler": "0.21.6",
     "frain-dev/convoy": "v26.10.0",
     "framagit.org/hubzilla/core": "12.0",
     "framagit.org/kaihuri/mobilizon": "5.3.0",
@@ -730,7 +730,7 @@
     "lecoqq/qbit-ops": "v0.7.1",
     "leedrss/leed": "v1.16.0",
     "leepeuker/movary": "0.84.1",
-    "lemmynet/lemmy": "0.19.21",
+    "lemmynet/lemmy": "0.19.22",
     "lennart-k/rustical": "v0.20.1",
     "leogaudin/opencaptions": "v1.6.0",
     "leomoon-studios/wiki-go": "v1.9.7",
@@ -738,9 +738,9 @@
     "leproide/saynomore": "v6.1.1",
     "lessify/localess": "v4.1.0",
     "letsrevel/revel-backend": "v3.9.0",
-    "libredb/libredb-studio": "1.3.0",
-    "librephotos/librephotos": "1.7.0",
-    "librespeed/speedtest": "v6.3.1",
+    "libredb/libredb-studio": "libredb-studio-0.1.121",
+    "librephotos/librephotos": "1.8.0",
+    "librespeed/speedtest": "v6.3.2",
     "libretranslate/libretranslate": "v1.10.0",
     "librum-reader/librum": "v.0.12.2",
     "lidarr/lidarr": "v3.1.6.5079",
@@ -751,7 +751,7 @@
     "linkstackorg/linkstack": "v4.8.8",
     "linkwarden/linkwarden": "v2.17.0",
     "linuxserver/docker-swag": "5.10.0-ls505",
-    "linuxserver/docker-webtop": "f54a8399-ls333",
+    "linuxserver/docker-webtop": "bf936358-ls334",
     "linuxserver/heimdall": "v2.8.5",
     "liquidguru/docker-updater": "v2.2.0",
     "lissy93/dashy": "4.10.0",
@@ -771,10 +771,10 @@
     "lodestone-team/lodestone": "v0.5.1",
     "log-forge/logforge": "V3.0.1",
     "logarex/avocook": "v6.0.0",
-    "logdyhq/logdy-core": "v0.17.1",
+    "logdyhq/logdy-core": "v0.19.1",
     "logiclabs-ou/openarchiver": "v0.7.0",
     "logseq/logseq": "2.0.4",
-    "logto-io/logto": "v1.46.0",
+    "logto-io/logto": "v1.47.0",
     "loolzzz/docking-station": "v0.6.1",
     "lopiv2/invenicum": "v1.2.0",
     "louislam/dockge": "1.5.0",
@@ -792,7 +792,7 @@
     "m00grin/ph-intercept": "v1.7.1",
     "m1k1o/neko": "v3.2.0",
     "m3ue/m3u-editor": "v0.14.9",
-    "maathimself/mailflow": "v4.5.2",
+    "maathimself/mailflow": "v4.5.3",
     "macarooni-man/auto-mcs": "v2.4.1",
     "madeofpendletonwool/pinepods": "0.9.2",
     "maelgangloff/domain-watchdog": "v1.4.7",
@@ -816,7 +816,7 @@
     "marmelab/atomic-crm": "v2.0.0",
     "marvinvr/docktail": "1.9.0",
     "mastodon/mastodon": "v4.4.30",
-    "materialious/materialious": "1.19.8",
+    "materialious/materialious": "1.19.10",
     "mateusz-bak/openreads": "v2.13.0",
     "mathesar-foundation/mathesar": "0.12.0",
     "matomo-org/matomo": "6.0.0",
@@ -841,13 +841,13 @@
     "medusajs/medusa": "v2.23.2",
     "meeb/tubesync": "v0.19.3",
     "meerkatcrm/meerkat-crm": "v1.8.0",
-    "meilisearch/meilisearch": "v1.59.0",
+    "meilisearch/meilisearch": "v1.60.0",
     "melosso/portway": "v0.14.0",
     "meme-search/meme-search": "v2.3.2",
     "memtly/memtly.community": "1.0.7.7",
     "mertjsx/folderhost": "v26.11.0",
     "meta/docusaurus": "v3.10.2",
-    "metabase/metabase": "v0.64.10",
+    "metabase/metabase": "v0.65.9",
     "mfat/ports-info": "v1.0",
     "miantiao-me/broadcastchannel": "v0.3.0",
     "miantiao-me/sink": "v0.3.5",
@@ -897,8 +897,8 @@
     "neodb-social/neodb": "0.22.0",
     "nesaku/biblioreads": "v4.7.0",
     "netalertx/netalertx": "v26.11.1",
-    "netbirdio/netbird": "v0.84.1",
-    "netbox-community/netbox": "v4.7.6",
+    "netbirdio/netbird": "v0.85.0",
+    "netbox-community/netbox": "v4.7.7",
     "netdata/netdata": "v2.13.0",
     "nextcloud/deck": "v1.19.3",
     "nextcloud/forms": "v5.4.5",
@@ -1017,7 +1017,7 @@
     "pelski/ytzero": "2026.09.9",
     "penpot/penpot": "2.19.5",
     "pentacent/keila": "0.40.2",
-    "perber/leafwiki": "v0.15.1",
+    "perber/leafwiki": "v0.15.2",
     "perminder-klair/subwave": "v1.35.0",
     "perses/perses": "v0.55.1",
     "perstarkse/minne": "v1.0.5",
@@ -1301,7 +1301,7 @@
     "theonedev/onedev": "v17.2.9",
     "thepersonalaicompany/amurex": "v1.0.27",
     "thespaghettidetective/obico-server": "2026.12.5",
-    "thewicklowwolf/lidify": "v0.2.11",
+    "thewicklowwolf/lidify": "v0.2.13",
     "thewicklowwolf/radarec": "v0.2.8",
     "thewicklowwolf/sonashow": "v0.2.13",
     "thijstakken/musicservice": "2026.7",
@@ -1393,7 +1393,7 @@
     "woocommerce/woocommerce": "11.3.1",
     "woodpecker-ci/woodpecker": "v3.21.0",
     "worklenz/worklenz": "v3.4.4",
-    "wow-signal-dev/metadata-remote": "v1.3.0",
+    "wow-signal-dev/metadata-remote": "v1.3.1",
     "writefreely/writefreely": "v0.17.3",
     "x0lie/pia-tun": "v1.1.4",
     "xdpirate/calorific": "353eb41",
@@ -1467,7 +1467,7 @@
     }
   },
   "polling": {
-    "next": "kuvasz-uptime/kuvasz",
+    "next": "nextcloud/notes",
     "pending": true
   },
   "tracking": {
@@ -3977,7 +3977,10 @@
         "56692715",
         "55585607",
         "54631193",
-        "54364554"
+        "54364554",
+        "473030148",
+        "473162899",
+        "474205172"
       ]
     },
     "agersant/polaris": {
@@ -4956,7 +4959,8 @@
         "268527143",
         "267702424",
         "266120317",
-        "471654830"
+        "471654830",
+        "474298540"
       ]
     },
     "alextselegidis/easyappointments": {
@@ -13899,7 +13903,8 @@
         "194260665",
         "188721337",
         "188509239",
-        "182489592"
+        "182489592",
+        "474103403"
       ]
     },
     "bscott/subtrackr": {
@@ -44290,7 +44295,8 @@
         "34013993",
         "33941387",
         "463618679",
-        "471408714"
+        "471408714",
+        "472336091"
       ]
     },
     "frain-dev/convoy": {
@@ -74496,7 +74502,8 @@
         "19796873",
         "19667157",
         "19509870",
-        "19352220"
+        "19352220",
+        "473818678"
       ]
     },
     "lennart-k/rustical": {
@@ -75205,7 +75212,8 @@
         "285586754",
         "272947441",
         "272748976",
-        "272593576"
+        "272593576",
+        "473389607"
       ]
     },
     "librephotos/librephotos": {
@@ -75223,7 +75231,8 @@
         "345272570",
         "345267025",
         "342509334",
-        "462223751"
+        "462223751",
+        "474161971"
       ]
     },
     "librespeed/speedtest": {
@@ -75281,7 +75290,8 @@
         "6708807",
         "6700787",
         "6389571",
-        "6225450"
+        "6225450",
+        "472782569"
       ]
     },
     "libretranslate/libretranslate": {
@@ -76867,7 +76877,8 @@
         "464289165",
         "465676245",
         "469922799",
-        "471333192"
+        "471333192",
+        "473231903"
       ]
     },
     "linuxserver/heimdall": {
@@ -77676,7 +77687,10 @@
         "141654686",
         "140432791",
         "139833531",
-        "138586681"
+        "138586681",
+        "474208205",
+        "474265758",
+        "474394327"
       ]
     },
     "logiclabs-ou/openarchiver": {
@@ -77944,7 +77958,8 @@
         "71139963",
         "71119246",
         "71115225",
-        "65310779"
+        "65310779",
+        "471934996"
       ]
     },
     "loolzzz/docking-station": {
@@ -79004,7 +79019,8 @@
         "337252550",
         "336934948",
         "331521448",
-        "464270264"
+        "464270264",
+        "472894937"
       ]
     },
     "macarooni-man/auto-mcs": {
@@ -81414,7 +81430,9 @@
         "466083878",
         "469214628",
         "470124982",
-        "470860351"
+        "470860351",
+        "471753485",
+        "473322894"
       ]
     },
     "mateusz-bak/openreads": {
@@ -84274,7 +84292,8 @@
         "21836696",
         "21796625",
         "21766076",
-        "463126503"
+        "463126503",
+        "472096136"
       ]
     },
     "melosso/portway": {
@@ -85321,7 +85340,10 @@
         "457229201",
         "464848881",
         "464805828",
-        "464811740"
+        "464811740",
+        "473771561",
+        "472179955",
+        "473776903"
       ]
     },
     "mfat/ports-info": {
@@ -90421,7 +90443,8 @@
         "41825895",
         "41807225",
         "460699551",
-        "465225280"
+        "465225280",
+        "472795388"
       ]
     },
     "netbox-community/netbox": {
@@ -90761,7 +90784,8 @@
         "3608715",
         "3593271",
         "3565109",
-        "3529851"
+        "3529851",
+        "474407575"
       ]
     },
     "netdata/netdata": {
@@ -101341,7 +101365,8 @@
         "220124169",
         "218390043",
         "218324677",
-        "464651675"
+        "464651675",
+        "473863421"
       ]
     },
     "perminder-klair/subwave": {
@@ -129611,7 +129636,9 @@
         "147481085",
         "147316300",
         "147220901",
-        "146309299"
+        "146309299",
+        "473396696",
+        "473575687"
       ]
     },
     "thewicklowwolf/radarec": {
@@ -141560,7 +141587,8 @@
         "228179894",
         "226612697",
         "226558741",
-        "470121385"
+        "470121385",
+        "472791025"
       ]
     },
     "writefreely/writefreely": {
