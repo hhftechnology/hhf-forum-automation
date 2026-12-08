@@ -187,6 +187,48 @@ def test_provisioning_and_polling_share_one_job_budget(tmp_path, monkeypatch):
     assert sum(budgets.values()) + 60 <= rf.JOB_BUDGET < 15 * 60
 
 
+@pytest.mark.parametrize("resume", [False, True])
+def test_deferred_provisioning_does_not_starve_existing_releases(tmp_path, monkeypatch, resume):
+    from hhf.discourse import DeadlineReached
+
+    config, state, channels = tmp_path / "releases.yml", tmp_path / "state.json", tmp_path / "channels.json"
+    config.write_text("releases:\n- {repo: o/r, category_id: 1, topic_id: 42}\n- {repo: o/new, app_reference: new-app}\n")
+    initial_state = {"last": {"o/r": "v1"}}
+    if resume:
+        initial_state["polling"] = {"next": "o/r", "pending": True}
+    state.write_text(json.dumps(initial_state))
+    client, clock, provision_deadlines = FakeClient(), [1000.0], []
+    monkeypatch.setattr(rf.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(rf, "DiscourseClient", lambda: client)
+    monkeypatch.setattr(rf.releases, "latest", fetcher([rel("v2"), rel("v1")]))
+    monkeypatch.setattr(rf, "configured", lambda *_: False)
+    monkeypatch.setattr(rf, "repair_groups", lambda *_args, **_kwargs: pytest.fail("deferred provisioning must leave polling room"))
+
+    def provision(entries, worker, *, budget, limit, progress, **kwargs):
+        assert budget == rf.PROVISION_SHARE
+        assert limit == 7
+        entries[1].update(category_id=2, provisioning=True)
+        progress()
+        clock[0] += budget
+        provision_deadlines.append(worker.deadline)
+        raise DeadlineReached(429, "GET", "/categories.json", "fixture")
+
+    monkeypatch.setattr(rf, "bootstrap", provision)
+    args = ["--config", str(config), "--state", str(state), "--channels", str(channels), "--provision-limit", "7"]
+    if resume:
+        args += ["--bootstrap", "--continue-poll"]
+    assert rf.main(args) == 0
+    assert client.deadline == 1000.0 + rf.JOB_BUDGET
+    assert len(client.posts) == 1 and client.posts[0][0] == 42
+    assert provision_deadlines == [1000.0 + rf.PROVISION_SHARE]
+    saved = rf.load_json(state)
+    assert saved["last"] == {"o/r": "v2"} and saved["polling"] == {"pending": False}
+    assert [row["topic_id"] for row in rf.load_json(channels)["releases"]] == [42]
+    completed, partial = rf.load_json(tmp_path / "release_provisioning.json")["releases"]
+    assert completed["topic_id"] == 42 and partial["category_id"] == 2
+    assert partial["provisioning"] is True and "topic_id" not in partial
+
+
 def test_provision_only_run_keeps_the_full_provisioning_budget(tmp_path, monkeypatch):
     config, state, channels = tmp_path / "c.yml", tmp_path / "s.json", tmp_path / "channels.json"
     config.write_text("releases:\n- {repo: o/r, category_id: 1, topic_id: 42}\n")

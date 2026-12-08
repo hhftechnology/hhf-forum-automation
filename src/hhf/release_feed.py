@@ -692,7 +692,7 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
                ) and
                not (e.get("category_id") and e.get("topic_id") and not e.get("provisioning"))][:limit]
     deadline = time.monotonic() + budget
-    # shortcut: deadline is checked between channels; add per-request deadlines if a channel exceeds the workflow budget.
+    # The client also bounds its retry waits; the phase boundary here is between channels.
     if not entries:
         return
     if dry_run:
@@ -716,9 +716,12 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
         for pn in dict.fromkeys(_parent(e) for e in entries)}
     watch: list[tuple[str, int]] = []
     failed = []
+    deferred = False
     for e in entries:
         repo, name, pn = e["repo"], _sub(e), _parent(e)
         if time.monotonic() >= deadline:
+            deferred = True
+            print(f"provisioning deferred at {key(e)}; continuing next run")
             break
         try:
             e["provisioning"] = True
@@ -829,8 +832,8 @@ def bootstrap(entries: list[dict], client, *, dry_run: bool, limit: int = 50, pr
                 progress()
             print(f"error: provisioning {key(e)}: {_describe(exc)}", file=sys.stderr)
     if failed:
-        raise ProvisioningFailed(failed)
-    return None
+        raise ProvisioningFailed(failed, deferred=deferred)
+    return True if deferred else None
 
 
 GROUP_REPAIR_PAGES = 3
@@ -1031,12 +1034,23 @@ def main(argv: list[str] | None = None) -> int:
     activated_before = {key(e) for e in active_entries if e.get("activated_at")}
     provisioning_error = None
     provisioning_deferred = False
+    job_deadline = client.deadline if client is not None else None
+    provision_until = started + PROVISION_SHARE
+    provision_budget = max(0.0, provision_until - time.monotonic()) if polls else 600
+    if polls and client is not None:
+        # A provisioning retry must not spend the time reserved for delivery.
+        client.deadline = min(job_deadline, provision_until)
     try:
-        provisioning_deferred = bootstrap(active_entries, client, dry_run=args.dry_run, limit=args.provision_limit,
-                  progress=None if args.dry_run else progress,
-                  budget=PROVISION_SHARE if polls else 600)
+        if provision_budget or args.dry_run:
+            provisioning_deferred = bootstrap(
+                active_entries, client, dry_run=args.dry_run, limit=args.provision_limit,
+                progress=None if args.dry_run else progress, budget=provision_budget,
+            )
+        else:
+            print("provisioning deferred: provisioning budget exhausted; continuing next run")
+            provisioning_deferred = True
     except DeadlineReached:  # e.g. during category discovery: nothing failed, the next run resumes
-        print("provisioning deferred: forum rate limit at the run deadline; continuing next run")
+        print("provisioning deferred at its deadline; continuing next run")
         provisioning_deferred = True
     except ProvisioningFailed as exc:
         provisioning_error = exc
@@ -1044,6 +1058,8 @@ def main(argv: list[str] | None = None) -> int:
     except RuntimeError as exc:
         provisioning_error = exc
     finally:
+        if client is not None:
+            client.deadline = job_deadline
         if not args.dry_run:
             progress()
     if not args.dry_run:
@@ -1053,18 +1069,13 @@ def main(argv: list[str] | None = None) -> int:
             save_json(args.state, state)
     if isinstance(provisioning_error, DiscourseError) and provisioning_error.status in {401, 403}:
         raise provisioning_error
-    if provisioning_deferred and polls and not args.dry_run:
-        state.setdefault("polling", {})["pending"] = True
-        save_json(args.state, state)
-        if provisioning_error:
-            raise provisioning_error
-        return 0
     if not polls:
         if provisioning_error:
             raise provisioning_error
         return 0
-    if not args.dry_run:
-        # Full runs keep group names and icons right; a failure is logged and retried next run.
+    if not args.dry_run and not provisioning_deferred:
+        # Full runs repair groups when possible, but after a provisioning deferral
+        # the rest of the run goes to delivery rather than optional maintenance.
         try:
             repair_groups(active_entries, client, dry_run=False, deadline=started + REPAIR_UNTIL,
                           pagination=state.setdefault("group_repair", {}))

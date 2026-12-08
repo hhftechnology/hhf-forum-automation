@@ -193,7 +193,7 @@ def test_forbidden_icon_asset_is_parked_as_a_channel_error(monkeypatch):
 
 
 @pytest.mark.parametrize("earlier_failure", [False, True])
-def test_provisioning_deferral_records_poll_pending_and_preserves_earlier_failure(
+def test_provisioning_deferral_continues_polling_and_preserves_earlier_failure(
     tmp_path, monkeypatch, earlier_failure,
 ):
     config, state, channels = (tmp_path / name for name in ("config.yml", "state.json", "channels.json"))
@@ -204,7 +204,7 @@ def test_provisioning_deferral_records_poll_pending_and_preserves_earlier_failur
     first = DiscourseError(500, "GET", "/icon") if earlier_failure else feed.IconUnavailable("icon_http_404")
     client.get_app_icon.side_effect = [first, DeadlineReached(429, "GET", "/icon")]
     monkeypatch.setattr(feed, "DiscourseClient", lambda: client)
-    poll = Mock()
+    poll = Mock(wraps=feed.run)
     monkeypatch.setattr(feed, "run", poll)
     args = ["--config", str(config), "--state", str(state), "--channels", str(channels)]
     if earlier_failure:
@@ -212,9 +212,10 @@ def test_provisioning_deferral_records_poll_pending_and_preserves_earlier_failur
             feed.main(args)
     else:
         assert feed.main(args) == 0
-    assert feed.load_json(state)["polling"]["pending"] is True
+    assert feed.load_json(state)["polling"] == {"pending": False}
     assert feed.load_json(tmp_path / "release_provisioning.json")["releases"][1]["provisioning"]
-    poll.assert_not_called()
+    poll.assert_called_once()
+    assert poll.call_args.args[0] == []  # neither partial channel is ready for release posts
 
 
 @pytest.mark.parametrize("throttled", [False, True])
