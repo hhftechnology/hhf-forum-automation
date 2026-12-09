@@ -24048,223 +24048,316 @@
       "topic_id": 12090
     },
     {
+      "activated_at": "2026-12-09T06:57:46.050270+00:00",
       "app_reference": "airstation",
       "category_id": 1971,
+      "discussion_topic_id": 12129,
       "groups": [
         "releases-airstation"
       ],
       "include_prereleases": false,
       "name": "Airstation",
-      "provisioning": true,
       "repo": "cheatsnake/airstation",
       "topic_id": 12093
     },
     {
+      "activated_at": "2026-12-09T06:57:53.180820+00:00",
       "app_reference": "bitvoker",
+      "category_id": 1972,
+      "discussion_topic_id": 12132,
       "groups": [
         "releases-bitvoker"
       ],
       "include_prereleases": false,
       "name": "bitvoker",
-      "repo": "rmfatemi/bitvoker"
+      "repo": "rmfatemi/bitvoker",
+      "topic_id": 12131
     },
     {
+      "activated_at": "2026-12-09T06:57:59.286166+00:00",
       "app_reference": "cloudflare-tailscale-monitor",
+      "category_id": 1973,
+      "discussion_topic_id": 12135,
       "groups": [
         "releases-cloudflare-tailscale-m-c7de"
       ],
       "include_prereleases": false,
       "name": "Cloudflare Tailscale Monitor",
-      "repo": "ashishjullia/cloudflare-worker-tailscale-monitor"
+      "repo": "ashishjullia/cloudflare-worker-tailscale-monitor",
+      "topic_id": 12134
     },
     {
+      "activated_at": "2026-12-09T06:58:05.445281+00:00",
       "app_reference": "kath",
+      "category_id": 1974,
+      "discussion_topic_id": 12138,
       "groups": [
         "releases-kath"
       ],
       "include_prereleases": false,
       "name": "Kath",
-      "repo": "sinandredemption/kath"
+      "repo": "sinandredemption/kath",
+      "topic_id": 12137
     },
     {
+      "activated_at": "2026-12-09T06:58:47.430005+00:00",
       "app_reference": "letterspace",
+      "category_id": 1975,
+      "discussion_topic_id": 12141,
       "groups": [
         "releases-letterspace"
       ],
       "include_prereleases": false,
       "name": "LetterSpace",
-      "repo": "dcodesdev/letterspace"
+      "repo": "dcodesdev/letterspace",
+      "topic_id": 12140
     },
     {
+      "activated_at": "2026-12-09T06:58:53.359376+00:00",
       "app_reference": "maestro",
+      "category_id": 1976,
+      "discussion_topic_id": 12144,
       "groups": [
         "releases-maestro"
       ],
       "include_prereleases": false,
       "name": "Maestro",
-      "repo": "murtaza-nasir/maestro"
+      "repo": "murtaza-nasir/maestro",
+      "topic_id": 12143
     },
     {
+      "activated_at": "2026-12-09T06:59:00.452732+00:00",
       "app_reference": "peersuite",
+      "category_id": 1977,
+      "discussion_topic_id": 12147,
       "groups": [
         "releases-peersuite"
       ],
       "include_prereleases": false,
       "name": "Peersuite",
-      "repo": "openconstruct/peersuite"
+      "repo": "openconstruct/peersuite",
+      "topic_id": 12146
     },
     {
+      "activated_at": "2026-12-09T06:59:06.225577+00:00",
       "app_reference": "plainbudget",
+      "category_id": 1978,
+      "discussion_topic_id": 12150,
       "groups": [
         "releases-plainbudget"
       ],
       "include_prereleases": false,
       "name": "PlainBudget",
-      "repo": "galvez/plainbudget"
+      "repo": "galvez/plainbudget",
+      "topic_id": 12149
     },
     {
+      "activated_at": "2026-12-09T06:59:47.669796+00:00",
       "app_reference": "portnot",
+      "category_id": 1979,
+      "discussion_topic_id": 12153,
       "groups": [
         "releases-portnot"
       ],
       "include_prereleases": false,
       "name": "PortNot",
-      "repo": "crocofied/portnote"
+      "repo": "crocofied/portnote",
+      "topic_id": 12152
     },
     {
+      "activated_at": "2026-12-09T06:59:53.735085+00:00",
       "app_reference": "rektube",
+      "category_id": 1980,
+      "discussion_topic_id": 12156,
       "groups": [
         "releases-rektube"
       ],
       "include_prereleases": false,
       "name": "Rektube",
-      "repo": "andomeder/rektube"
+      "repo": "andomeder/rektube",
+      "topic_id": 12155
     },
     {
+      "activated_at": "2026-12-09T07:00:00.831835+00:00",
       "app_reference": "rss-to-telegram-bot",
+      "category_id": 1981,
+      "discussion_topic_id": 12159,
       "groups": [
         "releases-rss-to-telegram-bot"
       ],
       "include_prereleases": false,
       "name": "RSS to Telegram Bot",
-      "repo": "daquino94/rss-telegram"
+      "repo": "daquino94/rss-telegram",
+      "topic_id": 12158
     },
     {
+      "activated_at": "2026-12-09T07:00:06.888443+00:00",
       "app_reference": "summit",
+      "category_id": 1982,
+      "discussion_topic_id": 12162,
       "groups": [
         "releases-summit"
       ],
       "include_prereleases": false,
       "name": "Summit",
-      "repo": "kugie-app/summit"
+      "repo": "kugie-app/summit",
+      "topic_id": 12161
     },
     {
+      "activated_at": "2026-12-09T07:00:47.691601+00:00",
       "app_reference": "webpass",
+      "category_id": 1983,
+      "discussion_topic_id": 12165,
       "groups": [
         "releases-webpass"
       ],
       "include_prereleases": false,
       "name": "WebPass",
-      "repo": "rrbarrero/pass-web"
+      "repo": "rrbarrero/pass-web",
+      "topic_id": 12164
     },
     {
+      "activated_at": "2026-12-09T07:00:55.210862+00:00",
       "app_reference": "sherlog-canvas",
+      "category_id": 1984,
+      "discussion_topic_id": 12168,
       "groups": [
         "releases-sherlog-canvas"
       ],
       "include_prereleases": false,
       "name": "Sherlog Canvas",
-      "repo": "getsherlog/canvas"
+      "repo": "getsherlog/canvas",
+      "topic_id": 12167
     },
     {
+      "activated_at": "2026-12-09T07:01:01.041413+00:00",
       "app_reference": "shinar",
+      "category_id": 1985,
+      "discussion_topic_id": 12171,
       "groups": [
         "releases-shinar"
       ],
       "include_prereleases": false,
       "name": "Shinar",
-      "repo": "chivo-systems/shinar"
+      "repo": "chivo-systems/shinar",
+      "topic_id": 12170
     },
     {
+      "activated_at": "2026-12-09T07:01:06.744427+00:00",
       "app_reference": "torranor",
+      "category_id": 1986,
+      "discussion_topic_id": 12174,
       "groups": [
         "releases-torranor"
       ],
       "include_prereleases": false,
       "name": "Torranor",
-      "repo": "zhoros/torranor"
+      "repo": "zhoros/torranor",
+      "topic_id": 12173
     },
     {
+      "activated_at": "2026-12-09T07:01:48.275985+00:00",
       "app_reference": "arcadia",
+      "category_id": 1987,
+      "discussion_topic_id": 12177,
       "groups": [
         "releases-arcadia"
       ],
       "include_prereleases": false,
       "name": "Arcadia",
-      "repo": "arcadia-solutions/arcadia"
+      "repo": "arcadia-solutions/arcadia",
+      "topic_id": 12176
     },
     {
+      "activated_at": "2026-12-09T07:01:55.634275+00:00",
       "app_reference": "archivedv",
+      "category_id": 1988,
+      "discussion_topic_id": 12180,
       "groups": [
         "releases-archivedv"
       ],
       "include_prereleases": false,
       "name": "ArchivedV",
-      "repo": "jasonyang-ee/archivedv"
+      "repo": "jasonyang-ee/archivedv",
+      "topic_id": 12179
     },
     {
+      "activated_at": "2026-12-09T07:02:01.434983+00:00",
       "app_reference": "asset-lookup",
+      "category_id": 1989,
+      "discussion_topic_id": 12183,
       "groups": [
         "releases-asset-lookup"
       ],
       "include_prereleases": false,
       "name": "Asset Lookup",
-      "repo": "thokzz/asset-lookup"
+      "repo": "thokzz/asset-lookup",
+      "topic_id": 12182
     },
     {
+      "activated_at": "2026-12-09T07:02:08.359053+00:00",
       "app_reference": "audiomuse-ai",
+      "category_id": 1990,
+      "discussion_topic_id": 12186,
       "groups": [
         "releases-audiomuse-ai"
       ],
       "include_prereleases": false,
       "name": "AudioMuse-AI",
-      "repo": "neptunehub/audiomuse-ai"
+      "repo": "neptunehub/audiomuse-ai",
+      "topic_id": 12185
     },
     {
+      "activated_at": "2026-12-09T07:02:50.173846+00:00",
       "app_reference": "budgetboss",
+      "category_id": 1991,
+      "discussion_topic_id": 12189,
       "groups": [
         "releases-budgetboss"
       ],
       "include_prereleases": false,
       "name": "BudgetBoss",
-      "repo": "maranguapo/budgetboss"
+      "repo": "maranguapo/budgetboss",
+      "topic_id": 12188
     },
     {
+      "activated_at": "2026-12-09T07:02:56.023328+00:00",
       "app_reference": "docker-switchboard",
+      "category_id": 1992,
+      "discussion_topic_id": 12192,
       "groups": [
         "releases-docker-switchboard"
       ],
       "include_prereleases": false,
       "name": "Docker Switchboard",
-      "repo": "cfstcyr/docker-switchboard"
+      "repo": "cfstcyr/docker-switchboard",
+      "topic_id": 12191
     },
     {
+      "activated_at": "2026-12-09T07:03:03.163887+00:00",
       "app_reference": "youtube-summarizer",
+      "category_id": 1993,
+      "discussion_topic_id": 12195,
       "groups": [
         "releases-youtube-summarizer"
       ],
       "include_prereleases": false,
       "name": "YouTube Summarizer",
-      "repo": "jaye773/youtube-summarizer"
+      "repo": "jaye773/youtube-summarizer",
+      "topic_id": 12194
     },
     {
+      "activated_at": "2026-12-09T07:03:08.919425+00:00",
       "app_reference": "zendown",
+      "category_id": 1994,
+      "discussion_topic_id": 12198,
       "groups": [
         "releases-zendown"
       ],
       "include_prereleases": false,
       "name": "Zendown",
-      "repo": "rishikanthc/zendown"
+      "repo": "rishikanthc/zendown",
+      "topic_id": 12197
     },
     {
       "app_reference": "ciara",
@@ -24273,6 +24366,7 @@
       ],
       "include_prereleases": false,
       "name": "Ciara",
+      "provisioning": true,
       "repo": "andresribeiro/ciara"
     },
     {
