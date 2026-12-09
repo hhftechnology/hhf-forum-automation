@@ -2567,18 +2567,18 @@ def _is_app_package(name, app):
 
 
 def ecosystems_record_owned(record, app):
-    """The record names the app's repo as THE affected repository:
-    repository_url is the repo, or it is the only entry of
-    affected_repository_urls. The lookup also returns records that
+    """The record names the app's repo as THE affected repository: it
+    is the only entry of affected_repository_urls. repository_url is
+    not evidence: ecosyste.ms sets it from the first repository link
+    among the references, and the lookup also returns records that
     merely reference the repo."""
     mine = _repo_key(ecosystems_repo_url(app)) if app else None
     if not mine:
         return False
-    affected = [_repo_key(u) for u in
+    affected = {_repo_key(u) for u in
                 (record.get("affected_repository_urls") or [])
-                if isinstance(u, str)]
-    return (_repo_key(record.get("repository_url")) == mine
-            or affected == [mine])
+                if isinstance(u, str)}
+    return affected == {mine}
 
 
 def _ecosystems_versions(record, app):

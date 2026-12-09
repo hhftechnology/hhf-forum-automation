@@ -395,7 +395,12 @@ def test_owned_ids_need_the_app_repo_as_the_affected_one():
                affected_repository_urls=["https://github.com/traefik/traefik", "https://github.com/o/x"]),
         record(uuid="CVE-2026-0004", identifiers=["CVE-2026-0004"], withdrawn_at="2026-01-01"),
     ]}
-    assert cve.ecosystems_owned_ids(recs, {"traefik": APP}) == {"traefik": {"CVE-2026-0001", "CVE-2026-0003"}}
+    assert cve.ecosystems_owned_ids(recs, {"traefik": APP}) == {"traefik": {"CVE-2026-0001"}}
+
+
+def test_repository_url_alone_is_not_ownership():
+    rec = record(repository_url="https://github.com/traefik/traefik", affected_repository_urls=[])
+    assert not cve.ecosystems_record_owned(rec, APP)
 
 
 def test_upper_case_stored_ghsa_alias_matches():
