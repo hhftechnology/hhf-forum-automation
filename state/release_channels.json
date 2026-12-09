@@ -19540,6 +19540,16 @@
       "topic_id": 12566
     },
     {
+      "category_id": 2113,
+      "discussion_topic_id": 12736,
+      "groups": [
+        "releases-youtube-watcher"
+      ],
+      "name": "YouTube Watcher",
+      "repo": "thejudge22/youtube-watcher",
+      "topic_id": 12735
+    },
+    {
       "category_id": 2073,
       "discussion_topic_id": 12570,
       "groups": [
@@ -19928,6 +19938,236 @@
       "name": "Nimbus",
       "repo": "turbootzz/nimbus",
       "topic_id": 12705
+    },
+    {
+      "category_id": 2112,
+      "discussion_topic_id": 12709,
+      "groups": [
+        "releases-novaradio"
+      ],
+      "name": "NovaRadio",
+      "repo": "novik133/novaradio",
+      "topic_id": 12708
+    },
+    {
+      "category_id": 2114,
+      "discussion_topic_id": 12739,
+      "groups": [
+        "releases-pepperminto"
+      ],
+      "name": "Pepperminto",
+      "repo": "nulldoubt/pepperminto",
+      "topic_id": 12738
+    },
+    {
+      "category_id": 2115,
+      "discussion_topic_id": 12742,
+      "groups": [
+        "releases-plex-wrapped"
+      ],
+      "name": "Plex Wrapped",
+      "repo": "kirarpit/plexwrap",
+      "topic_id": 12741
+    },
+    {
+      "category_id": 2116,
+      "discussion_topic_id": 12745,
+      "groups": [
+        "releases-agam-space"
+      ],
+      "name": "Agam Space",
+      "repo": "agam-space/agam-space",
+      "topic_id": 12744
+    },
+    {
+      "category_id": 2117,
+      "discussion_topic_id": 12748,
+      "groups": [
+        "releases-atlasnode"
+      ],
+      "name": "AtlasNode",
+      "repo": "aletech-solutions/open-atlas-node",
+      "topic_id": 12747
+    },
+    {
+      "category_id": 2118,
+      "discussion_topic_id": 12751,
+      "groups": [
+        "releases-loopi"
+      ],
+      "name": "Loopi",
+      "repo": "dyan-dev/loopi",
+      "topic_id": 12750
+    },
+    {
+      "category_id": 2119,
+      "discussion_topic_id": 12754,
+      "groups": [
+        "releases-mediora"
+      ],
+      "name": "Mediora",
+      "repo": "ghobs91/mediora",
+      "topic_id": 12753
+    },
+    {
+      "category_id": 2120,
+      "discussion_topic_id": 12757,
+      "groups": [
+        "releases-opnsense-manager"
+      ],
+      "name": "OPNsense Manager",
+      "repo": "etregin/opnsense_manager",
+      "topic_id": 12756
+    },
+    {
+      "category_id": 2121,
+      "discussion_topic_id": 12760,
+      "groups": [
+        "releases-optistack"
+      ],
+      "name": "OptiStack",
+      "repo": "tylermiranda/optistack",
+      "topic_id": 12759
+    },
+    {
+      "category_id": 2122,
+      "discussion_topic_id": 12763,
+      "groups": [
+        "releases-pdfcraft"
+      ],
+      "name": "PDFCraft",
+      "repo": "pdfcrafttool/pdfcraft",
+      "topic_id": 12762
+    },
+    {
+      "category_id": 2123,
+      "discussion_topic_id": 12766,
+      "groups": [
+        "releases-redd-archiver"
+      ],
+      "name": "Redd-Archiver",
+      "repo": "19-84/redd-archiver",
+      "topic_id": 12765
+    },
+    {
+      "category_id": 2124,
+      "discussion_topic_id": 12769,
+      "groups": [
+        "releases-reddit-monitor"
+      ],
+      "name": "Reddit Monitor",
+      "repo": "zarif98/reddit-scraper-with-push-notifications",
+      "topic_id": 12768
+    },
+    {
+      "category_id": 2125,
+      "discussion_topic_id": 12772,
+      "groups": [
+        "releases-retrortc"
+      ],
+      "name": "RetroRTC",
+      "repo": "aligundogdu/retrortc",
+      "topic_id": 12771
+    },
+    {
+      "category_id": 2126,
+      "discussion_topic_id": 12775,
+      "groups": [
+        "releases-rice-score-calculator"
+      ],
+      "name": "RICE Score Calculator",
+      "repo": "aligundogdu/rice-score-calculator",
+      "topic_id": 12774
+    },
+    {
+      "category_id": 2127,
+      "discussion_topic_id": 12778,
+      "groups": [
+        "releases-sendinator"
+      ],
+      "name": "Sendinator",
+      "repo": "cartossin/sendinator",
+      "topic_id": 12777
+    },
+    {
+      "category_id": 2128,
+      "discussion_topic_id": 12781,
+      "groups": [
+        "releases-simpledms"
+      ],
+      "name": "SimpleDMS",
+      "repo": "simpledms/simpledms",
+      "topic_id": 12780
+    },
+    {
+      "category_id": 2129,
+      "discussion_topic_id": 12784,
+      "groups": [
+        "releases-spreadsheet"
+      ],
+      "name": "Spreadsheet",
+      "repo": "supunlakmal/spreadsheet",
+      "topic_id": 12783
+    },
+    {
+      "category_id": 2130,
+      "discussion_topic_id": 12787,
+      "groups": [
+        "releases-umay-gantt-builder"
+      ],
+      "name": "Umay Gantt Builder",
+      "repo": "aligundogdu/umay-gantt-chart-builder",
+      "topic_id": 12786
+    },
+    {
+      "category_id": 2131,
+      "discussion_topic_id": 12790,
+      "groups": [
+        "releases-vaultos"
+      ],
+      "name": "VaultOS",
+      "repo": "mddanish/vaultos",
+      "topic_id": 12789
+    },
+    {
+      "category_id": 2132,
+      "discussion_topic_id": 12793,
+      "groups": [
+        "releases-file-wizard"
+      ],
+      "name": "File Wizard",
+      "repo": "loredcast/filewizard",
+      "topic_id": 12792
+    },
+    {
+      "category_id": 2133,
+      "discussion_topic_id": 12796,
+      "groups": [
+        "releases-home-information"
+      ],
+      "name": "Home Information",
+      "repo": "cassandra/home-information",
+      "topic_id": 12795
+    },
+    {
+      "category_id": 2134,
+      "discussion_topic_id": 12799,
+      "groups": [
+        "releases-homehub"
+      ],
+      "name": "HomeHub",
+      "repo": "surajverma/homehub",
+      "topic_id": 12798
+    },
+    {
+      "category_id": 2135,
+      "discussion_topic_id": 12802,
+      "groups": [
+        "releases-meshmon"
+      ],
+      "name": "Meshmon",
+      "repo": "ripplefcl/meshmon",
+      "topic_id": 12801
     }
   ]
 }

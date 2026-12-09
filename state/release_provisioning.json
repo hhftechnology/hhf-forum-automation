@@ -25374,20 +25374,17 @@
       "topic_id": 12566
     },
     {
+      "activated_at": "2026-12-09T22:27:15.280718+00:00",
       "app_reference": "youtube-watcher",
+      "category_id": 2113,
+      "discussion_topic_id": 12736,
       "groups": [
         "releases-youtube-watcher"
       ],
       "include_prereleases": false,
       "name": "YouTube Watcher",
-      "provisioning": true,
-      "provisioning_error": "icon_http_403",
-      "provisioning_retry": {
-        "failures": 1,
-        "reason": "icon_http_403",
-        "retry_after": "2026-12-09T18:41:06.238612+00:00"
-      },
-      "repo": "thejudge22/youtube-watcher"
+      "repo": "thejudge22/youtube-watcher",
+      "topic_id": 12735
     },
     {
       "activated_at": "2026-12-09T14:41:44.061389+00:00",
@@ -25897,6 +25894,7 @@
       "topic_id": 12705
     },
     {
+      "activated_at": "2026-12-09T22:27:17.273084+00:00",
       "app_reference": "novaradio",
       "category_id": 2112,
       "discussion_topic_id": 12709,
@@ -25905,207 +25903,294 @@
       ],
       "include_prereleases": false,
       "name": "NovaRadio",
-      "provisioning": true,
       "repo": "novik133/novaradio",
       "topic_id": 12708
     },
     {
+      "activated_at": "2026-12-09T22:27:24.034035+00:00",
       "app_reference": "pepperminto",
+      "category_id": 2114,
+      "discussion_topic_id": 12739,
       "groups": [
         "releases-pepperminto"
       ],
       "include_prereleases": false,
       "name": "Pepperminto",
-      "repo": "nulldoubt/pepperminto"
+      "repo": "nulldoubt/pepperminto",
+      "topic_id": 12738
     },
     {
+      "activated_at": "2026-12-09T22:27:31.319967+00:00",
       "app_reference": "plex-wrapped",
+      "category_id": 2115,
+      "discussion_topic_id": 12742,
       "groups": [
         "releases-plex-wrapped"
       ],
       "include_prereleases": false,
       "name": "Plex Wrapped",
-      "repo": "kirarpit/plexwrap"
+      "repo": "kirarpit/plexwrap",
+      "topic_id": 12741
     },
     {
+      "activated_at": "2026-12-09T22:28:10.211347+00:00",
       "app_reference": "agam-space",
+      "category_id": 2116,
+      "discussion_topic_id": 12745,
       "groups": [
         "releases-agam-space"
       ],
       "include_prereleases": false,
       "name": "Agam Space",
-      "repo": "agam-space/agam-space"
+      "repo": "agam-space/agam-space",
+      "topic_id": 12744
     },
     {
+      "activated_at": "2026-12-09T22:28:19.868377+00:00",
       "app_reference": "atlasnode",
+      "category_id": 2117,
+      "discussion_topic_id": 12748,
       "groups": [
         "releases-atlasnode"
       ],
       "include_prereleases": false,
       "name": "AtlasNode",
-      "repo": "aletech-solutions/open-atlas-node"
+      "repo": "aletech-solutions/open-atlas-node",
+      "topic_id": 12747
     },
     {
+      "activated_at": "2026-12-09T22:28:26.584999+00:00",
       "app_reference": "loopi",
+      "category_id": 2118,
+      "discussion_topic_id": 12751,
       "groups": [
         "releases-loopi"
       ],
       "include_prereleases": false,
       "name": "Loopi",
-      "repo": "dyan-dev/loopi"
+      "repo": "dyan-dev/loopi",
+      "topic_id": 12750
     },
     {
+      "activated_at": "2026-12-09T22:28:33.281179+00:00",
       "app_reference": "mediora",
+      "category_id": 2119,
+      "discussion_topic_id": 12754,
       "groups": [
         "releases-mediora"
       ],
       "include_prereleases": false,
       "name": "Mediora",
-      "repo": "ghobs91/mediora"
+      "repo": "ghobs91/mediora",
+      "topic_id": 12753
     },
     {
+      "activated_at": "2026-12-09T22:29:12.351858+00:00",
       "app_reference": "opnsense-manager",
+      "category_id": 2120,
+      "discussion_topic_id": 12757,
       "groups": [
         "releases-opnsense-manager"
       ],
       "include_prereleases": false,
       "name": "OPNsense Manager",
-      "repo": "etregin/opnsense_manager"
+      "repo": "etregin/opnsense_manager",
+      "topic_id": 12756
     },
     {
+      "activated_at": "2026-12-09T22:29:22.191034+00:00",
       "app_reference": "optistack",
+      "category_id": 2121,
+      "discussion_topic_id": 12760,
       "groups": [
         "releases-optistack"
       ],
       "include_prereleases": false,
       "name": "OptiStack",
-      "repo": "tylermiranda/optistack"
+      "repo": "tylermiranda/optistack",
+      "topic_id": 12759
     },
     {
+      "activated_at": "2026-12-09T22:29:30.522763+00:00",
       "app_reference": "pdfcraft",
+      "category_id": 2122,
+      "discussion_topic_id": 12763,
       "groups": [
         "releases-pdfcraft"
       ],
       "include_prereleases": false,
       "name": "PDFCraft",
-      "repo": "pdfcrafttool/pdfcraft"
+      "repo": "pdfcrafttool/pdfcraft",
+      "topic_id": 12762
     },
     {
+      "activated_at": "2026-12-09T22:29:37.497142+00:00",
       "app_reference": "redd-archiver",
+      "category_id": 2123,
+      "discussion_topic_id": 12766,
       "groups": [
         "releases-redd-archiver"
       ],
       "include_prereleases": false,
       "name": "Redd-Archiver",
-      "repo": "19-84/redd-archiver"
+      "repo": "19-84/redd-archiver",
+      "topic_id": 12765
     },
     {
+      "activated_at": "2026-12-09T22:30:13.606405+00:00",
       "app_reference": "reddit-monitor",
+      "category_id": 2124,
+      "discussion_topic_id": 12769,
       "groups": [
         "releases-reddit-monitor"
       ],
       "include_prereleases": false,
       "name": "Reddit Monitor",
-      "repo": "zarif98/reddit-scraper-with-push-notifications"
+      "repo": "zarif98/reddit-scraper-with-push-notifications",
+      "topic_id": 12768
     },
     {
+      "activated_at": "2026-12-09T22:30:22.827032+00:00",
       "app_reference": "retrortc",
+      "category_id": 2125,
+      "discussion_topic_id": 12772,
       "groups": [
         "releases-retrortc"
       ],
       "include_prereleases": false,
       "name": "RetroRTC",
-      "repo": "aligundogdu/retrortc"
+      "repo": "aligundogdu/retrortc",
+      "topic_id": 12771
     },
     {
+      "activated_at": "2026-12-09T22:30:30.668882+00:00",
       "app_reference": "rice-score-calculator",
+      "category_id": 2126,
+      "discussion_topic_id": 12775,
       "groups": [
         "releases-rice-score-calculator"
       ],
       "include_prereleases": false,
       "name": "RICE Score Calculator",
-      "repo": "aligundogdu/rice-score-calculator"
+      "repo": "aligundogdu/rice-score-calculator",
+      "topic_id": 12774
     },
     {
+      "activated_at": "2026-12-09T22:30:38.550018+00:00",
       "app_reference": "sendinator",
+      "category_id": 2127,
+      "discussion_topic_id": 12778,
       "groups": [
         "releases-sendinator"
       ],
       "include_prereleases": false,
       "name": "Sendinator",
-      "repo": "cartossin/sendinator"
+      "repo": "cartossin/sendinator",
+      "topic_id": 12777
     },
     {
+      "activated_at": "2026-12-09T22:31:15.452406+00:00",
       "app_reference": "simpledms",
+      "category_id": 2128,
+      "discussion_topic_id": 12781,
       "groups": [
         "releases-simpledms"
       ],
       "include_prereleases": false,
       "name": "SimpleDMS",
-      "repo": "simpledms/simpledms"
+      "repo": "simpledms/simpledms",
+      "topic_id": 12780
     },
     {
+      "activated_at": "2026-12-09T22:31:23.640798+00:00",
       "app_reference": "spreadsheet",
+      "category_id": 2129,
+      "discussion_topic_id": 12784,
       "groups": [
         "releases-spreadsheet"
       ],
       "include_prereleases": false,
       "name": "Spreadsheet",
-      "repo": "supunlakmal/spreadsheet"
+      "repo": "supunlakmal/spreadsheet",
+      "topic_id": 12783
     },
     {
+      "activated_at": "2026-12-09T22:31:31.641132+00:00",
       "app_reference": "umay-gantt-builder",
+      "category_id": 2130,
+      "discussion_topic_id": 12787,
       "groups": [
         "releases-umay-gantt-builder"
       ],
       "include_prereleases": false,
       "name": "Umay Gantt Builder",
-      "repo": "aligundogdu/umay-gantt-chart-builder"
+      "repo": "aligundogdu/umay-gantt-chart-builder",
+      "topic_id": 12786
     },
     {
+      "activated_at": "2026-12-09T22:31:39.648954+00:00",
       "app_reference": "vaultos",
+      "category_id": 2131,
+      "discussion_topic_id": 12790,
       "groups": [
         "releases-vaultos"
       ],
       "include_prereleases": false,
       "name": "VaultOS",
-      "repo": "mddanish/vaultos"
+      "repo": "mddanish/vaultos",
+      "topic_id": 12789
     },
     {
+      "activated_at": "2026-12-09T22:32:17.223161+00:00",
       "app_reference": "file-wizard",
+      "category_id": 2132,
+      "discussion_topic_id": 12793,
       "groups": [
         "releases-file-wizard"
       ],
       "include_prereleases": false,
       "name": "File Wizard",
-      "repo": "loredcast/filewizard"
+      "repo": "loredcast/filewizard",
+      "topic_id": 12792
     },
     {
+      "activated_at": "2026-12-09T22:32:25.224023+00:00",
       "app_reference": "home-information",
+      "category_id": 2133,
+      "discussion_topic_id": 12796,
       "groups": [
         "releases-home-information"
       ],
       "include_prereleases": false,
       "name": "Home Information",
-      "repo": "cassandra/home-information"
+      "repo": "cassandra/home-information",
+      "topic_id": 12795
     },
     {
+      "activated_at": "2026-12-09T22:32:33.337002+00:00",
       "app_reference": "homehub",
+      "category_id": 2134,
+      "discussion_topic_id": 12799,
       "groups": [
         "releases-homehub"
       ],
       "include_prereleases": false,
       "name": "HomeHub",
-      "repo": "surajverma/homehub"
+      "repo": "surajverma/homehub",
+      "topic_id": 12798
     },
     {
+      "activated_at": "2026-12-09T22:32:41.386275+00:00",
       "app_reference": "meshmon",
+      "category_id": 2135,
+      "discussion_topic_id": 12802,
       "groups": [
         "releases-meshmon"
       ],
       "include_prereleases": false,
       "name": "Meshmon",
-      "repo": "ripplefcl/meshmon"
+      "repo": "ripplefcl/meshmon",
+      "topic_id": 12801
     },
     {
       "app_reference": "qbitconnect",
@@ -26114,6 +26199,7 @@
       ],
       "include_prereleases": false,
       "name": "qBitConnect",
+      "provisioning": true,
       "repo": "rajnishone/qbitconnect"
     },
     {
