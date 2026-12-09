@@ -21,7 +21,7 @@ class Batch:
 
 def test_osv_counts_successes_per_package_and_discards_failed_pagination(monkeypatch):
     responses = deque([
-        Batch([{"vulns": [{"id": "GO-2026-0001"}], "next_page_token": "follow"}, {}]),
+        Batch([{"vulns": [{"id": "GO-2026-0001", "modified": "2026-12-08T01:02:03Z"}], "next_page_token": "follow"}, {}]),
         Batch([]),  # One package was expected on page two.
     ])
     calls = []
@@ -294,3 +294,40 @@ def test_same_window_retry_after_ghsa_progress_does_not_start_a_stall():
                               0, True, None, 0)
     assert retry["stalled_runs"] == 0
     assert retry["last_progress_at"] == cursor["last_progress_at"]
+
+
+@pytest.mark.parametrize("bad_row", [
+    {"modified": "2026-12-08T12:00:00Z"},
+    {"id": "", "modified": "2026-12-08T12:00:00Z"},
+    {"id": 42, "modified": "2026-12-08T12:00:00Z"},
+    {"id": "GO/2026-0001", "modified": "2026-12-08T12:00:00Z"},
+    {"id": "GO-2026-0001"},
+    {"id": "GO-2026-0001", "modified": 20261208},
+    {"id": "GO-2026-0001", "modified": "2026-02-29T12:00:00Z"},
+])
+def test_osv_bad_row_discards_only_its_package_across_pages(monkeypatch, bad_row):
+    discarded = {"id": "GO-2026-0001", "modified": "2026-12-08T03:00:00Z"}
+    kept = {"id": "PYSEC-2026-23", "modified": "2026-12-08T03:00:00.125Z"}
+    responses = deque([
+        Batch([{"vulns": [discarded], "next_page_token": "more"},
+               {"next_page_token": "next-good"}]),
+        Batch([{"vulns": [bad_row]}, {"vulns": [kept]}]),
+    ])
+    monkeypatch.setattr(cve.requests, "post", lambda *_a, **_kw: responses.popleft())
+    coverage = {}
+    results = cve.query_osv([("a/one", "Go", "one"), ("b/two", "PyPI", "two")],
+                            coverage=coverage)
+    assert results == {"b/two": [kept]}
+    assert coverage == {"batches": 2, "failed_batches": 1,
+                        "successful_packages": 1, "failed_packages": 1}
+    requested = []
+
+    def detail(advisory_id):
+        requested.append(advisory_id)
+        return {"id": advisory_id}
+
+    monkeypatch.setattr(cve, "fetch_osv_vuln", detail)
+    start = datetime(2026, 12, 8, tzinfo=timezone.utc)
+    assert cve.enrich_osv(results, start, start, coverage) == {kept["id"]: {"id": kept["id"]}}
+    assert requested == [kept["id"]]
+    assert coverage["detail_attempted"] == 1 and coverage["detail_failed"] == 0

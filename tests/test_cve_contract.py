@@ -233,3 +233,37 @@ def test_invalid_prior_generation_aborts_entire_publisher_before_output(split, m
     with pytest.raises(ValueError, match="archive_generation_mismatch"):
         cve.main()
     assert {path: path.read_bytes() for path in split.rglob("*.json")} == old
+
+
+GENERATION_CASES = json.loads((FIXTURES / "generation-timestamp-cases.json").read_bytes())
+
+
+@pytest.mark.parametrize("stamp", GENERATION_CASES["valid"])
+def test_canonical_split_generation_dates_validate(split, stamp):
+    edit(split / "latest.json", lambda doc: doc.update(generated_at=stamp))
+    for part in (split / "archive").glob("*.json"):
+        edit(part, lambda doc: doc.update(generated_at=stamp))
+    assert contract.validate_v1(split)["generated_at"] == stamp
+    contract.publish_v2(split)
+    assert contract.validate_v2(split / "v2")["generated_at"] == stamp
+
+
+@pytest.mark.parametrize("stamp", GENERATION_CASES["invalid"])
+def test_noncanonical_split_and_v2_generation_dates_are_invalid(split, stamp):
+    contract.publish_v2(split)
+    edit(split / "v2/latest.json", lambda doc: doc.update(generated_at=stamp))
+    with pytest.raises(contract.ContractError, match="invalid_generation"):
+        contract.validate_v2(split / "v2")
+    edit(split / "latest.json", lambda doc: doc.update(generated_at=stamp))
+    for part in (split / "archive").glob("*.json"):
+        edit(part, lambda doc: doc.update(generated_at=stamp))
+    with pytest.raises(contract.ContractError, match="invalid_generation"):
+        contract.validate_v1(split)
+
+
+def test_strict_generation_date_rule_does_not_change_inline_v1(tmp_path):
+    inline = shutil.copytree(FIXTURES / "inline", tmp_path / "inline")
+    (inline / "latest.json").write_text(
+        '{"schema_version": 1, "apps": {}, "generated_at": "legacy"}', encoding="utf8"
+    )
+    assert contract.validate_v1(inline)["generated_at"] == "legacy"

@@ -18,6 +18,7 @@ SECTIONS = ("apps", "removed_apps")
 ADVISORY_ID = re.compile(r"(?:CVE|GO)-[0-9]{4}-[0-9]{4,}|GHSA(?:-[23456789cfghjmpqrvwx]{4}){3}")
 CONFIDENCE = {"cpe", "repo", "ghsa", "product", "text"}
 DIGEST = re.compile(r"[0-9a-f]{64}")
+GENERATION = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z")
 
 
 class ContractError(ValueError):
@@ -64,12 +65,11 @@ def decode(body):
 
 
 def timestamp(value):
-    require(isinstance(value, str) and len(value) <= 40, "invalid_generation")
+    require(isinstance(value, str) and GENERATION.fullmatch(value), "invalid_generation")
     try:
-        stamp = datetime.fromisoformat(value)
+        datetime.fromisoformat(value)
     except ValueError as error:
         raise ContractError("invalid_generation") from error
-    require(stamp.utcoffset() is not None, "invalid_generation")
 
 
 def maps(doc, *, required):

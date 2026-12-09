@@ -1124,6 +1124,28 @@ def fetch_kev():
     return rows
 
 
+OSV_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}")
+OSV_MODIFIED = re.compile(
+    r"[0-9]{4}-[0-9]{2}-[0-9]{2}"
+    r"(?:T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:[.][0-9]{1,9})?(?:Z|[+-][0-9]{2}:[0-9]{2}))?"
+)
+
+
+def osv_modified_day(value):
+    if not isinstance(value, str) or not OSV_MODIFIED.fullmatch(value):
+        return None
+    try:
+        return datetime.fromisoformat(value).date().isoformat()
+    except ValueError:
+        return None
+
+
+def valid_osv_batch_row(row):
+    advisory_id = row.get("id") if isinstance(row, dict) else None
+    return (isinstance(advisory_id, str) and OSV_ID.fullmatch(advisory_id)
+            and osv_modified_day(row.get("modified")) is not None)
+
+
 def query_osv(packages, timeout=120, coverage=None):
     """Collect completed package pages; failed batches cannot erase other packages."""
     coverage = {} if coverage is None else coverage
@@ -1149,16 +1171,21 @@ def query_osv(packages, timeout=120, coverage=None):
         except (requests.RequestException, ValueError):
             coverage["failed_batches"] += 1
             coverage["failed_packages"] += len(chunk)
+            for package, _ in chunk:
+                pages.pop(package, None)
+                tokens.pop(package, None)
             continue
         malformed = False
         for (package, _), result in zip(chunk, results, strict=True):
             advisories = result.get("vulns", []) if isinstance(result, dict) else None
             token = result.get("next_page_token") if isinstance(result, dict) else None
             prior_tokens = tokens.setdefault(package, set())
-            if (not isinstance(advisories, list) or not all(isinstance(row, dict) for row in advisories)
+            if (not isinstance(advisories, list) or not all(valid_osv_batch_row(row) for row in advisories)
                     or (token is not None and (not isinstance(token, str) or len(token) > 4096))
                     or (token and (token in prior_tokens or len(prior_tokens) >= 20))):
                 coverage["failed_packages"] += 1
+                pages.pop(package, None)
+                tokens.pop(package, None)
                 malformed = True
                 continue
             pages.setdefault(package, []).extend(advisories)
@@ -1168,6 +1195,7 @@ def query_osv(packages, timeout=120, coverage=None):
             else:
                 coverage["successful_packages"] += 1
                 out.setdefault(package[0], []).extend(pages.pop(package))
+                tokens.pop(package, None)
         if malformed:
             coverage["failed_batches"] += 1
     return out
@@ -2377,16 +2405,19 @@ def enrich_osv(results, win_start, win_end, coverage=None):
     coverage = {} if coverage is None else coverage
     coverage.update(detail_attempted=0, detail_failed=0)
     details, attempted = {}, set()
+    start_day = win_start.date().isoformat()
     for recs in results.values():
         for rec in recs:
-            vid = rec.get("id")
-            mod = (rec.get("modified") or "")[:10]
-            if not vid or vid in attempted or mod < win_start.date().isoformat():
+            if not valid_osv_batch_row(rec):
+                continue
+            vid = rec["id"]
+            if vid in attempted or osv_modified_day(rec["modified"]) < start_day:
                 continue
             attempted.add(vid)
             coverage["detail_attempted"] += 1
             full = fetch_osv_vuln(vid)
-            if isinstance(full, dict) and full.get("id") == vid:
+            if (isinstance(full, dict) and full.get("id") == vid
+                    and ("modified" not in full or osv_modified_day(full["modified"]) is not None)):
                 details[vid] = full
             else:
                 coverage["detail_failed"] += 1
