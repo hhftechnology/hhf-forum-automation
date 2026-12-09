@@ -2638,13 +2638,22 @@ def ecosystems_to_advisory(record, app, run_date, kev_by_id):
         published=published, first_seen=run_date, references=refs)
 
 
+def norm_ids(values):
+    """Ids in the feed's form, so stored upper-case GHSA aliases
+    (ghsa_aliases_from_refs) match ecosyste.ms ids. Unknown forms are
+    kept as they are."""
+    out = set()
+    for v in values:
+        if isinstance(v, str):
+            out.add(feed_id(v) or v)
+    return out
+
+
 def known_ids(entry):
     """Ids and aliases of every advisory an app entry holds."""
     ids = set()
     for adv in (entry or {}).get("open", []) + (entry or {}).get("archived", []):
-        ids.add(adv.get("id"))
-        ids.update(adv.get("aliases") or [])
-    ids.discard(None)
+        ids |= norm_ids([adv.get("id")] + list(adv.get("aliases") or []))
     return ids
 
 
@@ -2704,8 +2713,7 @@ def add_ecosystems_advisories(records_by_key, by_key_app, state, incoming,
         seen |= known_ids(state.get("removed_apps", {}).get(key))
         for (cid, ikey), adv in incoming.items():
             if ikey == key:
-                seen.add(cid)
-                seen.update(adv.get("aliases") or [])
+                seen |= norm_ids([cid] + list(adv.get("aliases") or []))
         for rec in records:
             ids = ecosystems_ids(rec)
             if not ids or ids & seen or ids & withdrawn_ids:
@@ -2721,22 +2729,56 @@ def add_ecosystems_advisories(records_by_key, by_key_app, state, incoming,
     return added
 
 
-def confirm_with_ecosystems(state, listed, run_date):
+def _repo_key(url):
+    return url.strip().rstrip("/").lower() if isinstance(url, str) else None
+
+
+def ecosystems_owned_ids(records_by_key, by_key_app):
+    """Per app, the ids of records that name the app's repo as THE
+    affected repository: repository_url is the repo, or it is the only
+    entry of affected_repository_urls. The lookup also matches records
+    that merely reference the repo (an uptime-kuma CVE lists dockge),
+    so only these may promote a text hit to the public tier."""
+    owned = {}
+    for key, records in records_by_key.items():
+        app = by_key_app.get(key)
+        mine = _repo_key(ecosystems_repo_url(app)) if app else None
+        if not mine:
+            continue
+        ids = set()
+        for rec in records:
+            if rec.get("withdrawn_at"):
+                continue
+            affected = [_repo_key(u) for u in
+                        (rec.get("affected_repository_urls") or [])
+                        if isinstance(u, str)]
+            if (_repo_key(rec.get("repository_url")) == mine
+                    or affected == [mine]):
+                ids |= ecosystems_ids(rec)
+        owned[key] = ids
+    return owned
+
+
+def confirm_with_ecosystems(state, listed, run_date, owned=None):
     """Mark each open advisory of a looked-up app as listed or not by
     ecosyste.ms. A listed text-tier hit from another source becomes
-    repo tier: ecosyste.ms ties it to the app's own repository. Apps
-    whose lookup failed are left exactly as they were. Returns the
-    advisories whose confidence changed."""
+    repo tier only when ecosyste.ms names the app's own repository as
+    the affected one (owned); a reference-only listing stays text for
+    staff. Apps whose lookup failed are left exactly as they were.
+    Returns the advisories whose confidence changed."""
     upgraded = []
+    owned = owned or {}
     for key, ids in listed.items():
         entry = state["apps"].get(key)
         if not entry:
             continue
+        mine_owned = owned.get(key, set())
         for adv in entry.get("open", []):
-            mine = {adv.get("id")} | set(adv.get("aliases") or [])
+            mine = norm_ids([adv.get("id")] + list(adv.get("aliases") or []))
             hit = bool(mine & ids)
             adv["ecosystems"] = "listed" if hit else "unlisted"
-            if (hit and adv.get("confidence") == "text"
+            if (hit and mine & mine_owned
+                    and adv.get("confidence") == "text"
                     and adv.get("source") != ECOSYSTEMS_SOURCE):
                 adv["confidence"] = "repo"
                 adv["confirmed_by"] = ECOSYSTEMS_CONFIRMED_BY
@@ -2757,8 +2799,14 @@ def ecosystems_only(entry):
     ecosyste.ms (staff review). Those apps do not spend the GitHub
     token's latest-release budget."""
     open_ = (entry or {}).get("open", [])
-    return bool(open_) and all(
-        a.get("source") == ECOSYSTEMS_SOURCE for a in open_)
+    return bool(open_) and all(staff_only_ecosystems(a) for a in open_)
+
+
+def staff_only_ecosystems(adv):
+    """An advisory only ecosyste.ms reported and nothing has promoted
+    since (a later GHSA record raises confidence but keeps source)."""
+    return (adv.get("source") == ECOSYSTEMS_SOURCE
+            and adv.get("confidence") == "text")
 
 
 def fetch_ecosystems_latest(app, timeout=30):
@@ -3346,10 +3394,12 @@ def main() -> int:
     # the scan reserves latest-release lookups for the apps it adds, and
     # a GHSA record for the same advisory becomes the base (take_ghsa).
     eco_listed, eco_errors, eco_added, eco_repos = {}, {}, 0, 0
+    eco_owned = {}
     eco_ran = not args.no_ecosystems and not args.from_file
     if eco_ran:
         eco_listed, eco_errors, eco_records, eco_repos = scan_ecosystems(
             apps, run_date)
+        eco_owned = ecosystems_owned_ids(eco_records, by_key_app)
         eco_added = add_ecosystems_advisories(
             eco_records, by_key_app, state, incoming, ignore,
             withdrawn_ids, run_date, kev_by_id)
@@ -3402,10 +3452,11 @@ def main() -> int:
             run_date, start_index, withdrawn_ids,
             lookup_keys=(
                 {k for k, e in state["apps"].items()
-                 if (e.get("open") and not ecosystems_only(e))
+                 if (e.get("open")
+                     and not (eco_ran and ecosystems_only(e)))
                  or has_historical(e)}
                 | {key for (_, key), adv in incoming.items()
-                   if adv.get("source") != ECOSYSTEMS_SOURCE}))
+                   if not (eco_ran and staff_only_ecosystems(adv))}))
         ghsa_source = ghsa_coverage(
             previous_coverage, ghsa_state, state_hash, len(repos), start_index,
             ghsa_next_index, run_date, ghsa_repos_scanned, ghsa_budget_hit,
@@ -3493,7 +3544,8 @@ def main() -> int:
 
     # ecosyste.ms confirmation: a text-tier hit it ties to the app's
     # repo becomes repo tier (public). Unlisted ones stay text (staff).
-    eco_upgraded = confirm_with_ecosystems(state, eco_listed, run_date)
+    eco_upgraded = confirm_with_ecosystems(state, eco_listed, run_date,
+                                           eco_owned)
     updated_entries.extend(eco_upgraded)
     if eco_ran:
         print(f"ecosyste.ms confirmed {len(eco_upgraded)} text-tier hits")
@@ -3518,7 +3570,7 @@ def main() -> int:
         # Apps with public-tier or historical advisories spend the
         # GitHub budget first; ecosyste.ms-only apps (staff review)
         # read their version from ecosyste.ms instead.
-        need.sort(key=lambda k: (ecosystems_only(state["apps"][k])
+        need.sort(key=lambda k: (eco_ran and ecosystems_only(state["apps"][k])
                                  and not has_historical(state["apps"][k]), k))
         for key in need:
             app = by_key_app.get(key)
@@ -3575,7 +3627,7 @@ def main() -> int:
     if eco_ran:
         wanted = [k for k, e in state["apps"].items()
                   if k not in fresh_versions and by_key_app.get(k)
-                  and any(a.get("source") == ECOSYSTEMS_SOURCE
+                  and any(staff_only_ecosystems(a)
                           for a in e.get("open", []))]
         with ThreadPoolExecutor(max_workers=ECOSYSTEMS_WORKERS) as pool:
             for key, (version, err) in zip(wanted, pool.map(
@@ -3623,7 +3675,7 @@ def main() -> int:
             elif fixed_by(adv, judged := (
                     fresh_versions.get(key)
                     or (eco_versions.get(key)
-                        if adv.get("source") == ECOSYSTEMS_SOURCE
+                        if staff_only_ecosystems(adv)
                         else None))) or \
                     above_affected_range(adv, judged, run_date):
                 reason = "fixed_in_latest"

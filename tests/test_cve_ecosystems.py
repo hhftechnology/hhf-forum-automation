@@ -38,6 +38,8 @@ def record(**kw):
             "title": "Traefik bug", "description": "desc", "severity": "HIGH",
             "cvss_score": 7.5, "published_at": "2026-11-20T00:00:00Z", "withdrawn_at": None,
             "html_url": "https://advisories.ecosyste.ms/advisories/X",
+            "repository_url": None,
+            "affected_repository_urls": ["https://github.com/traefik/traefik"],
             "packages": [{"package_name": "github.com/traefik/traefik/v3",
                           "versions": [{"first_patched_version": "3.7.20",
                                         "vulnerable_version_range": "< 3.7.20"}]}]}
@@ -142,7 +144,8 @@ def _adv(id_, conf="text", source="nvd", aliases=()):
 def test_confirmation_upgrades_listed_text_hits_only():
     state = _state(_adv("CVE-1"), _adv("CVE-2"), _adv("CVE-3", "ghsa", "ghsa"),
                    _adv("CVE-4", source="ecosystems"), _adv("CVE-9", aliases=["GHSA-x"]))
-    up = cve.confirm_with_ecosystems(state, {"traefik": {"CVE-1", "CVE-3", "CVE-4", "GHSA-x"}}, "d")
+    ids = {"CVE-1", "CVE-3", "CVE-4", "GHSA-x"}
+    up = cve.confirm_with_ecosystems(state, {"traefik": ids}, "d", {"traefik": ids})
     got = {a["id"]: (a["confidence"], a["ecosystems"], a.get("confirmed_by"))
            for a in state["apps"]["traefik"]["open"]}
     assert got == {"CVE-1": ("repo", "listed", "ecosyste.ms"),
@@ -227,6 +230,7 @@ def test_main_live_confirms_and_adds(monkeypatch, tmp_path):
     monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
     monkeypatch.setattr(cve, "fetch_nvd", lambda *a, **k: [])
     monkeypatch.setattr(cve, "fetch_nvd_modified", lambda *a, **k: [])
+    monkeypatch.setattr(cve, "fetch_ecosystems_latest", lambda app: (None, "stub"))
     monkeypatch.setattr(cve, "fetch_ecosystems_advisories", lambda url: (
         [record(), record(uuid="CVE-2026-7777", identifiers=["CVE-2026-7777"])], None, 4000))
     monkeypatch.setattr(sys, "argv", ["cve_feed", "--root", str(tmp_path), "--date", "2026-12-08",
@@ -372,3 +376,65 @@ def test_ghsa_budget_ignores_ecosystems_only_apps(monkeypatch, tmp_path):
                                       "--no-kev", "--no-osv"])
     cve.main()
     assert captured["keys"] == {"gitea"}
+
+
+def test_reference_only_listing_does_not_promote():
+    state = _state(_adv("CVE-1"))
+    up = cve.confirm_with_ecosystems(state, {"traefik": {"CVE-1"}}, "d", {"traefik": set()})
+    adv = state["apps"]["traefik"]["open"][0]
+    assert up == [] and adv["confidence"] == "text" and adv["ecosystems"] == "listed"
+
+
+def test_owned_ids_need_the_app_repo_as_the_affected_one():
+    recs = {"traefik": [
+        record(uuid="CVE-2026-0001", identifiers=["CVE-2026-0001"], affected_repository_urls=[
+            "https://github.com/Traefik/traefik/"]),
+        record(uuid="CVE-2026-0002", identifiers=["CVE-2026-0002"], affected_repository_urls=[
+            "https://github.com/traefik/traefik", "https://github.com/other/app"]),
+        record(uuid="CVE-2026-0003", identifiers=["CVE-2026-0003"], repository_url="https://github.com/traefik/traefik",
+               affected_repository_urls=["https://github.com/traefik/traefik", "https://github.com/o/x"]),
+        record(uuid="CVE-2026-0004", identifiers=["CVE-2026-0004"], withdrawn_at="2026-01-01"),
+    ]}
+    assert cve.ecosystems_owned_ids(recs, {"traefik": APP}) == {"traefik": {"CVE-2026-0001", "CVE-2026-0003"}}
+
+
+def test_upper_case_stored_ghsa_alias_matches():
+    state = _state(_adv("CVE-9", aliases=["GHSA-C6HX-PJC3-7FQR"]))
+    ids = {"GHSA-c6hx-pjc3-7fqr"}
+    up = cve.confirm_with_ecosystems(state, {"traefik": ids}, "d", {"traefik": ids})
+    assert [e["id"] for e in up] == ["CVE-9"]
+    assert "GHSA-c6hx-pjc3-7fqr" in cve.known_ids(state["apps"]["traefik"])
+
+
+def test_promoted_ecosystems_advisory_is_not_staff_only():
+    promoted = _adv("A", source="ecosystems")
+    promoted["confidence"] = "ghsa"
+    assert not cve.ecosystems_only({"open": [promoted]})
+    assert cve.staff_only_ecosystems(_adv("A", source="ecosystems"))
+
+
+def test_ghsa_budget_keeps_reservation_when_ecosystems_is_off(monkeypatch, tmp_path):
+    captured = {}
+
+    def fake_scan(*args, lookup_keys=None, **kwargs):
+        captured["keys"] = set(lookup_keys)
+        return 0, None, 0, 0, False, 0
+    monkeypatch.setattr(cve, "scan_ghsa", fake_scan)
+    sec = tmp_path / "security"
+    sec.mkdir()
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "releases.yml").write_text(
+        "releases:\n  - name: Traefik\n    repo: traefik/traefik\n    app_reference: traefik\n")
+    eco = cve.ecosystems_to_advisory(record(), APP, "2026-12-01", {})
+    (sec / "latest.json").write_text(json.dumps({"schema_version": 1, "removed_apps": {}, "apps": {
+        "traefik": {"app_reference": "traefik", "name": "Traefik", "repo": "traefik/traefik",
+                    "open": [eco], "archived": []}}}))
+    monkeypatch.setenv("GITHUB_TOKEN", "t")
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    monkeypatch.setattr(cve, "fetch_latest_release", lambda *a, **k: (None, "http_500"))
+    monkeypatch.setattr(cve, "fetch_nvd", lambda *a, **k: [])
+    monkeypatch.setattr(cve, "fetch_nvd_modified", lambda *a, **k: [])
+    monkeypatch.setattr(sys, "argv", ["cve_feed", "--root", str(tmp_path), "--date", "2026-12-08",
+                                      "--no-kev", "--no-osv", "--no-ecosystems"])
+    cve.main()
+    assert captured["keys"] == {"traefik"}

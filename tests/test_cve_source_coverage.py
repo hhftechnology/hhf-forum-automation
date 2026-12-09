@@ -237,7 +237,7 @@ def test_ghsa_sweep_progress_stalls_and_old_replay_at_entry_point(monkeypatch, t
 
         monkeypatch.setattr(cve, "scan_ghsa", scan)
         monkeypatch.setattr(sys, "argv", ["cve_feed", "--root", str(tmp_path), "--date", date,
-                                          "--no-kev", "--no-osv"])
+                                          "--no-kev", "--no-osv", "--no-ecosystems"])
         assert cve.main() == 0
         latest = json.loads((sec / "latest.json").read_text())
         return latest["source_coverage"]["ghsa"], latest["source_coverage_warnings"]
