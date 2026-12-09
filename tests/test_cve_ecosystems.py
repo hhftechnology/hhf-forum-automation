@@ -438,3 +438,52 @@ def test_ghsa_budget_keeps_reservation_when_ecosystems_is_off(monkeypatch, tmp_p
                                       "--no-kev", "--no-osv", "--no-ecosystems"])
     cve.main()
     assert captured["keys"] == {"traefik"}
+
+
+def test_only_the_apps_own_package_gives_versions():
+    pkg = lambda name: {"package_name": name, "versions": [
+        {"first_patched_version": "1.2.3", "vulnerable_version_range": "< 1.2.3"}]}
+    assert cve._ecosystems_versions(record(packages=[pkg("github.com/traefik/traefik-plugin-x")]),
+                                    APP) == ([], [])
+    assert cve._ecosystems_versions(record(packages=[pkg("github.com/traefik/traefik/v3")]),
+                                    APP)[1] == ["1.2.3"]
+    assert cve._ecosystems_versions(record(packages=[pkg("traefik")]), APP)[1] == ["1.2.3"]
+
+
+def test_prose_fix_ignored_for_a_record_that_only_references_the_repo():
+    rec = record(packages=[], description="OtherProduct before 1.2.3 allows XSS.",
+                 affected_repository_urls=["https://github.com/traefik/traefik",
+                                           "https://github.com/other/product"])
+    adv = cve.ecosystems_to_advisory(rec, APP, "2026-12-01", {})
+    assert adv["fixed_in"] is None
+    owned = cve.ecosystems_to_advisory(
+        record(packages=[], description="Traefik before 3.7.20 allows XSS."), APP, "2026-12-01", {})
+    assert owned["fixed_in"] == "3.7.20"
+
+
+def _apps(n):
+    return [{"repo": f"o/r{i}", "owner": "o", "repo_slug": f"r{i}", "app_reference": f"r{i}"}
+            for i in range(n)]
+
+
+def test_sustained_outage_stops_the_scan():
+    calls = []
+
+    def fetch(url):
+        calls.append(url)
+        return None, "transport", None
+    _listed, errors, _recs, total = cve.scan_ecosystems(_apps(60), "d", fetch=fetch, workers=1)
+    assert total == 60 and len(errors) == 60
+    assert len(calls) == cve.ECOSYSTEMS_MAX_FAILS_IN_ROW
+    assert list(errors.values()).count("outage") == 60 - cve.ECOSYSTEMS_MAX_FAILS_IN_ROW
+
+
+def test_deadline_stops_the_scan_and_keeps_answers():
+    t = {"now": 0}
+
+    def fetch(url):
+        t["now"] += 10
+        return [], None, 4000
+    listed, errors, _recs, _total = cve.scan_ecosystems(
+        _apps(10), "d", fetch=fetch, workers=1, seconds=25, clock=lambda: t["now"])
+    assert len(listed) == 3 and set(errors.values()) == {"deadline"}

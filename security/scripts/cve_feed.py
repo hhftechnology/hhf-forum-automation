@@ -2444,6 +2444,11 @@ ECOSYSTEMS_WORKERS = 4
 # Stop well before the hourly quota (5,000 anonymous) so other jobs
 # sharing the address keep working.
 ECOSYSTEMS_MIN_REMAINING = 200
+# A sustained outage must not hold the run past the runner's limit:
+# lookups stop after this many seconds or this many failed answers in
+# a row, and the run finishes with partial coverage.
+ECOSYSTEMS_SCAN_SECONDS = 1800
+ECOSYSTEMS_MAX_FAILS_IN_ROW = 20
 ECOSYSTEMS_RETRY_WAITS = (5, 20)
 ECOSYSTEMS_RETRY_STATUS = {429, 500, 502, 503, 504}
 ECOSYSTEMS_MAX_RECORDS = 2000
@@ -2543,18 +2548,50 @@ def ecosystems_ids(record):
     return ids
 
 
+def _is_app_package(name, app):
+    """True when a package name is the app's own: its repo path
+    (github.com/owner/name, a Go /vN suffix allowed) or a name whose
+    last segment is exactly the repo name. A sibling such as
+    traefik/traefik-plugin-x is not Traefik."""
+    slug = (app.get("repo_slug") or "").lower().strip("/")
+    last = slug.rsplit("/", 1)[-1]
+    if not last:
+        return False
+    name = name.lower().strip().rstrip("/")
+    name = re.sub(r"/v\d+$", "", name)
+    repo = (app.get("repo") or "").lower().strip().strip("/")
+    paths = {repo, f"github.com/{repo}"} if repo else set()
+    if name in paths:
+        return True
+    return re.split(r"[/:]", name)[-1] == last
+
+
+def ecosystems_record_owned(record, app):
+    """The record names the app's repo as THE affected repository:
+    repository_url is the repo, or it is the only entry of
+    affected_repository_urls. The lookup also returns records that
+    merely reference the repo."""
+    mine = _repo_key(ecosystems_repo_url(app)) if app else None
+    if not mine:
+        return False
+    affected = [_repo_key(u) for u in
+                (record.get("affected_repository_urls") or [])
+                if isinstance(u, str)]
+    return (_repo_key(record.get("repository_url")) == mine
+            or affected == [mine])
+
+
 def _ecosystems_versions(record, app):
-    """Ranges and patched versions from the packages that belong to
-    the app (package name contains the repo slug). A record whose
-    packages are all another product's gives no range, so the app's
-    release can never archive it by mistake."""
-    slug = (app.get("repo_slug") or "").lower().rsplit("/", 1)[-1]
+    """Ranges and patched versions from the packages that are the
+    app's own (_is_app_package). A record whose packages are all
+    another product's gives no range, so the app's release can never
+    archive it by mistake."""
     ranges, patched = [], []
     for pkg in record.get("packages") or []:
         if not isinstance(pkg, dict):
             continue
-        name = str(pkg.get("package_name") or "").lower()
-        if not slug or slug not in name:
+        name = str(pkg.get("package_name") or "")
+        if not _is_app_package(name, app):
             continue
         for v in pkg.get("versions") or []:
             if not isinstance(v, dict):
@@ -2599,9 +2636,11 @@ def ecosystems_to_advisory(record, app, run_date, kev_by_id):
         score = None
     ranges, branches = _ecosystems_versions(record, app)
     affected = "; ".join(ranges) or None
-    if not branches:
+    if not branches and ecosystems_record_owned(record, app):
         # CVE-list records rarely carry package data; their text uses
-        # the same "before X" wording the NVD path already reads.
+        # the same "before X" wording the NVD path already reads. Only
+        # for a record about the app's own repo: one that merely
+        # references it may name another product's fix.
         text_affected, _fixed, text_branches = parse_fixed_affected(
             f"{record.get('title') or ''}. {record.get('description') or ''}")
         if text_branches:
@@ -2657,7 +2696,8 @@ def known_ids(entry):
     return ids
 
 
-def scan_ecosystems(apps, run_date, fetch=None, workers=ECOSYSTEMS_WORKERS):
+def scan_ecosystems(apps, run_date, fetch=None, workers=ECOSYSTEMS_WORKERS,
+                    seconds=None, clock=time.monotonic):
     """Look up every inventory repo once. Returns (listed, errors,
     records): listed maps app key -> ids ecosyste.ms ties to the repo
     (only for repos that answered), records maps app key -> the raw
@@ -2670,15 +2710,25 @@ def scan_ecosystems(apps, run_date, fetch=None, workers=ECOSYSTEMS_WORKERS):
             by_url.setdefault(url, []).append(a)
     urls = sorted(by_url)
     answers, errors = {}, {}
-    stop = {"hit": False}
+    stop = {"hit": None, "fails": 0}
+    deadline = clock() + (ECOSYSTEMS_SCAN_SECONDS if seconds is None
+                          else seconds)
 
     def one(url):
+        if not stop["hit"] and clock() > deadline:
+            stop["hit"] = "deadline"
         if stop["hit"]:
-            return url, (None, "budget", None)
+            return url, (None, stop["hit"], None)
         result = fetch(url)
         rem = result[2]
         if rem is not None and rem < ECOSYSTEMS_MIN_REMAINING:
-            stop["hit"] = True
+            stop["hit"] = "budget"
+        if result[1] in ("transport",) or str(result[1]).startswith("http_5"):
+            stop["fails"] += 1
+            if stop["fails"] >= ECOSYSTEMS_MAX_FAILS_IN_ROW:
+                stop["hit"] = "outage"
+        else:
+            stop["fails"] = 0
         return url, result
 
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
@@ -2742,18 +2792,11 @@ def ecosystems_owned_ids(records_by_key, by_key_app):
     owned = {}
     for key, records in records_by_key.items():
         app = by_key_app.get(key)
-        mine = _repo_key(ecosystems_repo_url(app)) if app else None
-        if not mine:
+        if not app or not ecosystems_repo_url(app):
             continue
         ids = set()
         for rec in records:
-            if rec.get("withdrawn_at"):
-                continue
-            affected = [_repo_key(u) for u in
-                        (rec.get("affected_repository_urls") or [])
-                        if isinstance(u, str)]
-            if (_repo_key(rec.get("repository_url")) == mine
-                    or affected == [mine]):
+            if not rec.get("withdrawn_at") and ecosystems_record_owned(rec, app):
                 ids |= ecosystems_ids(rec)
         owned[key] = ids
     return owned
