@@ -25283,68 +25283,95 @@
       "topic_id": 12518
     },
     {
+      "activated_at": "2026-12-09T14:39:47.012310+00:00",
       "app_reference": "umono",
+      "category_id": 2066,
+      "discussion_topic_id": 12549,
       "groups": [
         "releases-umono"
       ],
       "include_prereleases": false,
       "name": "Umono",
-      "provisioning": true,
-      "repo": "umono-cms/umono"
+      "repo": "umono-cms/umono",
+      "topic_id": 12548
     },
     {
+      "activated_at": "2026-12-09T14:39:53.469087+00:00",
       "app_reference": "collabmd",
+      "category_id": 2067,
+      "discussion_topic_id": 12552,
       "groups": [
         "releases-collabmd"
       ],
       "include_prereleases": false,
       "name": "CollabMD",
-      "repo": "andes90/collabmd"
+      "repo": "andes90/collabmd",
+      "topic_id": 12551
     },
     {
+      "activated_at": "2026-12-09T14:39:59.906575+00:00",
       "app_reference": "dd-photos",
+      "category_id": 2068,
+      "discussion_topic_id": 12555,
       "groups": [
         "releases-dd-photos"
       ],
       "include_prereleases": false,
       "name": "DD Photos",
-      "repo": "dougdonohoe/ddphotos"
+      "repo": "dougdonohoe/ddphotos",
+      "topic_id": 12554
     },
     {
+      "activated_at": "2026-12-09T14:40:42.238495+00:00",
       "app_reference": "dm-hero",
+      "category_id": 2069,
+      "discussion_topic_id": 12558,
       "groups": [
         "releases-dm-hero"
       ],
       "include_prereleases": false,
       "name": "DM Hero",
-      "repo": "flo0806/dm-hero"
+      "repo": "flo0806/dm-hero",
+      "topic_id": 12557
     },
     {
+      "activated_at": "2026-12-09T14:40:51.552276+00:00",
       "app_reference": "harmony",
+      "category_id": 2070,
+      "discussion_topic_id": 12561,
       "groups": [
         "releases-harmony"
       ],
       "include_prereleases": false,
       "name": "Harmony",
-      "repo": "harmony-messenger/harmony-frontend"
+      "repo": "harmony-messenger/harmony-frontend",
+      "topic_id": 12560
     },
     {
+      "activated_at": "2026-12-09T14:40:57.694051+00:00",
       "app_reference": "navispot",
+      "category_id": 2071,
+      "discussion_topic_id": 12564,
       "groups": [
         "releases-navispot"
       ],
       "include_prereleases": false,
       "name": "NaviSpot",
-      "repo": "betsha1830/navispot"
+      "repo": "betsha1830/navispot",
+      "topic_id": 12563
     },
     {
+      "activated_at": "2026-12-09T14:41:03.970345+00:00",
       "app_reference": "vigil",
+      "category_id": 2072,
+      "discussion_topic_id": 12567,
       "groups": [
         "releases-vigil"
       ],
       "include_prereleases": false,
       "name": "Vigil",
-      "repo": "pineappledr/vigil"
+      "repo": "pineappledr/vigil",
+      "topic_id": 12566
     },
     {
       "app_reference": "youtube-watcher",
@@ -25353,159 +25380,232 @@
       ],
       "include_prereleases": false,
       "name": "YouTube Watcher",
+      "provisioning": true,
+      "provisioning_error": "icon_http_403",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_http_403",
+        "retry_after": "2026-12-09T18:41:06.238612+00:00"
+      },
       "repo": "thejudge22/youtube-watcher"
     },
     {
+      "activated_at": "2026-12-09T14:41:44.061389+00:00",
       "app_reference": "ampdeck",
+      "category_id": 2073,
+      "discussion_topic_id": 12570,
       "groups": [
         "releases-ampdeck"
       ],
       "include_prereleases": false,
       "name": "Ampdeck",
-      "repo": "rackemrack/ampdeck"
+      "repo": "rackemrack/ampdeck",
+      "topic_id": 12569
     },
     {
+      "activated_at": "2026-12-09T14:41:53.649586+00:00",
       "app_reference": "beacon",
+      "category_id": 2074,
+      "discussion_topic_id": 12573,
       "groups": [
         "releases-beacon"
       ],
       "include_prereleases": false,
       "name": "Beacon",
-      "repo": "melosso/beacon"
+      "repo": "melosso/beacon",
+      "topic_id": 12572
     },
     {
+      "activated_at": "2026-12-09T14:41:59.793902+00:00",
       "app_reference": "cinevault-lite",
+      "category_id": 2075,
+      "discussion_topic_id": 12576,
       "groups": [
         "releases-cinevault-lite"
       ],
       "include_prereleases": false,
       "name": "CineVault-Lite",
-      "repo": "nonobzh22/cinevault-lite"
+      "repo": "nonobzh22/cinevault-lite",
+      "topic_id": 12575
     },
     {
+      "activated_at": "2026-12-09T14:42:05.899967+00:00",
       "app_reference": "hassette",
+      "category_id": 2076,
+      "discussion_topic_id": 12579,
       "groups": [
         "releases-hassette"
       ],
       "include_prereleases": false,
       "name": "Hassette",
-      "repo": "nodejsmith/hassette"
+      "repo": "nodejsmith/hassette",
+      "topic_id": 12578
     },
     {
+      "activated_at": "2026-12-09T14:42:45.109316+00:00",
       "app_reference": "mando",
+      "category_id": 2077,
+      "discussion_topic_id": 12582,
       "groups": [
         "releases-mando"
       ],
       "include_prereleases": false,
       "name": "Mando",
-      "repo": "rackandhost/getmando"
+      "repo": "rackandhost/getmando",
+      "topic_id": 12581
     },
     {
+      "activated_at": "2026-12-09T14:42:54.383548+00:00",
       "app_reference": "podfather",
+      "category_id": 2078,
+      "discussion_topic_id": 12585,
       "groups": [
         "releases-podfather"
       ],
       "include_prereleases": false,
       "name": "Podfather",
-      "repo": "jo-m/podfather"
+      "repo": "jo-m/podfather",
+      "topic_id": 12584
     },
     {
+      "activated_at": "2026-12-09T14:43:00.710728+00:00",
       "app_reference": "prologue",
+      "category_id": 2079,
+      "discussion_topic_id": 12588,
       "groups": [
         "releases-prologue"
       ],
       "include_prereleases": false,
       "name": "Prologue",
-      "repo": "michaelstaake/prologue"
+      "repo": "michaelstaake/prologue",
+      "topic_id": 12587
     },
     {
+      "activated_at": "2026-12-09T14:43:07.047949+00:00",
       "app_reference": "roampage",
+      "category_id": 2080,
+      "discussion_topic_id": 12591,
       "groups": [
         "releases-roampage"
       ],
       "include_prereleases": false,
       "name": "Roampage",
-      "repo": "anagraphy/roampage"
+      "repo": "anagraphy/roampage",
+      "topic_id": 12590
     },
     {
+      "activated_at": "2026-12-09T14:43:45.738313+00:00",
       "app_reference": "sandwitches",
+      "category_id": 2081,
+      "discussion_topic_id": 12594,
       "groups": [
         "releases-sandwitches"
       ],
       "include_prereleases": false,
       "name": "Sandwitches",
-      "repo": "martynvdijke/sandwitches"
+      "repo": "martynvdijke/sandwitches",
+      "topic_id": 12593
     },
     {
+      "activated_at": "2026-12-09T14:43:55.705676+00:00",
       "app_reference": "shelflife",
+      "category_id": 2082,
+      "discussion_topic_id": 12597,
       "groups": [
         "releases-shelflife"
       ],
       "include_prereleases": false,
       "name": "Shelflife",
-      "repo": "fauxvo/shelflife"
+      "repo": "fauxvo/shelflife",
+      "topic_id": 12596
     },
     {
+      "activated_at": "2026-12-09T14:44:02.194112+00:00",
       "app_reference": "vaultcertsviewer",
+      "category_id": 2083,
+      "discussion_topic_id": 12600,
       "groups": [
         "releases-vaultcertsviewer"
       ],
       "include_prereleases": false,
       "name": "VaultCertsViewer",
-      "repo": "julienhmmt/vcv"
+      "repo": "julienhmmt/vcv",
+      "topic_id": 12599
     },
     {
+      "activated_at": "2026-12-09T14:44:08.537798+00:00",
       "app_reference": "backapp",
+      "category_id": 2084,
+      "discussion_topic_id": 12603,
       "groups": [
         "releases-backapp"
       ],
       "include_prereleases": false,
       "name": "BackApp",
-      "repo": "dennis960/backapp"
+      "repo": "dennis960/backapp",
+      "topic_id": 12602
     },
     {
+      "activated_at": "2026-12-09T14:44:47.549668+00:00",
       "app_reference": "bouncarr",
+      "category_id": 2085,
+      "discussion_topic_id": 12606,
       "groups": [
         "releases-bouncarr"
       ],
       "include_prereleases": false,
       "name": "Bouncarr",
-      "repo": "teknostom/bouncarr"
+      "repo": "teknostom/bouncarr",
+      "topic_id": 12605
     },
     {
+      "activated_at": "2026-12-09T14:44:57.375614+00:00",
       "app_reference": "dockadvisor",
+      "category_id": 2086,
+      "discussion_topic_id": 12609,
       "groups": [
         "releases-dockadvisor"
       ],
       "include_prereleases": false,
       "name": "Dockadvisor",
-      "repo": "deckrun/dockadvisor"
+      "repo": "deckrun/dockadvisor",
+      "topic_id": 12608
     },
     {
+      "activated_at": "2026-12-09T14:45:04.959830+00:00",
       "app_reference": "hevy-insights",
+      "category_id": 2087,
+      "discussion_topic_id": 12612,
       "groups": [
         "releases-hevy-insights"
       ],
       "include_prereleases": false,
       "name": "Hevy Insights",
-      "repo": "casudo/hevy-insights"
+      "repo": "casudo/hevy-insights",
+      "topic_id": 12611
     },
     {
+      "activated_at": "2026-12-09T14:45:13.067865+00:00",
       "app_reference": "immich-autotag",
+      "category_id": 2088,
+      "discussion_topic_id": 12615,
       "groups": [
         "releases-immich-autotag"
       ],
       "include_prereleases": false,
       "name": "Immich AutoTag",
-      "repo": "txemi/immich-autotag"
+      "repo": "txemi/immich-autotag",
+      "topic_id": 12614
     },
     {
       "app_reference": "immich-swipe",
+      "category_id": 2089,
       "groups": [
         "releases-immich-swipe"
       ],
       "include_prereleases": false,
       "name": "Immich Swipe",
+      "provisioning": true,
       "repo": "dev-nick421/immich-swipe"
     },
     {
@@ -31114,6 +31214,519 @@
       "include_prereleases": false,
       "name": "DataEase",
       "repo": "dataease/dataease"
+    },
+    {
+      "app_reference": "domain-monitor",
+      "groups": [
+        "releases-domain-monitor"
+      ],
+      "include_prereleases": false,
+      "name": "Domain Monitor",
+      "repo": "hosteroid/domain-monitor"
+    },
+    {
+      "app_reference": "devpush",
+      "groups": [
+        "releases-devpush"
+      ],
+      "include_prereleases": false,
+      "name": "/dev/push",
+      "repo": "hunvreus/devpush"
+    },
+    {
+      "app_reference": "setup-ipsec-vpn",
+      "groups": [
+        "releases-setup-ipsec-vpn"
+      ],
+      "include_prereleases": false,
+      "name": "IPsec VPN Server Auto Setup",
+      "repo": "hwdsl2/setup-ipsec-vpn"
+    },
+    {
+      "app_reference": "clickstack",
+      "groups": [
+        "releases-clickstack"
+      ],
+      "include_prereleases": false,
+      "name": "ClickStack",
+      "repo": "clickhouse/clickstack"
+    },
+    {
+      "app_reference": "casaos",
+      "groups": [
+        "releases-casaos"
+      ],
+      "include_prereleases": false,
+      "name": "CasaOS",
+      "repo": "icewhaletech/casaos"
+    },
+    {
+      "app_reference": "lichess",
+      "groups": [
+        "releases-lichess"
+      ],
+      "include_prereleases": false,
+      "name": "Lichess",
+      "repo": "lichess-org/lila"
+    },
+    {
+      "app_reference": "lightdash",
+      "groups": [
+        "releases-lightdash"
+      ],
+      "include_prereleases": false,
+      "name": "Lightdash",
+      "repo": "lightdash/lightdash"
+    },
+    {
+      "app_reference": "twake-drive",
+      "groups": [
+        "releases-twake-drive"
+      ],
+      "include_prereleases": false,
+      "name": "Twake Drive",
+      "repo": "linagora/twake-drive"
+    },
+    {
+      "app_reference": "networking-toolbox",
+      "groups": [
+        "releases-networking-toolbox"
+      ],
+      "include_prereleases": false,
+      "name": "Networking Toolbox",
+      "repo": "lissy93/networking-toolbox"
+    },
+    {
+      "app_reference": "caddy-docker-proxy",
+      "groups": [
+        "releases-caddy-docker-proxy"
+      ],
+      "include_prereleases": false,
+      "name": "Caddy Docker Proxy",
+      "repo": "lucaslorentz/caddy-docker-proxy"
+    },
+    {
+      "app_reference": "soduwork",
+      "groups": [
+        "releases-soduwork"
+      ],
+      "include_prereleases": false,
+      "name": "SoduWork",
+      "repo": "mdiri-ai/soduwork"
+    },
+    {
+      "app_reference": "mediago",
+      "groups": [
+        "releases-mediago"
+      ],
+      "include_prereleases": false,
+      "name": "MediaGo",
+      "repo": "mediago-dev/mediago"
+    },
+    {
+      "app_reference": "deskcomm-crm",
+      "groups": [
+        "releases-deskcomm-crm"
+      ],
+      "include_prereleases": false,
+      "name": "DeskcommCRM",
+      "repo": "melgarafael/deskcommcrm"
+    },
+    {
+      "app_reference": "microrealestate",
+      "groups": [
+        "releases-microrealestate"
+      ],
+      "include_prereleases": false,
+      "name": "MicroRealEstate",
+      "repo": "microrealestate/microrealestate"
+    },
+    {
+      "app_reference": "multica",
+      "groups": [
+        "releases-multica"
+      ],
+      "include_prereleases": false,
+      "name": "Multica",
+      "repo": "multica-ai/multica"
+    },
+    {
+      "app_reference": "hermes-webui",
+      "groups": [
+        "releases-hermes-webui"
+      ],
+      "include_prereleases": false,
+      "name": "Hermes WebUI",
+      "repo": "nesquena/hermes-webui"
+    },
+    {
+      "app_reference": "goclaw",
+      "groups": [
+        "releases-goclaw"
+      ],
+      "include_prereleases": false,
+      "name": "GoClaw",
+      "repo": "nextlevelbuilder/goclaw"
+    },
+    {
+      "app_reference": "omnara",
+      "groups": [
+        "releases-omnara"
+      ],
+      "include_prereleases": false,
+      "name": "Omnara",
+      "repo": "omnara-ai/omnara"
+    },
+    {
+      "app_reference": "openstock",
+      "groups": [
+        "releases-openstock"
+      ],
+      "include_prereleases": false,
+      "name": "OpenStock",
+      "repo": "open-dev-society/openstock"
+    },
+    {
+      "app_reference": "openpanel-analytics",
+      "groups": [
+        "releases-openpanel-analytics"
+      ],
+      "include_prereleases": false,
+      "name": "OpenPanel Analytics",
+      "repo": "openpanel-dev/openpanel"
+    },
+    {
+      "app_reference": "openremote",
+      "groups": [
+        "releases-openremote"
+      ],
+      "include_prereleases": false,
+      "name": "OpenRemote",
+      "repo": "openremote/core"
+    },
+    {
+      "app_reference": "openreplay",
+      "groups": [
+        "releases-openreplay"
+      ],
+      "include_prereleases": false,
+      "name": "OpenReplay",
+      "repo": "openreplay/openreplay"
+    },
+    {
+      "app_reference": "ovenmediaengine",
+      "groups": [
+        "releases-ovenmediaengine"
+      ],
+      "include_prereleases": false,
+      "name": "OvenMediaEngine",
+      "repo": "ovenmedialabs/ovenmediaengine"
+    },
+    {
+      "app_reference": "parse-server",
+      "groups": [
+        "releases-parse-server"
+      ],
+      "include_prereleases": false,
+      "name": "Parse Server",
+      "repo": "parse-community/parse-server"
+    },
+    {
+      "app_reference": "flame",
+      "groups": [
+        "releases-flame"
+      ],
+      "include_prereleases": false,
+      "name": "Flame",
+      "repo": "pawelmalak/flame"
+    },
+    {
+      "app_reference": "piku",
+      "groups": [
+        "releases-piku"
+      ],
+      "include_prereleases": false,
+      "name": "Piku",
+      "repo": "piku/piku"
+    },
+    {
+      "app_reference": "craftplan",
+      "groups": [
+        "releases-craftplan"
+      ],
+      "include_prereleases": false,
+      "name": "Craftplan",
+      "repo": "puemos/craftplan"
+    },
+    {
+      "app_reference": "chanakya",
+      "groups": [
+        "releases-chanakya"
+      ],
+      "include_prereleases": false,
+      "name": "Chanakya",
+      "repo": "samosa-ai-com/chanakya-local-friend"
+    },
+    {
+      "app_reference": "rustdesk",
+      "groups": [
+        "releases-rustdesk"
+      ],
+      "include_prereleases": false,
+      "name": "RustDesk",
+      "repo": "rustdesk/rustdesk"
+    },
+    {
+      "app_reference": "redamon",
+      "groups": [
+        "releases-redamon"
+      ],
+      "include_prereleases": false,
+      "name": "RedAmon",
+      "repo": "samugit83/redamon"
+    },
+    {
+      "app_reference": "sandbase-harness",
+      "groups": [
+        "releases-sandbase-harness"
+      ],
+      "include_prereleases": false,
+      "name": "Sandbase Harness",
+      "repo": "sandbaseai/sandbase-harness"
+    },
+    {
+      "app_reference": "autogpt",
+      "groups": [
+        "releases-autogpt"
+      ],
+      "include_prereleases": false,
+      "name": "AutoGPT",
+      "repo": "significant-gravitas/autogpt"
+    },
+    {
+      "app_reference": "osiris",
+      "groups": [
+        "releases-osiris"
+      ],
+      "include_prereleases": false,
+      "name": "Osiris",
+      "repo": "simplifaisoul/osiris"
+    },
+    {
+      "app_reference": "sim",
+      "groups": [
+        "releases-sim"
+      ],
+      "include_prereleases": false,
+      "name": "Sim",
+      "repo": "simstudioai/sim"
+    },
+    {
+      "app_reference": "duckle",
+      "groups": [
+        "releases-duckle"
+      ],
+      "include_prereleases": false,
+      "name": "Duckle",
+      "repo": "slothflowlabs/duckle"
+    },
+    {
+      "app_reference": "sourcebot",
+      "groups": [
+        "releases-sourcebot"
+      ],
+      "include_prereleases": false,
+      "name": "Sourcebot",
+      "repo": "sourcebot-dev/sourcebot"
+    },
+    {
+      "app_reference": "spr",
+      "groups": [
+        "releases-spr"
+      ],
+      "include_prereleases": false,
+      "name": "SPR",
+      "repo": "spr-networks/super"
+    },
+    {
+      "app_reference": "toolhive",
+      "groups": [
+        "releases-toolhive"
+      ],
+      "include_prereleases": false,
+      "name": "ToolHive",
+      "repo": "stacklok/toolhive"
+    },
+    {
+      "app_reference": "strapi",
+      "groups": [
+        "releases-strapi"
+      ],
+      "include_prereleases": false,
+      "name": "Strapi",
+      "repo": "strapi/strapi"
+    },
+    {
+      "app_reference": "fail2ban-report",
+      "groups": [
+        "releases-fail2ban-report"
+      ],
+      "include_prereleases": false,
+      "name": "Fail2Ban-Report",
+      "repo": "sublexble/fail2ban-report"
+    },
+    {
+      "app_reference": "superplane",
+      "groups": [
+        "releases-superplane"
+      ],
+      "include_prereleases": false,
+      "name": "SuperPlane",
+      "repo": "superplanehq/superplane"
+    },
+    {
+      "app_reference": "superstreamer",
+      "groups": [
+        "releases-superstreamer"
+      ],
+      "include_prereleases": false,
+      "name": "Superstreamer",
+      "repo": "superstreamerapp/superstreamer"
+    },
+    {
+      "app_reference": "supertokens",
+      "groups": [
+        "releases-supertokens"
+      ],
+      "include_prereleases": false,
+      "name": "SuperTokens",
+      "repo": "supertokens/supertokens-core"
+    },
+    {
+      "app_reference": "swiftwave",
+      "groups": [
+        "releases-swiftwave"
+      ],
+      "include_prereleases": false,
+      "name": "SwiftWave",
+      "repo": "swiftwave-org/swiftwave"
+    },
+    {
+      "app_reference": "tabby",
+      "groups": [
+        "releases-tabby"
+      ],
+      "include_prereleases": false,
+      "name": "Tabby",
+      "repo": "tabbyml/tabby"
+    },
+    {
+      "app_reference": "taskosaur",
+      "groups": [
+        "releases-taskosaur"
+      ],
+      "include_prereleases": false,
+      "name": "Taskosaur",
+      "repo": "taskosaur/taskosaur"
+    },
+    {
+      "app_reference": "hanko",
+      "groups": [
+        "releases-hanko"
+      ],
+      "include_prereleases": false,
+      "name": "Hanko",
+      "repo": "teamhanko/hanko"
+    },
+    {
+      "app_reference": "timelinize",
+      "groups": [
+        "releases-timelinize"
+      ],
+      "include_prereleases": false,
+      "name": "Timelinize",
+      "repo": "timelinize/timelinize"
+    },
+    {
+      "app_reference": "trigger-dev",
+      "groups": [
+        "releases-trigger-dev"
+      ],
+      "include_prereleases": false,
+      "name": "Trigger.dev",
+      "repo": "triggerdotdev/trigger.dev"
+    },
+    {
+      "app_reference": "typesense",
+      "groups": [
+        "releases-typesense"
+      ],
+      "include_prereleases": false,
+      "name": "Typesense",
+      "repo": "typesense/typesense"
+    },
+    {
+      "app_reference": "ubicloud",
+      "groups": [
+        "releases-ubicloud"
+      ],
+      "include_prereleases": false,
+      "name": "Ubicloud",
+      "repo": "ubicloud/ubicloud"
+    },
+    {
+      "app_reference": "usesend",
+      "groups": [
+        "releases-usesend"
+      ],
+      "include_prereleases": false,
+      "name": "useSend",
+      "repo": "usesend/usesend"
+    },
+    {
+      "app_reference": "xen-orchestra",
+      "groups": [
+        "releases-xen-orchestra"
+      ],
+      "include_prereleases": false,
+      "name": "Xen Orchestra",
+      "repo": "vatesfr/xen-orchestra"
+    },
+    {
+      "app_reference": "vexa",
+      "groups": [
+        "releases-vexa"
+      ],
+      "include_prereleases": false,
+      "name": "Vexa",
+      "repo": "vexa-ai/vexa"
+    },
+    {
+      "app_reference": "luna-translator",
+      "groups": [
+        "releases-luna-translator"
+      ],
+      "include_prereleases": false,
+      "name": "Luna Translator",
+      "repo": "vuilabsai/luna-translator"
+    },
+    {
+      "app_reference": "pentagi",
+      "groups": [
+        "releases-pentagi"
+      ],
+      "include_prereleases": false,
+      "name": "PentAGI",
+      "repo": "vxcontrol/pentagi"
+    },
+    {
+      "app_reference": "whisper-money",
+      "groups": [
+        "releases-whisper-money"
+      ],
+      "include_prereleases": false,
+      "name": "Whisper Money",
+      "repo": "whisper-money/whisper-money"
     }
   ]
 }

@@ -214,7 +214,7 @@
     "casvt/kapowarr": "V1.3.2",
     "causefx/organizr": "1.90",
     "cbenning/fussel": "3.3.1",
-    "cenodude/crosswatch": "v0.16.1",
+    "cenodude/crosswatch": "v0.16.2",
     "cerbos/cerbos": "v0.58.0",
     "cfstcyr/docker-switchboard": "v1.2.0",
     "cglatot/pasta": "3.0.0",
@@ -302,7 +302,7 @@
     "crazy-max/ftpgrab": "v7.14.0",
     "crocodilestick/calibre-web-automated": "v4.0.8",
     "crocofied/portnote": "v1.2.0",
-    "cronitorio/cronitor-cli": "33.16",
+    "cronitorio/cronitor-cli": "33.17",
     "crosstalk-solutions/project-nomad": "v1.35.3",
     "crowdsecurity/crowdsec": "v1.8.3",
     "cryptpad/cryptpad": "2026.10.2",
@@ -332,7 +332,7 @@
     "darkatek7/sonoscontrol": "v1.1.1",
     "darkdragon14/volumevault": "v2.0.15",
     "darkrock-studios/hammer-editor": "v4.0.2+ms-store+mac-app-store+ios-app-store",
-    "databasus/databasus": "v3.78.0",
+    "databasus/databasus": "v3.79.0",
     "datarhei/restreamer": "v2.12.0",
     "davefatkin/einvault": "v1.17.0",
     "davefx/clipboardwire": "v0.5.7",
@@ -438,7 +438,7 @@
     "emoncms/emoncms": "12.2.1",
     "enchant97/note-mark": "v1.1.2",
     "endurain-project/endurain": "v0.21.2",
-    "ente/ente": "ensu-v0.1.23",
+    "ente/ente": "ente-cli-v0.4.8",
     "epoupon/lms": "v3.83.1",
     "ergochat/ergo": "v2.19.1",
     "ericerkz/kept": "v1.9.10",
@@ -478,12 +478,12 @@
     "floatpane/matcha": "v1.7.0",
     "flohoss/gocron": "v0.14.3",
     "florian-strasser/lokalboards": "v0.43.0",
-    "fluxerapp/fluxer": "fluxer-app-proxy@2026.1208.110953",
+    "fluxerapp/fluxer": "fluxer-release@2026.1209.24640",
     "flyinpancake/yoink": "v0.1.7",
     "foldergram/foldergram": "v1.4.2",
     "forceu/gokapi": "v2.2.4",
     "forgejo.isvery.ninja/xrsh/xrsh": "0.142",
-    "formbricks/formbricks": "6.2.7",
+    "formbricks/formbricks": "6.2.8",
     "formsmith746/sketchforge-3d": "v1.0.3",
     "fosrl/android": "0.12.0",
     "fosrl/apple#ios-": "ios-0.15.0",
@@ -504,7 +504,7 @@
     "framagit.org/kaihuri/mobilizon": "5.3.0",
     "framagit.org/les/gancio": "v2.0.0-beta.9",
     "framagit.org/pollaris/pollaris": "1.2.3",
-    "frappe/erpnext": "v14.92.15",
+    "frappe/erpnext": "v16.63.0",
     "frederikemmer/medialyze": "v0.21.0",
     "fredrikburmester/streamystats": "v2.22.3",
     "freescout-help-desk/freescout": "1.8.254",
@@ -541,7 +541,7 @@
     "gezuka77/slotpoll": "v1.2.5",
     "ghjj123/brainrotguard": "v1.33.0",
     "ghostfolio/ghostfolio": "3.103.0",
-    "ghostwriters/dockstarter": "v1.20261207.0",
+    "ghostwriters/dockstarter": "v1.20261209.2",
     "gilbertchen/duplicacy": "v3.3.1",
     "gimanh/taskview-community": "v1.58.2",
     "gisiahq/gisia": "v1.5.2",
@@ -709,10 +709,10 @@
     "jellydeck/moocup": "1.0.53",
     "jellyfin/jellyfin": "v12.4",
     "jeremehancock/glimpse": "v1.8.1",
-    "jesec/flood": "v4.16.5",
+    "jesec/flood": "v4.17.0",
     "jessielw/reclaimerr": "0.6.23",
     "jez500/pricebuddy": "v1.1.2",
-    "jgraph/drawio": "v32.8.2",
+    "jgraph/drawio": "v32.8.3",
     "jhuckaby/cronicle": "v0.9.149",
     "jitsi/jitsi-meet": "stable/jitsi-meet_11509",
     "jittering/traefik-kop": "v0.21.0",
@@ -1176,7 +1176,7 @@
     "plutonhq/pluton": "pluton-v0.25.0",
     "pocket-id/pocket-id": "v2.19.3",
     "pokled/nodyx": "v2.13.0",
-    "polius/filesync": "v.5.2.0",
+    "polius/filesync": "v.5.3.0",
     "polonx/switchseerr": "1.0.0",
     "pommee/goaway": "v0.63.17",
     "portabase/portabase": "1.37.1",
@@ -1651,7 +1651,7 @@
     }
   },
   "polling": {
-    "next": "countly/countly-server",
+    "next": "iamspido/github-release-monitor",
     "pending": true
   },
   "tracking": {
@@ -19730,7 +19730,8 @@
         "260027145",
         "459425945",
         "467120563",
-        "470831272"
+        "470831272",
+        "473999804"
       ]
     },
     "cerbos/cerbos": {
@@ -28320,7 +28321,8 @@
         "50787987",
         "50509289",
         "50364709",
-        "50361439"
+        "50361439",
+        "474138190"
       ]
     },
     "crosstalk-solutions/project-nomad": {
@@ -30413,7 +30415,8 @@
         "466257041",
         "469212908",
         "470553745",
-        "471601800"
+        "471601800",
+        "475025800"
       ]
     },
     "datarhei/restreamer": {
@@ -37445,7 +37448,8 @@
         "458956779",
         "466152452",
         "466367648",
-        "467480884"
+        "467480884",
+        "475030912"
       ]
     },
     "eodowd/libresail": {
@@ -45320,7 +45324,40 @@
         "473558799",
         "473570646",
         "473603181",
-        "473632499"
+        "473632499",
+        "473652328",
+        "473697280",
+        "473720748",
+        "473725039",
+        "473725369",
+        "473967018",
+        "474001391",
+        "474004693",
+        "474064080",
+        "474071208",
+        "474088610",
+        "474102472",
+        "474164476",
+        "474198209",
+        "474210453",
+        "474213078",
+        "474234577",
+        "474235191",
+        "474246290",
+        "474249855",
+        "474327605",
+        "474348767",
+        "474356474",
+        "474362050",
+        "474383617",
+        "474456353",
+        "474472526",
+        "474496372",
+        "474509856",
+        "474528746",
+        "474540026",
+        "474555048",
+        "474635897"
       ]
     },
     "flyinpancake/yoink": {
@@ -45606,7 +45643,8 @@
         "464717317",
         "472265775",
         "472647416",
-        "472868363"
+        "472868363",
+        "474927142"
       ]
     },
     "formsmd/formsmd": {
@@ -48496,7 +48534,9 @@
         "119747",
         "466425658",
         "466425750",
-        "469040335"
+        "469040335",
+        "475112650",
+        "475210680"
       ]
     },
     "frederikemmer/medialyze": {
@@ -52820,7 +52860,10 @@
         "231321292",
         "231318780",
         "231287776",
-        "472583508"
+        "472583508",
+        "474650620",
+        "474761481",
+        "474936183"
       ]
     },
     "gilbertchen/duplicacy": {
@@ -68263,7 +68306,8 @@
         "33810921",
         "33719149",
         "33635467",
-        "471602381"
+        "471602381",
+        "473924057"
       ]
     },
     "jessielw/reclaimerr": {
@@ -69358,7 +69402,8 @@
         "5909611",
         "463774044",
         "466864767",
-        "471522493"
+        "471522493",
+        "474431217"
       ]
     },
     "jhpyle/docassemble": {
@@ -107452,7 +107497,8 @@
         "158030711",
         "157452977",
         "157443414",
-        "465558905"
+        "465558905",
+        "474994492"
       ]
     },
     "polonx/switchseerr": {
