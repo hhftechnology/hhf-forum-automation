@@ -15312,3 +15312,345 @@ releases:
   - releases-austen
   app_reference: austen
   include_prereleases: false
+- name: Knowledge Base Self-Hosting Kit
+  repo: 2dogsandanerd/knowledge-base-self-hosting-kit
+  groups:
+  - releases-knowledge-base-self-ho-68d6
+  app_reference: knowledge-base-self-hosting-kit
+  include_prereleases: false
+- name: BillionMail
+  repo: billionmail/billionmail
+  groups:
+  - releases-billionmail
+  app_reference: billionmail
+  include_prereleases: false
+- name: Agenta
+  repo: agenta-ai/agenta
+  groups:
+  - releases-agenta
+  app_reference: agenta
+  include_prereleases: false
+- name: QwenPaw
+  repo: agentscope-ai/qwenpaw
+  groups:
+  - releases-qwenpaw
+  app_reference: qwenpaw
+  include_prereleases: false
+- name: tunnelto
+  repo: agrinman/tunnelto
+  groups:
+  - releases-tunnelto
+  app_reference: tunnelto
+  include_prereleases: false
+- name: GoAccess
+  repo: allinurl/goaccess
+  groups:
+  - releases-goaccess
+  app_reference: goaccess
+  include_prereleases: false
+- name: Apache Cloudberry
+  repo: apache/cloudberry
+  groups:
+  - releases-apache-cloudberry
+  app_reference: apache-cloudberry
+  include_prereleases: false
+- name: WebVideo2NAS
+  repo: asdfghj1237890/webvideo2nas
+  groups:
+  - releases-webvideo2nas
+  app_reference: webvideo2nas
+  include_prereleases: false
+- name: DeepWiki Open
+  repo: asyncfuncai/deepwiki-open
+  groups:
+  - releases-deepwiki-open
+  app_reference: deepwiki-open
+  include_prereleases: false
+- name: qui
+  repo: autobrr/qui
+  groups:
+  - releases-qui
+  app_reference: qui
+  include_prereleases: false
+- name: ReClip
+  repo: averygan/reclip
+  groups:
+  - releases-reclip
+  app_reference: reclip
+  include_prereleases: false
+- name: ARTEX
+  repo: baarai/artex
+  groups:
+  - releases-artex
+  app_reference: artex
+  include_prereleases: false
+- name: Bag of Words
+  repo: bagofwords1/bagofwords
+  groups:
+  - releases-bag-of-words
+  app_reference: bag-of-words
+  include_prereleases: false
+- name: borgmatic
+  repo: borgmatic-collective/borgmatic
+  groups:
+  - releases-borgmatic
+  app_reference: borgmatic
+  include_prereleases: false
+- name: BTCPay Server
+  repo: btcpayserver/btcpayserver
+  groups:
+  - releases-btcpay-server
+  app_reference: btcpay-server
+  include_prereleases: false
+- name: Docker-Android
+  repo: budtmo/docker-android
+  groups:
+  - releases-docker-android
+  app_reference: docker-android
+  include_prereleases: false
+- name: WrenAI
+  repo: canner/wrenai
+  groups:
+  - releases-wrenai
+  app_reference: wrenai
+  include_prereleases: false
+- name: SMS Gateway for Android
+  repo: capcom6/android-sms-gateway
+  groups:
+  - releases-sms-gateway-for-android
+  app_reference: sms-gateway-for-android
+  include_prereleases: false
+- name: ServiceRadar
+  repo: carverauto/serviceradar
+  groups:
+  - releases-serviceradar
+  app_reference: serviceradar
+  include_prereleases: false
+- name: Centrifugo
+  repo: centrifugal/centrifugo
+  groups:
+  - releases-centrifugo
+  app_reference: centrifugo
+  include_prereleases: false
+- name: OpenCode Manager
+  repo: chriswritescode-dev/opencode-manager
+  groups:
+  - releases-opencode-manager
+  app_reference: opencode-manager
+  include_prereleases: false
+- name: Agentic Inbox
+  repo: cloudflare/agentic-inbox
+  groups:
+  - releases-agentic-inbox
+  app_reference: agentic-inbox
+  include_prereleases: false
+- name: Composerize
+  repo: composerize/composerize
+  groups:
+  - releases-composerize
+  app_reference: composerize
+  include_prereleases: false
+- name: Convoy Panel
+  repo: convoypanel/panel
+  groups:
+  - releases-convoy-panel
+  app_reference: convoy-panel
+  include_prereleases: false
+- name: OpenBot
+  repo: copilotkit/openbot
+  groups:
+  - releases-openbot
+  app_reference: openbot
+  include_prereleases: false
+- name: Coroot
+  repo: coroot/coroot
+  groups:
+  - releases-coroot
+  app_reference: coroot
+  include_prereleases: false
+- name: It's a Plan
+  repo: croffasia/itsaplan
+  groups:
+  - releases-itsaplan
+  app_reference: itsaplan
+  include_prereleases: false
+- name: BISHENG
+  repo: dataelement/bisheng
+  groups:
+  - releases-bisheng
+  app_reference: bisheng
+  include_prereleases: false
+- name: Next AI Draw.io
+  repo: dayuanjiang/next-ai-draw-io
+  groups:
+  - releases-next-ai-draw-io
+  app_reference: next-ai-draw-io
+  include_prereleases: false
+- name: docker-mailserver
+  repo: docker-mailserver/docker-mailserver
+  groups:
+  - releases-docker-mailserver
+  app_reference: docker-mailserver
+  include_prereleases: false
+- name: macOS in Docker
+  repo: dockur/macos
+  groups:
+  - releases-dockur-macos
+  app_reference: dockur-macos
+  include_prereleases: false
+- name: Windows in Docker
+  repo: dockur/windows
+  groups:
+  - releases-dockur-windows
+  app_reference: dockur-windows
+  include_prereleases: false
+- name: Cloudflare Temp Email
+  repo: dreamhunter2333/cloudflare_temp_email
+  groups:
+  - releases-cloudflare-temp-email
+  app_reference: cloudflare-temp-email
+  include_prereleases: false
+- name: FrankenPHP
+  repo: php/frankenphp
+  groups:
+  - releases-frankenphp
+  app_reference: frankenphp
+  include_prereleases: false
+- name: Experiential
+  repo: experientiallabs/experiential
+  groups:
+  - releases-experiential
+  app_reference: experiential
+  include_prereleases: false
+- name: prompts.chat
+  repo: f/prompts.chat
+  groups:
+  - releases-prompts-chat
+  app_reference: prompts-chat
+  include_prereleases: false
+- name: frp
+  repo: fatedier/frp
+  groups:
+  - releases-frp
+  app_reference: frp
+  include_prereleases: false
+- name: FeatBit
+  repo: featbit/featbit
+  groups:
+  - releases-featbit
+  app_reference: featbit
+  include_prereleases: false
+- name: MiniSearch
+  repo: felladrin/minisearch
+  groups:
+  - releases-minisearch
+  app_reference: minisearch
+  include_prereleases: false
+- name: Lago
+  repo: getlago/lago
+  groups:
+  - releases-lago
+  app_reference: lago
+  include_prereleases: false
+- name: Netmaker
+  repo: gravitl/netmaker
+  groups:
+  - releases-netmaker
+  app_reference: netmaker
+  include_prereleases: false
+- name: HashiCorp Nomad
+  repo: hashicorp/nomad
+  groups:
+  - releases-hashicorp-nomad
+  app_reference: hashicorp-nomad
+  include_prereleases: false
+- name: hledger
+  repo: hledgerorg/hledger
+  groups:
+  - releases-hledger
+  app_reference: hledger
+  include_prereleases: false
+- name: Hoppscotch
+  repo: hoppscotch/hoppscotch
+  groups:
+  - releases-hoppscotch
+  app_reference: hoppscotch
+  include_prereleases: false
+- name: Isso
+  repo: isso-comments/isso
+  groups:
+  - releases-isso
+  app_reference: isso
+  include_prereleases: false
+- name: Feishin
+  repo: jeffvli/feishin
+  groups:
+  - releases-feishin
+  app_reference: feishin
+  include_prereleases: false
+- name: Tapflow
+  repo: jo-duchan/tapflow
+  groups:
+  - releases-tapflow
+  app_reference: tapflow
+  include_prereleases: false
+- name: Hyperswitch
+  repo: juspay/hyperswitch
+  groups:
+  - releases-hyperswitch
+  app_reference: hyperswitch
+  include_prereleases: false
+- name: TempFastMail
+  repo: kasteckis/tempfastmail
+  groups:
+  - releases-tempfastmail
+  app_reference: tempfastmail
+  include_prereleases: false
+- name: Plano
+  repo: katanemo/plano
+  groups:
+  - releases-plano
+  app_reference: plano
+  include_prereleases: false
+- name: Kandev
+  repo: kdlbs/kandev
+  groups:
+  - releases-kandev
+  app_reference: kandev
+  include_prereleases: false
+- name: Kuzzle
+  repo: kuzzleio/kuzzle
+  groups:
+  - releases-kuzzle
+  app_reference: kuzzle
+  include_prereleases: false
+- name: FastGPT
+  repo: labring/fastgpt
+  groups:
+  - releases-fastgpt
+  app_reference: fastgpt
+  include_prereleases: false
+- name: Langfuse
+  repo: langfuse/langfuse
+  groups:
+  - releases-langfuse
+  app_reference: langfuse
+  include_prereleases: false
+- name: Dify
+  repo: langgenius/dify
+  groups:
+  - releases-dify
+  app_reference: dify
+  include_prereleases: false
+- name: Pi.Alert
+  repo: leiweibau/pi.alert
+  groups:
+  - releases-pi-alert
+  app_reference: pi-alert
+  include_prereleases: false
+- name: DataEase
+  repo: dataease/dataease
+  groups:
+  - releases-dataease
+  app_reference: dataease
+  include_prereleases: false
