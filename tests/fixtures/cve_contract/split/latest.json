@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-08T00:00:00Z",
+  "apps": {
+    "sample": {
+      "app_reference": "sample",
+      "repo": "fixture/sample",
+      "open": [
+        {
+          "id": "CVE-2026-0003",
+          "confidence": "repo",
+          "status": "open",
+          "severity": "HIGH"
+        }
+      ],
+      "archived_count": 3
+    },
+    "empty": {
+      "app_reference": "empty",
+      "repo": "fixture/empty",
+      "open": [],
+      "archived_count": 0
+    }
+  },
+  "removed_apps": {
+    "retired": {
+      "app_reference": "retired",
+      "repo": "fixture/retired",
+      "open": [],
+      "archived_count": 1
+    }
+  },
+  "archive_files": [
+    "archive/state-001.json",
+    "archive/state-002.json"
+  ]
+}

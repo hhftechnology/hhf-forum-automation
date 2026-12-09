@@ -83,6 +83,11 @@ from pathlib import Path
 import requests
 import yaml
 
+if __package__:
+    from .validate_cve_feed import validate_v1
+else:
+    from validate_cve_feed import validate_v1
+
 UA = {"User-Agent": "Mozilla/5.0 (HHF CVE monitor; +https://forum.hhf.technology)"}
 NVD_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
@@ -1008,6 +1013,7 @@ def _nvd_query(params, api_key):
     if api_key:
         headers["apiKey"] = api_key
     out = []
+    expected_total = None
     while True:
         r = _nvd_get(headers, params)
         if r.status_code == 404 and api_key:
@@ -1024,8 +1030,21 @@ def _nvd_query(params, api_key):
             continue
         r.raise_for_status()
         data = r.json()
-        out.extend(data.get("vulnerabilities", []))
-        if len(out) >= data.get("totalResults", 0) or not data.get("vulnerabilities"):
+        if not isinstance(data, dict):
+            raise ValueError("invalid NVD page")
+        total, index, page = (data.get(field) for field in
+                              ("totalResults", "startIndex", "vulnerabilities"))
+        if (type(total) is not int or total < 0 or type(index) is not int
+                or index != params["startIndex"] or not isinstance(page, list)
+                or index + len(page) > total):
+            raise ValueError("invalid NVD pagination")
+        if expected_total is not None and total != expected_total:
+            raise ValueError("NVD result count changed during pagination")
+        if not page and index < total:
+            raise ValueError("incomplete NVD pagination")
+        expected_total = total
+        out.extend(page)
+        if index + len(page) == total:
             break
         params["startIndex"] = len(out)
         time.sleep(0.5 if api_key else 7)
@@ -1098,32 +1117,87 @@ def reconcile_nvd_modified(mod_vulns, pub_ids, tracked_ids, apps, by_key,
 def fetch_kev():
     r = requests.get(KEV_URL, headers=UA, timeout=60)
     r.raise_for_status()
-    return r.json().get("vulnerabilities", [])
+    payload = r.json()
+    rows = payload.get("vulnerabilities") if isinstance(payload, dict) else None
+    if not isinstance(rows, list) or not all(isinstance(row, dict) and "cveID" in row for row in rows):
+        raise ValueError("invalid KEV catalogue")
+    return rows
 
 
-def query_osv(packages, timeout=120):
-    """OSV batch query. packages: list of (repo, ecosystem, package_name).
-    Returns {repo: [vuln, ...]}. A package with no vulns returns [].
-    Follows per-query next_page_token pagination: a package with more
-    than 100 vulns is re-queried with its page token until exhausted."""
-    out = {}
-    pending = [(repo, eco, name, None) for repo, eco, name in packages]
+OSV_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}")
+OSV_MODIFIED = re.compile(
+    r"[0-9]{4}-[0-9]{2}-[0-9]{2}"
+    r"(?:T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:[.][0-9]{1,9})?(?:Z|[+-][0-9]{2}:[0-9]{2}))?"
+)
+
+
+def osv_modified_day(value):
+    if not isinstance(value, str) or not OSV_MODIFIED.fullmatch(value):
+        return None
+    try:
+        return datetime.fromisoformat(value).date().isoformat()
+    except ValueError:
+        return None
+
+
+def valid_osv_batch_row(row):
+    advisory_id = row.get("id") if isinstance(row, dict) else None
+    return (isinstance(advisory_id, str) and OSV_ID.fullmatch(advisory_id)
+            and osv_modified_day(row.get("modified")) is not None)
+
+
+def query_osv(packages, timeout=120, coverage=None):
+    """Collect completed package pages; failed batches cannot erase other packages."""
+    coverage = {} if coverage is None else coverage
+    coverage.update(batches=0, failed_batches=0, successful_packages=0, failed_packages=0)
+    pending = [(package, None) for package in packages]
+    pages, tokens, out = {}, {}, {}
     while pending:
         chunk, pending = pending[:1000], pending[1000:]
-        body = {"queries": []}
-        for _, eco, name, tok in chunk:
-            q = {"package": {"name": name, "ecosystem": eco}}
-            if tok:
-                q["page_token"] = tok
-            body["queries"].append(q)
-        r = requests.post(OSV_BATCH_URL, json=body, timeout=timeout)
-        r.raise_for_status()
-        for (repo, eco, name, _), res in zip(chunk,
-                                             r.json().get("results", [])):
-            out.setdefault(repo, []).extend(res.get("vulns", []) or [])
-            nxt = res.get("next_page_token")
-            if nxt:
-                pending.append((repo, eco, name, nxt))
+        queries = []
+        for (_, eco, name), token in chunk:
+            query = {"package": {"name": name, "ecosystem": eco}}
+            if token:
+                query["page_token"] = token
+            queries.append(query)
+        coverage["batches"] += 1
+        try:
+            response = requests.post(OSV_BATCH_URL, json={"queries": queries}, timeout=timeout)
+            response.raise_for_status()
+            payload = response.json()
+            results = payload.get("results") if isinstance(payload, dict) else None
+            if not isinstance(results, list) or len(results) != len(chunk):
+                raise ValueError("invalid OSV result count")
+        except (requests.RequestException, ValueError):
+            coverage["failed_batches"] += 1
+            coverage["failed_packages"] += len(chunk)
+            for package, _ in chunk:
+                pages.pop(package, None)
+                tokens.pop(package, None)
+            continue
+        malformed = False
+        for (package, _), result in zip(chunk, results, strict=True):
+            advisories = result.get("vulns", []) if isinstance(result, dict) else None
+            token = result.get("next_page_token") if isinstance(result, dict) else None
+            prior_tokens = tokens.setdefault(package, set())
+            if (not isinstance(advisories, list) or not all(valid_osv_batch_row(row) for row in advisories)
+                    or (token is not None and (not isinstance(token, str) or len(token) > 4096))
+                    or (token and (token in prior_tokens or len(prior_tokens) >= 20))):
+                coverage["failed_packages"] += 1
+                pages.pop(package, None)
+                tokens.pop(package, None)
+                malformed = True
+                continue
+            pages.setdefault(package, []).extend(advisories)
+            if token:
+                prior_tokens.add(token)
+                pending.append((package, token))
+            else:
+                coverage["successful_packages"] += 1
+                out.setdefault(package[0], []).extend(pages.pop(package))
+                tokens.pop(package, None)
+        if malformed:
+            coverage["failed_batches"] += 1
     return out
 
 
@@ -1224,7 +1298,9 @@ def fetch_repo_private(owner, repo, token, timeout=30):
         if r.status_code == 404:
             return None
         r.raise_for_status()
-        return bool(r.json().get("private"))
+        payload = r.json()
+        private = payload.get("private") if isinstance(payload, dict) else None
+        return private if type(private) is bool else None
     except Exception:
         return None
 
@@ -1765,37 +1841,13 @@ def write_state(sec, latest_doc, archive_docs):
 
 
 def load_state(sec):
-    sec = Path(sec)
-    latest = load_json(sec / "latest.json", None)
-    if not latest:
+    # Verify and reconstruct the very bytes we will act on. In particular an
+    # empty manifest is authoritative, and only a missing root is first boot.
+    latest = validate_v1(Path(sec), reconstruct=True, allow_missing=True)
+    if latest is None:
         return {"apps": {}, "removed_apps": {}}
-    state = {"apps": latest.get("apps", {}) or {},
-             "removed_apps": latest.get("removed_apps", {}) or {}}
-    archive_files = latest.get("archive_files") or []
-    if not archive_files:
-        archive_files = [f"archive/{p.name}" for p in
-                         sorted((sec / "archive").glob("state-*.json"))]
-    for rel in archive_files:
-        doc = load_json(sec / rel, None)
-        if not isinstance(doc, dict):
-            raise ValueError(
-                f"archive part listed in latest.json is missing or "
-                f"malformed: {rel}; refusing to drop archived history")
-        for section in ("apps", "removed_apps"):
-            for key, chunk_entry in (doc.get(section, {}) or {}).items():
-                entry = state[section].setdefault(key, {})
-                for field, value in chunk_entry.items():
-                    if field != "archived" and field not in entry:
-                        entry[field] = value
-                entry.setdefault("open", [])
-                entry.setdefault("archived", []).extend(
-                    chunk_entry.get("archived", []) or [])
-    for section in ("apps", "removed_apps"):
-        for entry in state[section].values():
-            entry.setdefault("open", [])
-            entry.setdefault("archived", [])
-            entry.pop("archived_count", None)
-    return state
+    return {"apps": latest["apps"], "removed_apps": latest.get("removed_apps", {}),
+            "source_coverage": latest.get("source_coverage") or {}}
 
 
 def load_run_doc(sec, run_date):
@@ -2332,7 +2384,7 @@ def merge_review(prev_matches, review, ignore):
                   key=lambda r: (r["cve"], r["app_reference"], r["reason"]))
 
 
-def enrich_osv(results, win_start, win_end):
+def enrich_osv(results, win_start, win_end, coverage=None):
     """Fetch full OSV records for batch results modified on or after
     the window start.
 
@@ -2350,17 +2402,25 @@ def enrich_osv(results, win_start, win_end):
     new advisory without a publication date. The extra fetches are
     bounded: a record is fetched by at most the run for its
     publication date and the run for its modification date."""
-    details = {}
+    coverage = {} if coverage is None else coverage
+    coverage.update(detail_attempted=0, detail_failed=0)
+    details, attempted = {}, set()
+    start_day = win_start.date().isoformat()
     for recs in results.values():
         for rec in recs:
-            vid = rec.get("id")
-            mod = (rec.get("modified") or "")[:10]
-            if not vid or vid in details:
+            if not valid_osv_batch_row(rec):
                 continue
-            if mod >= win_start.date().isoformat():
-                full = fetch_osv_vuln(vid)
-                if full:
-                    details[vid] = full
+            vid = rec["id"]
+            if vid in attempted or osv_modified_day(rec["modified"]) < start_day:
+                continue
+            attempted.add(vid)
+            coverage["detail_attempted"] += 1
+            full = fetch_osv_vuln(vid)
+            if (isinstance(full, dict) and full.get("id") == vid
+                    and ("modified" not in full or osv_modified_day(full["modified"]) is not None)):
+                details[vid] = full
+            else:
+                coverage["detail_failed"] += 1
     return details
 
 
@@ -2421,7 +2481,11 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
         repo_keys = {app_key(a) for a in apps_by_repo.get(f"{owner}/{slug}", [])}
         max_pages = (GH_REQUEST_LIMIT - GH_API_REQUESTS["count"]
                      - LOOKUP_COST * len(lookup_keys | repo_keys) - 1)
-        items, err = fetch_ghsa(owner, slug, token, max_pages=max_pages)
+        try:
+            items, err = fetch_ghsa(owner, slug, token, max_pages=max_pages)
+        except (requests.RequestException, ValueError):
+            ghsa_error = "upstream_request_failed"
+            break
         if items:
             private = fetch_repo_private(owner, slug, token)
             if private is None:
@@ -2472,6 +2536,77 @@ def scan_ghsa(repos, token, apps_by_repo, ignore, incoming, kev_by_id,
     return (ghsa_count, ghsa_error, idx, idx - start_index, budget_hit,
             private_skipped)
 
+
+
+def source_status(previous, name, status, window, **counts):
+    """Never move successful coverage backward on a replayed older window."""
+    last_ok = previous.get(name, {}).get("last_successful_window")
+    if status == "ok" and (not last_ok or last_ok["end"] <= window["end"]):
+        last_ok = window
+    return {"status": status, "last_successful_window": last_ok, **counts}
+
+
+def ghsa_coverage(previous, cursor, repos_hash, eligible, start, end, run_date,
+                  scanned, budget_hit, error, private_skipped):
+    same_sweep = cursor.get("repos_hash") == repos_hash and start > 0
+    stalled_before = cursor.get("stalled_runs", 0)
+    # A sweep may remain at index zero for several failed runs before moving.
+    if not start and cursor.get("repos_hash") == repos_hash and stalled_before > 0:
+        same_sweep = True
+    sweep_start = (cursor.get("sweep_started_on") or run_date) if same_sweep else run_date
+    complete = not error and not budget_hit and end == eligible
+    reason = ("visibility_check" if error and "visibility check" in error else
+              "upstream_request" if error else "request_budget" if budget_hit else None)
+    day_start = f"{run_date}T00:00:00Z"
+    prior = previous.get("ghsa", {})
+    last_progress = cursor.get("last_progress_at") or prior.get("last_progress_at")
+    last_completed = (cursor.get("last_completed_sweep_at")
+                      or prior.get("last_completed_sweep_at"))
+    if not last_completed and (window := prior.get("last_successful_window")):
+        # Legacy coverage stored an exclusive window end, not a completion day.
+        last_completed = (datetime.fromisoformat(window["end"]) - timedelta(days=1)
+                          ).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if end > start:
+        last_progress = day_start
+    if complete:
+        last_completed = day_start
+
+    stalled = 0
+    if end == start and not complete and last_progress != day_start:
+        stalled = (stalled_before if same_sweep else 0) + 1
+        if same_sweep and stalled_before and cursor.get("scanned_at") == run_date:
+            stalled = stalled_before  # a same-window retry is not another expected run
+    stalled_since = ((cursor.get("stalled_since") if same_sweep else None) or run_date) if stalled else None
+    cursor_date = datetime.strptime(stalled_since or run_date, "%Y-%m-%d").date()
+    cursor_age_days = max(0, (datetime.strptime(run_date, "%Y-%m-%d").date() - cursor_date).days)
+    result = source_status(
+        previous, "ghsa", "ok" if complete else "failed" if error and not scanned else "partial",
+        {"start": f"{sweep_start}T00:00:00Z",
+         "end": f"{(datetime.strptime(run_date, '%Y-%m-%d').date() + timedelta(days=1)).isoformat()}T00:00:00Z"},
+        eligible=eligible, completed=end, scanned=scanned, next_index=0 if complete else end,
+        sweep_id=f"{repos_hash}:{sweep_start}", sweep_started_on=sweep_start,
+        stalled_runs=stalled, stalled_since=stalled_since, cursor_age_days=cursor_age_days,
+        last_progress_at=last_progress, last_completed_sweep_at=last_completed,
+        reason=reason, private_advisories_skipped=private_skipped,
+    )
+    return result
+
+
+def coverage_warnings(coverage, generated_at):
+    """Safe operator codes; never conflate publisher coverage with consumer apply state."""
+    now = datetime.fromisoformat(generated_at)
+    warnings = []
+    for name, data in coverage.items():
+        window = data.get("last_successful_window")
+        if data["status"] == "disabled":
+            continue
+        # GHSA spans multiple daily windows; lack of progress (not age of
+        # the last completed sweep) is the signal that requires attention.
+        if name != "ghsa" and window and now - datetime.fromisoformat(window["end"]) > timedelta(hours=36):
+            warnings.append(f"{name}_window_stale")
+        if data.get("stalled_runs", 0) >= 2:
+            warnings.append(f"{name}_sweep_stalled")
+    return warnings
 
 def _kev_hits_for(vendor, prod, by_key):
     """(app, confidence) pairs for one KEV entry. The product names the
@@ -2542,6 +2677,9 @@ def main() -> int:
     print(f"inventory: {len(apps)} entries, {len(by_key_app)} distinct keys")
 
     state = load_state(sec)
+    previous_coverage = state.get("source_coverage", {})
+    coverage_window = {"start": win_start.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                       "end": win_end.strftime("%Y-%m-%dT%H:%M:%SZ")}
     # Previous inventory keys come from the run-file ledger (see
     # compute_inventory_delta): the union of all added keys minus all
     # removed keys across committed run files, excluding this date's
@@ -2605,7 +2743,13 @@ def main() -> int:
         print(f"NVD pulled: {len(vulns)} (api key: {'yes' if api_key and not _NVD_KEY_REJECTED else 'no'})")
 
     # ---- KEV ----
-    kev_list = [] if args.no_kev else fetch_kev()
+    kev_failed = False
+    try:
+        kev_list = [] if args.no_kev else fetch_kev()
+    except (requests.RequestException, ValueError):
+        kev_list = []
+        kev_failed = True
+        print("KEV pull failed; retaining existing KEV flags")
     kev_by_id = {v["cveID"]: v for v in kev_list}
     print(f"KEV entries: {len(kev_list)}")
 
@@ -2626,6 +2770,7 @@ def main() -> int:
     # it (the publication pull is the primary source).
     nvd_modified_checked = 0
     nvd_modified_reconciled = 0
+    nvd_modified_failed = False
     if not args.from_file:
         try:
             mod_vulns = fetch_nvd_modified(win_start, win_end, api_key)
@@ -2634,6 +2779,7 @@ def main() -> int:
             print(f"NVD modification pull failed ({exc}); "
                   f"continuing without it")
             mod_vulns = []
+            nvd_modified_failed = True
         if mod_vulns:
             pub_ids = {v["cve"]["id"] for v in vulns}
             tracked_ids = {a["id"] for e in state["apps"].values()
@@ -2730,6 +2876,8 @@ def main() -> int:
     # ---- OSV (Go packages only, plus the curated osv-map.json) ----
     osv_in_window = 0
     osv_queried = 0
+    osv_coverage = {"batches": 0, "failed_batches": 0, "successful_packages": 0,
+                    "failed_packages": 0, "detail_attempted": 0, "detail_failed": 0}
     updated_entries = []
     if not args.no_osv:
         packages = [(a["repo"], "Go", f"github.com/{a['repo']}")
@@ -2739,11 +2887,7 @@ def main() -> int:
                 packages.append((repo, m["ecosystem"], m["package"]))
         packages = sorted(set(packages))
         osv_queried = len(packages)
-        try:
-            results = query_osv(packages)
-        except Exception as exc:
-            print(f"OSV query failed ({exc}); continuing without OSV")
-            results = {}
+        results = query_osv(packages, coverage=osv_coverage)
         # The batch endpoint returns only id + modified per advisory;
         # fetch the full record (published, aliases, ranges, withdrawn)
         # for results modified on or after the window start (a record
@@ -2751,7 +2895,7 @@ def main() -> int:
         # for its publication date), deduplicated by id. Without it,
         # no new OSV advisory can enter the feed: the intake below
         # needs a publication date to admit one.
-        details = enrich_osv(results, win_start, win_end)
+        details = enrich_osv(results, win_start, win_end, coverage=osv_coverage)
         for repo, recs in results.items():
             keys = {app_key(a) for a in apps_by_repo.get(repo, [])}
             for rec in recs:
@@ -2817,12 +2961,21 @@ def main() -> int:
     ghsa_checked, ghsa_error, ghsa_count = False, None, 0
     ghsa_repos_scanned, ghsa_next_index, ghsa_budget_hit = 0, 0, False
     ghsa_private_skipped = 0
-    if token and not args.no_ghsa:
+    ghsa_source = source_status(previous_coverage, "ghsa", "disabled", coverage_window,
+                                reason="disabled" if args.no_ghsa else "no_token")
+    ghsa_state = load_ghsa_state(sec)
+    latest_ghsa_day = ghsa_state.get("scanned_at")
+    if latest_ghsa_day and run_date < latest_ghsa_day:
+        # Historical backfills do not consume the live scan cursor or count
+        # as another expected scan window; retain the live coverage report.
+        ghsa_source = previous_coverage.get("ghsa", ghsa_source)
+        ghsa_next_index = ghsa_state.get("next_index", 0)
+        print(f"GHSA skipped: replay predates live scan window {latest_ghsa_day}")
+    elif token and not args.no_ghsa:
         ghsa_checked = True
         repos = sorted({(a["owner"], a["repo_slug"]) for a in apps
                         if a.get("owner") and a.get("repo_slug")})
         state_hash = ghsa_repos_hash(repos)
-        ghsa_state = load_ghsa_state(sec)
         start_index = (ghsa_state.get("next_index", 0)
                        if ghsa_state.get("repos_hash") == state_hash else 0)
         if start_index >= len(repos):
@@ -2835,12 +2988,19 @@ def main() -> int:
                 {k for k, e in state["apps"].items()
                  if e.get("open") or has_historical(e)}
                 | {key for (_, key) in incoming}))
-        if ghsa_next_index >= len(repos):
-            ghsa_next_index = 0  # full coverage achieved; wrap next run
-        save_ghsa_state(sec, {"next_index": ghsa_next_index,
-                              "repos_hash": state_hash,
-                              "repos_total": len(repos),
-                              "scanned_at": run_date})
+        ghsa_source = ghsa_coverage(
+            previous_coverage, ghsa_state, state_hash, len(repos), start_index,
+            ghsa_next_index, run_date, ghsa_repos_scanned, ghsa_budget_hit,
+            ghsa_error, ghsa_private_skipped,
+        )
+        ghsa_next_index = ghsa_source["next_index"]
+        save_ghsa_state(sec, {"next_index": ghsa_next_index, "repos_hash": state_hash,
+                              "repos_total": len(repos), "scanned_at": run_date,
+                              "sweep_started_on": ghsa_source["sweep_started_on"],
+                              "stalled_runs": ghsa_source["stalled_runs"],
+                              "stalled_since": ghsa_source["stalled_since"],
+                              "last_progress_at": ghsa_source["last_progress_at"],
+                              "last_completed_sweep_at": ghsa_source["last_completed_sweep_at"]})
         print(f"GHSA checked: {ghsa_repos_scanned}/{len(repos)} repos, "
               f"{ghsa_count} advisories"
               + (f", next index {ghsa_next_index}" if ghsa_budget_hit
@@ -3056,9 +3216,34 @@ def main() -> int:
         {"open": total_open, "archived": total_archived,
          "new_today": len(new_entries),
          "critical_open": critical_open, "kev_open": kev_open})
+    source_coverage = {
+        "nvd": source_status(previous_coverage, "nvd",
+                             "partial" if nvd_modified_failed or args.from_file else "ok",
+                             coverage_window, published_records=len(vulns),
+                             modified_records=nvd_modified_checked,
+                             reason="replay" if args.from_file else
+                             "modified_pull_failed" if nvd_modified_failed else None),
+        "kev": source_status(previous_coverage, "kev",
+                             "disabled" if args.no_kev else "failed" if kev_failed else "ok",
+                             coverage_window, entries=len(kev_list)),
+        "osv": source_status(previous_coverage, "osv",
+                             "disabled" if args.no_osv else
+                             "failed" if osv_coverage["failed_packages"] and not osv_coverage["successful_packages"]
+                             else "partial" if osv_coverage["failed_packages"] or osv_coverage["detail_failed"]
+                             else "ok",
+                             coverage_window, attempted_packages=osv_queried,
+                             **osv_coverage),
+        "ghsa": ghsa_source,
+    }
+    latest_doc["source_coverage"] = source_coverage
+    latest_doc["source_coverage_warnings"] = coverage_warnings(source_coverage, stamp)
+    for warning in latest_doc["source_coverage_warnings"]:
+        print(f"warning: CVE source coverage: {warning}")
     run_doc = {
         "schema_version": 1,
         "date": run_date,
+        "source_coverage": source_coverage,
+        "source_coverage_warnings": latest_doc["source_coverage_warnings"],
         "generated_at": stamp,
         "window": {"start": win_start.strftime("%Y-%m-%dT%H:%M:%SZ"),
                    "end": win_end.strftime("%Y-%m-%dT%H:%M:%SZ")},
