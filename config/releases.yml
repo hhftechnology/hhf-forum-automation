@@ -15654,3 +15654,345 @@ releases:
   - releases-dataease
   app_reference: dataease
   include_prereleases: false
+- name: Domain Monitor
+  repo: hosteroid/domain-monitor
+  groups:
+  - releases-domain-monitor
+  app_reference: domain-monitor
+  include_prereleases: false
+- name: "/dev/push"
+  repo: hunvreus/devpush
+  groups:
+  - releases-devpush
+  app_reference: devpush
+  include_prereleases: false
+- name: IPsec VPN Server Auto Setup
+  repo: hwdsl2/setup-ipsec-vpn
+  groups:
+  - releases-setup-ipsec-vpn
+  app_reference: setup-ipsec-vpn
+  include_prereleases: false
+- name: ClickStack
+  repo: clickhouse/clickstack
+  groups:
+  - releases-clickstack
+  app_reference: clickstack
+  include_prereleases: false
+- name: CasaOS
+  repo: icewhaletech/casaos
+  groups:
+  - releases-casaos
+  app_reference: casaos
+  include_prereleases: false
+- name: Lichess
+  repo: lichess-org/lila
+  groups:
+  - releases-lichess
+  app_reference: lichess
+  include_prereleases: false
+- name: Lightdash
+  repo: lightdash/lightdash
+  groups:
+  - releases-lightdash
+  app_reference: lightdash
+  include_prereleases: false
+- name: Twake Drive
+  repo: linagora/twake-drive
+  groups:
+  - releases-twake-drive
+  app_reference: twake-drive
+  include_prereleases: false
+- name: Networking Toolbox
+  repo: lissy93/networking-toolbox
+  groups:
+  - releases-networking-toolbox
+  app_reference: networking-toolbox
+  include_prereleases: false
+- name: Caddy Docker Proxy
+  repo: lucaslorentz/caddy-docker-proxy
+  groups:
+  - releases-caddy-docker-proxy
+  app_reference: caddy-docker-proxy
+  include_prereleases: false
+- name: SoduWork
+  repo: mdiri-ai/soduwork
+  groups:
+  - releases-soduwork
+  app_reference: soduwork
+  include_prereleases: false
+- name: MediaGo
+  repo: mediago-dev/mediago
+  groups:
+  - releases-mediago
+  app_reference: mediago
+  include_prereleases: false
+- name: DeskcommCRM
+  repo: melgarafael/deskcommcrm
+  groups:
+  - releases-deskcomm-crm
+  app_reference: deskcomm-crm
+  include_prereleases: false
+- name: MicroRealEstate
+  repo: microrealestate/microrealestate
+  groups:
+  - releases-microrealestate
+  app_reference: microrealestate
+  include_prereleases: false
+- name: Multica
+  repo: multica-ai/multica
+  groups:
+  - releases-multica
+  app_reference: multica
+  include_prereleases: false
+- name: Hermes WebUI
+  repo: nesquena/hermes-webui
+  groups:
+  - releases-hermes-webui
+  app_reference: hermes-webui
+  include_prereleases: false
+- name: GoClaw
+  repo: nextlevelbuilder/goclaw
+  groups:
+  - releases-goclaw
+  app_reference: goclaw
+  include_prereleases: false
+- name: Omnara
+  repo: omnara-ai/omnara
+  groups:
+  - releases-omnara
+  app_reference: omnara
+  include_prereleases: false
+- name: OpenStock
+  repo: open-dev-society/openstock
+  groups:
+  - releases-openstock
+  app_reference: openstock
+  include_prereleases: false
+- name: OpenPanel Analytics
+  repo: openpanel-dev/openpanel
+  groups:
+  - releases-openpanel-analytics
+  app_reference: openpanel-analytics
+  include_prereleases: false
+- name: OpenRemote
+  repo: openremote/core
+  groups:
+  - releases-openremote
+  app_reference: openremote
+  include_prereleases: false
+- name: OpenReplay
+  repo: openreplay/openreplay
+  groups:
+  - releases-openreplay
+  app_reference: openreplay
+  include_prereleases: false
+- name: OvenMediaEngine
+  repo: ovenmedialabs/ovenmediaengine
+  groups:
+  - releases-ovenmediaengine
+  app_reference: ovenmediaengine
+  include_prereleases: false
+- name: Parse Server
+  repo: parse-community/parse-server
+  groups:
+  - releases-parse-server
+  app_reference: parse-server
+  include_prereleases: false
+- name: Flame
+  repo: pawelmalak/flame
+  groups:
+  - releases-flame
+  app_reference: flame
+  include_prereleases: false
+- name: Piku
+  repo: piku/piku
+  groups:
+  - releases-piku
+  app_reference: piku
+  include_prereleases: false
+- name: Craftplan
+  repo: puemos/craftplan
+  groups:
+  - releases-craftplan
+  app_reference: craftplan
+  include_prereleases: false
+- name: Chanakya
+  repo: samosa-ai-com/chanakya-local-friend
+  groups:
+  - releases-chanakya
+  app_reference: chanakya
+  include_prereleases: false
+- name: RustDesk
+  repo: rustdesk/rustdesk
+  groups:
+  - releases-rustdesk
+  app_reference: rustdesk
+  include_prereleases: false
+- name: RedAmon
+  repo: samugit83/redamon
+  groups:
+  - releases-redamon
+  app_reference: redamon
+  include_prereleases: false
+- name: Sandbase Harness
+  repo: sandbaseai/sandbase-harness
+  groups:
+  - releases-sandbase-harness
+  app_reference: sandbase-harness
+  include_prereleases: false
+- name: AutoGPT
+  repo: significant-gravitas/autogpt
+  groups:
+  - releases-autogpt
+  app_reference: autogpt
+  include_prereleases: false
+- name: Osiris
+  repo: simplifaisoul/osiris
+  groups:
+  - releases-osiris
+  app_reference: osiris
+  include_prereleases: false
+- name: Sim
+  repo: simstudioai/sim
+  groups:
+  - releases-sim
+  app_reference: sim
+  include_prereleases: false
+- name: Duckle
+  repo: slothflowlabs/duckle
+  groups:
+  - releases-duckle
+  app_reference: duckle
+  include_prereleases: false
+- name: Sourcebot
+  repo: sourcebot-dev/sourcebot
+  groups:
+  - releases-sourcebot
+  app_reference: sourcebot
+  include_prereleases: false
+- name: SPR
+  repo: spr-networks/super
+  groups:
+  - releases-spr
+  app_reference: spr
+  include_prereleases: false
+- name: ToolHive
+  repo: stacklok/toolhive
+  groups:
+  - releases-toolhive
+  app_reference: toolhive
+  include_prereleases: false
+- name: Strapi
+  repo: strapi/strapi
+  groups:
+  - releases-strapi
+  app_reference: strapi
+  include_prereleases: false
+- name: Fail2Ban-Report
+  repo: sublexble/fail2ban-report
+  groups:
+  - releases-fail2ban-report
+  app_reference: fail2ban-report
+  include_prereleases: false
+- name: SuperPlane
+  repo: superplanehq/superplane
+  groups:
+  - releases-superplane
+  app_reference: superplane
+  include_prereleases: false
+- name: Superstreamer
+  repo: superstreamerapp/superstreamer
+  groups:
+  - releases-superstreamer
+  app_reference: superstreamer
+  include_prereleases: false
+- name: SuperTokens
+  repo: supertokens/supertokens-core
+  groups:
+  - releases-supertokens
+  app_reference: supertokens
+  include_prereleases: false
+- name: SwiftWave
+  repo: swiftwave-org/swiftwave
+  groups:
+  - releases-swiftwave
+  app_reference: swiftwave
+  include_prereleases: false
+- name: Tabby
+  repo: tabbyml/tabby
+  groups:
+  - releases-tabby
+  app_reference: tabby
+  include_prereleases: false
+- name: Taskosaur
+  repo: taskosaur/taskosaur
+  groups:
+  - releases-taskosaur
+  app_reference: taskosaur
+  include_prereleases: false
+- name: Hanko
+  repo: teamhanko/hanko
+  groups:
+  - releases-hanko
+  app_reference: hanko
+  include_prereleases: false
+- name: Timelinize
+  repo: timelinize/timelinize
+  groups:
+  - releases-timelinize
+  app_reference: timelinize
+  include_prereleases: false
+- name: Trigger.dev
+  repo: triggerdotdev/trigger.dev
+  groups:
+  - releases-trigger-dev
+  app_reference: trigger-dev
+  include_prereleases: false
+- name: Typesense
+  repo: typesense/typesense
+  groups:
+  - releases-typesense
+  app_reference: typesense
+  include_prereleases: false
+- name: Ubicloud
+  repo: ubicloud/ubicloud
+  groups:
+  - releases-ubicloud
+  app_reference: ubicloud
+  include_prereleases: false
+- name: useSend
+  repo: usesend/usesend
+  groups:
+  - releases-usesend
+  app_reference: usesend
+  include_prereleases: false
+- name: Xen Orchestra
+  repo: vatesfr/xen-orchestra
+  groups:
+  - releases-xen-orchestra
+  app_reference: xen-orchestra
+  include_prereleases: false
+- name: Vexa
+  repo: vexa-ai/vexa
+  groups:
+  - releases-vexa
+  app_reference: vexa
+  include_prereleases: false
+- name: Luna Translator
+  repo: vuilabsai/luna-translator
+  groups:
+  - releases-luna-translator
+  app_reference: luna-translator
+  include_prereleases: false
+- name: PentAGI
+  repo: vxcontrol/pentagi
+  groups:
+  - releases-pentagi
+  app_reference: pentagi
+  include_prereleases: false
+- name: Whisper Money
+  repo: whisper-money/whisper-money
+  groups:
+  - releases-whisper-money
+  app_reference: whisper-money
+  include_prereleases: false
