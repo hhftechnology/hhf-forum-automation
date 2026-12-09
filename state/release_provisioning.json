@@ -24360,221 +24360,315 @@
       "topic_id": 12197
     },
     {
+      "activated_at": "2026-12-09T08:58:14.809095+00:00",
       "app_reference": "ciara",
+      "category_id": 1995,
+      "discussion_topic_id": 12254,
       "groups": [
         "releases-ciara"
       ],
       "include_prereleases": false,
       "name": "Ciara",
-      "provisioning": true,
-      "repo": "andresribeiro/ciara"
+      "repo": "andresribeiro/ciara",
+      "topic_id": 12253
     },
     {
+      "activated_at": "2026-12-09T08:58:20.985527+00:00",
       "app_reference": "clarioncrm",
+      "category_id": 1996,
+      "discussion_topic_id": 12257,
       "groups": [
         "releases-clarioncrm"
       ],
       "include_prereleases": false,
       "name": "clarionCRM",
-      "repo": "fhy40/clarioncrm"
+      "repo": "fhy40/clarioncrm",
+      "topic_id": 12256
     },
     {
+      "activated_at": "2026-12-09T08:58:28.226100+00:00",
       "app_reference": "composetoolbox",
+      "category_id": 1997,
+      "discussion_topic_id": 12260,
       "groups": [
         "releases-composetoolbox"
       ],
       "include_prereleases": false,
       "name": "ComposeToolbox",
-      "repo": "bluegoosemedia/composetoolbox"
+      "repo": "bluegoosemedia/composetoolbox",
+      "topic_id": 12259
     },
     {
+      "activated_at": "2026-12-09T08:59:06.060470+00:00",
       "app_reference": "containery",
+      "category_id": 1998,
+      "discussion_topic_id": 12263,
       "groups": [
         "releases-containery"
       ],
       "include_prereleases": false,
       "name": "Containery",
-      "repo": "danylo829/containery"
+      "repo": "danylo829/containery",
+      "topic_id": 12262
     },
     {
+      "activated_at": "2026-12-09T08:59:16.120259+00:00",
       "app_reference": "dashuni",
+      "category_id": 1999,
+      "discussion_topic_id": 12266,
       "groups": [
         "releases-dashuni"
       ],
       "include_prereleases": false,
       "name": "Dashuni",
-      "repo": "sottey/dashuni"
+      "repo": "sottey/dashuni",
+      "topic_id": 12265
     },
     {
+      "activated_at": "2026-12-09T08:59:22.382141+00:00",
       "app_reference": "desto",
+      "category_id": 2000,
+      "discussion_topic_id": 12269,
       "groups": [
         "releases-desto"
       ],
       "include_prereleases": false,
       "name": "Desto",
-      "repo": "kalfasyan/desto"
+      "repo": "kalfasyan/desto",
+      "topic_id": 12268
     },
     {
+      "activated_at": "2026-12-09T08:59:29.797124+00:00",
       "app_reference": "homedockos",
+      "category_id": 2001,
+      "discussion_topic_id": 12272,
       "groups": [
         "releases-homedockos"
       ],
       "include_prereleases": false,
       "name": "HomeDockOS",
-      "repo": "bansheetech/homedockos"
+      "repo": "bansheetech/homedockos",
+      "topic_id": 12271
     },
     {
+      "activated_at": "2026-12-09T09:00:06.454189+00:00",
       "app_reference": "hub-helper",
+      "category_id": 2002,
+      "discussion_topic_id": 12275,
       "groups": [
         "releases-hub-helper"
       ],
       "include_prereleases": false,
       "name": "Hub Helper",
-      "repo": "theinfamoustoto/hub-helper"
+      "repo": "theinfamoustoto/hub-helper",
+      "topic_id": 12274
     },
     {
+      "activated_at": "2026-12-09T09:00:16.612327+00:00",
       "app_reference": "sound-monitor",
+      "category_id": 2003,
+      "discussion_topic_id": 12278,
       "groups": [
         "releases-sound-monitor"
       ],
       "include_prereleases": false,
       "name": "Sound Monitor",
-      "repo": "drewthomasson/sound-monitor"
+      "repo": "drewthomasson/sound-monitor",
+      "topic_id": 12277
     },
     {
+      "activated_at": "2026-12-09T09:00:22.591857+00:00",
       "app_reference": "personal-finance-dashboard",
+      "category_id": 2004,
+      "discussion_topic_id": 12281,
       "groups": [
         "releases-personal-finance-dashboard"
       ],
       "include_prereleases": false,
       "name": "Personal Finance Dashboard",
-      "repo": "dotnetfactory/personal-financial-dashboard"
+      "repo": "dotnetfactory/personal-financial-dashboard",
+      "topic_id": 12280
     },
     {
+      "activated_at": "2026-12-09T09:00:30.734336+00:00",
       "app_reference": "quickstack",
+      "category_id": 2005,
+      "discussion_topic_id": 12284,
       "groups": [
         "releases-quickstack"
       ],
       "include_prereleases": false,
       "name": "QuickStack",
-      "repo": "biersoeckli/quickstack"
+      "repo": "biersoeckli/quickstack",
+      "topic_id": 12283
     },
     {
+      "activated_at": "2026-12-09T09:01:08.111935+00:00",
       "app_reference": "samba-monitor",
+      "category_id": 2006,
+      "discussion_topic_id": 12287,
       "groups": [
         "releases-samba-monitor"
       ],
       "include_prereleases": false,
       "name": "Samba Monitor",
-      "repo": "milindpatel63/samba-monitor"
+      "repo": "milindpatel63/samba-monitor",
+      "topic_id": 12286
     },
     {
+      "activated_at": "2026-12-09T09:01:17.972343+00:00",
       "app_reference": "seafile-custom-colors",
+      "category_id": 2007,
+      "discussion_topic_id": 12290,
       "groups": [
         "releases-seafile-custom-colors"
       ],
       "include_prereleases": false,
       "name": "Seafile Custom Colors",
-      "repo": "server-camp/seafile-custom-css-theme-generator"
+      "repo": "server-camp/seafile-custom-css-theme-generator",
+      "topic_id": 12289
     },
     {
+      "activated_at": "2026-12-09T09:01:24.407408+00:00",
       "app_reference": "sm",
+      "category_id": 2008,
+      "discussion_topic_id": 12293,
       "groups": [
         "releases-sm"
       ],
       "include_prereleases": false,
       "name": "sm\u00b2",
-      "repo": "nware-lab/sm2"
+      "repo": "nware-lab/sm2",
+      "topic_id": 12292
     },
     {
+      "activated_at": "2026-12-09T09:01:32.636682+00:00",
       "app_reference": "social-to-mealie",
+      "category_id": 2009,
+      "discussion_topic_id": 12296,
       "groups": [
         "releases-social-to-mealie"
       ],
       "include_prereleases": false,
       "name": "social-to-mealie",
-      "repo": "gerardpollorebozado/social-to-mealie"
+      "repo": "gerardpollorebozado/social-to-mealie",
+      "topic_id": 12295
     },
     {
+      "activated_at": "2026-12-09T09:02:09.540319+00:00",
       "app_reference": "ssh-commander",
+      "category_id": 2010,
+      "discussion_topic_id": 12299,
       "groups": [
         "releases-ssh-commander"
       ],
       "include_prereleases": false,
       "name": "SSH Commander",
-      "repo": "athenanetworks/ssh_commander"
+      "repo": "athenanetworks/ssh_commander",
+      "topic_id": 12298
     },
     {
+      "activated_at": "2026-12-09T09:02:18.529426+00:00",
       "app_reference": "tapnote",
+      "category_id": 2011,
+      "discussion_topic_id": 12302,
       "groups": [
         "releases-tapnote"
       ],
       "include_prereleases": false,
       "name": "TapNote",
-      "repo": "vorniches/tapnote"
+      "repo": "vorniches/tapnote",
+      "topic_id": 12301
     },
     {
+      "activated_at": "2026-12-09T09:02:25.875594+00:00",
       "app_reference": "docmote",
+      "category_id": 2012,
+      "discussion_topic_id": 12305,
       "groups": [
         "releases-docmote"
       ],
       "include_prereleases": false,
       "name": "Docmote",
-      "repo": "bandundu/docmote"
+      "repo": "bandundu/docmote",
+      "topic_id": 12304
     },
     {
+      "activated_at": "2026-12-09T09:02:33.210576+00:00",
       "app_reference": "hardcover-bookclub",
+      "category_id": 2013,
+      "discussion_topic_id": 12308,
       "groups": [
         "releases-hardcover-bookclub"
       ],
       "include_prereleases": false,
       "name": "Hardcover Bookclub",
-      "repo": "tsparr/hardcover_bookclub"
+      "repo": "tsparr/hardcover_bookclub",
+      "topic_id": 12307
     },
     {
+      "activated_at": "2026-12-09T09:03:11.219877+00:00",
       "app_reference": "memento-mori",
+      "category_id": 2014,
+      "discussion_topic_id": 12311,
       "groups": [
         "releases-memento-mori"
       ],
       "include_prereleases": false,
       "name": "Memento Mori",
-      "repo": "greg-randall/memento-mori"
+      "repo": "greg-randall/memento-mori",
+      "topic_id": 12310
     },
     {
+      "activated_at": "2026-12-09T09:03:18.997614+00:00",
       "app_reference": "mkfd",
+      "category_id": 2015,
+      "discussion_topic_id": 12314,
       "groups": [
         "releases-mkfd"
       ],
       "include_prereleases": false,
       "name": "Mkfd",
-      "repo": "tbosak/mkfd"
+      "repo": "tbosak/mkfd",
+      "topic_id": 12313
     },
     {
+      "activated_at": "2026-12-09T09:03:26.383148+00:00",
       "app_reference": "raidash",
+      "category_id": 2016,
+      "discussion_topic_id": 12317,
       "groups": [
         "releases-raidash"
       ],
       "include_prereleases": false,
       "name": "Raidash",
-      "repo": "kyaustad/raidash"
+      "repo": "kyaustad/raidash",
+      "topic_id": 12316
     },
     {
+      "activated_at": "2026-12-09T09:03:33.685535+00:00",
       "app_reference": "bambucam",
+      "category_id": 2017,
+      "discussion_topic_id": 12320,
       "groups": [
         "releases-bambucam"
       ],
       "include_prereleases": false,
       "name": "BambuCAM",
-      "repo": "bangertech/bambucam"
+      "repo": "bangertech/bambucam",
+      "topic_id": 12319
     },
     {
       "app_reference": "clash-of-apps",
+      "category_id": 2018,
       "groups": [
         "releases-clash-of-apps"
       ],
       "include_prereleases": false,
       "name": "Clash of Apps",
-      "repo": "ntgussoni/clashofapps"
+      "provisioning": true,
+      "repo": "ntgussoni/clashofapps",
+      "topic_id": 12322
     },
     {
       "app_reference": "discarr",
