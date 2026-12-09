@@ -83,6 +83,11 @@ from pathlib import Path
 import requests
 import yaml
 
+if __package__:
+    from .validate_cve_feed import validate_v1
+else:
+    from validate_cve_feed import validate_v1
+
 UA = {"User-Agent": "Mozilla/5.0 (HHF CVE monitor; +https://forum.hhf.technology)"}
 NVD_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
@@ -1008,6 +1013,7 @@ def _nvd_query(params, api_key):
     if api_key:
         headers["apiKey"] = api_key
     out = []
+    expected_total = None
     while True:
         r = _nvd_get(headers, params)
         if r.status_code == 404 and api_key:
@@ -1024,8 +1030,21 @@ def _nvd_query(params, api_key):
             continue
         r.raise_for_status()
         data = r.json()
-        out.extend(data.get("vulnerabilities", []))
-        if len(out) >= data.get("totalResults", 0) or not data.get("vulnerabilities"):
+        if not isinstance(data, dict):
+            raise ValueError("invalid NVD page")
+        total, index, page = (data.get(field) for field in
+                              ("totalResults", "startIndex", "vulnerabilities"))
+        if (type(total) is not int or total < 0 or type(index) is not int
+                or index != params["startIndex"] or not isinstance(page, list)
+                or index + len(page) > total):
+            raise ValueError("invalid NVD pagination")
+        if expected_total is not None and total != expected_total:
+            raise ValueError("NVD result count changed during pagination")
+        if not page and index < total:
+            raise ValueError("incomplete NVD pagination")
+        expected_total = total
+        out.extend(page)
+        if index + len(page) == total:
             break
         params["startIndex"] = len(out)
         time.sleep(0.5 if api_key else 7)
@@ -1794,38 +1813,13 @@ def write_state(sec, latest_doc, archive_docs):
 
 
 def load_state(sec):
-    sec = Path(sec)
-    latest = load_json(sec / "latest.json", None)
-    if not latest:
+    # Verify and reconstruct the very bytes we will act on. In particular an
+    # empty manifest is authoritative, and only a missing root is first boot.
+    latest = validate_v1(Path(sec), reconstruct=True, allow_missing=True)
+    if latest is None:
         return {"apps": {}, "removed_apps": {}}
-    state = {"apps": latest.get("apps", {}) or {},
-             "removed_apps": latest.get("removed_apps", {}) or {}}
-    archive_files = latest.get("archive_files") or []
-    if not archive_files:
-        archive_files = [f"archive/{p.name}" for p in
-                         sorted((sec / "archive").glob("state-*.json"))]
-    for rel in archive_files:
-        doc = load_json(sec / rel, None)
-        if not isinstance(doc, dict):
-            raise ValueError(
-                f"archive part listed in latest.json is missing or "
-                f"malformed: {rel}; refusing to drop archived history")
-        for section in ("apps", "removed_apps"):
-            for key, chunk_entry in (doc.get(section, {}) or {}).items():
-                entry = state[section].setdefault(key, {})
-                for field, value in chunk_entry.items():
-                    if field != "archived" and field not in entry:
-                        entry[field] = value
-                entry.setdefault("open", [])
-                entry.setdefault("archived", []).extend(
-                    chunk_entry.get("archived", []) or [])
-    for section in ("apps", "removed_apps"):
-        for entry in state[section].values():
-            entry.setdefault("open", [])
-            entry.setdefault("archived", [])
-            entry.pop("archived_count", None)
-    state["source_coverage"] = latest.get("source_coverage") or {}
-    return state
+    return {"apps": latest["apps"], "removed_apps": latest.get("removed_apps", {}),
+            "source_coverage": latest.get("source_coverage") or {}}
 
 
 def load_run_doc(sec, run_date):
@@ -2532,8 +2526,22 @@ def ghsa_coverage(previous, cursor, repos_hash, eligible, start, end, run_date,
     complete = not error and not budget_hit and end == eligible
     reason = ("visibility_check" if error and "visibility check" in error else
               "upstream_request" if error else "request_budget" if budget_hit else None)
+    day_start = f"{run_date}T00:00:00Z"
+    prior = previous.get("ghsa", {})
+    last_progress = cursor.get("last_progress_at") or prior.get("last_progress_at")
+    last_completed = (cursor.get("last_completed_sweep_at")
+                      or prior.get("last_completed_sweep_at"))
+    if not last_completed and (window := prior.get("last_successful_window")):
+        # Legacy coverage stored an exclusive window end, not a completion day.
+        last_completed = (datetime.fromisoformat(window["end"]) - timedelta(days=1)
+                          ).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if end > start:
+        last_progress = day_start
+    if complete:
+        last_completed = day_start
+
     stalled = 0
-    if end == start and not complete:
+    if end == start and not complete and last_progress != day_start:
         stalled = (stalled_before if same_sweep else 0) + 1
         if same_sweep and stalled_before and cursor.get("scanned_at") == run_date:
             stalled = stalled_before  # a same-window retry is not another expected run
@@ -2547,6 +2555,7 @@ def ghsa_coverage(previous, cursor, repos_hash, eligible, start, end, run_date,
         eligible=eligible, completed=end, scanned=scanned, next_index=0 if complete else end,
         sweep_id=f"{repos_hash}:{sweep_start}", sweep_started_on=sweep_start,
         stalled_runs=stalled, stalled_since=stalled_since, cursor_age_days=cursor_age_days,
+        last_progress_at=last_progress, last_completed_sweep_at=last_completed,
         reason=reason, private_advisories_skipped=private_skipped,
     )
     return result
@@ -2560,7 +2569,9 @@ def coverage_warnings(coverage, generated_at):
         window = data.get("last_successful_window")
         if data["status"] == "disabled":
             continue
-        if window and now - datetime.fromisoformat(window["end"]) > timedelta(hours=36):
+        # GHSA spans multiple daily windows; lack of progress (not age of
+        # the last completed sweep) is the signal that requires attention.
+        if name != "ghsa" and window and now - datetime.fromisoformat(window["end"]) > timedelta(hours=36):
             warnings.append(f"{name}_window_stale")
         if data.get("stalled_runs", 0) >= 2:
             warnings.append(f"{name}_sweep_stalled")
@@ -2921,12 +2932,19 @@ def main() -> int:
     ghsa_private_skipped = 0
     ghsa_source = source_status(previous_coverage, "ghsa", "disabled", coverage_window,
                                 reason="disabled" if args.no_ghsa else "no_token")
-    if token and not args.no_ghsa:
+    ghsa_state = load_ghsa_state(sec)
+    latest_ghsa_day = ghsa_state.get("scanned_at")
+    if latest_ghsa_day and run_date < latest_ghsa_day:
+        # Historical backfills do not consume the live scan cursor or count
+        # as another expected scan window; retain the live coverage report.
+        ghsa_source = previous_coverage.get("ghsa", ghsa_source)
+        ghsa_next_index = ghsa_state.get("next_index", 0)
+        print(f"GHSA skipped: replay predates live scan window {latest_ghsa_day}")
+    elif token and not args.no_ghsa:
         ghsa_checked = True
         repos = sorted({(a["owner"], a["repo_slug"]) for a in apps
                         if a.get("owner") and a.get("repo_slug")})
         state_hash = ghsa_repos_hash(repos)
-        ghsa_state = load_ghsa_state(sec)
         start_index = (ghsa_state.get("next_index", 0)
                        if ghsa_state.get("repos_hash") == state_hash else 0)
         if start_index >= len(repos):
@@ -2949,7 +2967,9 @@ def main() -> int:
                               "repos_total": len(repos), "scanned_at": run_date,
                               "sweep_started_on": ghsa_source["sweep_started_on"],
                               "stalled_runs": ghsa_source["stalled_runs"],
-                              "stalled_since": ghsa_source["stalled_since"]})
+                              "stalled_since": ghsa_source["stalled_since"],
+                              "last_progress_at": ghsa_source["last_progress_at"],
+                              "last_completed_sweep_at": ghsa_source["last_completed_sweep_at"]})
         print(f"GHSA checked: {ghsa_repos_scanned}/{len(repos)} repos, "
               f"{ghsa_count} advisories"
               + (f", next index {ghsa_next_index}" if ghsa_budget_hit

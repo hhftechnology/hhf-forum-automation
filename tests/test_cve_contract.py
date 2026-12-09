@@ -128,3 +128,108 @@ def test_rejects_non_portable_json(split, root):
     (split / "latest.json").write_text(root, encoding="utf-8")
     with pytest.raises(contract.ContractError, match="invalid_json"):
         contract.validate_v1(split)
+
+
+TIMESTAMP_CASES = json.loads((FIXTURES / "invalid-timestamp-cases.json").read_bytes())
+
+
+@pytest.mark.parametrize("case", TIMESTAMP_CASES, ids=lambda case: case["field"])
+@pytest.mark.parametrize("section", ["open", "archived"])
+def test_split_rejects_unbounded_archive_ordering_metadata(split, case, section):
+    file = "latest.json" if section == "open" else "archive/state-001.json"
+    edit(split / file, lambda doc: doc["apps"]["sample"][section][0].update(
+        {case["field"]: case["value"]}))
+    with pytest.raises(contract.ContractError, match="invalid_advisory"):
+        contract.validate_v1(split)
+
+
+@pytest.mark.parametrize(("patch", "error"), [
+    (lambda doc: doc["apps"]["sample"].update(open_count=2), "open_count_mismatch"),
+    (lambda doc: doc["apps"]["sample"].update(open_count=True), "open_count_mismatch"),
+    (lambda doc: doc.update(summary={"open": 2}), "open_count_mismatch"),
+    (lambda doc: doc.update(summary={"archived": 2}), "archive_count_mismatch"),
+])
+def test_optional_published_totals_must_match_raw_publisher_rows(split, patch, error):
+    edit(split / "latest.json", patch)
+    with pytest.raises(contract.ContractError, match=error):
+        contract.validate_v1(split)
+
+
+@pytest.mark.parametrize(("mutate", "error"), [
+    (lambda doc: doc.update(generated_at="2026-12-07T00:00:00Z"), "archive_generation_mismatch"),
+    (lambda doc: doc["apps"]["sample"]["archived"].clear(), "archive_count_mismatch"),
+])
+def test_publisher_refuses_corrupt_prior_archives(split, mutate, error):
+    from test_cve_feed import cve
+    part = split / "archive/state-001.json"
+    edit(part, mutate)
+    before = (split / "latest.json").read_bytes(), part.read_bytes()
+    with pytest.raises(ValueError, match=error):
+        cve.load_state(split)
+    assert ((split / "latest.json").read_bytes(), part.read_bytes()) == before
+
+
+def test_empty_manifest_does_not_load_stale_files_and_invalid_inline_never_bootstraps(split):
+    from test_cve_feed import cve
+    edit(split / "latest.json", lambda doc: (doc.update(archive_files=[]),
+         [entry.update(archived_count=0) for section in ("apps", "removed_apps")
+          for entry in doc[section].values()]))
+    assert cve.load_state(split)["apps"]["sample"]["archived"] == []
+    (split / "latest.json").write_text("{}", encoding="utf8")
+    with pytest.raises(ValueError, match="unsupported_schema"):
+        cve.load_state(split)
+    (split / "latest.json").unlink()
+    assert cve.load_state(split) == {"apps": {}, "removed_apps": {}}
+
+
+def test_actual_writer_counts_active_open_and_all_raw_archives(split, tmp_path, monkeypatch):
+    from collections import Counter
+    from test_cve_feed import cve
+
+    state = cve.load_state(split)
+    # Isolate the rule that removed-app open rows do not enter the active total.
+    state["removed_apps"]["retired"]["open"] = [{
+        "id": "CVE-2026-0004", "confidence": "repo", "status": "open",
+    }]
+    for section in ("apps", "removed_apps"):
+        for entry in state[section].values():
+            entry["open_count"] = len(entry["open"])
+    root, parts = cve.latest_doc_from_state(
+        state, "2026-12-08T00:00:00Z", 3, {"open": 1, "archived": 4}
+    )
+    out = tmp_path / "published"
+    cve.write_state(out, root, parts)
+    assert contract.validate_v1(out)["summary"] == {"open": 1, "archived": 4}
+
+    reads = Counter()
+    original_open = Path.open
+
+    def count_open(path, *args, **kwargs):
+        reads[path.relative_to(out).as_posix()] += 1
+        return original_open(path, *args, **kwargs)
+
+    with monkeypatch.context() as patcher:
+        patcher.setattr(Path, "open", count_open)
+        recovered = cve.load_state(out)
+    assert reads == {"latest.json": 1, **{name: 1 for name in root["archive_files"]}}
+    assert len(recovered["apps"]["sample"]["archived"]) == 3
+    assert len(recovered["removed_apps"]["retired"]["archived"]) == 1
+    assert "archived_count" not in recovered["apps"]["sample"]
+
+
+def test_invalid_prior_generation_aborts_entire_publisher_before_output(split, monkeypatch):
+    import sys
+    from test_cve_feed import cve
+
+    config = split.parent / "config"
+    config.mkdir()
+    (config / "releases.yml").write_text("releases: []", encoding="utf8")
+    part = split / "archive/state-001.json"
+    edit(part, lambda doc: doc.update(generated_at="2026-12-07T00:00:00Z"))
+    old = {path: path.read_bytes() for path in split.rglob("*.json")}
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    monkeypatch.setattr(sys, "argv", ["cve_feed", "--root", str(split.parent)])
+    monkeypatch.setattr(cve, "fetch_nvd", lambda *_: pytest.fail("fetched after bad prior state"))
+    with pytest.raises(ValueError, match="archive_generation_mismatch"):
+        cve.main()
+    assert {path: path.read_bytes() for path in split.rglob("*.json")} == old

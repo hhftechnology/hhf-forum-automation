@@ -474,6 +474,12 @@ requests exercise them offline without write credentials. Decoded size limits
 mirror the receiver: 24 MiB for an inline or split root, 6 MiB per archive part,
 16 archive parts, and 32 MiB total including the second pinned split-root read.
 
+The publisher also validates the prior generation before rebuilding its state.
+Only a missing root starts a new feed; a bad part or count aborts without
+rewriting outputs. The gate checks published counts when present, including
+raw archive history for removed apps. Split-feed ordering fields allow null
+or strings of at most 40 UTF-8 bytes.
+
 For an isolated preparation of v2, copy an existing validated split generation
 to a scratch directory and run
 `python3 security/scripts/validate_cve_feed.py --security-dir /path/to/security --publish-v2`.
@@ -494,14 +500,18 @@ NVD, KEV, OSV, and GHSA. Source status is `ok`, `partial`, `failed` or
 partial/failed runs and older replays. OSV reports attempted, successful and
 failed packages, failed batches and failed detail fetches. A package counts
 only after all its pages succeed. GHSA shows eligible and completed repos,
-sweep ID, safe stop reason, next position and repeated no-progress counts.
+sweep ID, safe stop reason and next position. The UTC window dates
+`last_progress_at` and `last_completed_sweep_at` are separate. Older replays
+do not advance the live cursor or add another stalled window.
 GitHub job success is not equivalent to full source coverage. An NVD primary
-fetch failure still prevents publishing an incomplete generation; see the
+fetch failure, including incomplete pagination, prevents publication. A
+failed modification pull marks NVD partial without advancing its last
+successful window. See the
 workflow failure and the last good window.
 
-Initial operator review thresholds: publisher or source window older than
+Initial operator review thresholds: publisher or non-GHSA source window older than
 36 hours, a published generation not applied within four hours, or GHSA
-`stalled_runs >= 2`. The plugin observes the applied generation separately;
+`stalled_runs >= 2` across distinct windows. The plugin observes the applied generation separately;
 source coverage does not make a failed import healthy. The pinned Dec 4–7
 sample reached the GHSA budget every run but the cursor advanced
 (292, 594, 908, 1214); this verifies a partial sweep, not a repo blocked on the

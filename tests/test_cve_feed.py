@@ -3,6 +3,8 @@ NVD retries. The script lives outside the package, so it is loaded by
 path."""
 import importlib.util
 from pathlib import Path
+import sys
+from unittest.mock import patch
 
 import pytest
 
@@ -11,7 +13,8 @@ requests = pytest.importorskip("requests")
 SCRIPT = Path(__file__).resolve().parents[1] / "security" / "scripts" / "cve_feed.py"
 spec = importlib.util.spec_from_file_location("cve_feed", SCRIPT)
 cve = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(cve)
+with patch.object(sys, "path", [str(SCRIPT.parent), *sys.path]):
+    spec.loader.exec_module(cve)
 
 
 class Resp:
@@ -101,7 +104,7 @@ def test_snipe_it_style_fix_archives_against_the_latest_release():
 def test_nvd_retries_rate_limits_and_outages(monkeypatch):
     monkeypatch.setattr(cve.time, "sleep", lambda s: None)
     answers = [Resp(503), Resp(403), Resp(200, {"vulnerabilities": [{"cve": {}}],
-                                                "totalResults": 1})]
+                                                "totalResults": 1, "startIndex": 0})]
     monkeypatch.setattr(cve.requests, "get", lambda *a, **k: answers.pop(0))
     assert cve._nvd_query({"startIndex": 0}, None) == [{"cve": {}}]
     assert answers == []
@@ -135,7 +138,7 @@ def _feed_root(tmp_path, latest_release):
         affected="< 8.6.2", fixed_in="8.6.2", latest_release=latest_release,
         workaround=None, links=[], published="2026-11-30",
         first_seen="2026-11-30", references={})
-    (sec / "latest.json").write_text(json.dumps({"apps": {"snipe-it": {
+    (sec / "latest.json").write_text(json.dumps({"schema_version": 1, "apps": {"snipe-it": {
         "app_reference": "snipe-it", "name": "Snipe-IT",
         "repo": "grokability/snipe-it", "open": [adv], "archived": [],
         "latest_release": latest_release}}, "removed_apps": {}}))
@@ -251,8 +254,8 @@ def test_first_ghsa_scan_files_old_advisories_under_past(monkeypatch, tmp_path):
             first_seen="2026-12-01", references={})
 
     def fake_scan(repos, token, apps_by_repo, ignore, incoming, *a, **k):
-        incoming[("GHSA-old", "snipe-it")] = old("GHSA-old", "2022-05-01", None)
-        incoming[("GHSA-new", "snipe-it")] = old("GHSA-new", "2026-11-20", None)
+        incoming[("GHSA-2345-2345-2345", "snipe-it")] = old("GHSA-2345-2345-2345", "2022-05-01", None)
+        incoming[("GHSA-3456-3456-3456", "snipe-it")] = old("GHSA-3456-3456-3456", "2026-11-20", None)
         return 2, None, len(repos), len(repos), False, 0
 
     monkeypatch.setattr(cve, "scan_ghsa", fake_scan)
@@ -266,9 +269,9 @@ def test_first_ghsa_scan_files_old_advisories_under_past(monkeypatch, tmp_path):
     cve.main()
     entry = cve.load_state(root / "security")["apps"]["snipe-it"]
     assert sorted(a["id"] for a in entry["open"]) == [
-        "CVE-2026-55462", "GHSA-new"]
+        "CVE-2026-55462", "GHSA-3456-3456-3456"]
     assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
-        ("GHSA-old", "historical")]
+        ("GHSA-2345-2345-2345", "historical")]
 
 
 def test_a_known_version_settles_historical_advisories():
@@ -301,12 +304,12 @@ def test_historical_advisories_reopen_once_the_app_has_a_version(
     latest = root / "security" / "latest.json"
     state = json.loads(latest.read_text())
     state["apps"]["snipe-it"]["archived"] = [{
-        **state["apps"]["snipe-it"]["open"][0], "id": "GHSA-hist",
+        **state["apps"]["snipe-it"]["open"][0], "id": "GHSA-4567-4567-4567",
         "source": "ghsa", "fixed_in": "9.0.0", "status": "archived",
         "archived_at": "2026-11-30", "archive_reason": "historical"}]
     latest.write_text(json.dumps(state))
     entry = _run(monkeypatch, root, lambda *a, **k: ("8.8.3", None))
-    assert [a["id"] for a in entry["open"]] == ["GHSA-hist"]
+    assert [a["id"] for a in entry["open"]] == ["GHSA-4567-4567-4567"]
     assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
         ("CVE-2026-55462", "fixed_in_latest")]
 
@@ -380,7 +383,7 @@ def test_returning_archived_ghsa_is_not_historical(monkeypatch, tmp_path):
     latest = root / "security" / "latest.json"
     state = json.loads(latest.read_text())
     old = cve.new_advisory(
-        adv_id="GHSA-back", aliases=[], source="ghsa", confidence="ghsa",
+        adv_id="GHSA-5678-5678-5678", aliases=[], source="ghsa", confidence="ghsa",
         severity="HIGH", score=7.5, kev=False, title="t", summary="s",
         affected="<", fixed_in="9.0.0", latest_release=None,
         workaround=None, links=[], published="2022-05-01",
@@ -392,7 +395,7 @@ def test_returning_archived_ghsa_is_not_historical(monkeypatch, tmp_path):
 
     def fake_scan(repos, token, apps_by_repo, ignore, incoming, *a, **k):
         # Returns with a material change: a new fixed version.
-        incoming[("GHSA-back", "snipe-it")] = dict(old, fixed_in="9.1.0")
+        incoming[("GHSA-5678-5678-5678", "snipe-it")] = dict(old, fixed_in="9.1.0")
         return 1, None, len(repos), len(repos), False, 0
 
     monkeypatch.setattr(cve, "scan_ghsa", fake_scan)
@@ -405,7 +408,7 @@ def test_returning_archived_ghsa_is_not_historical(monkeypatch, tmp_path):
         "--date", "2026-12-01", "--no-kev", "--no-osv"])
     cve.main()
     entry = cve.load_state(root / "security")["apps"]["snipe-it"]
-    assert "GHSA-back" in [a["id"] for a in entry["open"]]
+    assert "GHSA-5678-5678-5678" in [a["id"] for a in entry["open"]]
     assert all(a["archive_reason"] != "historical" for a in entry["archived"])
 
 
@@ -642,13 +645,13 @@ def test_ghsa_that_drops_every_range_becomes_open_ended():
 def test_out_of_range_waits_for_a_record_with_every_row_range():
     # Stored by the older converter (first row only): no settlement
     # until the GHSA scan refreshes it.
-    old = {"id": "GHSA-old", "source": "ghsa", "kev": False,
+    old = {"id": "GHSA-2345-2345-2345", "source": "ghsa", "kev": False,
            "fixed_in": None, "affected": "<= 1.0.0",
            "published": "2025-01-01", "aliases": [], "references": {},
            "remediation": {"links": []}}
     assert not cve.above_affected_range(old, "2.0.0", "2026-12-03")
     fresh = cve.ghsa_to_advisory(
-        {"ghsa_id": "GHSA-old", "published_at": "2025-01-01T00:00:00Z",
+        {"ghsa_id": "GHSA-2345-2345-2345", "published_at": "2025-01-01T00:00:00Z",
          "vulnerabilities": [{"vulnerable_version_range": "<= 1.0.0"},
                              {"vulnerable_version_range": "= 1.5.0"}]},
         "2026-12-03", {})
@@ -778,10 +781,10 @@ def test_latest_is_open_focused_and_archive_state_round_trips(tmp_path):
             f"app{i}": {
                 "app_reference": f"app{i}", "name": f"App {i}",
                 "repo": f"o/app{i}", "open_count": 1,
-                "open": [{"id": f"CVE-open-{i}", "status": "open"}],
+                "open": [{"id": f"CVE-2026-{i + 1000}", "status": "open", "confidence": "cpe"}],
                 "archived": [
-                    {"id": f"CVE-old-{i}-{j}", "status": "archived",
-                     "summary": big_summary}
+                    {"id": f"CVE-2026-{i * 20 + j + 2000}", "status": "archived",
+                     "confidence": "cpe", "summary": big_summary}
                     for j in range(20)
                 ],
             }
@@ -837,7 +840,7 @@ def test_load_state_refuses_missing_archive_part(tmp_path):
     import pytest
     state = {"apps": {"app": {"app_reference": "app", "repo": "o/app",
                               "open": [], "archived": [
-                                  {"id": "CVE-1", "status": "archived"}]}},
+                                  {"id": "CVE-2026-0001", "status": "archived", "confidence": "cpe"}]}},
              "removed_apps": {}}
     latest, docs = cve.latest_doc_from_state(
         state, "2026-12-06T00:00:00Z", 1,
@@ -845,7 +848,7 @@ def test_load_state_refuses_missing_archive_part(tmp_path):
          "critical_open": 0, "kev_open": 0})
     cve.write_state(tmp_path, latest, docs)
     (tmp_path / latest["archive_files"][0]).unlink()
-    with pytest.raises(ValueError, match="missing or malformed"):
+    with pytest.raises(ValueError, match="missing_file"):
         cve.load_state(tmp_path)
 
 

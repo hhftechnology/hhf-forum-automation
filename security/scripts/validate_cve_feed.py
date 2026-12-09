@@ -29,12 +29,16 @@ def require(condition, code):
         raise ContractError(code)
 
 
-def read(path, limit):
+def read(path, limit, *, allow_missing=False):
     try:
         with path.open("rb") as file:
             body = file.read(limit + 1)
-    except OSError as error:
+    except FileNotFoundError as error:
+        if allow_missing and not path.is_symlink():
+            return None
         raise ContractError("missing_file") from error
+    except OSError as error:
+        raise ContractError("unavailable_file") from error
     require(len(body) <= limit, "download_budget_exceeded")
     return body
 
@@ -79,7 +83,18 @@ def maps(doc, *, required):
     return result
 
 
-def validate_rows(value, status):
+def validate_ordering_fields(row):
+    for field in ("first_seen", "last_seen", "archived_at"):
+        value = row.get(field)
+        if value is not None:
+            require(isinstance(value, str), "invalid_advisory")
+            try:
+                require(len(value.encode("utf-8")) <= 40, "invalid_advisory")
+            except UnicodeEncodeError as error:
+                raise ContractError("invalid_advisory") from error
+
+
+def validate_rows(value, status, *, split):
     require(isinstance(value, list), "invalid_shape")
     seen = {}
     for row in value:
@@ -91,6 +106,8 @@ def validate_rows(value, status):
             and row.get("status") == status,
             "invalid_advisory",
         )
+        if split:
+            validate_ordering_fields(row)
         if status == "open":
             require(advisory_id not in seen or seen[advisory_id] == row, "conflicting_open")
             seen[advisory_id] = row
@@ -100,6 +117,12 @@ def identity(entry):
     result = (entry.get("app_reference"), entry.get("repo"))
     require(all(value is None or isinstance(value, str) for value in result), "invalid_app_identity")
     return result
+
+
+def validate_total(doc, field, actual, error):
+    if field in doc:
+        count = doc[field]
+        require(type(count) is int and count == actual, error)
 
 
 def validate_root(body):
@@ -115,23 +138,41 @@ def validate_root(body):
     require(paths == [f"archive/state-{index:03d}.json" for index in range(1, len(paths) + 1)],
             "invalid_archive_manifest")
     expected = {}
+    total_open, total_archived = 0, 0
     for section, entries in sections.items():
         for key, entry in entries.items():
             require(isinstance(entry, dict), "invalid_shape")
             identity(entry)
-            validate_rows(entry.get("open"), "open")
+            opened = entry.get("open")
+            validate_rows(opened, "open", split=split)
+            validate_total(entry, "open_count", len(opened), "open_count_mismatch")
+            if section == "apps":
+                total_open += len(opened)
             if split:
                 count = entry.get("archived_count")
                 require("archived" not in entry and type(count) is int and count >= 0, "invalid_shape")
                 expected[section, key] = count
+                total_archived += count
             else:
                 require("archived_count" not in entry, "invalid_shape")
-                validate_rows(entry.get("archived"), "archived")
+                archived = entry.get("archived")
+                validate_rows(archived, "archived", split=split)
+                total_archived += len(archived)
+    summary = doc.get("summary", {})
+    require(isinstance(summary, dict), "invalid_shape")
+    validate_total(summary, "open", total_open, "open_count_mismatch")
+    validate_total(summary, "archived", total_archived, "archive_count_mismatch")
     return doc, sections, expected, paths
 
 
-def validate_documents(root, load_part):
+def validate_documents(root, load_part, *, reconstruct=False):
     doc, sections, expected, paths = validate_root(root)
+    hydrate = reconstruct and "archive_files" in doc
+    if hydrate:
+        for entries in sections.values():
+            for entry in entries.values():
+                entry["archived"] = []
+                entry.pop("archived_count")
     counts, total = Counter(), len(root)
     for index, path in enumerate(paths, 1):
         body = load_part(index, path)
@@ -150,15 +191,19 @@ def validate_documents(root, load_part):
                         and identity(entry) == identity(parent), "archive_identity_mismatch")
                 require("open" not in entry and "archived_count" not in entry, "invalid_archive_part")
                 archived = entry.get("archived")
-                validate_rows(archived, "archived")
+                validate_rows(archived, "archived", split=True)
                 counts[section, key] += len(archived)
                 require(counts[section, key] <= expected[section, key], "archive_count_mismatch")
+                if hydrate:
+                    parent["archived"].extend(archived)
     require(all(counts[key] == count for key, count in expected.items()), "archive_count_mismatch")
     return doc
 
 
-def validate_v1(security):
-    root = read(security / "latest.json", MAX_ROOT)
+def validate_v1(security, *, reconstruct=False, allow_missing=False):
+    root = read(security / "latest.json", MAX_ROOT, allow_missing=allow_missing)
+    if root is None:
+        return None
     # The consumer's changed split-v1 path downloads a second copy of the root.
     total = 2 * len(root)
 
@@ -169,7 +214,7 @@ def validate_v1(security):
         require(total <= MAX_TOTAL, "download_budget_exceeded")
         return body
 
-    doc = validate_documents(root, load_part)
+    doc = validate_documents(root, load_part, reconstruct=reconstruct)
     require("archive_files" not in doc or total <= MAX_TOTAL, "download_budget_exceeded")
     return doc
 

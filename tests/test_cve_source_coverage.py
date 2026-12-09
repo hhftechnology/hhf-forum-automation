@@ -3,7 +3,9 @@
 from collections import deque
 from datetime import datetime, timezone
 
-from test_cve_feed import cve, requests
+import pytest
+
+from test_cve_feed import Resp, cve, requests
 
 
 class Batch:
@@ -129,3 +131,166 @@ def test_same_day_ghsa_retry_does_not_count_as_a_second_stalled_run():
     result = cve.ghsa_coverage({}, cursor, "set", 4, 0, 0, "2026-12-08",
                                0, True, None, 0)
     assert result["stalled_runs"] == 1
+
+
+
+@pytest.mark.parametrize("page", [
+    [],
+    {"totalResults": 2, "startIndex": 0, "vulnerabilities": []},
+    {"totalResults": True, "startIndex": 0, "vulnerabilities": []},
+    {"totalResults": -1, "startIndex": 0, "vulnerabilities": []},
+    {"totalResults": 0, "startIndex": False, "vulnerabilities": []},
+    {"totalResults": 0, "startIndex": 1, "vulnerabilities": []},
+    {"totalResults": 1, "startIndex": 0, "vulnerabilities": {}},
+    {"totalResults": 0, "startIndex": 0, "vulnerabilities": [{}]},
+    {"startIndex": 0, "vulnerabilities": []},
+    {"totalResults": 0, "vulnerabilities": []},
+    {"totalResults": 0, "startIndex": 0},
+])
+def test_nvd_rejects_malformed_pages(monkeypatch, page):
+    monkeypatch.setattr(cve, "_nvd_get", lambda *_: Resp(200, page))
+    with pytest.raises(ValueError, match="NVD"):
+        cve._nvd_query({"startIndex": 0}, None)
+
+
+def test_nvd_accepts_two_pages_and_checks_requested_offsets(monkeypatch):
+    first, second = {"cve": {"id": "CVE-2026-0001"}}, {"cve": {"id": "CVE-2026-0002"}}
+    answers = deque([(0, first), (1, second)])
+
+    def fetch(_headers, params):
+        offset, row = answers.popleft()
+        assert params["startIndex"] == offset
+        return Resp(200, {"totalResults": 2, "startIndex": offset, "vulnerabilities": [row]})
+
+    monkeypatch.setattr(cve, "_nvd_get", fetch)
+    monkeypatch.setattr(cve.time, "sleep", lambda _: None)
+    assert cve._nvd_query({"startIndex": 0}, None) == [first, second]
+    assert not answers
+
+
+def test_nvd_rejects_cursor_that_does_not_advance(monkeypatch):
+    page = {"totalResults": 2, "startIndex": 0, "vulnerabilities": [{"cve": {}}]}
+    monkeypatch.setattr(cve, "_nvd_get", lambda *_: Resp(200, page))
+    monkeypatch.setattr(cve.time, "sleep", lambda _: None)
+    with pytest.raises(ValueError, match="NVD"):
+        cve._nvd_query({"startIndex": 0}, None)
+
+
+@pytest.mark.parametrize("broken_query", ["primary", "modified", None])
+def test_live_nvd_empty_and_incomplete_pages_at_entry_point(monkeypatch, tmp_path, broken_query):
+    import json
+    import sys
+
+    sec = tmp_path / "security"
+    inventory = tmp_path / "config" / "releases.yml"
+    inventory.parent.mkdir()
+    inventory.write_text("releases: []", encoding="utf-8")
+    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    monkeypatch.setattr(sys, "argv", ["cve_feed", "--root", str(tmp_path), "--date",
+                                      "2026-12-08", "--no-kev", "--no-osv", "--no-ghsa"])
+
+    def fetch(_headers, params):
+        kind = "primary" if "pubStartDate" in params else "modified"
+        return Resp(200, {"totalResults": 2 if kind == broken_query else 0,
+                          "startIndex": 0, "vulnerabilities": []})
+
+    monkeypatch.setattr(cve, "_nvd_get", fetch)
+    if broken_query == "primary":
+        with pytest.raises(ValueError, match="NVD"):
+            cve.main()
+        assert not (sec / "latest.json").exists()
+        assert not (sec / "runs").exists()
+    else:
+        assert cve.main() == 0
+        nvd = json.loads((sec / "latest.json").read_text())["source_coverage"]["nvd"]
+        if broken_query == "modified":
+            assert nvd["status"] == "partial"
+            assert nvd["reason"] == "modified_pull_failed"
+            assert nvd["last_successful_window"] is None
+        else:
+            assert nvd["status"] == "ok"
+            assert nvd["last_successful_window"]["end"] == "2026-12-09T00:00:00Z"
+
+
+def test_ghsa_sweep_progress_stalls_and_old_replay_at_entry_point(monkeypatch, tmp_path):
+    import json
+    import sys
+
+    sec = tmp_path / "security"
+    inventory = tmp_path / "config" / "releases.yml"
+    inventory.parent.mkdir()
+    inventory.write_text("releases:\n" + "".join(
+        f"- name: App {i}\n  repo: test/app{i}\n  app_reference: app{i}\n"
+        for i in range(5)), encoding="utf-8")
+    monkeypatch.setenv("GITHUB_TOKEN", "fixture")
+    monkeypatch.delenv("GITHUB_ACTIONS", raising=False)
+    calls = []
+    checkpoint = sec / "ghsa-state.json"
+
+    def run(date, advance, *, expect_scan=True):
+        def scan(*args, **kwargs):
+            assert expect_scan, "historical replay must not run the live GHSA scanner"
+            start = args[7]
+            calls.append(start)
+            return 0, None, start + advance, advance, not (start + advance == 5), 0
+
+        monkeypatch.setattr(cve, "scan_ghsa", scan)
+        monkeypatch.setattr(sys, "argv", ["cve_feed", "--root", str(tmp_path), "--date", date,
+                                          "--no-kev", "--no-osv"])
+        assert cve.main() == 0
+        latest = json.loads((sec / "latest.json").read_text())
+        return latest["source_coverage"]["ghsa"], latest["source_coverage_warnings"]
+
+    monkeypatch.setattr(cve, "_nvd_get", lambda *_: Resp(
+        200, {"totalResults": 0, "startIndex": 0, "vulnerabilities": []}))
+    # Provide a preceding successful sweep, then a new 5-repo sweep with four
+    # advancing daily partials, followed by two distinct no-progress windows.
+    complete, _ = run("2026-11-30", 5)
+    assert complete["last_completed_sweep_at"] == "2026-11-30T00:00:00Z"
+    for day in range(1, 5):
+        date = f"2026-12-0{day}"
+        progress, warnings = run(date, 1)
+        assert progress["next_index"] == day
+        assert progress["last_progress_at"] == f"{date}T00:00:00Z"
+        assert progress["last_completed_sweep_at"] == complete["last_completed_sweep_at"]
+        assert progress["stalled_runs"] == 0
+        assert not any(warning.startswith("ghsa_") for warning in warnings)
+    stalled, warnings = run("2026-12-05", 0)
+    assert stalled["stalled_runs"] == 1
+    assert stalled["last_progress_at"] == "2026-12-04T00:00:00Z"
+    assert "ghsa_sweep_stalled" not in warnings
+    before = checkpoint.read_bytes()
+    replayed, warnings = run("2026-12-03", 0, expect_scan=False)
+    assert replayed == stalled
+    assert checkpoint.read_bytes() == before
+    assert "ghsa_sweep_stalled" not in warnings
+    stalled_again, warnings = run("2026-12-06", 0)
+    assert stalled_again["stalled_runs"] == 2
+    assert "ghsa_sweep_stalled" in warnings
+    assert "ghsa_window_stale" not in warnings
+    assert calls == [0, 0, 1, 2, 3, 4, 4]
+
+
+
+@pytest.mark.parametrize("later_total", [1, 3])
+def test_nvd_rejects_a_total_that_changes_mid_query(monkeypatch, later_total):
+    answers = deque([
+        {"totalResults": 2, "startIndex": 0, "vulnerabilities": [{"cve": {}}]},
+        {"totalResults": later_total, "startIndex": 1,
+         "vulnerabilities": [] if later_total == 1 else [{"cve": {}}, {"cve": {}}]},
+    ])
+    monkeypatch.setattr(cve, "_nvd_get", lambda *_: Resp(200, answers.popleft()))
+    monkeypatch.setattr(cve.time, "sleep", lambda _: None)
+    with pytest.raises(ValueError, match="NVD"):
+        cve._nvd_query({"startIndex": 0}, None)
+
+
+def test_same_window_retry_after_ghsa_progress_does_not_start_a_stall():
+    cursor = {"repos_hash": "set", "sweep_started_on": "2026-12-07",
+              "scanned_at": "2026-12-08", "next_index": 2,
+              "stalled_runs": 0, "last_progress_at": "2026-12-08T00:00:00Z"}
+    retry = cve.ghsa_coverage({}, cursor, "set", 4, 2, 2, "2026-12-08",
+                              0, True, None, 0)
+    assert retry["stalled_runs"] == 0
+    assert retry["last_progress_at"] == cursor["last_progress_at"]
