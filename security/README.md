@@ -3,7 +3,7 @@
 One JSON feed of new CVEs and security advisories for the apps in the
 HHF Technology Forum app catalogue, rebuilt every day and committed to
 this repo so every run is traceable in git history. The forum's apps
-page re-ingests `security/latest.json` (one fetch, one stable URL).
+page checks the stable root `security/latest.json` first; downloads after a change read the matching archive parts.
 `latest.json` is the fresh, open-focused file users fetch; archived
 history is split into `security/archive/state-NNN.json` parts. Every
 JSON file stays below 6 MB.
@@ -460,3 +460,60 @@ PR is merged**; `workflow_dispatch` is enabled for manual runs.
   (Linux-kernel `ntfy` code identifiers, `gitea-mirror`, OpenShift
   Router vs HAProxy); the review file and `ignore.json` exist for the
   rest. See the run files' `name_matches_set_aside` counts.
+
+### Publication contract and source coverage
+
+Before publishing, the workflow runs
+`python3 security/scripts/validate_cve_feed.py` against the staged generation
+and repeats the check after rebasing. The validator checks v1 inline or split
+layout, exact ordered archive paths, part numbers and generation, app identity,
+advisory status and IDs, conflicting open copies and raw archive counts. Archived
+duplicates and overlap with an open row are valid publisher history. Contract
+fixtures in `tests/fixtures/cve_contract` are shared with the consumer; pull
+requests exercise them offline without write credentials. Decoded size limits
+mirror the receiver: 24 MiB for an inline or split root, 6 MiB per archive part,
+16 archive parts, and 32 MiB total including the second pinned split-root read.
+
+The publisher also validates the prior generation before rebuilding its state.
+Only a missing root starts a new feed; a bad part or count aborts without
+rewriting outputs. The gate checks published counts when present, including
+raw archive history for removed apps. Split-feed ordering fields allow null
+or strings of at most 40 UTF-8 bytes.
+
+For an isolated preparation of v2, copy an existing validated split generation
+to a scratch directory and run
+`python3 security/scripts/validate_cve_feed.py --security-dir /path/to/security --publish-v2`.
+The scheduled workflow does not enable v2. The parallel `v2/latest.json`
+manifest (64 KiB maximum) has schema 2, the exact `generated_at`, and ordered
+`files` descriptors with `kind`, `path`, `bytes` and `sha256`. The root
+comes first; archive descriptors follow the split-v1 order. Relative paths are
+`blobs/<sha256>.json`. Never overwrite a mismatched blob. Write blob files and
+validate before replacing the manifest, then publish the files in one commit.
+Leave v1 accessible until observation and rollback gates are met. Old v2 blobs
+remain immutable and are retained; any future pruning requires a separate
+retention policy covering in-flight manifests. Roll back by selecting v1 on
+the consumer; never assume a corrupt v2 manifest means v2 is absent.
+
+The root and run metadata have a separate `source_coverage` map for
+NVD, KEV, OSV, and GHSA. Source status is `ok`, `partial`, `failed` or
+`disabled`; each retains the last fully successful source window across
+partial/failed runs and older replays. OSV reports attempted, successful and
+failed packages, failed batches and failed detail fetches. A package counts
+only after all its pages succeed. GHSA shows eligible and completed repos,
+sweep ID, safe stop reason and next position. The UTC window dates
+`last_progress_at` and `last_completed_sweep_at` are separate. Older replays
+do not advance the live cursor or add another stalled window.
+GitHub job success is not equivalent to full source coverage. An NVD primary
+fetch failure, including incomplete pagination, prevents publication. A
+failed modification pull marks NVD partial without advancing its last
+successful window. See the
+workflow failure and the last good window.
+
+Initial operator review thresholds: publisher or non-GHSA source window older than
+36 hours, a published generation not applied within four hours, or GHSA
+`stalled_runs >= 2` across distinct windows. The plugin observes the applied generation separately;
+source coverage does not make a failed import healthy. The pinned Dec 4–7
+sample reached the GHSA budget every run but the cursor advanced
+(292, 594, 908, 1214); this verifies a partial sweep, not a repo blocked on the
+same page. Do not skip repositories or change page continuation without
+evidence of that case.
