@@ -153,7 +153,7 @@ def _run(monkeypatch, root, lookup):
         "cve_feed", "--root", str(root), "--from-file", str(root / "nvd.json"),
         "--date", "2026-12-01", "--no-kev", "--no-osv", "--no-ghsa"])
     cve.main()
-    return json.loads((root / "security" / "latest.json").read_text())["apps"]["snipe-it"]
+    return cve.load_state(root / "security")["apps"]["snipe-it"]
 
 
 def test_failed_lookup_never_archives_on_a_stored_version(monkeypatch, tmp_path):
@@ -264,8 +264,7 @@ def test_first_ghsa_scan_files_old_advisories_under_past(monkeypatch, tmp_path):
         "cve_feed", "--root", str(root), "--from-file", str(root / "nvd.json"),
         "--date", "2026-12-01", "--no-kev", "--no-osv"])
     cve.main()
-    entry = json.loads((root / "security" / "latest.json").read_text())[
-        "apps"]["snipe-it"]
+    entry = cve.load_state(root / "security")["apps"]["snipe-it"]
     assert sorted(a["id"] for a in entry["open"]) == [
         "CVE-2026-55462", "GHSA-new"]
     assert [(a["id"], a["archive_reason"]) for a in entry["archived"]] == [
@@ -405,7 +404,7 @@ def test_returning_archived_ghsa_is_not_historical(monkeypatch, tmp_path):
         "cve_feed", "--root", str(root), "--from-file", str(root / "nvd.json"),
         "--date", "2026-12-01", "--no-kev", "--no-osv"])
     cve.main()
-    entry = json.loads(latest.read_text())["apps"]["snipe-it"]
+    entry = cve.load_state(root / "security")["apps"]["snipe-it"]
     assert "GHSA-back" in [a["id"] for a in entry["open"]]
     assert all(a["archive_reason"] != "historical" for a in entry["archived"])
 
@@ -770,3 +769,94 @@ def test_out_of_range_reads_discourse_dev_tags_and_shared_branches():
     assert not ok(adv("all, except 1.0"), "2.0", run)
     assert not ok(adv("all, except <= 1.0"), "2.0", run)
     assert not ok(adv("foo,bar <= 1.0"), "2.0", run)
+
+
+def test_latest_is_open_focused_and_archive_state_round_trips(tmp_path):
+    big_summary = "x" * 2000
+    state = {
+        "apps": {
+            f"app{i}": {
+                "app_reference": f"app{i}", "name": f"App {i}",
+                "repo": f"o/app{i}", "open_count": 1,
+                "open": [{"id": f"CVE-open-{i}", "status": "open"}],
+                "archived": [
+                    {"id": f"CVE-old-{i}-{j}", "status": "archived",
+                     "summary": big_summary}
+                    for j in range(20)
+                ],
+            }
+            for i in range(200)
+        },
+        "removed_apps": {},
+    }
+    latest, docs = cve.latest_doc_from_state(
+        state, "2026-12-06T00:00:00Z", 200,
+        {"open": 200, "archived": 4000, "new_today": 0,
+         "critical_open": 0, "kev_open": 0})
+    assert latest["archive_files"]
+    assert all("archived" not in entry for entry in latest["apps"].values())
+    assert all(entry["archived_count"] == 20
+               for entry in latest["apps"].values())
+    assert cve.json_size(latest) < cve.JSON_MAX_BYTES
+    assert docs
+    assert all(cve.json_size(doc) < cve.JSON_MAX_BYTES for doc in docs)
+    cve.write_state(tmp_path, latest, docs)
+    loaded = cve.load_state(tmp_path)
+    assert sum(len(e["open"]) for e in loaded["apps"].values()) == 200
+    assert sum(len(e["archived"]) for e in loaded["apps"].values()) == 4000
+    assert all("archived_count" not in e for e in loaded["apps"].values())
+
+
+def test_oversized_run_doc_splits_and_loads_back(tmp_path):
+    run_doc = {
+        "schema_version": 1, "date": "2026-12-02",
+        "generated_at": "2026-12-02T00:00:00Z",
+        "new": [{"id": f"CVE-{i}", "app_reference": "app",
+                 "summary": "x" * 2000} for i in range(4000)],
+        "updated": [], "archived": [],
+        "summary": {"new": 4000, "updated": 0, "archived": 0},
+        "state_after": {"open": 4000, "archived": 0,
+                        "critical_open": 0, "kev_open": 0},
+    }
+    parts = cve.write_run_doc(tmp_path, "2026-12-02", run_doc)
+    assert parts
+    for path in (tmp_path / "runs").glob("*.json"):
+        assert path.stat().st_size < cve.JSON_MAX_BYTES
+    loaded = cve.load_run_doc(tmp_path, "2026-12-02")
+    assert len(loaded["new"]) == 4000
+    assert loaded["summary"]["new"] == 4000
+
+
+def test_write_json_refuses_files_at_or_over_6mb(tmp_path):
+    import pytest
+    with pytest.raises(ValueError):
+        cve.write_json(tmp_path / "big.json", {"x": "x" * 6_000_000})
+
+
+def test_load_state_refuses_missing_archive_part(tmp_path):
+    import pytest
+    state = {"apps": {"app": {"app_reference": "app", "repo": "o/app",
+                              "open": [], "archived": [
+                                  {"id": "CVE-1", "status": "archived"}]}},
+             "removed_apps": {}}
+    latest, docs = cve.latest_doc_from_state(
+        state, "2026-12-06T00:00:00Z", 1,
+        {"open": 0, "archived": 1, "new_today": 0,
+         "critical_open": 0, "kev_open": 0})
+    cve.write_state(tmp_path, latest, docs)
+    (tmp_path / latest["archive_files"][0]).unlink()
+    with pytest.raises(ValueError, match="missing or malformed"):
+        cve.load_state(tmp_path)
+
+
+def test_load_run_doc_refuses_missing_part(tmp_path):
+    import pytest
+    run_doc = {"schema_version": 1, "date": "2026-12-02",
+               "new": [{"id": f"CVE-{i}", "summary": "x" * 2000}
+                       for i in range(4000)],
+               "updated": [], "archived": []}
+    parts = cve.write_run_doc(tmp_path, "2026-12-02", run_doc)
+    assert parts
+    (tmp_path / parts[0]).unlink()
+    with pytest.raises(ValueError, match="missing or malformed"):
+        cve.load_run_doc(tmp_path, "2026-12-02")

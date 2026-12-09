@@ -3,14 +3,19 @@
 One JSON feed of new CVEs and security advisories for the apps in the
 HHF Technology Forum app catalogue, rebuilt every day and committed to
 this repo so every run is traceable in git history. The forum's apps
-page re-ingests `security/latest.json` (one fetch, one stable URL).
+page checks the stable root `security/latest.json` first; downloads after a change read the matching archive parts.
+`latest.json` is the fresh, open-focused file users fetch; archived
+history is split into `security/archive/state-NNN.json` parts. Every
+JSON file stays below 6 MB.
 
 ## Files
 
 ```
 security/
-  latest.json                  current state: open + archived advisories
+  latest.json                  fresh current state: open advisories + archived counts
+  archive/state-NNN.json       archived state, split below 6 MB per file
   runs/YYYY-MM-DD.json         that day's new / updated / archived / delta
+  runs/YYYY-MM-DD-part-NNN.json  oversized run records, split below 6 MB
   runs/index.json              listing of all run files
   review/name-matches.json     low-confidence candidates for human review
   ignore.json                  [{id, app_reference, reason}] — suppresses new matches
@@ -159,7 +164,7 @@ Matching rules (from the v3.6 dry-run matcher, verified on 4,232 CVEs):
 - **Ignored ids.** Any `(id, app_reference)` in `security/ignore.json`
   suppresses NEW matches for that pair. An open advisory that is added
   to the ignore list is archived with reason `ignored` and stays in the
-  public history (in `latest.json`'s archived list and in earlier run
+  public history (in the archive state files and in earlier run
   files) — the ignore list is not a deletion tool. Removing the entry
   reopens the advisory on the next run.
 
@@ -173,6 +178,7 @@ Top-level keys:
 | `generated_at` | UTC timestamp of the run that wrote the file. |
 | `inventory` | `{"source": "config/releases.yml", "apps": <entry count>}`. |
 | `summary` | `{"open": N, "archived": N, "new_today": N, "critical_open": N, "kev_open": N}` — counts over open advisories, except `archived` (all archived) and `new_today` (this run's new count). |
+| `archive_files` | Archived-state parts, e.g. `["archive/state-001.json"]`. Full archived advisory objects live there, not in `latest.json`. |
 | `apps` | Map keyed by `app_reference` (or the repo-slug fallback). Only apps with at least one open or archived advisory appear. |
 | `removed_apps` | Whole entries for apps gone from `releases.yml` that had advisories. Never dropped. |
 
@@ -186,7 +192,7 @@ Per-app entry:
 | `open_count` | Number of open advisories. |
 | `max_severity` | Highest severity among open advisories, or `null` when none are open. |
 | `open` | List of advisory objects (below), severity descending, then id. |
-| `archived` | List of advisory objects, most recently archived first. |
+| `archived_count` | Number of archived advisories for the app. The archived objects are in the `archive_files` parts. |
 | `latest_release` | The app's latest version from GitHub (see "Archiving"), present once a token run has looked it up. Kept when a later lookup fails. |
 | `latest_release_checked` | Run date of the last successful lookup. |
 | `latest_release_error` | Why the last lookup found no version (`no_version_tag`, `unparseable_tag`, `not_github`, `budget`, `http_403`, …). Absent after a successful lookup. |
@@ -348,6 +354,11 @@ One file per run. Fields:
 | `summary` | `{"new", "updated", "archived", "by_confidence": {cpe/repo/text/product/ghsa counts among new}, "kev_new", "name_matches_set_aside", "name_matches_by_reason": {reason: count}}`. |
 | `state_after` | `{"open", "archived", "critical_open", "kev_open"}` after the run. |
 
+When a run's records would make its JSON file 6 MB or larger, the
+`YYYY-MM-DD.json` file becomes a manifest with empty `new` / `updated`
+/ `archived` lists and a `parts` list; the records live in
+`runs/YYYY-MM-DD-part-NNN.json` files, each below 6 MB.
+
 `security/runs/index.json` lists every run file with its date, file
 name and counts. Re-running a date merges with that date's existing
 run file: entries a previous execution recorded stay, and only
@@ -449,3 +460,50 @@ PR is merged**; `workflow_dispatch` is enabled for manual runs.
   (Linux-kernel `ntfy` code identifiers, `gitea-mirror`, OpenShift
   Router vs HAProxy); the review file and `ignore.json` exist for the
   rest. See the run files' `name_matches_set_aside` counts.
+
+### Publication contract and source coverage
+
+Before publishing, the workflow runs
+`python3 security/scripts/validate_cve_feed.py` against the staged generation
+and repeats the check after rebasing. The validator checks v1 inline or split
+layout, exact ordered archive paths, part numbers and generation, app identity,
+advisory status and IDs, conflicting open copies and raw archive counts. Archived
+duplicates and overlap with an open row are valid publisher history. Contract
+fixtures in `tests/fixtures/cve_contract` are shared with the consumer; pull
+requests exercise them offline without write credentials. Decoded size limits
+mirror the receiver: 24 MiB for an inline or split root, 6 MiB per archive part,
+16 archive parts, and 32 MiB total including the second pinned split-root read.
+
+For an isolated preparation of v2, copy an existing validated split generation
+to a scratch directory and run
+`python3 security/scripts/validate_cve_feed.py --security-dir /path/to/security --publish-v2`.
+The scheduled workflow does not enable v2. The parallel `v2/latest.json`
+manifest (64 KiB maximum) has schema 2, the exact `generated_at`, and ordered
+`files` descriptors with `kind`, `path`, `bytes` and `sha256`. The root
+comes first; archive descriptors follow the split-v1 order. Relative paths are
+`blobs/<sha256>.json`. Never overwrite a mismatched blob. Write blob files and
+validate before replacing the manifest, then publish the files in one commit.
+Leave v1 accessible until observation and rollback gates are met. Old v2 blobs
+remain immutable and are retained; any future pruning requires a separate
+retention policy covering in-flight manifests. Roll back by selecting v1 on
+the consumer; never assume a corrupt v2 manifest means v2 is absent.
+
+The root and run metadata have a separate `source_coverage` map for
+NVD, KEV, OSV, and GHSA. Source status is `ok`, `partial`, `failed` or
+`disabled`; each retains the last fully successful source window across
+partial/failed runs and older replays. OSV reports attempted, successful and
+failed packages, failed batches and failed detail fetches. A package counts
+only after all its pages succeed. GHSA shows eligible and completed repos,
+sweep ID, safe stop reason, next position and repeated no-progress counts.
+GitHub job success is not equivalent to full source coverage. An NVD primary
+fetch failure still prevents publishing an incomplete generation; see the
+workflow failure and the last good window.
+
+Initial operator review thresholds: publisher or source window older than
+36 hours, a published generation not applied within four hours, or GHSA
+`stalled_runs >= 2`. The plugin observes the applied generation separately;
+source coverage does not make a failed import healthy. The pinned Dec 4–7
+sample reached the GHSA budget every run but the cursor advanced
+(292, 594, 908, 1214); this verifies a partial sweep, not a repo blocked on the
+same page. Do not skip repositories or change page continuation without
+evidence of that case.
