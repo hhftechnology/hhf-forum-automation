@@ -24659,231 +24659,326 @@
       "topic_id": 12319
     },
     {
+      "activated_at": "2026-12-09T12:04:58.978673+00:00",
       "app_reference": "clash-of-apps",
       "category_id": 2018,
+      "discussion_topic_id": 12366,
       "groups": [
         "releases-clash-of-apps"
       ],
       "include_prereleases": false,
       "name": "Clash of Apps",
-      "provisioning": true,
       "repo": "ntgussoni/clashofapps",
       "topic_id": 12322
     },
     {
+      "activated_at": "2026-12-09T12:05:05.660000+00:00",
       "app_reference": "discarr",
+      "category_id": 2019,
+      "discussion_topic_id": 12369,
       "groups": [
         "releases-discarr"
       ],
       "include_prereleases": false,
       "name": "Discarr",
-      "repo": "jugbot/discarr"
+      "repo": "jugbot/discarr",
+      "topic_id": 12368
     },
     {
+      "activated_at": "2026-12-09T12:05:12.469246+00:00",
       "app_reference": "dish",
+      "category_id": 2020,
+      "discussion_topic_id": 12372,
       "groups": [
         "releases-dish"
       ],
       "include_prereleases": false,
       "name": "Dish",
-      "repo": "thevxn/dish"
+      "repo": "thevxn/dish",
+      "topic_id": 12371
     },
     {
+      "activated_at": "2026-12-09T12:05:19.638679+00:00",
       "app_reference": "plex-xml-to-jellyfin-nfo",
+      "category_id": 2021,
+      "discussion_topic_id": 12375,
       "groups": [
         "releases-plex-xml-to-jellyfin-nfo"
       ],
       "include_prereleases": false,
       "name": "Plex XML to Jellyfin NFO",
-      "repo": "2dee11/plexxmltojellyfinnfo"
+      "repo": "2dee11/plexxmltojellyfinnfo",
+      "topic_id": 12374
     },
     {
+      "activated_at": "2026-12-09T12:05:59.213825+00:00",
       "app_reference": "rawpair",
+      "category_id": 2022,
+      "discussion_topic_id": 12378,
       "groups": [
         "releases-rawpair"
       ],
       "include_prereleases": false,
       "name": "RawPair",
-      "repo": "rawpair/rawpair"
+      "repo": "rawpair/rawpair",
+      "topic_id": 12377
     },
     {
+      "activated_at": "2026-12-09T12:06:05.972989+00:00",
       "app_reference": "silentsheet",
+      "category_id": 2023,
+      "discussion_topic_id": 12381,
       "groups": [
         "releases-silentsheet"
       ],
       "include_prereleases": false,
       "name": "silentsheet",
-      "repo": "hamzasaleem2/silentsheet"
+      "repo": "hamzasaleem2/silentsheet",
+      "topic_id": 12380
     },
     {
+      "activated_at": "2026-12-09T12:06:12.686807+00:00",
       "app_reference": "telegraphite",
+      "category_id": 2024,
+      "discussion_topic_id": 12384,
       "groups": [
         "releases-telegraphite"
       ],
       "include_prereleases": false,
       "name": "TeleGraphite",
-      "repo": "hamodywe/telegram-scraper-telegraphite"
+      "repo": "hamodywe/telegram-scraper-telegraphite",
+      "topic_id": 12383
     },
     {
+      "activated_at": "2026-12-09T12:06:19.772560+00:00",
       "app_reference": "ghosthub",
+      "category_id": 2025,
+      "discussion_topic_id": 12387,
       "groups": [
         "releases-ghosthub"
       ],
       "include_prereleases": false,
       "name": "GhostHub",
-      "repo": "bleedingxiko/ghosthub"
+      "repo": "bleedingxiko/ghosthub",
+      "topic_id": 12386
     },
     {
+      "activated_at": "2026-12-09T12:07:00.597650+00:00",
       "app_reference": "jellyfin-hw-setup",
+      "category_id": 2026,
+      "discussion_topic_id": 12390,
       "groups": [
         "releases-jellyfin-hw-setup"
       ],
       "include_prereleases": false,
       "name": "Jellyfin HW Setup",
-      "repo": "wargio/jellyfin-hw-setup"
+      "repo": "wargio/jellyfin-hw-setup",
+      "topic_id": 12389
     },
     {
+      "activated_at": "2026-12-09T12:07:07.477774+00:00",
       "app_reference": "analytics",
+      "category_id": 2027,
+      "discussion_topic_id": 12393,
       "groups": [
         "releases-analytics"
       ],
       "include_prereleases": false,
       "name": "Analytics",
-      "repo": "ritiksharmarj/analytics.ritiksharma.me"
+      "repo": "ritiksharmarj/analytics.ritiksharma.me",
+      "topic_id": 12392
     },
     {
+      "activated_at": "2026-12-09T12:07:14.126611+00:00",
       "app_reference": "discorss",
+      "category_id": 2028,
+      "discussion_topic_id": 12396,
       "groups": [
         "releases-discorss"
       ],
       "include_prereleases": false,
       "name": "Discorss",
-      "repo": "mergd/discorss"
+      "repo": "mergd/discorss",
+      "topic_id": 12395
     },
     {
+      "activated_at": "2026-12-09T12:07:20.864823+00:00",
       "app_reference": "diun-boost",
+      "category_id": 2029,
+      "discussion_topic_id": 12399,
       "groups": [
         "releases-diun-boost"
       ],
       "include_prereleases": false,
       "name": "diun-boost",
-      "repo": "harshhome/diun-boost"
+      "repo": "harshhome/diun-boost",
+      "topic_id": 12398
     },
     {
+      "activated_at": "2026-12-09T12:08:01.722690+00:00",
       "app_reference": "dumbterm",
+      "category_id": 2030,
+      "discussion_topic_id": 12402,
       "groups": [
         "releases-dumbterm"
       ],
       "include_prereleases": false,
       "name": "DumbTerm",
-      "repo": "dumbwareio/dumbterm"
+      "repo": "dumbwareio/dumbterm",
+      "topic_id": 12401
     },
     {
+      "activated_at": "2026-12-09T12:08:08.495411+00:00",
       "app_reference": "easygameproxy",
+      "category_id": 2031,
+      "discussion_topic_id": 12405,
       "groups": [
         "releases-easygameproxy"
       ],
       "include_prereleases": false,
       "name": "EasyGameProxy",
-      "repo": "vulcandigitaldev/easygameproxy"
+      "repo": "vulcandigitaldev/easygameproxy",
+      "topic_id": 12404
     },
     {
+      "activated_at": "2026-12-09T12:08:15.214091+00:00",
       "app_reference": "homeshare",
+      "category_id": 2032,
+      "discussion_topic_id": 12408,
       "groups": [
         "releases-homeshare"
       ],
       "include_prereleases": false,
       "name": "HomeShare",
-      "repo": "jugeekuz/homeshare"
+      "repo": "jugeekuz/homeshare",
+      "topic_id": 12407
     },
     {
+      "activated_at": "2026-12-09T12:08:21.843905+00:00",
       "app_reference": "kerotrack",
+      "category_id": 2033,
+      "discussion_topic_id": 12411,
       "groups": [
         "releases-kerotrack"
       ],
       "include_prereleases": false,
       "name": "KeroTrack",
-      "repo": "mrsijo/kerotrack"
+      "repo": "mrsijo/kerotrack",
+      "topic_id": 12410
     },
     {
+      "activated_at": "2026-12-09T12:09:01.793303+00:00",
       "app_reference": "kometa-quickstart",
+      "category_id": 2034,
+      "discussion_topic_id": 12414,
       "groups": [
         "releases-kometa-quickstart"
       ],
       "include_prereleases": false,
       "name": "Kometa Quickstart",
-      "repo": "kometa-team/quickstart"
+      "repo": "kometa-team/quickstart",
+      "topic_id": 12413
     },
     {
+      "activated_at": "2026-12-09T12:09:09.793377+00:00",
       "app_reference": "akaigrid",
+      "category_id": 2035,
+      "discussion_topic_id": 12417,
       "groups": [
         "releases-akaigrid"
       ],
       "include_prereleases": false,
       "name": "AkaiGrid",
-      "repo": "louislam/akaigrid"
+      "repo": "louislam/akaigrid",
+      "topic_id": 12416
     },
     {
+      "activated_at": "2026-12-09T12:09:16.468635+00:00",
       "app_reference": "arlocloud-rpi",
+      "category_id": 2036,
+      "discussion_topic_id": 12420,
       "groups": [
         "releases-arlocloud-rpi"
       ],
       "include_prereleases": false,
       "name": "ArloCloud-RPi",
-      "repo": "vincepuc99/arlocloud-rpi"
+      "repo": "vincepuc99/arlocloud-rpi",
+      "topic_id": 12419
     },
     {
+      "activated_at": "2026-12-09T12:09:23.528495+00:00",
       "app_reference": "bitwarden-secrets-manager-cache",
+      "category_id": 2037,
+      "discussion_topic_id": 12423,
       "groups": [
         "releases-bitwarden-secrets-mana-9d67"
       ],
       "include_prereleases": false,
       "name": "Bitwarden Secrets Manager Cache",
-      "repo": "ripplefcl/bws-cache"
+      "repo": "ripplefcl/bws-cache",
+      "topic_id": 12422
     },
     {
+      "activated_at": "2026-12-09T12:10:02.896962+00:00",
       "app_reference": "brew-web",
+      "category_id": 2038,
+      "discussion_topic_id": 12426,
       "groups": [
         "releases-brew-web"
       ],
       "include_prereleases": false,
       "name": "Brew-Web",
-      "repo": "anndrox/brew-web"
+      "repo": "anndrox/brew-web",
+      "topic_id": 12425
     },
     {
+      "activated_at": "2026-12-09T12:10:09.907852+00:00",
       "app_reference": "glimpse",
+      "category_id": 2039,
+      "discussion_topic_id": 12429,
       "groups": [
         "releases-glimpse"
       ],
       "include_prereleases": false,
       "name": "Glimpse",
-      "repo": "jeremehancock/glimpse"
+      "repo": "jeremehancock/glimpse",
+      "topic_id": 12428
     },
     {
+      "activated_at": "2026-12-09T12:10:16.631590+00:00",
       "app_reference": "hanzifive",
+      "category_id": 2040,
+      "discussion_topic_id": 12432,
       "groups": [
         "releases-hanzifive"
       ],
       "include_prereleases": false,
       "name": "HanziFive",
-      "repo": "evangelosmeklis/hanzifive"
+      "repo": "evangelosmeklis/hanzifive",
+      "topic_id": 12431
     },
     {
+      "activated_at": "2026-12-09T12:10:24.627423+00:00",
       "app_reference": "envforge",
+      "category_id": 2041,
+      "discussion_topic_id": 12435,
       "groups": [
         "releases-envforge"
       ],
       "include_prereleases": false,
       "name": "EnvForge",
-      "repo": "bernardoamorimalvarenga/envforge"
+      "repo": "bernardoamorimalvarenga/envforge",
+      "topic_id": 12434
     },
     {
       "app_reference": "grafito",
+      "category_id": 2042,
       "groups": [
         "releases-grafito"
       ],
       "include_prereleases": false,
       "name": "Grafito",
+      "provisioning": true,
       "repo": "ralsina/grafito"
     },
     {
