@@ -23749,220 +23749,315 @@
       "topic_id": 11983
     },
     {
+      "activated_at": "2026-12-08T23:50:10.151198+00:00",
       "app_reference": "abogen",
+      "category_id": 1948,
+      "discussion_topic_id": 12025,
       "groups": [
         "releases-abogen"
       ],
       "include_prereleases": false,
       "name": "Abogen",
-      "repo": "denizsafak/abogen"
+      "repo": "denizsafak/abogen",
+      "topic_id": 12024
     },
     {
+      "activated_at": "2026-12-08T23:50:16.691978+00:00",
       "app_reference": "agentkraft",
+      "category_id": 1949,
+      "discussion_topic_id": 12028,
       "groups": [
         "releases-agentkraft"
       ],
       "include_prereleases": false,
       "name": "AgentKraft",
-      "repo": "valighita/agentkraft"
+      "repo": "valighita/agentkraft",
+      "topic_id": 12027
     },
     {
+      "activated_at": "2026-12-08T23:50:23.472633+00:00",
       "app_reference": "valum",
+      "category_id": 1950,
+      "discussion_topic_id": 12031,
       "groups": [
         "releases-valum"
       ],
       "include_prereleases": false,
       "name": "Valum",
-      "repo": "vali-98/valum-server"
+      "repo": "vali-98/valum-server",
+      "topic_id": 12030
     },
     {
+      "activated_at": "2026-12-08T23:51:04.277022+00:00",
       "app_reference": "outpin",
+      "category_id": 1951,
+      "discussion_topic_id": 12034,
       "groups": [
         "releases-outpin"
       ],
       "include_prereleases": false,
       "name": "OutPin",
-      "repo": "maxlerebourg/outpin"
+      "repo": "maxlerebourg/outpin",
+      "topic_id": 12033
     },
     {
+      "activated_at": "2026-12-08T23:51:12.156914+00:00",
       "app_reference": "palmr",
+      "category_id": 1952,
+      "discussion_topic_id": 12037,
       "groups": [
         "releases-palmr"
       ],
       "include_prereleases": false,
       "name": "Palmr",
-      "repo": "kyantech/palmr"
+      "repo": "kyantech/palmr",
+      "topic_id": 12036
     },
     {
+      "activated_at": "2026-12-08T23:51:18.989640+00:00",
       "app_reference": "photo-organizer",
+      "category_id": 1953,
+      "discussion_topic_id": 12040,
       "groups": [
         "releases-photo-organizer"
       ],
       "include_prereleases": false,
       "name": "Photo Organizer",
-      "repo": "supporterino/photo-organizer"
+      "repo": "supporterino/photo-organizer",
+      "topic_id": 12039
     },
     {
+      "activated_at": "2026-12-08T23:51:25.365423+00:00",
       "app_reference": "quickdash",
+      "category_id": 1954,
+      "discussion_topic_id": 12043,
       "groups": [
         "releases-quickdash"
       ],
       "include_prereleases": false,
       "name": "Quickdash",
-      "repo": "solarsistim/quickdash"
+      "repo": "solarsistim/quickdash",
+      "topic_id": 12042
     },
     {
+      "activated_at": "2026-12-08T23:52:05.725858+00:00",
       "app_reference": "reddittorss",
+      "category_id": 1955,
+      "discussion_topic_id": 12046,
       "groups": [
         "releases-reddittorss"
       ],
       "include_prereleases": false,
       "name": "RedditToRss",
-      "repo": "vestrainteractive/reddittorss"
+      "repo": "vestrainteractive/reddittorss",
+      "topic_id": 12045
     },
     {
+      "activated_at": "2026-12-08T23:52:13.315329+00:00",
       "app_reference": "newt-tailscale-failover-gateway",
+      "category_id": 1956,
+      "discussion_topic_id": 12049,
       "groups": [
         "releases-newt-tailscale-failove-b745"
       ],
       "include_prereleases": false,
       "name": "Newt Tailscale Failover Gateway",
-      "repo": "hhftechnology/failover-newt-tc"
+      "repo": "hhftechnology/failover-newt-tc",
+      "topic_id": 12048
     },
     {
+      "activated_at": "2026-12-08T23:52:20.420111+00:00",
       "app_reference": "prokzee",
+      "category_id": 1957,
+      "discussion_topic_id": 12052,
       "groups": [
         "releases-prokzee"
       ],
       "include_prereleases": false,
       "name": "ProKZee",
-      "repo": "al-sultani/prokzee"
+      "repo": "al-sultani/prokzee",
+      "topic_id": 12051
     },
     {
+      "activated_at": "2026-12-08T23:52:27.572531+00:00",
       "app_reference": "punchcard",
+      "category_id": 1958,
+      "discussion_topic_id": 12055,
       "groups": [
         "releases-punchcard"
       ],
       "include_prereleases": false,
       "name": "Punchcard",
-      "repo": "jmaliksi/punchcard"
+      "repo": "jmaliksi/punchcard",
+      "topic_id": 12054
     },
     {
+      "activated_at": "2026-12-08T23:53:06.971219+00:00",
       "app_reference": "quickretro",
+      "category_id": 1959,
+      "discussion_topic_id": 12058,
       "groups": [
         "releases-quickretro"
       ],
       "include_prereleases": false,
       "name": "QuickRetro",
-      "repo": "vijeeshr/quickretro"
+      "repo": "vijeeshr/quickretro",
+      "topic_id": 12057
     },
     {
+      "activated_at": "2026-12-08T23:53:14.827340+00:00",
       "app_reference": "rssalchemy",
+      "category_id": 1960,
+      "discussion_topic_id": 12061,
       "groups": [
         "releases-rssalchemy"
       ],
       "include_prereleases": false,
       "name": "RSSAlchemy",
-      "repo": "egor3f/rssalchemy"
+      "repo": "egor3f/rssalchemy",
+      "topic_id": 12060
     },
     {
+      "activated_at": "2026-12-08T23:53:22.367815+00:00",
       "app_reference": "staticpress-docker",
+      "category_id": 1961,
+      "discussion_topic_id": 12064,
       "groups": [
         "releases-staticpress-docker"
       ],
       "include_prereleases": false,
       "name": "StaticPress-Docker",
-      "repo": "nityam2007/staticpress-docker"
+      "repo": "nityam2007/staticpress-docker",
+      "topic_id": 12063
     },
     {
+      "activated_at": "2026-12-08T23:53:29.666290+00:00",
       "app_reference": "statistarr",
+      "category_id": 1962,
+      "discussion_topic_id": 12067,
       "groups": [
         "releases-statistarr"
       ],
       "include_prereleases": false,
       "name": "Statistarr",
-      "repo": "lostb053/statistarr"
+      "repo": "lostb053/statistarr",
+      "topic_id": 12066
     },
     {
+      "activated_at": "2026-12-08T23:54:07.553020+00:00",
       "app_reference": "usentry",
+      "category_id": 1963,
+      "discussion_topic_id": 12070,
       "groups": [
         "releases-usentry"
       ],
       "include_prereleases": false,
       "name": "uSentry",
-      "repo": "tcb13/usentry"
+      "repo": "tcb13/usentry",
+      "topic_id": 12069
     },
     {
+      "activated_at": "2026-12-08T23:54:15.118910+00:00",
       "app_reference": "wovenet",
+      "category_id": 1964,
+      "discussion_topic_id": 12073,
       "groups": [
         "releases-wovenet"
       ],
       "include_prereleases": false,
       "name": "wovenet",
-      "repo": "kungze/wovenet"
+      "repo": "kungze/wovenet",
+      "topic_id": 12072
     },
     {
+      "activated_at": "2026-12-08T23:54:22.382142+00:00",
       "app_reference": "minvid",
+      "category_id": 1965,
+      "discussion_topic_id": 12076,
       "groups": [
         "releases-minvid"
       ],
       "include_prereleases": false,
       "name": "MinVid",
-      "repo": "ludvigaman/minvid"
+      "repo": "ludvigaman/minvid",
+      "topic_id": 12075
     },
     {
+      "activated_at": "2026-12-08T23:54:31.380315+00:00",
       "app_reference": "pii-guard",
+      "category_id": 1966,
+      "discussion_topic_id": 12079,
       "groups": [
         "releases-pii-guard"
       ],
       "include_prereleases": false,
       "name": "PII Guard",
-      "repo": "rpgeeganage/pii-guard"
+      "repo": "rpgeeganage/pii-guard",
+      "topic_id": 12078
     },
     {
+      "activated_at": "2026-12-08T23:55:07.175389+00:00",
       "app_reference": "sherpa-dns",
+      "category_id": 1967,
+      "discussion_topic_id": 12082,
       "groups": [
         "releases-sherpa-dns"
       ],
       "include_prereleases": false,
       "name": "Sherpa-DNS",
-      "repo": "stedrow/sherpa-dns"
+      "repo": "stedrow/sherpa-dns",
+      "topic_id": 12081
     },
     {
+      "activated_at": "2026-12-08T23:55:14.869329+00:00",
       "app_reference": "shrtn",
+      "category_id": 1968,
+      "discussion_topic_id": 12085,
       "groups": [
         "releases-shrtn"
       ],
       "include_prereleases": false,
       "name": "shrtn",
-      "repo": "cordlesswool/shrtn"
+      "repo": "cordlesswool/shrtn",
+      "topic_id": 12084
     },
     {
+      "activated_at": "2026-12-08T23:55:22.635690+00:00",
       "app_reference": "terrastl",
+      "category_id": 1969,
+      "discussion_topic_id": 12088,
       "groups": [
         "releases-terrastl"
       ],
       "include_prereleases": false,
       "name": "TerraSTL",
-      "repo": "aligundogdu/terrastl"
+      "repo": "aligundogdu/terrastl",
+      "topic_id": 12087
     },
     {
+      "activated_at": "2026-12-08T23:55:32.251555+00:00",
       "app_reference": "zakaty",
+      "category_id": 1970,
+      "discussion_topic_id": 12091,
       "groups": [
         "releases-zakaty"
       ],
       "include_prereleases": false,
       "name": "Zakaty",
-      "repo": "cybrarist/zakaty"
+      "repo": "cybrarist/zakaty",
+      "topic_id": 12090
     },
     {
       "app_reference": "airstation",
+      "category_id": 1971,
       "groups": [
         "releases-airstation"
       ],
       "include_prereleases": false,
       "name": "Airstation",
-      "repo": "cheatsnake/airstation"
+      "provisioning": true,
+      "repo": "cheatsnake/airstation",
+      "topic_id": 12093
     },
     {
       "app_reference": "bitvoker",
