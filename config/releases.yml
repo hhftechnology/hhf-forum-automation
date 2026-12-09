@@ -15996,3 +15996,363 @@ releases:
   - releases-whisper-money
   app_reference: whisper-money
   include_prereleases: false
+- name: LoopForge
+  repo: tencent/loopforge
+  groups:
+  - releases-loopforge
+  app_reference: loopforge
+  include_prereleases: false
+- name: Yao
+  repo: yaoapp/yao
+  groups:
+  - releases-yao
+  app_reference: yao
+  include_prereleases: false
+- name: aaPanel
+  repo: aapanel/aapanel
+  groups:
+  - releases-aapanel
+  app_reference: aapanel
+  include_prereleases: false
+- name: Invoify
+  repo: al1abb/invoify
+  groups:
+  - releases-invoify
+  app_reference: invoify
+  include_prereleases: false
+- name: GOWA
+  repo: aldinokemal/go-whatsapp-web-multidevice
+  groups:
+  - releases-gowa
+  app_reference: gowa
+  include_prereleases: false
+- name: Apache Airflow
+  repo: apache/airflow
+  groups:
+  - releases-apache-airflow
+  app_reference: apache-airflow
+  include_prereleases: false
+- name: Attendee
+  repo: attendee-labs/attendee
+  groups:
+  - releases-attendee
+  app_reference: attendee
+  include_prereleases: false
+- name: JSON Crack
+  repo: aykutsarac/jsoncrack.com
+  groups:
+  - releases-json-crack
+  app_reference: json-crack
+  include_prereleases: false
+- name: Bagisto
+  repo: bagisto/bagisto
+  groups:
+  - releases-bagisto
+  app_reference: bagisto
+  include_prereleases: false
+- name: Campfire
+  repo: basecamp/once-campfire
+  groups:
+  - releases-campfire
+  app_reference: campfire
+  include_prereleases: false
+- name: Hauk
+  repo: bilde2910/hauk
+  groups:
+  - releases-hauk
+  app_reference: hauk
+  include_prereleases: false
+- name: Cap Screen Recorder
+  repo: capsoftware/cap
+  groups:
+  - releases-cap-screen-recorder
+  app_reference: cap-screen-recorder
+  include_prereleases: false
+- name: Xboard
+  repo: cedar2025/xboard
+  groups:
+  - releases-xboard
+  app_reference: xboard
+  include_prereleases: false
+- name: Telegraph-Image
+  repo: cf-pages/telegraph-image
+  groups:
+  - releases-telegraph-image
+  app_reference: telegraph-image
+  include_prereleases: false
+- name: Chroma
+  repo: chroma-core/chroma
+  groups:
+  - releases-chroma
+  app_reference: chroma
+  include_prereleases: false
+- name: wttr.in
+  repo: chubin/wttr.in
+  groups:
+  - releases-wttr-in
+  app_reference: wttr-in
+  include_prereleases: false
+- name: Red-DiscordBot
+  repo: cog-creators/red-discordbot
+  groups:
+  - releases-red-discordbot
+  app_reference: red-discordbot
+  include_prereleases: false
+- name: Subarr
+  repo: derekantrican/subarr
+  groups:
+  - releases-subarr
+  app_reference: subarr
+  include_prereleases: false
+- name: TiTiler
+  repo: developmentseed/titiler
+  groups:
+  - releases-titiler
+  app_reference: titiler
+  include_prereleases: false
+- name: Dragonfly
+  repo: dragonflydb/dragonfly
+  groups:
+  - releases-dragonfly
+  app_reference: dragonfly
+  include_prereleases: false
+- name: Foxel
+  repo: drizzletime/foxel
+  groups:
+  - releases-foxel
+  app_reference: foxel
+  include_prereleases: false
+- name: Ever Gauzy
+  repo: ever-co/gauzy
+  groups:
+  - releases-ever-gauzy
+  app_reference: ever-gauzy
+  include_prereleases: false
+- name: FeedDeck
+  repo: feeddeck/feeddeck
+  groups:
+  - releases-feeddeck
+  app_reference: feeddeck
+  include_prereleases: false
+- name: Firezone
+  repo: firezone/firezone
+  groups:
+  - releases-firezone
+  app_reference: firezone
+  include_prereleases: false
+- name: Fleetbase
+  repo: fleetbase/fleetbase
+  groups:
+  - releases-fleetbase
+  app_reference: fleetbase
+  include_prereleases: false
+- name: Fluentd
+  repo: fluent/fluentd
+  groups:
+  - releases-fluentd
+  app_reference: fluentd
+  include_prereleases: false
+- name: Helpdesk
+  repo: frappe/helpdesk
+  groups:
+  - releases-frappe-helpdesk
+  app_reference: frappe-helpdesk
+  include_prereleases: false
+- name: Frappe HR
+  repo: frappe/hrms
+  groups:
+  - releases-frappe-hr
+  app_reference: frappe-hr
+  include_prereleases: false
+- name: DevDocs
+  repo: freecodecamp/devdocs
+  groups:
+  - releases-devdocs
+  app_reference: devdocs
+  include_prereleases: false
+- name: Beatsync
+  repo: freeman-jiang/beatsync
+  groups:
+  - releases-beatsync
+  app_reference: beatsync
+  include_prereleases: false
+- name: HCB
+  repo: hackclub/hcb
+  groups:
+  - releases-hcb
+  app_reference: hcb
+  include_prereleases: false
+- name: Halo
+  repo: halo-dev/halo
+  groups:
+  - releases-halo
+  app_reference: halo
+  include_prereleases: false
+- name: HashiCorp Consul
+  repo: hashicorp/consul
+  groups:
+  - releases-hashicorp-consul
+  app_reference: hashicorp-consul
+  include_prereleases: false
+- name: HashiCorp Vault
+  repo: hashicorp/vault
+  groups:
+  - releases-hashicorp-vault
+  app_reference: hashicorp-vault
+  include_prereleases: false
+- name: Hatchet
+  repo: hatchet-dev/hatchet
+  groups:
+  - releases-hatchet
+  app_reference: hatchet
+  include_prereleases: false
+- name: Hiddify Manager
+  repo: hiddify/hiddify-manager
+  groups:
+  - releases-hiddify-manager
+  app_reference: hiddify-manager
+  include_prereleases: false
+- name: MailFlare
+  repo: hieunc229/mailflare
+  groups:
+  - releases-mailflare
+  app_reference: mailflare
+  include_prereleases: false
+- name: No-as-a-Service
+  repo: hotheadhacker/no-as-a-service
+  groups:
+  - releases-no-as-a-service
+  app_reference: no-as-a-service
+  include_prereleases: false
+- name: Label Studio
+  repo: humansignal/label-studio
+  groups:
+  - releases-label-studio
+  app_reference: label-studio
+  include_prereleases: false
+- name: Hyperion.NG
+  repo: hyperion-project/hyperion.ng
+  groups:
+  - releases-hyperion-ng
+  app_reference: hyperion-ng
+  include_prereleases: false
+- name: LetterDrop
+  repo: i365dev/letterdrop
+  groups:
+  - releases-letterdrop
+  app_reference: letterdrop
+  include_prereleases: false
+- name: rqbit
+  repo: ikatson/rqbit
+  groups:
+  - releases-rqbit
+  app_reference: rqbit
+  include_prereleases: false
+- name: RAGFlow
+  repo: infiniflow/ragflow
+  groups:
+  - releases-ragflow
+  app_reference: ragflow
+  include_prereleases: false
+- name: Telegraf
+  repo: influxdata/telegraf
+  groups:
+  - releases-telegraf
+  app_reference: telegraf
+  include_prereleases: false
+- name: Faraday
+  repo: infobyte/faraday
+  groups:
+  - releases-faraday
+  app_reference: faraday
+  include_prereleases: false
+- name: InsForge
+  repo: insforge/insforge
+  groups:
+  - releases-insforge
+  app_reference: insforge
+  include_prereleases: false
+- name: InstantDB
+  repo: instantdb/instant
+  groups:
+  - releases-instantdb
+  app_reference: instantdb
+  include_prereleases: false
+- name: Vane
+  repo: itzcrazykns/vane
+  groups:
+  - releases-vane
+  app_reference: vane
+  include_prereleases: false
+- name: Jina Reader
+  repo: jina-ai/reader
+  groups:
+  - releases-jina-reader
+  app_reference: jina-reader
+  include_prereleases: false
+- name: Zadig
+  repo: koderover/zadig
+  groups:
+  - releases-zadig
+  app_reference: zadig
+  include_prereleases: false
+- name: Helm Dashboard
+  repo: komodorio/helm-dashboard
+  groups:
+  - releases-helm-dashboard
+  app_reference: helm-dashboard
+  include_prereleases: false
+- name: KVideo
+  repo: kuekhaoyang/kvideo
+  groups:
+  - releases-kvideo
+  app_reference: kvideo
+  include_prereleases: false
+- name: OpenRAG
+  repo: langflow-ai/openrag
+  groups:
+  - releases-openrag
+  app_reference: openrag
+  include_prereleases: false
+- name: Latitude
+  repo: latitude-dev/latitude-llm
+  groups:
+  - releases-latitude
+  app_reference: latitude
+  include_prereleases: false
+- name: MagicMirror²
+  repo: magicmirrororg/magicmirror
+  groups:
+  - releases-magicmirror
+  app_reference: magicmirror
+  include_prereleases: false
+- name: Zero
+  repo: mail-0/zero
+  groups:
+  - releases-zero-mail
+  app_reference: zero-mail
+  include_prereleases: false
+- name: Manticore Search
+  repo: manticoresoftware/manticoresearch
+  groups:
+  - releases-manticore-search
+  app_reference: manticore-search
+  include_prereleases: false
+- name: File Transfer Go
+  repo: matrixseven/file-transfer-go
+  groups:
+  - releases-file-transfer-go
+  app_reference: file-transfer-go
+  include_prereleases: false
+- name: Midday
+  repo: midday-ai/midday
+  groups:
+  - releases-midday
+  app_reference: midday
+  include_prereleases: false
+- name: Milvus
+  repo: milvus-io/milvus
+  groups:
+  - releases-milvus
+  app_reference: milvus
+  include_prereleases: false
