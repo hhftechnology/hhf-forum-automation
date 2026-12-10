@@ -59,6 +59,10 @@ jobs:
           # 50 requests / 30 s. The script works without it; the secret
           # is only read when it exists and is never created here.
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          # Contact address for ecosyste.ms's polite pool (an Actions
+          # variable, not a secret and never a file). Empty is fine:
+          # requests then use the common pool.
+          HHF_ECOSYSTEMS_MAILTO: ${{ vars.HHF_ECOSYSTEMS_MAILTO }}
         run: |
           RUN_DATE=$(date -u -d 'yesterday' +%F)
           python3 security/scripts/cve_feed.py --live --date "$RUN_DATE" \

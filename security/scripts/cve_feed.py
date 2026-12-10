@@ -32,6 +32,12 @@ Sources (all feed-pull, no per-app scraping):
            feed); a repo that returns items has its visibility checked
            first, and a private repo's advisories are skipped.
 
+  ecosyste.ms -- one advisories.ecosyste.ms lookup per inventory repo
+           (live runs only). Confirms text-tier hits it ties to the
+           app's repo (they become repo tier) and adds advisories no
+           other source tied to the app as text tier for staff review.
+           See security/README.md, "ecosyste.ms checks".
+
 State model: security/latest.json IS the state. There is no separate seen
 file. A (CVE, app) pair already open in latest.json is not "new" again;
 its last_seen is refreshed. Archiving never deletes history: open entries
@@ -76,6 +82,7 @@ import os
 import re
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from functools import cmp_to_key
 from pathlib import Path
@@ -2424,6 +2431,478 @@ def enrich_osv(results, win_start, win_end, coverage=None):
     return details
 
 
+# ---- advisories.ecosyste.ms (confirmation + advisories we lack) ----
+# One lookup per inventory repo. The answer lists every advisory whose
+# affected repository is that repo, from GHSA, OSV and the CVE list.
+# It confirms a text-tier hit (the app was only named in a description)
+# and supplies advisories no other source tied to the app; those enter
+# as text tier so staff review them before they are public.
+ECOSYSTEMS_LOOKUP_URL = "https://advisories.ecosyste.ms/api/v1/advisories/lookup"
+ECOSYSTEMS_SOURCE = "ecosystems"
+ECOSYSTEMS_CONFIRMED_BY = "ecosyste.ms"
+ECOSYSTEMS_WORKERS = 4
+# Stop well before the hourly quota (5,000 anonymous) so other jobs
+# sharing the address keep working.
+ECOSYSTEMS_MIN_REMAINING = 200
+# A sustained outage must not hold the run past the runner's limit:
+# lookups stop after this many seconds or this many failed answers in
+# a row, and the run finishes with partial coverage.
+ECOSYSTEMS_SCAN_SECONDS = 1800
+ECOSYSTEMS_MAX_FAILS_IN_ROW = 20
+ECOSYSTEMS_RETRY_WAITS = (5, 20)
+ECOSYSTEMS_RETRY_STATUS = {429, 500, 502, 503, 504}
+ECOSYSTEMS_MAX_RECORDS = 2000
+FEED_ID = re.compile(
+    r"\A(CVE-\d{4}-\d{4,}|GHSA(-[23456789cfghjmpqrvwx]{4}){3}|GO-\d{4}-\d{4,})\Z")
+
+
+def feed_id(value):
+    """The feed's advisory id form, or None. GHSA ids are lower-case
+    after the prefix; CVE and GO ids upper-case."""
+    if not isinstance(value, str):
+        return None
+    v = value.strip()
+    if v[:5].upper() == "GHSA-":
+        v = "GHSA-" + v[5:].lower()
+    elif v[:4].upper() == "CVE-" or v[:3].upper() == "GO-":
+        v = v.upper()
+    return v if FEED_ID.match(v) else None
+
+
+def ecosystems_repo_url(app):
+    """https URL of the app's repo exactly as releases.yml spells it
+    (the lookup is case- and slash-sensitive), or None."""
+    repo = (app.get("repo") or "").strip().strip("/")
+    if not app.get("owner") or not app.get("repo_slug") or not repo:
+        return None
+    if not re.fullmatch(r"[A-Za-z0-9._~/-]+", repo) or ".." in repo:
+        return None
+    if "." in repo.split("/", 1)[0]:
+        return f"https://{repo}"
+    return f"https://github.com/{repo}"
+
+
+def ecosystems_request_parts():
+    """Headers and extra params. The polite-pool contact address comes
+    from the environment only, never from a file in this repo."""
+    mailto = (os.environ.get("HHF_ECOSYSTEMS_MAILTO") or "").strip()
+    if mailto and not re.fullmatch(r"[^@\s<>]+@[^@\s<>]+\.[A-Za-z]{2,}", mailto):
+        mailto = ""
+    agent = "hhf-cve-feed (+https://forum.hhf.technology)"
+    if mailto:
+        agent += f" mailto:{mailto}"
+    return {"User-Agent": agent, "Accept": "application/json"}, (
+        {"mailto": mailto} if mailto else {})
+
+
+def _remaining(headers):
+    try:
+        return int((headers or {}).get("x-ratelimit-remaining"))
+    except (TypeError, ValueError):
+        return None
+
+
+def fetch_ecosystems_advisories(repo_url, timeout=30):
+    """Return (records, error, remaining). records is a list of dicts
+    (possibly empty) only on HTTP 200 with a JSON list; any other
+    answer is an error and confirms nothing."""
+    headers, extra = ecosystems_request_parts()
+    params = {"repository_url": repo_url, **extra}
+    error, remaining = None, None
+    for attempt in range(len(ECOSYSTEMS_RETRY_WAITS) + 1):
+        if attempt:
+            time.sleep(ECOSYSTEMS_RETRY_WAITS[attempt - 1])
+        try:
+            r = requests.get(ECOSYSTEMS_LOOKUP_URL, params=params,
+                             headers=headers, timeout=timeout,
+                             allow_redirects=False)
+        except requests.RequestException:
+            error = "transport"
+            continue
+        remaining = _remaining(getattr(r, "headers", None))
+        if r.status_code in ECOSYSTEMS_RETRY_STATUS:
+            error = f"http_{r.status_code}"
+            if r.status_code == 429:
+                break
+            continue
+        if r.status_code != 200:
+            return None, f"http_{r.status_code}", remaining
+        try:
+            body = r.json()
+        except ValueError:
+            return None, "bad_json", remaining
+        if not isinstance(body, list):
+            return None, "bad_shape", remaining
+        return ([x for x in body[:ECOSYSTEMS_MAX_RECORDS]
+                 if isinstance(x, dict)], None, remaining)
+    return None, error, remaining
+
+
+def ecosystems_ids(record):
+    """Every feed-form id a record carries (uuid + identifiers)."""
+    ids = set()
+    for value in [record.get("uuid")] + list(record.get("identifiers") or []):
+        fid = feed_id(value)
+        if fid:
+            ids.add(fid)
+    return ids
+
+
+def _is_app_package(name, app):
+    """True when a package name is the app's own: its repo path
+    (github.com/owner/name, a Go /vN suffix allowed) or a name whose
+    last segment is exactly the repo name. A sibling such as
+    traefik/traefik-plugin-x is not Traefik."""
+    slug = (app.get("repo_slug") or "").lower().strip("/")
+    last = slug.rsplit("/", 1)[-1]
+    if not last:
+        return False
+    name = name.lower().strip().rstrip("/")
+    name = re.sub(r"/v\d+$", "", name)
+    repo = (app.get("repo") or "").lower().strip().strip("/")
+    paths = {repo, f"github.com/{repo}"} if repo else set()
+    if name in paths:
+        return True
+    return re.split(r"[/:]", name)[-1] == last
+
+
+def ecosystems_record_owned(record, app):
+    """The record names the app's repo as THE affected repository: it
+    is the only entry of affected_repository_urls. repository_url is
+    not evidence: ecosyste.ms sets it from the first repository link
+    among the references, and the lookup also returns records that
+    merely reference the repo."""
+    mine = _repo_key(ecosystems_repo_url(app)) if app else None
+    if not mine:
+        return False
+    affected = {_repo_key(u) for u in
+                (record.get("affected_repository_urls") or [])
+                if isinstance(u, str)}
+    return affected == {mine}
+
+
+def _ecosystems_versions(record, app):
+    """Ranges and patched versions from the packages that are the
+    app's own (_is_app_package). A record whose packages are all
+    another product's gives no range, so the app's release can never
+    archive it by mistake."""
+    ranges, patched = [], []
+    for pkg in record.get("packages") or []:
+        if not isinstance(pkg, dict):
+            continue
+        name = str(pkg.get("package_name") or "")
+        if not _is_app_package(name, app):
+            continue
+        for v in pkg.get("versions") or []:
+            if not isinstance(v, dict):
+                continue
+            vr = str(v.get("vulnerable_version_range") or "").strip()
+            if vr and vr not in ranges:
+                ranges.append(vr[:200])
+            fixed = str(v.get("first_patched_version") or "").strip()
+            if fixed and parse_version(fixed) is not None:
+                patched.append(fixed[:40])
+    return ranges, _sort_versions(patched)
+
+
+def ecosystems_to_advisory(record, app, run_date, kev_by_id):
+    """A text-tier advisory for a record no other source tied to the
+    app, or None when it has no usable id, is withdrawn, or is older
+    than the historical window."""
+    if record.get("withdrawn_at"):
+        return None
+    ids = ecosystems_ids(record)
+    cves = sorted(i for i in ids if i.startswith("CVE-"))
+    ghsas = sorted(i for i in ids if i.startswith("GHSA-"))
+    others = sorted(ids - set(cves) - set(ghsas))
+    ordered = cves + ghsas + others
+    if not ordered:
+        return None
+    published = str(record.get("published_at") or "")[:10]
+    try:
+        age = (datetime.strptime(run_date, "%Y-%m-%d")
+               - datetime.strptime(published, "%Y-%m-%d")).days
+    except ValueError:
+        return None
+    if age > HISTORICAL_DAYS or age < -2:
+        return None
+    adv_id = ordered[0]
+    sev = str(record.get("severity") or "unknown").upper()
+    if sev not in SEV_ORDER:
+        sev = "UNKNOWN"
+    score = record.get("cvss_score")
+    if not isinstance(score, (int, float)) or isinstance(score, bool) \
+            or not 0 <= score <= 10:
+        score = None
+    ranges, branches = _ecosystems_versions(record, app)
+    affected = "; ".join(ranges) or None
+    if not branches and ecosystems_record_owned(record, app):
+        # CVE-list records rarely carry package data; their text uses
+        # the same "before X" wording the NVD path already reads. Only
+        # for a record about the app's own repo: one that merely
+        # references it may name another product's fix.
+        text_affected, _fixed, text_branches = parse_fixed_affected(
+            f"{record.get('title') or ''}. {record.get('description') or ''}")
+        if text_branches:
+            branches = text_branches
+            affected = affected or text_affected
+        elif not affected:
+            affected = text_affected
+    refs = {"nvd": None, "ghsa": None, "kev": None}
+    links = []
+    if cves:
+        refs["nvd"] = f"https://nvd.nist.gov/vuln/detail/{cves[0]}"
+        links.append(refs["nvd"])
+    if ghsas:
+        refs["ghsa"] = f"https://github.com/advisories/{ghsas[0].upper()}"
+        links.append(refs["ghsa"])
+    page = record.get("html_url")
+    if isinstance(page, str) and page.startswith(
+            "https://advisories.ecosyste.ms/advisories/"):
+        links.append(page[:300])
+    kev = adv_id in kev_by_id and _kev_current(kev_by_id[adv_id], run_date)
+    if kev:
+        refs["kev"] = KEV_CATALOG_URL
+        links.append(KEV_CATALOG_URL)
+    title = str(record.get("title") or "").strip() or adv_id
+    return new_advisory(
+        adv_id=adv_id, aliases=[i for i in ordered[1:]],
+        source=ECOSYSTEMS_SOURCE, confidence="text", severity=sev,
+        score=score, kev=kev, title=_short(title, 200),
+        summary=str(record.get("description") or ""),
+        affected=affected,
+        fixed_in=branches[-1] if branches else None,
+        fixed_branches=branches or None,
+        latest_release=None, workaround=None, links=links,
+        published=published, first_seen=run_date, references=refs)
+
+
+def norm_ids(values):
+    """Ids in the feed's form, so stored upper-case GHSA aliases
+    (ghsa_aliases_from_refs) match ecosyste.ms ids. Unknown forms are
+    kept as they are."""
+    out = set()
+    for v in values:
+        if isinstance(v, str):
+            out.add(feed_id(v) or v)
+    return out
+
+
+def known_ids(entry):
+    """Ids and aliases of every advisory an app entry holds."""
+    ids = set()
+    for adv in (entry or {}).get("open", []) + (entry or {}).get("archived", []):
+        ids |= norm_ids([adv.get("id")] + list(adv.get("aliases") or []))
+    return ids
+
+
+def scan_ecosystems(apps, run_date, fetch=None, workers=ECOSYSTEMS_WORKERS,
+                    seconds=None, clock=time.monotonic):
+    """Look up every inventory repo once. Returns (listed, errors,
+    records): listed maps app key -> ids ecosyste.ms ties to the repo
+    (only for repos that answered), records maps app key -> the raw
+    records. A quota near its end stops further lookups."""
+    fetch = fetch or fetch_ecosystems_advisories
+    by_url = {}
+    for a in apps:
+        url = ecosystems_repo_url(a)
+        if url:
+            by_url.setdefault(url, []).append(a)
+    urls = sorted(by_url)
+    answers, errors = {}, {}
+    stop = {"hit": None, "fails": 0}
+    deadline = clock() + (ECOSYSTEMS_SCAN_SECONDS if seconds is None
+                          else seconds)
+
+    def one(url):
+        if not stop["hit"] and clock() > deadline:
+            stop["hit"] = "deadline"
+        if stop["hit"]:
+            return url, (None, stop["hit"], None)
+        result = fetch(url)
+        rem = result[2]
+        if rem is not None and rem < ECOSYSTEMS_MIN_REMAINING:
+            stop["hit"] = "budget"
+        if result[1] in ("transport",) or str(result[1]).startswith("http_5"):
+            stop["fails"] += 1
+            if stop["fails"] >= ECOSYSTEMS_MAX_FAILS_IN_ROW:
+                stop["hit"] = "outage"
+        else:
+            stop["fails"] = 0
+        return url, result
+
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        for url, (records, error, _rem) in pool.map(one, urls):
+            if error:
+                errors[url] = error
+            else:
+                answers[url] = records
+    listed, records_by_key = {}, {}
+    for url, records in answers.items():
+        ids = set()
+        for rec in records:
+            if not rec.get("withdrawn_at"):
+                ids |= ecosystems_ids(rec)
+        for a in by_url[url]:
+            key = app_key(a)
+            listed.setdefault(key, set()).update(ids)
+            records_by_key.setdefault(key, []).extend(records)
+    return listed, errors, records_by_key, len(urls)
+
+
+def add_ecosystems_advisories(records_by_key, by_key_app, state, incoming,
+                              ignore, withdrawn_ids, run_date, kev_by_id):
+    """Advisories only ecosyste.ms knows enter as text tier (staff
+    review). Returns how many were added."""
+    added = 0
+    for key, records in sorted(records_by_key.items()):
+        app = by_key_app.get(key)
+        if not app:
+            continue
+        seen = known_ids(state["apps"].get(key))
+        seen |= known_ids(state.get("removed_apps", {}).get(key))
+        for (cid, ikey), adv in incoming.items():
+            if ikey == key:
+                seen |= norm_ids([cid] + list(adv.get("aliases") or []))
+        for rec in records:
+            ids = ecosystems_ids(rec)
+            if not ids or ids & seen or ids & withdrawn_ids:
+                continue
+            if any((i, key) in ignore for i in ids):
+                continue
+            adv = ecosystems_to_advisory(rec, app, run_date, kev_by_id)
+            if adv is None:
+                continue
+            incoming[(adv["id"], key)] = adv
+            seen |= ids
+            added += 1
+    return added
+
+
+def _repo_key(url):
+    return url.strip().rstrip("/").lower() if isinstance(url, str) else None
+
+
+def ecosystems_owned_ids(records_by_key, by_key_app):
+    """Per app, the ids of records that name the app's repo as THE
+    affected repository: repository_url is the repo, or it is the only
+    entry of affected_repository_urls. The lookup also matches records
+    that merely reference the repo (an uptime-kuma CVE lists dockge),
+    so only these may promote a text hit to the public tier."""
+    owned = {}
+    for key, records in records_by_key.items():
+        app = by_key_app.get(key)
+        if not app or not ecosystems_repo_url(app):
+            continue
+        ids = set()
+        for rec in records:
+            if not rec.get("withdrawn_at") and ecosystems_record_owned(rec, app):
+                ids |= ecosystems_ids(rec)
+        owned[key] = ids
+    return owned
+
+
+def confirm_with_ecosystems(state, listed, run_date, owned=None):
+    """Mark each open advisory of a looked-up app as listed or not by
+    ecosyste.ms. A listed text-tier hit from another source becomes
+    repo tier only when ecosyste.ms names the app's own repository as
+    the affected one (owned); a reference-only listing stays text for
+    staff. Apps whose lookup failed are left exactly as they were.
+    Returns the advisories whose confidence changed."""
+    upgraded = []
+    owned = owned or {}
+    for key, ids in listed.items():
+        entry = state["apps"].get(key)
+        if not entry:
+            continue
+        mine_owned = owned.get(key, set())
+        for adv in entry.get("open", []):
+            mine = norm_ids([adv.get("id")] + list(adv.get("aliases") or []))
+            hit = bool(mine & ids)
+            adv["ecosystems"] = "listed" if hit else "unlisted"
+            if (hit and mine & mine_owned
+                    and adv.get("confidence") == "text"
+                    and adv.get("source") != ECOSYSTEMS_SOURCE):
+                adv["confidence"] = "repo"
+                adv["confirmed_by"] = ECOSYSTEMS_CONFIRMED_BY
+                adv["last_seen"] = run_date
+                e = dict(adv)
+                e["app_reference"] = key
+                upgraded.append(e)
+    return upgraded
+
+
+ECOSYSTEMS_REPOS_API = "https://repos.ecosyste.ms/api/v1"
+ECOSYSTEMS_HOSTS = {"github.com": "GitHub", "gitlab.com": "GitLab.com",
+                    "codeberg.org": "codeberg.org"}
+
+
+def ecosystems_only(entry):
+    """True when every open advisory of an app came only from
+    ecosyste.ms (staff review). Those apps do not spend the GitHub
+    token's latest-release budget."""
+    open_ = (entry or {}).get("open", [])
+    return bool(open_) and all(staff_only_ecosystems(a) for a in open_)
+
+
+def staff_only_ecosystems(adv):
+    """An advisory only ecosyste.ms reported and nothing has promoted
+    since (a later GHSA record raises confidence but keeps source)."""
+    return (adv.get("source") == ECOSYSTEMS_SOURCE
+            and adv.get("confidence") == "text")
+
+
+def fetch_ecosystems_latest(app, timeout=30):
+    """(version, error) from repos.ecosyste.ms releases. Its release
+    index lags GitHub by days to weeks, so the version may be older
+    than the real latest. Used only to archive ecosyste.ms-only
+    advisories as fixed: an older version can only archive fewer."""
+    repo = (app.get("repo") or "").strip().strip("/")
+    first = repo.split("/", 1)[0]
+    if "." in first:
+        host, name = first.lower(), repo.split("/", 1)[1] if "/" in repo else ""
+    else:
+        host, name = "github.com", repo
+    host_name = ECOSYSTEMS_HOSTS.get(host)
+    if not host_name or not name or not re.fullmatch(r"[A-Za-z0-9._~/-]+", name) \
+            or ".." in name:
+        return None, "unsupported_host"
+    url = (f"{ECOSYSTEMS_REPOS_API}/hosts/{host_name}/repositories/"
+           f"{requests.utils.quote(name, safe='')}/releases")
+    headers, extra = ecosystems_request_parts()
+    try:
+        r = requests.get(url, params={"per_page": 20, "sort": "published_at",
+                                      "order": "desc", **extra},
+                         headers=headers, timeout=timeout,
+                         allow_redirects=False)
+    except requests.RequestException:
+        return None, "transport"
+    if r.status_code != 200:
+        return None, f"http_{r.status_code}"
+    try:
+        items = r.json()
+    except ValueError:
+        return None, "bad_json"
+    if not isinstance(items, list):
+        return None, "bad_shape"
+    best = None
+    for item in items:
+        if not isinstance(item, dict) or item.get("draft"):
+            continue
+        if item.get("prerelease") and not app.get("include_prereleases"):
+            continue
+        name_ = _release_version(str(item.get("tag_name") or ""),
+                                 app.get("tag_prefix"))
+        parsed = parse_version(name_)
+        if parsed is None:
+            continue
+        if parsed[1] is not None and not app.get("include_prereleases"):
+            continue
+        if best is None or version_cmp(name_, best) == 1:
+            best = name_
+    return (best, None) if best else (None, "no_version")
+
+
 def ghsa_repos_hash(repos):
     import hashlib
     return hashlib.sha256(
@@ -2646,6 +3125,7 @@ def main() -> int:
     ap.add_argument("--no-kev", action="store_true")
     ap.add_argument("--no-osv", action="store_true")
     ap.add_argument("--no-ghsa", action="store_true")
+    ap.add_argument("--no-ecosystems", action="store_true")
     args = ap.parse_args()
     if os.environ.get("GITHUB_ACTIONS") == "true" and \
             not os.environ.get("GITHUB_TOKEN"):
@@ -2951,6 +3431,35 @@ def main() -> int:
         print(f"OSV queried: {osv_queried} packages, "
               f"{osv_in_window} records in window")
 
+    # ---- advisories.ecosyste.ms ----
+    # Live runs only: a --from-file replay must not depend on today's
+    # answers from a third-party index. It runs before the GHSA scan so
+    # the scan reserves latest-release lookups for the apps it adds, and
+    # a GHSA record for the same advisory becomes the base (take_ghsa).
+    eco_listed, eco_errors, eco_added, eco_repos = {}, {}, 0, 0
+    eco_owned = {}
+    eco_ran = not args.no_ecosystems and not args.from_file
+    if eco_ran:
+        eco_listed, eco_errors, eco_records, eco_repos = scan_ecosystems(
+            apps, run_date)
+        eco_owned = ecosystems_owned_ids(eco_records, by_key_app)
+        eco_added = add_ecosystems_advisories(
+            eco_records, by_key_app, state, incoming, ignore,
+            withdrawn_ids, run_date, kev_by_id)
+        print(f"ecosyste.ms: {eco_repos - len(eco_errors)}/{eco_repos} repos "
+              f"answered, {eco_added} advisories only it knows "
+              f"(text tier, staff review)"
+              + (f", errors: {len(eco_errors)}" if eco_errors else ""))
+    eco_source = source_status(
+        previous_coverage, "ecosystems",
+        "disabled" if not eco_ran else
+        "failed" if eco_repos and len(eco_errors) == eco_repos else
+        "partial" if eco_errors else "ok",
+        coverage_window, repos=eco_repos, answered=eco_repos - len(eco_errors),
+        added=eco_added,
+        reason=("disabled" if args.no_ecosystems else "replay")
+        if not eco_ran else None)
+
     # ---- GHSA (only with a token) ----
     # The scan resumes from security/ghsa-state.json: the Actions token
     # allows 1,000 REST requests/hour and the catalogue has 1,148 repos,
@@ -2986,8 +3495,11 @@ def main() -> int:
             run_date, start_index, withdrawn_ids,
             lookup_keys=(
                 {k for k, e in state["apps"].items()
-                 if e.get("open") or has_historical(e)}
-                | {key for (_, key) in incoming}))
+                 if (e.get("open")
+                     and not (eco_ran and ecosystems_only(e)))
+                 or has_historical(e)}
+                | {key for (_, key), adv in incoming.items()
+                   if not (eco_ran and staff_only_ecosystems(adv))}))
         ghsa_source = ghsa_coverage(
             previous_coverage, ghsa_state, state_hash, len(repos), start_index,
             ghsa_next_index, run_date, ghsa_repos_scanned, ghsa_budget_hit,
@@ -3073,6 +3585,14 @@ def main() -> int:
                 e["app_reference"] = key
                 updated_entries.append(e)
 
+    # ecosyste.ms confirmation: a text-tier hit it ties to the app's
+    # repo becomes repo tier (public). Unlisted ones stay text (staff).
+    eco_upgraded = confirm_with_ecosystems(state, eco_listed, run_date,
+                                           eco_owned)
+    updated_entries.extend(eco_upgraded)
+    if eco_ran:
+        print(f"ecosyste.ms confirmed {len(eco_upgraded)} text-tier hits")
+
     # ---- latest_release (token only) + archiving ----
     # Checked for every app with an open advisory, not only those with
     # a fixed_in: the app entry carries it so the forum can show how
@@ -3090,6 +3610,11 @@ def main() -> int:
         # version is known, it decides whether those stay in Past.
         need = sorted(key for key, entry in state["apps"].items()
                       if entry.get("open") or has_historical(entry))
+        # Apps with public-tier or historical advisories spend the
+        # GitHub budget first; ecosyste.ms-only apps (staff review)
+        # read their version from ecosyste.ms instead.
+        need.sort(key=lambda k: (eco_ran and ecosystems_only(state["apps"][k])
+                                 and not has_historical(state["apps"][k]), k))
         for key in need:
             app = by_key_app.get(key)
             entry = state["apps"][key]
@@ -3101,6 +3626,9 @@ def main() -> int:
                 latest_failed.append({"app_reference": key,
                                       "error": "not_github"})
                 entry["latest_release_error"] = "not_github"
+                continue
+            if (ecosystems_only(entry) and not has_historical(entry)
+                    and eco_ran):
                 continue
             if GH_API_REQUESTS["count"] >= GH_REQUEST_LIMIT - 1:
                 latest_failed.append({"app_reference": key,
@@ -3133,6 +3661,26 @@ def main() -> int:
     else:
         print("latest_release skipped: no GITHUB_TOKEN (safe fallback: "
               "advisories stay open)")
+
+    # ecosyste.ms-only advisories are judged against ecosyste.ms's own
+    # release index when GitHub gave no version this run. It lags, so
+    # it can only archive fewer of them, never one still affected. It
+    # is used for nothing else: display and Past stay on GitHub.
+    eco_versions, eco_version_errors = {}, 0
+    if eco_ran:
+        wanted = [k for k, e in state["apps"].items()
+                  if k not in fresh_versions and by_key_app.get(k)
+                  and any(staff_only_ecosystems(a)
+                          for a in e.get("open", []))]
+        with ThreadPoolExecutor(max_workers=ECOSYSTEMS_WORKERS) as pool:
+            for key, (version, err) in zip(wanted, pool.map(
+                    lambda k: fetch_ecosystems_latest(by_key_app[k]), wanted)):
+                if version:
+                    eco_versions[key] = version
+                else:
+                    eco_version_errors += 1
+        print(f"ecosyste.ms versions for {len(eco_versions)} of "
+              f"{len(wanted)} apps with ecosyste.ms-only advisories")
 
     # Historical advisories were filed under Past only because the app's
     # version was unknown. Once a version is known, it decides: fixed
@@ -3167,9 +3715,12 @@ def main() -> int:
                 reason = "ignored"
             elif adv["id"] in withdrawn_ids:
                 reason = "withdrawn"
-            elif fixed_by(adv, fresh_versions.get(key)) or \
-                    above_affected_range(adv, fresh_versions.get(key),
-                                         run_date):
+            elif fixed_by(adv, judged := (
+                    fresh_versions.get(key)
+                    or (eco_versions.get(key)
+                        if staff_only_ecosystems(adv)
+                        else None))) or \
+                    above_affected_range(adv, judged, run_date):
                 reason = "fixed_in_latest"
             elif is_historical(adv, key, open_before, fresh_versions,
                                run_date):
@@ -3234,6 +3785,7 @@ def main() -> int:
                              coverage_window, attempted_packages=osv_queried,
                              **osv_coverage),
         "ghsa": ghsa_source,
+        "ecosystems": eco_source,
     }
     latest_doc["source_coverage"] = source_coverage
     latest_doc["source_coverage_warnings"] = coverage_warnings(source_coverage, stamp)
@@ -3264,6 +3816,12 @@ def main() -> int:
             "ghsa_next_index": ghsa_next_index,
             "ghsa_budget_hit": ghsa_budget_hit,
             "ghsa_private_skipped": ghsa_private_skipped,
+            "ecosystems_repos": eco_repos,
+            "ecosystems_errors": len(eco_errors),
+            "ecosystems_added": eco_added,
+            "ecosystems_confirmed": len(eco_upgraded),
+            "ecosystems_versions": len(eco_versions),
+            "ecosystems_version_errors": eco_version_errors,
             "latest_release_checked": latest_checked,
             "latest_release_failed": latest_failed,
         },
