@@ -21098,6 +21098,236 @@
       "name": "MinifyTe",
       "repo": "wassi-real/minifyte",
       "topic_id": 13187
+    },
+    {
+      "category_id": 2229,
+      "discussion_topic_id": 13197,
+      "groups": [
+        "releases-neosynth"
+      ],
+      "name": "NeoSynth",
+      "repo": "isolinear-labs/neosynth",
+      "topic_id": 13196
+    },
+    {
+      "category_id": 2230,
+      "discussion_topic_id": 13200,
+      "groups": [
+        "releases-shelfscan"
+      ],
+      "name": "ShelfScan",
+      "repo": "mrsilver76/shelfscan",
+      "topic_id": 13199
+    },
+    {
+      "category_id": 2231,
+      "discussion_topic_id": 13203,
+      "groups": [
+        "releases-audiodeck"
+      ],
+      "name": "AudioDeck",
+      "repo": "casantosmu/audiodeck",
+      "topic_id": 13202
+    },
+    {
+      "category_id": 2232,
+      "discussion_topic_id": 13206,
+      "groups": [
+        "releases-gpu-hot"
+      ],
+      "name": "GPU Hot",
+      "repo": "psalias2006/gpu-hot",
+      "topic_id": 13205
+    },
+    {
+      "category_id": 2233,
+      "discussion_topic_id": 13209,
+      "groups": [
+        "releases-mirror-docker"
+      ],
+      "name": "mirror-docker",
+      "repo": "lunastev/mirror-docker",
+      "topic_id": 13208
+    },
+    {
+      "category_id": 2234,
+      "discussion_topic_id": 13212,
+      "groups": [
+        "releases-nvidia-stock-bot"
+      ],
+      "name": "Nvidia Stock Bot",
+      "repo": "djeex/nvidia-stock-bot",
+      "topic_id": 13211
+    },
+    {
+      "category_id": 2235,
+      "discussion_topic_id": 13215,
+      "groups": [
+        "releases-plexdl"
+      ],
+      "name": "PlexDL",
+      "repo": "badraxas/plexdl",
+      "topic_id": 13214
+    },
+    {
+      "category_id": 2236,
+      "discussion_topic_id": 13218,
+      "groups": [
+        "releases-printguard"
+      ],
+      "name": "PrintGuard",
+      "repo": "oliverbravery/printguard",
+      "topic_id": 13217
+    },
+    {
+      "category_id": 2237,
+      "discussion_topic_id": 13221,
+      "groups": [
+        "releases-swurapp"
+      ],
+      "name": "swurApp",
+      "repo": "owlcaribou/swurapp",
+      "topic_id": 13220
+    },
+    {
+      "category_id": 2238,
+      "discussion_topic_id": 13224,
+      "groups": [
+        "releases-tsbridge"
+      ],
+      "name": "tsbridge",
+      "repo": "jtdowney/tsbridge",
+      "topic_id": 13223
+    },
+    {
+      "category_id": 2239,
+      "discussion_topic_id": 13227,
+      "groups": [
+        "releases-whorang"
+      ],
+      "name": "WhoRang",
+      "repo": "beast12/who-rang",
+      "topic_id": 13226
+    },
+    {
+      "category_id": 2240,
+      "discussion_topic_id": 13230,
+      "groups": [
+        "releases-winget-repo"
+      ],
+      "name": "Winget-Repo",
+      "repo": "dev-fynn/winget-repo",
+      "topic_id": 13229
+    },
+    {
+      "category_id": 2241,
+      "discussion_topic_id": 13233,
+      "groups": [
+        "releases-yougram"
+      ],
+      "name": "yougram",
+      "repo": "mikejsavage/yougram",
+      "topic_id": 13232
+    },
+    {
+      "category_id": 2242,
+      "discussion_topic_id": 13236,
+      "groups": [
+        "releases-log-manager"
+      ],
+      "name": "Log Manager",
+      "repo": "bodyast/logmanager",
+      "topic_id": 13235
+    },
+    {
+      "category_id": 2243,
+      "discussion_topic_id": 13239,
+      "groups": [
+        "releases-notir"
+      ],
+      "name": "Notir",
+      "repo": "timzaak/notir",
+      "topic_id": 13238
+    },
+    {
+      "category_id": 2244,
+      "discussion_topic_id": 13242,
+      "groups": [
+        "releases-open-payment-host"
+      ],
+      "name": "Open Payment Host",
+      "repo": "abishekmuthian/open-payment-host",
+      "topic_id": 13241
+    },
+    {
+      "category_id": 2245,
+      "discussion_topic_id": 13245,
+      "groups": [
+        "releases-openice"
+      ],
+      "name": "OpenICE",
+      "repo": "ai-escape/open-ice",
+      "topic_id": 13244
+    },
+    {
+      "category_id": 2246,
+      "discussion_topic_id": 13248,
+      "groups": [
+        "releases-piholevault"
+      ],
+      "name": "PiHoleVault",
+      "repo": "theinfamoustoto/piholevault",
+      "topic_id": 13247
+    },
+    {
+      "category_id": 2247,
+      "discussion_topic_id": 13251,
+      "groups": [
+        "releases-registry-console"
+      ],
+      "name": "Registry Console",
+      "repo": "rtmmbarbosa/registry-console",
+      "topic_id": 13250
+    },
+    {
+      "category_id": 2248,
+      "discussion_topic_id": 13254,
+      "groups": [
+        "releases-dashy-mobile"
+      ],
+      "name": "Dashy Mobile",
+      "repo": "ilkerol/dashymobile",
+      "topic_id": 13253
+    },
+    {
+      "category_id": 2249,
+      "discussion_topic_id": 13257,
+      "groups": [
+        "releases-efish"
+      ],
+      "name": "EFish",
+      "repo": "gluzzati/efish",
+      "topic_id": 13256
+    },
+    {
+      "category_id": 2250,
+      "discussion_topic_id": 13260,
+      "groups": [
+        "releases-fleetview"
+      ],
+      "name": "Fleetview",
+      "repo": "coolcat1575/fleetview",
+      "topic_id": 13259
+    },
+    {
+      "category_id": 2251,
+      "discussion_topic_id": 13263,
+      "groups": [
+        "releases-freshvibes"
+      ],
+      "name": "FreshVibes",
+      "repo": "tryallthethings/freshvibes",
+      "topic_id": 13262
     }
   ]
 }
