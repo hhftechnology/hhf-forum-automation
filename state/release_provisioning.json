@@ -26752,20 +26752,17 @@
       "topic_id": 12971
     },
     {
+      "activated_at": "2026-12-10T18:59:48.493533+00:00",
       "app_reference": "listing-lab",
+      "category_id": 2206,
+      "discussion_topic_id": 13122,
       "groups": [
         "releases-listing-lab"
       ],
       "include_prereleases": false,
       "name": "Listing Lab",
-      "provisioning": true,
-      "provisioning_error": "icon_http_403",
-      "provisioning_retry": {
-        "failures": 2,
-        "reason": "icon_http_403",
-        "retry_after": "2026-12-10T18:41:49.952824+00:00"
-      },
-      "repo": "adomi-io/listing-lab"
+      "repo": "adomi-io/listing-lab",
+      "topic_id": 13121
     },
     {
       "activated_at": "2026-12-10T03:52:46.356429+00:00",
@@ -27119,211 +27116,300 @@
       "topic_id": 13091
     },
     {
+      "activated_at": "2026-12-10T18:59:55.771571+00:00",
       "app_reference": "borgitory",
+      "category_id": 2207,
+      "discussion_topic_id": 13125,
       "groups": [
         "releases-borgitory"
       ],
       "include_prereleases": false,
       "name": "Borgitory",
-      "provisioning": true,
-      "repo": "mlapaglia/borgitory"
+      "repo": "mlapaglia/borgitory",
+      "topic_id": 13124
     },
     {
+      "activated_at": "2026-12-10T19:00:03.766543+00:00",
       "app_reference": "diun-dash",
+      "category_id": 2208,
+      "discussion_topic_id": 13128,
       "groups": [
         "releases-diun-dash"
       ],
       "include_prereleases": false,
       "name": "Diun Dash",
-      "repo": "orkaa/diun-dash"
+      "repo": "orkaa/diun-dash",
+      "topic_id": 13127
     },
     {
+      "activated_at": "2026-12-10T19:00:41.861461+00:00",
       "app_reference": "dockform",
+      "category_id": 2209,
+      "discussion_topic_id": 13131,
       "groups": [
         "releases-dockform"
       ],
       "include_prereleases": false,
       "name": "Dockform",
-      "repo": "gcstr/dockform"
+      "repo": "gcstr/dockform",
+      "topic_id": 13130
     },
     {
+      "activated_at": "2026-12-10T19:00:51.650348+00:00",
       "app_reference": "lufin",
+      "category_id": 2210,
+      "discussion_topic_id": 13134,
       "groups": [
         "releases-lufin"
       ],
       "include_prereleases": false,
       "name": "Lufin",
-      "repo": "vityaschel/lufin"
+      "repo": "vityaschel/lufin",
+      "topic_id": 13133
     },
     {
+      "activated_at": "2026-12-10T19:00:58.995015+00:00",
       "app_reference": "maildrop",
+      "category_id": 2211,
+      "discussion_topic_id": 13137,
       "groups": [
         "releases-maildrop"
       ],
       "include_prereleases": false,
       "name": "Maildrop",
-      "repo": "haileyydev/maildrop"
+      "repo": "haileyydev/maildrop",
+      "topic_id": 13136
     },
     {
+      "activated_at": "2026-12-10T19:01:05.965641+00:00",
       "app_reference": "minio-mc-gui-wrapper",
+      "category_id": 2212,
+      "discussion_topic_id": 13140,
       "groups": [
         "releases-minio-mc-gui-wrapper"
       ],
       "include_prereleases": false,
       "name": "MinIO MC GUI Wrapper",
-      "repo": "hassancs91/minio-windows-client"
+      "repo": "hassancs91/minio-windows-client",
+      "topic_id": 13139
     },
     {
+      "activated_at": "2026-12-10T19:01:43.805600+00:00",
       "app_reference": "musrv",
+      "category_id": 2213,
+      "discussion_topic_id": 13143,
       "groups": [
         "releases-musrv"
       ],
       "include_prereleases": false,
       "name": "musrv",
-      "repo": "smoqadam/musrv"
+      "repo": "smoqadam/musrv",
+      "topic_id": 13142
     },
     {
+      "activated_at": "2026-12-10T19:01:52.255412+00:00",
       "app_reference": "night-watcher",
+      "category_id": 2214,
+      "discussion_topic_id": 13146,
       "groups": [
         "releases-night-watcher"
       ],
       "include_prereleases": false,
       "name": "Night Watcher",
-      "repo": "daya0576/nightwatcher"
+      "repo": "daya0576/nightwatcher",
+      "topic_id": 13145
     },
     {
+      "activated_at": "2026-12-10T19:01:59.206434+00:00",
       "app_reference": "npm-remote",
+      "category_id": 2215,
+      "discussion_topic_id": 13149,
       "groups": [
         "releases-npm-remote"
       ],
       "include_prereleases": false,
       "name": "NPM Remote",
-      "repo": "masys/npm-ios"
+      "repo": "masys/npm-ios",
+      "topic_id": 13148
     },
     {
+      "activated_at": "2026-12-10T19:02:07.322240+00:00",
       "app_reference": "restoqit",
+      "category_id": 2216,
+      "discussion_topic_id": 13152,
       "groups": [
         "releases-restoqit"
       ],
       "include_prereleases": false,
       "name": "Restoqit",
-      "repo": "kenwetech/restoqit"
+      "repo": "kenwetech/restoqit",
+      "topic_id": 13151
     },
     {
+      "activated_at": "2026-12-10T19:02:45.289502+00:00",
       "app_reference": "shelfbridge",
+      "category_id": 2217,
+      "discussion_topic_id": 13155,
       "groups": [
         "releases-shelfbridge"
       ],
       "include_prereleases": false,
       "name": "ShelfBridge",
-      "repo": "rohit-purandare/shelfbridge"
+      "repo": "rohit-purandare/shelfbridge",
+      "topic_id": 13154
     },
     {
+      "activated_at": "2026-12-10T19:02:53.553547+00:00",
       "app_reference": "syncwave",
+      "category_id": 2218,
+      "discussion_topic_id": 13158,
       "groups": [
         "releases-syncwave"
       ],
       "include_prereleases": false,
       "name": "Syncwave",
-      "repo": "syncwavedev/syncwave"
+      "repo": "syncwavedev/syncwave",
+      "topic_id": 13157
     },
     {
+      "activated_at": "2026-12-10T19:03:00.342287+00:00",
       "app_reference": "tempo",
+      "category_id": 2219,
+      "discussion_topic_id": 13161,
       "groups": [
         "releases-tempo"
       ],
       "include_prereleases": false,
       "name": "Tempo",
-      "repo": "leoneljdias/tempo"
+      "repo": "leoneljdias/tempo",
+      "topic_id": 13160
     },
     {
+      "activated_at": "2026-12-10T19:03:08.453798+00:00",
       "app_reference": "tunnel-chat",
+      "category_id": 2220,
+      "discussion_topic_id": 13164,
       "groups": [
         "releases-tunnel-chat"
       ],
       "include_prereleases": false,
       "name": "Tunnel Chat",
-      "repo": "razchiriac/tunnel-chat"
+      "repo": "razchiriac/tunnel-chat",
+      "topic_id": 13163
     },
     {
+      "activated_at": "2026-12-10T19:03:46.392865+00:00",
       "app_reference": "vaponitor",
+      "category_id": 2221,
+      "discussion_topic_id": 13167,
       "groups": [
         "releases-vaponitor"
       ],
       "include_prereleases": false,
       "name": "Vaponitor",
-      "repo": "rex1234/vaponitor"
+      "repo": "rex1234/vaponitor",
+      "topic_id": 13166
     },
     {
+      "activated_at": "2026-12-10T19:03:53.753277+00:00",
       "app_reference": "vault",
+      "category_id": 2222,
+      "discussion_topic_id": 13170,
       "groups": [
         "releases-vault"
       ],
       "include_prereleases": false,
       "name": "VAULT",
-      "repo": "polius/vault"
+      "repo": "polius/vault",
+      "topic_id": 13169
     },
     {
+      "activated_at": "2026-12-10T19:04:00.954058+00:00",
       "app_reference": "yt-dlp-co2",
+      "category_id": 2223,
+      "discussion_topic_id": 13173,
       "groups": [
         "releases-yt-dlp-co2"
       ],
       "include_prereleases": false,
       "name": "yt-dlp-co2",
-      "repo": "carbonatedwaterorg/yt-dlp-co2"
+      "repo": "carbonatedwaterorg/yt-dlp-co2",
+      "topic_id": 13172
     },
     {
+      "activated_at": "2026-12-10T19:04:09.337281+00:00",
       "app_reference": "dropbox-consumer",
+      "category_id": 2224,
+      "discussion_topic_id": 13176,
       "groups": [
         "releases-dropbox-consumer"
       ],
       "include_prereleases": false,
       "name": "Dropbox Consumer",
-      "repo": "john-lazarus/dropbox-consumer"
+      "repo": "john-lazarus/dropbox-consumer",
+      "topic_id": 13175
     },
     {
+      "activated_at": "2026-12-10T19:04:46.724995+00:00",
       "app_reference": "immichsafe",
+      "category_id": 2225,
+      "discussion_topic_id": 13179,
       "groups": [
         "releases-immichsafe"
       ],
       "include_prereleases": false,
       "name": "ImmichSafe",
-      "repo": "epichfallen/immichsafe"
+      "repo": "epichfallen/immichsafe",
+      "topic_id": 13178
     },
     {
+      "activated_at": "2026-12-10T19:04:53.673776+00:00",
       "app_reference": "jclipper",
+      "category_id": 2226,
+      "discussion_topic_id": 13182,
       "groups": [
         "releases-jclipper"
       ],
       "include_prereleases": false,
       "name": "Jclipper",
-      "repo": "jermanoid/jclipper"
+      "repo": "jermanoid/jclipper",
+      "topic_id": 13181
     },
     {
+      "activated_at": "2026-12-10T19:05:01.727440+00:00",
       "app_reference": "mam-audiobook-finder",
+      "category_id": 2227,
+      "discussion_topic_id": 13185,
       "groups": [
         "releases-mam-audiobook-finder"
       ],
       "include_prereleases": false,
       "name": "MAM Audiobook Finder",
-      "repo": "raygan/mam-audiofinder"
+      "repo": "raygan/mam-audiofinder",
+      "topic_id": 13184
     },
     {
+      "activated_at": "2026-12-10T19:05:09.782791+00:00",
       "app_reference": "minifyte",
+      "category_id": 2228,
+      "discussion_topic_id": 13188,
       "groups": [
         "releases-minifyte"
       ],
       "include_prereleases": false,
       "name": "MinifyTe",
-      "repo": "wassi-real/minifyte"
+      "repo": "wassi-real/minifyte",
+      "topic_id": 13187
     },
     {
       "app_reference": "neosynth",
+      "category_id": 2229,
       "groups": [
         "releases-neosynth"
       ],
       "include_prereleases": false,
       "name": "NeoSynth",
+      "provisioning": true,
       "repo": "isolinear-labs/neosynth"
     },
     {
