@@ -121,6 +121,19 @@ def test_render_neutralizes_hostile_release_name():
     assert capped.count("n") == rf.MAX_NAME and capped.endswith("…](https://x/v1)")
 
 
+def test_render_neutralizes_entity_mentions_and_hostile_url():
+    # Discourse decodes character references before it finds mentions, so these would ping without the fix.
+    out = rf.render({**rel("v1"), "name": "x &#64;alice", "body": "hi &#64;bob &#x40;team &commat;mods &#0064;eve"})
+    assert "&#" not in out and "&commat;" not in out
+    for handle in ("alice", "bob", "team", "mods", "eve"):
+        assert f"@{handle}" not in out and f"@\u200b{handle}" in out
+    # a tag may hold ")" or "@": the link must stay one destination and leave no mention after it
+    out = rf.render({**rel("v1"), "url": "https://github.com/o/r/releases/tag/v1)@mods (x", "body": "y" * (rf.MAX_BODY + 1)})
+    head = out.split("\n\n", 1)[0]
+    assert head == "## [o/r v1](https://github.com/o/r/releases/tag/v1%29%40mods%20%28x)"
+    assert "[Full release notes](https://github.com/o/r/releases/tag/v1%29%40mods%20%28x)" in out
+
+
 def test_state_missing_is_empty_corrupt_raises(tmp_path):
     p = tmp_path / "s.json"
     assert rf.load_json(p) == {"last": {}}
