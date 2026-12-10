@@ -532,7 +532,8 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
                 print(f"  would DM groups: {', '.join(groups)}")
             if not dry_run:
                 try:
-                    result = None if rel["url"] in existing else client.create_post(e["topic_id"], render(rel))
+                    posted = rel["url"] in existing or _safe_url(rel["url"]) in existing  # posts cook the encoded URL
+                    result = None if posted else client.create_post(e["topic_id"], render(rel))
                 except DeadlineReached:
                     deferred = True  # this release is not checkpointed, so the next run posts it
                     print(f"polling deferred inside {repo} (forum rate limit at the deadline); continuing next scheduled run")

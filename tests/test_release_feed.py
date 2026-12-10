@@ -928,3 +928,12 @@ def test_rate_limit_is_raised_rather_than_slept_past_the_client_deadline(monkeyp
     with pytest.raises(DiscourseError):
         client.request("GET", "/groups.json")
     assert slept == [300.0] * client.max_retries
+
+
+def test_run_reconciles_a_release_whose_post_cooked_the_encoded_url():
+    # A post whose state save was interrupted is found by its heading link, which holds the encoded URL.
+    hostile = {**rel("v2"), "url": "https://x/v2)@mods"}
+    client, state = FakeClient(), {"last": {"o/r": "v1"}}
+    client.release_urls = lambda topic_id: {"https://x/v2%29%40mods"}
+    rf.run([dict(ENTRY)], state, client, dry_run=False, fetch=fetcher([hostile, rel("v1")]))
+    assert client.posts == [] and state["last"]["o/r"] == "v2"
