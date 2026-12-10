@@ -20628,6 +20628,246 @@
       "name": "InvoCLI",
       "repo": "cemalidev/invocli",
       "topic_id": 12980
+    },
+    {
+      "category_id": 2182,
+      "discussion_topic_id": 13023,
+      "groups": [
+        "releases-review"
+      ],
+      "name": "Review",
+      "repo": "loriage/review",
+      "topic_id": 12983
+    },
+    {
+      "category_id": 2183,
+      "discussion_topic_id": 13026,
+      "groups": [
+        "releases-shownamer"
+      ],
+      "name": "Shownamer",
+      "repo": "theamallalgi/shownamer",
+      "topic_id": 13025
+    },
+    {
+      "category_id": 2184,
+      "discussion_topic_id": 13029,
+      "groups": [
+        "releases-shuthost"
+      ],
+      "name": "ShutHost",
+      "repo": "9smtm6/shuthost",
+      "topic_id": 13028
+    },
+    {
+      "category_id": 2185,
+      "discussion_topic_id": 13032,
+      "groups": [
+        "releases-void"
+      ],
+      "name": "Void",
+      "repo": "hritwikjohri/void-for-jellyfin",
+      "topic_id": 13031
+    },
+    {
+      "category_id": 2186,
+      "discussion_topic_id": 13035,
+      "groups": [
+        "releases-vuio"
+      ],
+      "name": "VuIO",
+      "repo": "vuiodev/vuio",
+      "topic_id": 13034
+    },
+    {
+      "category_id": 2187,
+      "discussion_topic_id": 13038,
+      "groups": [
+        "releases-wally"
+      ],
+      "name": "Wally",
+      "repo": "polius/wally",
+      "topic_id": 13037
+    },
+    {
+      "category_id": 2188,
+      "discussion_topic_id": 13041,
+      "groups": [
+        "releases-authelia-admin-panel"
+      ],
+      "name": "Authelia Admin Panel",
+      "repo": "asalimonov/authelia-admin",
+      "topic_id": 13040
+    },
+    {
+      "category_id": 2189,
+      "discussion_topic_id": 13044,
+      "groups": [
+        "releases-pastevault"
+      ],
+      "name": "PasteVault",
+      "repo": "arc53/pastevault",
+      "topic_id": 13043
+    },
+    {
+      "category_id": 2190,
+      "discussion_topic_id": 13047,
+      "groups": [
+        "releases-reddit-dl"
+      ],
+      "name": "reddit-dl",
+      "repo": "patrickkfkan/reddit-dl",
+      "topic_id": 13046
+    },
+    {
+      "category_id": 2191,
+      "discussion_topic_id": 13050,
+      "groups": [
+        "releases-remediarr"
+      ],
+      "name": "Remediarr",
+      "repo": "sbcrumb/remediarr",
+      "topic_id": 13049
+    },
+    {
+      "category_id": 2192,
+      "discussion_topic_id": 13053,
+      "groups": [
+        "releases-repliqate"
+      ],
+      "name": "Repliqate",
+      "repo": "lminlone/repliqate",
+      "topic_id": 13052
+    },
+    {
+      "category_id": 2193,
+      "discussion_topic_id": 13056,
+      "groups": [
+        "releases-shelly-manager"
+      ],
+      "name": "Shelly Manager",
+      "repo": "jfmlima/shelly-manager",
+      "topic_id": 13055
+    },
+    {
+      "category_id": 2194,
+      "discussion_topic_id": 13059,
+      "groups": [
+        "releases-streamrip-web-gui"
+      ],
+      "name": "Streamrip Web GUI",
+      "repo": "anoddname/streamrip-web-gui",
+      "topic_id": 13058
+    },
+    {
+      "category_id": 2195,
+      "discussion_topic_id": 13062,
+      "groups": [
+        "releases-themeclipper"
+      ],
+      "name": "ThemeClipper",
+      "repo": "kumarvivek1752/themeclipper",
+      "topic_id": 13061
+    },
+    {
+      "category_id": 2196,
+      "discussion_topic_id": 13065,
+      "groups": [
+        "releases-warpdeck"
+      ],
+      "name": "WarpDeck",
+      "repo": "loganrickert/warpdeck.app",
+      "topic_id": 13064
+    },
+    {
+      "category_id": 2197,
+      "discussion_topic_id": 13068,
+      "groups": [
+        "releases-watchdigest"
+      ],
+      "name": "WatchDigest",
+      "repo": "2boom-ua/watchdigest",
+      "topic_id": 13067
+    },
+    {
+      "category_id": 2198,
+      "discussion_topic_id": 13071,
+      "groups": [
+        "releases-nginx-ignition"
+      ],
+      "name": "Nginx Ignition",
+      "repo": "lucasdillmann/nginx-ignition",
+      "topic_id": 13070
+    },
+    {
+      "category_id": 2199,
+      "discussion_topic_id": 13074,
+      "groups": [
+        "releases-paperion"
+      ],
+      "name": "Paperion",
+      "repo": "blankresearch/paperion",
+      "topic_id": 13073
+    },
+    {
+      "category_id": 2200,
+      "discussion_topic_id": 13077,
+      "groups": [
+        "releases-pocket2fa"
+      ],
+      "name": "Pocket2FA",
+      "repo": "gmag11/pocket2fa",
+      "topic_id": 13076
+    },
+    {
+      "category_id": 2201,
+      "discussion_topic_id": 13080,
+      "groups": [
+        "releases-r2-gallery"
+      ],
+      "name": "R2 Gallery",
+      "repo": "sjackp/r2-gallery",
+      "topic_id": 13079
+    },
+    {
+      "category_id": 2202,
+      "discussion_topic_id": 13083,
+      "groups": [
+        "releases-rustnet"
+      ],
+      "name": "RustNet",
+      "repo": "domcyrus/rustnet",
+      "topic_id": 13082
+    },
+    {
+      "category_id": 2203,
+      "discussion_topic_id": 13086,
+      "groups": [
+        "releases-sayathing"
+      ],
+      "name": "SayAThing",
+      "repo": "kanthorlabs/sayathing",
+      "topic_id": 13085
+    },
+    {
+      "category_id": 2204,
+      "discussion_topic_id": 13089,
+      "groups": [
+        "releases-unofficial-kometa-gui"
+      ],
+      "name": "Unofficial Kometa GUI",
+      "repo": "mutantmarine/unofficialkometagui",
+      "topic_id": 13088
+    },
+    {
+      "category_id": 2205,
+      "discussion_topic_id": 13092,
+      "groups": [
+        "releases-atria"
+      ],
+      "name": "Atria",
+      "repo": "thesubtleties/atria",
+      "topic_id": 13091
     }
   ]
 }

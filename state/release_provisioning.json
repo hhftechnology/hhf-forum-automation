@@ -26761,9 +26761,9 @@
       "provisioning": true,
       "provisioning_error": "icon_http_403",
       "provisioning_retry": {
-        "failures": 1,
+        "failures": 2,
         "reason": "icon_http_403",
-        "retry_after": "2026-12-10T07:52:38.219404+00:00"
+        "retry_after": "2026-12-10T18:41:49.952824+00:00"
       },
       "repo": "adomi-io/listing-lab"
     },
@@ -26807,223 +26807,316 @@
       "topic_id": 12980
     },
     {
+      "activated_at": "2026-12-10T10:41:52.874159+00:00",
       "app_reference": "review",
       "category_id": 2182,
+      "discussion_topic_id": 13023,
       "groups": [
         "releases-review"
       ],
       "include_prereleases": false,
       "name": "Review",
-      "provisioning": true,
       "repo": "loriage/review",
       "topic_id": 12983
     },
     {
+      "activated_at": "2026-12-10T10:41:59.004204+00:00",
       "app_reference": "shownamer",
+      "category_id": 2183,
+      "discussion_topic_id": 13026,
       "groups": [
         "releases-shownamer"
       ],
       "include_prereleases": false,
       "name": "Shownamer",
-      "repo": "theamallalgi/shownamer"
+      "repo": "theamallalgi/shownamer",
+      "topic_id": 13025
     },
     {
+      "activated_at": "2026-12-10T10:42:06.143954+00:00",
       "app_reference": "shuthost",
+      "category_id": 2184,
+      "discussion_topic_id": 13029,
       "groups": [
         "releases-shuthost"
       ],
       "include_prereleases": false,
       "name": "ShutHost",
-      "repo": "9smtm6/shuthost"
+      "repo": "9smtm6/shuthost",
+      "topic_id": 13028
     },
     {
+      "activated_at": "2026-12-10T10:42:12.505490+00:00",
       "app_reference": "void",
+      "category_id": 2185,
+      "discussion_topic_id": 13032,
       "groups": [
         "releases-void"
       ],
       "include_prereleases": false,
       "name": "Void",
-      "repo": "hritwikjohri/void-for-jellyfin"
+      "repo": "hritwikjohri/void-for-jellyfin",
+      "topic_id": 13031
     },
     {
+      "activated_at": "2026-12-10T10:42:54.129026+00:00",
       "app_reference": "vuio",
+      "category_id": 2186,
+      "discussion_topic_id": 13035,
       "groups": [
         "releases-vuio"
       ],
       "include_prereleases": false,
       "name": "VuIO",
-      "repo": "vuiodev/vuio"
+      "repo": "vuiodev/vuio",
+      "topic_id": 13034
     },
     {
+      "activated_at": "2026-12-10T10:43:01.600255+00:00",
       "app_reference": "wally",
+      "category_id": 2187,
+      "discussion_topic_id": 13038,
       "groups": [
         "releases-wally"
       ],
       "include_prereleases": false,
       "name": "Wally",
-      "repo": "polius/wally"
+      "repo": "polius/wally",
+      "topic_id": 13037
     },
     {
+      "activated_at": "2026-12-10T10:43:07.901359+00:00",
       "app_reference": "authelia-admin-panel",
+      "category_id": 2188,
+      "discussion_topic_id": 13041,
       "groups": [
         "releases-authelia-admin-panel"
       ],
       "include_prereleases": false,
       "name": "Authelia Admin Panel",
-      "repo": "asalimonov/authelia-admin"
+      "repo": "asalimonov/authelia-admin",
+      "topic_id": 13040
     },
     {
+      "activated_at": "2026-12-10T10:43:14.152662+00:00",
       "app_reference": "pastevault",
+      "category_id": 2189,
+      "discussion_topic_id": 13044,
       "groups": [
         "releases-pastevault"
       ],
       "include_prereleases": false,
       "name": "PasteVault",
-      "repo": "arc53/pastevault"
+      "repo": "arc53/pastevault",
+      "topic_id": 13043
     },
     {
+      "activated_at": "2026-12-10T10:43:55.097713+00:00",
       "app_reference": "reddit-dl",
+      "category_id": 2190,
+      "discussion_topic_id": 13047,
       "groups": [
         "releases-reddit-dl"
       ],
       "include_prereleases": false,
       "name": "reddit-dl",
-      "repo": "patrickkfkan/reddit-dl"
+      "repo": "patrickkfkan/reddit-dl",
+      "topic_id": 13046
     },
     {
+      "activated_at": "2026-12-10T10:44:01.525323+00:00",
       "app_reference": "remediarr",
+      "category_id": 2191,
+      "discussion_topic_id": 13050,
       "groups": [
         "releases-remediarr"
       ],
       "include_prereleases": false,
       "name": "Remediarr",
-      "repo": "sbcrumb/remediarr"
+      "repo": "sbcrumb/remediarr",
+      "topic_id": 13049
     },
     {
+      "activated_at": "2026-12-10T10:44:10.303833+00:00",
       "app_reference": "repliqate",
+      "category_id": 2192,
+      "discussion_topic_id": 13053,
       "groups": [
         "releases-repliqate"
       ],
       "include_prereleases": false,
       "name": "Repliqate",
-      "repo": "lminlone/repliqate"
+      "repo": "lminlone/repliqate",
+      "topic_id": 13052
     },
     {
+      "activated_at": "2026-12-10T10:44:16.850941+00:00",
       "app_reference": "shelly-manager",
+      "category_id": 2193,
+      "discussion_topic_id": 13056,
       "groups": [
         "releases-shelly-manager"
       ],
       "include_prereleases": false,
       "name": "Shelly Manager",
-      "repo": "jfmlima/shelly-manager"
+      "repo": "jfmlima/shelly-manager",
+      "topic_id": 13055
     },
     {
+      "activated_at": "2026-12-10T10:44:55.352985+00:00",
       "app_reference": "streamrip-web-gui",
+      "category_id": 2194,
+      "discussion_topic_id": 13059,
       "groups": [
         "releases-streamrip-web-gui"
       ],
       "include_prereleases": false,
       "name": "Streamrip Web GUI",
-      "repo": "anoddname/streamrip-web-gui"
+      "repo": "anoddname/streamrip-web-gui",
+      "topic_id": 13058
     },
     {
+      "activated_at": "2026-12-10T10:45:02.596188+00:00",
       "app_reference": "themeclipper",
+      "category_id": 2195,
+      "discussion_topic_id": 13062,
       "groups": [
         "releases-themeclipper"
       ],
       "include_prereleases": false,
       "name": "ThemeClipper",
-      "repo": "kumarvivek1752/themeclipper"
+      "repo": "kumarvivek1752/themeclipper",
+      "topic_id": 13061
     },
     {
+      "activated_at": "2026-12-10T10:45:10.799902+00:00",
       "app_reference": "warpdeck",
+      "category_id": 2196,
+      "discussion_topic_id": 13065,
       "groups": [
         "releases-warpdeck"
       ],
       "include_prereleases": false,
       "name": "WarpDeck",
-      "repo": "loganrickert/warpdeck.app"
+      "repo": "loganrickert/warpdeck.app",
+      "topic_id": 13064
     },
     {
+      "activated_at": "2026-12-10T10:45:16.866957+00:00",
       "app_reference": "watchdigest",
+      "category_id": 2197,
+      "discussion_topic_id": 13068,
       "groups": [
         "releases-watchdigest"
       ],
       "include_prereleases": false,
       "name": "WatchDigest",
-      "repo": "2boom-ua/watchdigest"
+      "repo": "2boom-ua/watchdigest",
+      "topic_id": 13067
     },
     {
+      "activated_at": "2026-12-10T10:45:56.301073+00:00",
       "app_reference": "nginx-ignition",
+      "category_id": 2198,
+      "discussion_topic_id": 13071,
       "groups": [
         "releases-nginx-ignition"
       ],
       "include_prereleases": false,
       "name": "Nginx Ignition",
-      "repo": "lucasdillmann/nginx-ignition"
+      "repo": "lucasdillmann/nginx-ignition",
+      "topic_id": 13070
     },
     {
+      "activated_at": "2026-12-10T10:46:03.624803+00:00",
       "app_reference": "paperion",
+      "category_id": 2199,
+      "discussion_topic_id": 13074,
       "groups": [
         "releases-paperion"
       ],
       "include_prereleases": false,
       "name": "Paperion",
-      "repo": "blankresearch/paperion"
+      "repo": "blankresearch/paperion",
+      "topic_id": 13073
     },
     {
+      "activated_at": "2026-12-10T10:46:10.903932+00:00",
       "app_reference": "pocket2fa",
+      "category_id": 2200,
+      "discussion_topic_id": 13077,
       "groups": [
         "releases-pocket2fa"
       ],
       "include_prereleases": false,
       "name": "Pocket2FA",
-      "repo": "gmag11/pocket2fa"
+      "repo": "gmag11/pocket2fa",
+      "topic_id": 13076
     },
     {
+      "activated_at": "2026-12-10T10:46:16.934892+00:00",
       "app_reference": "r2-gallery",
+      "category_id": 2201,
+      "discussion_topic_id": 13080,
       "groups": [
         "releases-r2-gallery"
       ],
       "include_prereleases": false,
       "name": "R2 Gallery",
-      "repo": "sjackp/r2-gallery"
+      "repo": "sjackp/r2-gallery",
+      "topic_id": 13079
     },
     {
+      "activated_at": "2026-12-10T10:46:56.295802+00:00",
       "app_reference": "rustnet",
+      "category_id": 2202,
+      "discussion_topic_id": 13083,
       "groups": [
         "releases-rustnet"
       ],
       "include_prereleases": false,
       "name": "RustNet",
-      "repo": "domcyrus/rustnet"
+      "repo": "domcyrus/rustnet",
+      "topic_id": 13082
     },
     {
+      "activated_at": "2026-12-10T10:47:04.738816+00:00",
       "app_reference": "sayathing",
+      "category_id": 2203,
+      "discussion_topic_id": 13086,
       "groups": [
         "releases-sayathing"
       ],
       "include_prereleases": false,
       "name": "SayAThing",
-      "repo": "kanthorlabs/sayathing"
+      "repo": "kanthorlabs/sayathing",
+      "topic_id": 13085
     },
     {
+      "activated_at": "2026-12-10T10:47:12.136998+00:00",
       "app_reference": "unofficial-kometa-gui",
+      "category_id": 2204,
+      "discussion_topic_id": 13089,
       "groups": [
         "releases-unofficial-kometa-gui"
       ],
       "include_prereleases": false,
       "name": "Unofficial Kometa GUI",
-      "repo": "mutantmarine/unofficialkometagui"
+      "repo": "mutantmarine/unofficialkometagui",
+      "topic_id": 13088
     },
     {
+      "activated_at": "2026-12-10T10:47:19.671531+00:00",
       "app_reference": "atria",
+      "category_id": 2205,
+      "discussion_topic_id": 13092,
       "groups": [
         "releases-atria"
       ],
       "include_prereleases": false,
       "name": "Atria",
-      "repo": "thesubtleties/atria"
+      "repo": "thesubtleties/atria",
+      "topic_id": 13091
     },
     {
       "app_reference": "borgitory",
@@ -27032,6 +27125,7 @@
       ],
       "include_prereleases": false,
       "name": "Borgitory",
+      "provisioning": true,
       "repo": "mlapaglia/borgitory"
     },
     {
