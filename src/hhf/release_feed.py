@@ -63,7 +63,7 @@ def save_json(path: Path, state: dict) -> None:
 
 
 # Character references Discourse's markdown decodes to "@" before it looks for mentions.
-AT_ENTITY = re.compile(r"&(?:#0*64|#[xX]0*40|commat);?")
+AT_ENTITY = re.compile(r"&(?:#0*64|#[xX]0*40|commat);")
 
 
 def _no_mentions(text: str) -> str:

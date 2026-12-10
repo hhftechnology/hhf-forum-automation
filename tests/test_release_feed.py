@@ -125,6 +125,8 @@ def test_render_neutralizes_entity_mentions_and_hostile_url():
     # Discourse decodes character references before it finds mentions, so these would ping without the fix.
     out = rf.render({**rel("v1"), "name": "x &#64;alice", "body": "hi &#64;bob &#x40;team &commat;mods &#0064;eve"})
     assert "&#" not in out and "&commat;" not in out
+    # only a complete reference to "@" counts: &#640; and &#x400; are other characters
+    assert rf._no_mentions("&#640; &#x400; &#64") == "&#640; &#x400; &#64"
     for handle in ("alice", "bob", "team", "mods", "eve"):
         assert f"@{handle}" not in out and f"@\u200b{handle}" in out
     # a tag may hold ")" or "@": the link must stay one destination and leave no mention after it
