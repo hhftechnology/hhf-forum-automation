@@ -26193,220 +26193,313 @@
       "topic_id": 12801
     },
     {
+      "activated_at": "2026-12-10T02:05:43.987531+00:00",
       "app_reference": "qbitconnect",
+      "category_id": 2136,
+      "discussion_topic_id": 12821,
       "groups": [
         "releases-qbitconnect"
       ],
       "include_prereleases": false,
       "name": "qBitConnect",
-      "provisioning": true,
-      "repo": "rajnishone/qbitconnect"
+      "repo": "rajnishone/qbitconnect",
+      "topic_id": 12820
     },
     {
+      "activated_at": "2026-12-10T02:05:50.023521+00:00",
       "app_reference": "sommelierr",
+      "category_id": 2137,
+      "discussion_topic_id": 12824,
       "groups": [
         "releases-sommelierr"
       ],
       "include_prereleases": false,
       "name": "Sommelierr",
-      "repo": "rare-magma/sommelierr"
+      "repo": "rare-magma/sommelierr",
+      "topic_id": 12823
     },
     {
+      "activated_at": "2026-12-10T02:05:56.064797+00:00",
       "app_reference": "the0",
+      "category_id": 2138,
+      "discussion_topic_id": 12827,
       "groups": [
         "releases-the0"
       ],
       "include_prereleases": false,
       "name": "the0",
-      "repo": "alexanderwanyoike/the0"
+      "repo": "alexanderwanyoike/the0",
+      "topic_id": 12826
     },
     {
+      "activated_at": "2026-12-10T02:06:37.701820+00:00",
       "app_reference": "toodoom",
+      "category_id": 2139,
+      "discussion_topic_id": 12830,
       "groups": [
         "releases-toodoom"
       ],
       "include_prereleases": false,
       "name": "Toodoom",
-      "repo": "ivucicev/toodoom"
+      "repo": "ivucicev/toodoom",
+      "topic_id": 12829
     },
     {
+      "activated_at": "2026-12-10T02:06:45.104934+00:00",
       "app_reference": "docker-backup",
+      "category_id": 2140,
+      "discussion_topic_id": 12833,
       "groups": [
         "releases-docker-backup"
       ],
       "include_prereleases": false,
       "name": "Docker Backup",
-      "repo": "serversinc/docker-backup"
+      "repo": "serversinc/docker-backup",
+      "topic_id": 12832
     },
     {
+      "activated_at": "2026-12-10T02:06:51.227977+00:00",
       "app_reference": "docker-proxy-filter",
+      "category_id": 2141,
+      "discussion_topic_id": 12836,
       "groups": [
         "releases-docker-proxy-filter"
       ],
       "include_prereleases": false,
       "name": "Docker Proxy Filter",
-      "repo": "foxxmd/docker-proxy-filter"
+      "repo": "foxxmd/docker-proxy-filter",
+      "topic_id": 12835
     },
     {
+      "activated_at": "2026-12-10T02:06:57.378651+00:00",
       "app_reference": "enq",
+      "category_id": 2142,
+      "discussion_topic_id": 12839,
       "groups": [
         "releases-enq"
       ],
       "include_prereleases": false,
       "name": "Enq",
-      "repo": "sirclappington/enq"
+      "repo": "sirclappington/enq",
+      "topic_id": 12838
     },
     {
+      "activated_at": "2026-12-10T02:07:38.238479+00:00",
       "app_reference": "flixor",
+      "category_id": 2143,
+      "discussion_topic_id": 12842,
       "groups": [
         "releases-flixor"
       ],
       "include_prereleases": false,
       "name": "Flixor",
-      "repo": "flixorui/flixor"
+      "repo": "flixorui/flixor",
+      "topic_id": 12841
     },
     {
+      "activated_at": "2026-12-10T02:07:46.894666+00:00",
       "app_reference": "gelato",
+      "category_id": 2144,
+      "discussion_topic_id": 12845,
       "groups": [
         "releases-gelato"
       ],
       "include_prereleases": false,
       "name": "Gelato",
-      "repo": "lostb1t/gelato"
+      "repo": "lostb1t/gelato",
+      "topic_id": 12844
     },
     {
+      "activated_at": "2026-12-10T02:07:53.111170+00:00",
       "app_reference": "grammar-llm",
+      "category_id": 2145,
+      "discussion_topic_id": 12848,
       "groups": [
         "releases-grammar-llm"
       ],
       "include_prereleases": false,
       "name": "Grammar LLM",
-      "repo": "whiteh4cker-tr/grammar-llm"
+      "repo": "whiteh4cker-tr/grammar-llm",
+      "topic_id": 12847
     },
     {
+      "activated_at": "2026-12-10T02:07:59.666759+00:00",
       "app_reference": "nevermiss",
+      "category_id": 2146,
+      "discussion_topic_id": 12851,
       "groups": [
         "releases-nevermiss"
       ],
       "include_prereleases": false,
       "name": "NeverMiss",
-      "repo": "manosmrgk/nevermiss"
+      "repo": "manosmrgk/nevermiss",
+      "topic_id": 12850
     },
     {
+      "activated_at": "2026-12-10T02:08:39.817833+00:00",
       "app_reference": "pequeroku",
+      "category_id": 2147,
+      "discussion_topic_id": 12854,
       "groups": [
         "releases-pequeroku"
       ],
       "include_prereleases": false,
       "name": "PequeRoku",
-      "repo": "hectorpulido/pequeroku"
+      "repo": "hectorpulido/pequeroku",
+      "topic_id": 12853
     },
     {
+      "activated_at": "2026-12-10T02:08:47.961446+00:00",
       "app_reference": "prunarr",
+      "category_id": 2148,
+      "discussion_topic_id": 12857,
       "groups": [
         "releases-prunarr"
       ],
       "include_prereleases": false,
       "name": "Prunarr",
-      "repo": "haijeploeg/prunarr"
+      "repo": "haijeploeg/prunarr",
+      "topic_id": 12856
     },
     {
+      "activated_at": "2026-12-10T02:08:54.393403+00:00",
       "app_reference": "travel-dashboard",
+      "category_id": 2149,
+      "discussion_topic_id": 12860,
       "groups": [
         "releases-travel-dashboard"
       ],
       "include_prereleases": false,
       "name": "Travel Dashboard",
-      "repo": "henrypenton/train_dashboard"
+      "repo": "henrypenton/train_dashboard",
+      "topic_id": 12859
     },
     {
+      "activated_at": "2026-12-10T02:09:00.548776+00:00",
       "app_reference": "ardine",
+      "category_id": 2150,
+      "discussion_topic_id": 12863,
       "groups": [
         "releases-ardine"
       ],
       "include_prereleases": false,
       "name": "Ardine",
-      "repo": "ardinehq/ardine"
+      "repo": "ardinehq/ardine",
+      "topic_id": 12862
     },
     {
+      "activated_at": "2026-12-10T02:09:40.830966+00:00",
       "app_reference": "codebarr",
+      "category_id": 2151,
+      "discussion_topic_id": 12866,
       "groups": [
         "releases-codebarr"
       ],
       "include_prereleases": false,
       "name": "Codebarr",
-      "repo": "adelatour11/codebarr"
+      "repo": "adelatour11/codebarr",
+      "topic_id": 12865
     },
     {
+      "activated_at": "2026-12-10T02:09:48.376688+00:00",
       "app_reference": "favicon-api",
+      "category_id": 2152,
+      "discussion_topic_id": 12869,
       "groups": [
         "releases-favicon-api"
       ],
       "include_prereleases": false,
       "name": "Favicon API",
-      "repo": "vemetric/favicon-api"
+      "repo": "vemetric/favicon-api",
+      "topic_id": 12868
     },
     {
+      "activated_at": "2026-12-10T02:09:54.308941+00:00",
       "app_reference": "fira",
+      "category_id": 2153,
+      "discussion_topic_id": 12872,
       "groups": [
         "releases-fira"
       ],
       "include_prereleases": false,
       "name": "Fira",
-      "repo": "onix-systems/fira"
+      "repo": "onix-systems/fira",
+      "topic_id": 12871
     },
     {
+      "activated_at": "2026-12-10T02:10:01.603619+00:00",
       "app_reference": "gosuki",
+      "category_id": 2154,
+      "discussion_topic_id": 12875,
       "groups": [
         "releases-gosuki"
       ],
       "include_prereleases": false,
       "name": "Gosuki",
-      "repo": "blob42/gosuki"
+      "repo": "blob42/gosuki",
+      "topic_id": 12874
     },
     {
+      "activated_at": "2026-12-10T02:10:41.198589+00:00",
       "app_reference": "happydeliver",
+      "category_id": 2155,
+      "discussion_topic_id": 12878,
       "groups": [
         "releases-happydeliver"
       ],
       "include_prereleases": false,
       "name": "happyDeliver",
-      "repo": "happydomain/happydeliver"
+      "repo": "happydomain/happydeliver",
+      "topic_id": 12877
     },
     {
+      "activated_at": "2026-12-10T02:10:49.520343+00:00",
       "app_reference": "homie",
+      "category_id": 2156,
+      "discussion_topic_id": 12881,
       "groups": [
         "releases-homie"
       ],
       "include_prereleases": false,
       "name": "Homie",
-      "repo": "brramble/homie"
+      "repo": "brramble/homie",
+      "topic_id": 12880
     },
     {
+      "activated_at": "2026-12-10T02:10:55.592845+00:00",
       "app_reference": "wine-tasting-game",
+      "category_id": 2157,
+      "discussion_topic_id": 12884,
       "groups": [
         "releases-wine-tasting-game"
       ],
       "include_prereleases": false,
       "name": "Wine Tasting Game",
-      "repo": "ndsrf/wine-tasting-game"
+      "repo": "ndsrf/wine-tasting-game",
+      "topic_id": 12883
     },
     {
+      "activated_at": "2026-12-10T02:11:01.613602+00:00",
       "app_reference": "yt2radarr",
+      "category_id": 2158,
+      "discussion_topic_id": 12887,
       "groups": [
         "releases-yt2radarr"
       ],
       "include_prereleases": false,
       "name": "yt2radarr",
-      "repo": "gilmeyuhas/yt2radarr"
+      "repo": "gilmeyuhas/yt2radarr",
+      "topic_id": 12886
     },
     {
       "app_reference": "coredock",
+      "category_id": 2159,
       "groups": [
         "releases-coredock"
       ],
       "include_prereleases": false,
       "name": "Coredock",
+      "provisioning": true,
       "repo": "ad-on-is/coredock"
     },
     {
