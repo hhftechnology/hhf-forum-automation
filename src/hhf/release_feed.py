@@ -63,13 +63,14 @@ def save_json(path: Path, state: dict) -> None:
 
 
 # Character references Discourse's markdown decodes to "@" before it looks for mentions.
-AT_ENTITY = re.compile(r"&(?:#0*64|#[xX]0*40|commat);")
+AT_ENTITY = re.compile(r"&(?:#0{0,5}64|#[xX]0{0,4}40|commat);")  # markdown-it: at most 7 decimal / 6 hex digits
 
 
 def _no_mentions(text: str) -> str:
     """GitHub @handles would ping unrelated forum users or groups; a zero-width space stops mention parsing.
     `&#64;alice` and `&commat;alice` cook to "@alice" too, so those are turned into a literal "@" first."""
-    return re.sub(r"@(?=[\w-])", "@​", AT_ENTITY.sub("@", text))
+    # Every "@", whatever follows: "@&#97;lice" also cooks to "@alice".
+    return AT_ENTITY.sub("@", text).replace("@", "@​")
 
 
 def _safe_url(url) -> str:

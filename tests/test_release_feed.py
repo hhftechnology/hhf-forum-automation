@@ -127,6 +127,9 @@ def test_render_neutralizes_entity_mentions_and_hostile_url():
     assert "&#" not in out and "&commat;" not in out
     # only a complete reference to "@" counts: &#640; and &#x400; are other characters
     assert rf._no_mentions("&#640; &#x400; &#64") == "&#640; &#x400; &#64"
+    # an encoded handle character, and references longer than markdown-it decodes
+    assert rf._no_mentions("&#64;&#97;lice @&#x61;b") == "@\u200b&#97;lice @\u200b&#x61;b"
+    assert rf._no_mentions("&#00000064;") == "&#00000064;"
     for handle in ("alice", "bob", "team", "mods", "eve"):
         assert f"@{handle}" not in out and f"@\u200b{handle}" in out
     # a tag may hold ")" or "@": the link must stay one destination and leave no mention after it
