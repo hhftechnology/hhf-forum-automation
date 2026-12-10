@@ -121,6 +121,24 @@ def test_render_neutralizes_hostile_release_name():
     assert capped.count("n") == rf.MAX_NAME and capped.endswith("…](https://x/v1)")
 
 
+def test_render_neutralizes_entity_mentions_and_hostile_url():
+    # Discourse decodes character references before it finds mentions, so these would ping without the fix.
+    out = rf.render({**rel("v1"), "name": "x &#64;alice", "body": "hi &#64;bob &#x40;team &commat;mods &#0064;eve"})
+    assert "&#" not in out and "&commat;" not in out
+    # only a complete reference to "@" counts: &#640; and &#x400; are other characters
+    assert rf._no_mentions("&#640; &#x400; &#64") == "&#640; &#x400; &#64"
+    # an encoded handle character, and references longer than markdown-it decodes
+    assert rf._no_mentions("&#64;&#97;lice @&#x61;b") == "@\u200b&#97;lice @\u200b&#x61;b"
+    assert rf._no_mentions("&#00000064;") == "&#00000064;"
+    for handle in ("alice", "bob", "team", "mods", "eve"):
+        assert f"@{handle}" not in out and f"@\u200b{handle}" in out
+    # a tag may hold ")" or "@": the link must stay one destination and leave no mention after it
+    out = rf.render({**rel("v1"), "url": "https://github.com/o/r/releases/tag/v1)@mods (x", "body": "y" * (rf.MAX_BODY + 1)})
+    head = out.split("\n\n", 1)[0]
+    assert head == "## [o/r v1](https://github.com/o/r/releases/tag/v1%29%40mods%20%28x)"
+    assert "[Full release notes](https://github.com/o/r/releases/tag/v1%29%40mods%20%28x)" in out
+
+
 def test_state_missing_is_empty_corrupt_raises(tmp_path):
     p = tmp_path / "s.json"
     assert rf.load_json(p) == {"last": {}}
@@ -915,3 +933,12 @@ def test_rate_limit_is_raised_rather_than_slept_past_the_client_deadline(monkeyp
     with pytest.raises(DiscourseError):
         client.request("GET", "/groups.json")
     assert slept == [300.0] * client.max_retries
+
+
+def test_run_reconciles_a_release_whose_post_cooked_the_encoded_url():
+    # A post whose state save was interrupted is found by its heading link, which holds the encoded URL.
+    hostile = {**rel("v2"), "url": "https://x/v2)@mods"}
+    client, state = FakeClient(), {"last": {"o/r": "v1"}}
+    client.release_urls = lambda topic_id: {"https://x/v2%29%40mods"}
+    rf.run([dict(ENTRY)], state, client, dry_run=False, fetch=fetcher([hostile, rel("v1")]))
+    assert client.posts == [] and state["last"]["o/r"] == "v2"

@@ -62,9 +62,21 @@ def save_json(path: Path, state: dict) -> None:
     os.replace(tmp, path)  # atomic: a crash never leaves truncated JSON
 
 
+# Character references Discourse's markdown decodes to "@" before it looks for mentions.
+AT_ENTITY = re.compile(r"&(?:#0{0,5}64|#[xX]0{0,4}40|commat);")  # markdown-it: at most 7 decimal / 6 hex digits
+
+
 def _no_mentions(text: str) -> str:
-    """GitHub @handles would ping unrelated forum users or groups; a zero-width space stops mention parsing."""
-    return re.sub(r"@(?=[\w-])", "@​", text)
+    """GitHub @handles would ping unrelated forum users or groups; a zero-width space stops mention parsing.
+    `&#64;alice` and `&commat;alice` cook to "@alice" too, so those are turned into a literal "@" first."""
+    # Every "@", whatever follows: "@&#97;lice" also cooks to "@alice".
+    return AT_ENTITY.sub("@", text).replace("@", "@​")
+
+
+def _safe_url(url) -> str:
+    """The release link sits inside `](...)`: percent-encode anything that could end it early or start a
+    mention after it (a tag may contain `)` or `@`). A tag in the path stays valid when encoded."""
+    return re.sub(r"[\s()<>\[\]@\\`]", lambda m: "%{:02X}".format(ord(m.group())), str(url or ""))
 
 
 def _safe_name(name) -> str:
@@ -77,12 +89,13 @@ def _safe_name(name) -> str:
 
 
 def render(rel: dict) -> str:
-    head = f"## [{rel['repo']} {_safe_name(rel['name'])}]({rel['url']})"
+    url = _safe_url(rel["url"])
+    head = f"## [{rel['repo']} {_safe_name(rel['name'])}]({url})"
     if rel["prerelease"]:
         head += " (pre-release)"
     body = rel.get("body") or "_No release notes._"
     if len(body) > MAX_BODY:
-        body = body[:MAX_BODY].rstrip() + f"\n\n…\n\n[Full release notes]({rel['url']})"
+        body = body[:MAX_BODY].rstrip() + f"\n\n…\n\n[Full release notes]({url})"
     return f"{head}\n\n{_no_mentions(body)}"
 
 
@@ -520,7 +533,8 @@ def run(entries: list[dict], state: dict, client, *, dry_run: bool, fetch=None, 
                 print(f"  would DM groups: {', '.join(groups)}")
             if not dry_run:
                 try:
-                    result = None if rel["url"] in existing else client.create_post(e["topic_id"], render(rel))
+                    posted = rel["url"] in existing or _safe_url(rel["url"]) in existing  # posts cook the encoded URL
+                    result = None if posted else client.create_post(e["topic_id"], render(rel))
                 except DeadlineReached:
                     deferred = True  # this release is not checkpointed, so the next run posts it
                     print(f"polling deferred inside {repo} (forum rate limit at the deadline); continuing next scheduled run")
