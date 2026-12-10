@@ -26492,186 +26492,264 @@
       "topic_id": 12886
     },
     {
+      "activated_at": "2026-12-10T03:47:38.217851+00:00",
       "app_reference": "coredock",
       "category_id": 2159,
+      "discussion_topic_id": 12915,
       "groups": [
         "releases-coredock"
       ],
       "include_prereleases": false,
       "name": "Coredock",
-      "provisioning": true,
-      "repo": "ad-on-is/coredock"
+      "repo": "ad-on-is/coredock",
+      "topic_id": 12914
     },
     {
+      "activated_at": "2026-12-10T03:47:44.347028+00:00",
       "app_reference": "crondns",
+      "category_id": 2160,
+      "discussion_topic_id": 12918,
       "groups": [
         "releases-crondns"
       ],
       "include_prereleases": false,
       "name": "CronDNS",
-      "repo": "trc-loop/crondns"
+      "repo": "trc-loop/crondns",
+      "topic_id": 12917
     },
     {
+      "activated_at": "2026-12-10T03:47:50.757190+00:00",
       "app_reference": "dcts",
+      "category_id": 2161,
+      "discussion_topic_id": 12921,
       "groups": [
         "releases-dcts"
       ],
       "include_prereleases": false,
       "name": "DCTS",
-      "repo": "hackthedev/dcts-shipping"
+      "repo": "hackthedev/dcts-shipping",
+      "topic_id": 12920
     },
     {
+      "activated_at": "2026-12-10T03:47:56.765361+00:00",
       "app_reference": "docker-auto-heal",
+      "category_id": 2162,
+      "discussion_topic_id": 12924,
       "groups": [
         "releases-docker-auto-heal"
       ],
       "include_prereleases": false,
       "name": "Docker Auto-Heal",
-      "repo": "satya-sovan/docker-autoheal"
+      "repo": "satya-sovan/docker-autoheal",
+      "topic_id": 12923
     },
     {
+      "activated_at": "2026-12-10T03:48:39.708391+00:00",
       "app_reference": "gharmonize",
+      "category_id": 2163,
+      "discussion_topic_id": 12927,
       "groups": [
         "releases-gharmonize"
       ],
       "include_prereleases": false,
       "name": "Gharmonize",
-      "repo": "g-grbz/gharmonize"
+      "repo": "g-grbz/gharmonize",
+      "topic_id": 12926
     },
     {
+      "activated_at": "2026-12-10T03:48:46.347545+00:00",
       "app_reference": "glowworm",
+      "category_id": 2164,
+      "discussion_topic_id": 12930,
       "groups": [
         "releases-glowworm"
       ],
       "include_prereleases": false,
       "name": "GlowWorm",
-      "repo": "nstephens/glowworm"
+      "repo": "nstephens/glowworm",
+      "topic_id": 12929
     },
     {
+      "activated_at": "2026-12-10T03:48:52.848155+00:00",
       "app_reference": "intercom",
+      "category_id": 2165,
+      "discussion_topic_id": 12933,
       "groups": [
         "releases-intercom"
       ],
       "include_prereleases": false,
       "name": "Intercom",
-      "repo": "zemendaniel/intercom"
+      "repo": "zemendaniel/intercom",
+      "topic_id": 12932
     },
     {
+      "activated_at": "2026-12-10T03:49:00.424631+00:00",
       "app_reference": "plezy",
+      "category_id": 2166,
+      "discussion_topic_id": 12936,
       "groups": [
         "releases-plezy"
       ],
       "include_prereleases": false,
       "name": "Plezy",
-      "repo": "edde746/plezy"
+      "repo": "edde746/plezy",
+      "topic_id": 12935
     },
     {
+      "activated_at": "2026-12-10T03:49:40.836355+00:00",
       "app_reference": "tribenest",
+      "category_id": 2167,
+      "discussion_topic_id": 12939,
       "groups": [
         "releases-tribenest"
       ],
       "include_prereleases": false,
       "name": "TribeNest",
-      "repo": "drenathan/tribenest"
+      "repo": "drenathan/tribenest",
+      "topic_id": 12938
     },
     {
+      "activated_at": "2026-12-10T03:49:47.055831+00:00",
       "app_reference": "wildbox",
+      "category_id": 2168,
+      "discussion_topic_id": 12942,
       "groups": [
         "releases-wildbox"
       ],
       "include_prereleases": false,
       "name": "Wildbox",
-      "repo": "fabriziosalmi/wildbox"
+      "repo": "fabriziosalmi/wildbox",
+      "topic_id": 12941
     },
     {
+      "activated_at": "2026-12-10T03:49:54.511201+00:00",
       "app_reference": "arr-monitor",
+      "category_id": 2169,
+      "discussion_topic_id": 12945,
       "groups": [
         "releases-arr-monitor"
       ],
       "include_prereleases": false,
       "name": "arr-monitor",
-      "repo": "segin/arr-monitor"
+      "repo": "segin/arr-monitor",
+      "topic_id": 12944
     },
     {
+      "activated_at": "2026-12-10T03:50:00.615045+00:00",
       "app_reference": "backvault",
+      "category_id": 2170,
+      "discussion_topic_id": 12948,
       "groups": [
         "releases-backvault"
       ],
       "include_prereleases": false,
       "name": "BackVault",
-      "repo": "mvfc/backvault"
+      "repo": "mvfc/backvault",
+      "topic_id": 12947
     },
     {
+      "activated_at": "2026-12-10T03:50:41.125957+00:00",
       "app_reference": "chronarr",
+      "category_id": 2171,
+      "discussion_topic_id": 12951,
       "groups": [
         "releases-chronarr"
       ],
       "include_prereleases": false,
       "name": "Chronarr",
-      "repo": "sbcrumb/chronarr"
+      "repo": "sbcrumb/chronarr",
+      "topic_id": 12950
     },
     {
+      "activated_at": "2026-12-10T03:50:47.446124+00:00",
       "app_reference": "eclaire",
+      "category_id": 2172,
+      "discussion_topic_id": 12954,
       "groups": [
         "releases-eclaire"
       ],
       "include_prereleases": false,
       "name": "Eclaire",
-      "repo": "eclaire-labs/eclaire"
+      "repo": "eclaire-labs/eclaire",
+      "topic_id": 12953
     },
     {
+      "activated_at": "2026-12-10T03:50:55.015700+00:00",
       "app_reference": "forgotten-movies",
+      "category_id": 2173,
+      "discussion_topic_id": 12957,
       "groups": [
         "releases-forgotten-movies"
       ],
       "include_prereleases": false,
       "name": "Forgotten Movies",
-      "repo": "pyroghostx/forgottenmovies"
+      "repo": "pyroghostx/forgottenmovies",
+      "topic_id": 12956
     },
     {
+      "activated_at": "2026-12-10T03:51:01.317080+00:00",
       "app_reference": "sms-backup-viewer",
+      "category_id": 2174,
+      "discussion_topic_id": 12960,
       "groups": [
         "releases-sms-backup-viewer"
       ],
       "include_prereleases": false,
       "name": "SMS Backup Viewer",
-      "repo": "lowcarbdev/sbv"
+      "repo": "lowcarbdev/sbv",
+      "topic_id": 12959
     },
     {
+      "activated_at": "2026-12-10T03:51:41.902639+00:00",
       "app_reference": "stitch-tracker",
+      "category_id": 2175,
+      "discussion_topic_id": 12963,
       "groups": [
         "releases-stitch-tracker"
       ],
       "include_prereleases": false,
       "name": "Stitch Tracker",
-      "repo": "aaronphaneuf/stitch_tracker"
+      "repo": "aaronphaneuf/stitch_tracker",
+      "topic_id": 12962
     },
     {
+      "activated_at": "2026-12-10T03:51:48.195567+00:00",
       "app_reference": "github-notifications-rss",
+      "category_id": 2176,
+      "discussion_topic_id": 12966,
       "groups": [
         "releases-github-notifications-rss"
       ],
       "include_prereleases": false,
       "name": "GitHub Notifications RSS",
-      "repo": "timkicker/github-notifications-rss"
+      "repo": "timkicker/github-notifications-rss",
+      "topic_id": 12965
     },
     {
+      "activated_at": "2026-12-10T03:51:55.843781+00:00",
       "app_reference": "keepr",
+      "category_id": 2177,
+      "discussion_topic_id": 12969,
       "groups": [
         "releases-keepr"
       ],
       "include_prereleases": false,
       "name": "Keepr",
-      "repo": "bsamarji/keepr"
+      "repo": "bsamarji/keepr",
+      "topic_id": 12968
     },
     {
+      "activated_at": "2026-12-10T03:52:02.103240+00:00",
       "app_reference": "librecrawl",
+      "category_id": 2178,
+      "discussion_topic_id": 12972,
       "groups": [
         "releases-librecrawl"
       ],
       "include_prereleases": false,
       "name": "LibreCrawl",
-      "repo": "phialsbasement/librecrawl"
+      "repo": "phialsbasement/librecrawl",
+      "topic_id": 12971
     },
     {
       "app_reference": "listing-lab",
@@ -26680,43 +26758,65 @@
       ],
       "include_prereleases": false,
       "name": "Listing Lab",
+      "provisioning": true,
+      "provisioning_error": "icon_http_403",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_http_403",
+        "retry_after": "2026-12-10T07:52:38.219404+00:00"
+      },
       "repo": "adomi-io/listing-lab"
     },
     {
+      "activated_at": "2026-12-10T03:52:46.356429+00:00",
       "app_reference": "loglynx",
+      "category_id": 2179,
+      "discussion_topic_id": 12975,
       "groups": [
         "releases-loglynx"
       ],
       "include_prereleases": false,
       "name": "LogLynx",
-      "repo": "k0lin/loglynx"
+      "repo": "k0lin/loglynx",
+      "topic_id": 12974
     },
     {
+      "activated_at": "2026-12-10T03:52:54.252530+00:00",
       "app_reference": "memelord",
+      "category_id": 2180,
+      "discussion_topic_id": 12978,
       "groups": [
         "releases-memelord"
       ],
       "include_prereleases": false,
       "name": "MemeLord",
-      "repo": "l4rm4nd/memelord"
+      "repo": "l4rm4nd/memelord",
+      "topic_id": 12977
     },
     {
+      "activated_at": "2026-12-10T03:53:00.573581+00:00",
       "app_reference": "invocli",
+      "category_id": 2181,
+      "discussion_topic_id": 12981,
       "groups": [
         "releases-invocli"
       ],
       "include_prereleases": false,
       "name": "InvoCLI",
-      "repo": "cemalidev/invocli"
+      "repo": "cemalidev/invocli",
+      "topic_id": 12980
     },
     {
       "app_reference": "review",
+      "category_id": 2182,
       "groups": [
         "releases-review"
       ],
       "include_prereleases": false,
       "name": "Review",
-      "repo": "loriage/review"
+      "provisioning": true,
+      "repo": "loriage/review",
+      "topic_id": 12983
     },
     {
       "app_reference": "shownamer",
