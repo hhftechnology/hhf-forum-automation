@@ -28624,221 +28624,315 @@
       "topic_id": 13575
     },
     {
+      "activated_at": "2026-12-11T20:52:10.135923+00:00",
       "app_reference": "ghostfile",
+      "category_id": 2323,
+      "discussion_topic_id": 13612,
       "groups": [
         "releases-ghostfile"
       ],
       "include_prereleases": false,
       "name": "GhostFile",
-      "provisioning": true,
-      "repo": "jon6fingrs/ghostfile"
+      "repo": "jon6fingrs/ghostfile",
+      "topic_id": 13611
     },
     {
+      "activated_at": "2026-12-11T20:52:16.838540+00:00",
       "app_reference": "jellyfin-plugin-localposts",
+      "category_id": 2324,
+      "discussion_topic_id": 13615,
       "groups": [
         "releases-jellyfin-plugin-localposts"
       ],
       "include_prereleases": false,
       "name": "Jellyfin.Plugin.LocalPosts",
-      "repo": "noonamer/jellyfin.plugin.localposters"
+      "repo": "noonamer/jellyfin.plugin.localposters",
+      "topic_id": 13614
     },
     {
+      "activated_at": "2026-12-11T20:52:22.990956+00:00",
       "app_reference": "justdo",
+      "category_id": 2325,
+      "discussion_topic_id": 13618,
       "groups": [
         "releases-justdo"
       ],
       "include_prereleases": false,
       "name": "JustDo",
-      "repo": "justdoinc/justdo"
+      "repo": "justdoinc/justdo",
+      "topic_id": 13617
     },
     {
+      "activated_at": "2026-12-11T20:53:04.219462+00:00",
       "app_reference": "sharebox",
+      "category_id": 2326,
+      "discussion_topic_id": 13621,
       "groups": [
         "releases-sharebox"
       ],
       "include_prereleases": false,
       "name": "ShareBox",
-      "repo": "zalaso/sharebox"
+      "repo": "zalaso/sharebox",
+      "topic_id": 13620
     },
     {
+      "activated_at": "2026-12-11T20:53:11.747666+00:00",
       "app_reference": "strafe",
+      "category_id": 2327,
+      "discussion_topic_id": 13624,
       "groups": [
         "releases-strafe"
       ],
       "include_prereleases": false,
       "name": "Strafe",
-      "repo": "strafechat/web.strafe.chat"
+      "repo": "strafechat/web.strafe.chat",
+      "topic_id": 13623
     },
     {
+      "activated_at": "2026-12-11T20:53:18.302909+00:00",
       "app_reference": "zoomies",
+      "category_id": 2328,
+      "discussion_topic_id": 13627,
       "groups": [
         "releases-zoomies"
       ],
       "include_prereleases": false,
       "name": "Zoomies",
-      "repo": "eyupio/zoomies"
+      "repo": "eyupio/zoomies",
+      "topic_id": 13626
     },
     {
+      "activated_at": "2026-12-11T20:53:24.935322+00:00",
       "app_reference": "better-status-page",
+      "category_id": 2329,
+      "discussion_topic_id": 13630,
       "groups": [
         "releases-better-status-page"
       ],
       "include_prereleases": false,
       "name": "Better Status Page",
-      "repo": "belluu/betterstatuspage"
+      "repo": "belluu/betterstatuspage",
+      "topic_id": 13629
     },
     {
+      "activated_at": "2026-12-11T20:54:05.191898+00:00",
       "app_reference": "dmkaraoke",
+      "category_id": 2330,
+      "discussion_topic_id": 13633,
       "groups": [
         "releases-dmkaraoke"
       ],
       "include_prereleases": false,
       "name": "DMKaraoke",
-      "repo": "vttc08/demucs-karaoke-app"
+      "repo": "vttc08/demucs-karaoke-app",
+      "topic_id": 13632
     },
     {
+      "activated_at": "2026-12-11T20:54:11.637100+00:00",
       "app_reference": "gofer",
+      "category_id": 2331,
+      "discussion_topic_id": 13636,
       "groups": [
         "releases-gofer"
       ],
       "include_prereleases": false,
       "name": "Gofer",
-      "repo": "cristianadrielbraun/gofer"
+      "repo": "cristianadrielbraun/gofer",
+      "topic_id": 13635
     },
     {
+      "activated_at": "2026-12-11T20:54:18.994360+00:00",
       "app_reference": "handheld-hub",
+      "category_id": 2332,
+      "discussion_topic_id": 13639,
       "groups": [
         "releases-handheld-hub"
       ],
       "include_prereleases": false,
       "name": "Handheld Hub",
-      "repo": "guconstantino/handheld-hub"
+      "repo": "guconstantino/handheld-hub",
+      "topic_id": 13638
     },
     {
+      "activated_at": "2026-12-11T20:54:24.955799+00:00",
       "app_reference": "helpdock",
+      "category_id": 2333,
+      "discussion_topic_id": 13642,
       "groups": [
         "releases-helpdock"
       ],
       "include_prereleases": false,
       "name": "Helpdock",
-      "repo": "docker-hunterpedia/helpdock"
+      "repo": "docker-hunterpedia/helpdock",
+      "topic_id": 13641
     },
     {
+      "activated_at": "2026-12-11T20:55:06.194504+00:00",
       "app_reference": "hotly",
+      "category_id": 2334,
+      "discussion_topic_id": 13645,
       "groups": [
         "releases-hotly"
       ],
       "include_prereleases": false,
       "name": "Hotly",
-      "repo": "designathotly/hotly-os"
+      "repo": "designathotly/hotly-os",
+      "topic_id": 13644
     },
     {
+      "activated_at": "2026-12-11T20:55:12.818645+00:00",
       "app_reference": "jotter",
+      "category_id": 2335,
+      "discussion_topic_id": 13648,
       "groups": [
         "releases-jotter"
       ],
       "include_prereleases": false,
       "name": "Jotter",
-      "repo": "muatasim-aswad/jotter"
+      "repo": "muatasim-aswad/jotter",
+      "topic_id": 13647
     },
     {
+      "activated_at": "2026-12-11T20:55:19.191241+00:00",
       "app_reference": "mailrelay",
+      "category_id": 2336,
+      "discussion_topic_id": 13651,
       "groups": [
         "releases-mailrelay"
       ],
       "include_prereleases": false,
       "name": "mailrelay",
-      "repo": "gowthamgts/mailrelay"
+      "repo": "gowthamgts/mailrelay",
+      "topic_id": 13650
     },
     {
+      "activated_at": "2026-12-11T20:55:25.527711+00:00",
       "app_reference": "silentsuite",
+      "category_id": 2337,
+      "discussion_topic_id": 13654,
       "groups": [
         "releases-silentsuite"
       ],
       "include_prereleases": false,
       "name": "SilentSuite",
-      "repo": "silent-suite/silentsuite"
+      "repo": "silent-suite/silentsuite",
+      "topic_id": 13653
     },
     {
+      "activated_at": "2026-12-11T20:56:07.914079+00:00",
       "app_reference": "tiko",
+      "category_id": 2338,
+      "discussion_topic_id": 13657,
       "groups": [
         "releases-tiko"
       ],
       "include_prereleases": false,
       "name": "tiko",
-      "repo": "tiko-run/tiko"
+      "repo": "tiko-run/tiko",
+      "topic_id": 13656
     },
     {
+      "activated_at": "2026-12-11T20:56:14.960537+00:00",
       "app_reference": "uptime-city",
+      "category_id": 2339,
+      "discussion_topic_id": 13660,
       "groups": [
         "releases-uptime-city"
       ],
       "include_prereleases": false,
       "name": "Uptime City",
-      "repo": "matthieusb/uptime-city"
+      "repo": "matthieusb/uptime-city",
+      "topic_id": 13659
     },
     {
+      "activated_at": "2026-12-11T20:56:21.416359+00:00",
       "app_reference": "bield",
+      "category_id": 2340,
+      "discussion_topic_id": 13663,
       "groups": [
         "releases-bield"
       ],
       "include_prereleases": false,
       "name": "Bield",
-      "repo": "manasseh-fikadu/bield"
+      "repo": "manasseh-fikadu/bield",
+      "topic_id": 13662
     },
     {
+      "activated_at": "2026-12-11T20:56:27.702950+00:00",
       "app_reference": "dashgate",
+      "category_id": 2341,
+      "discussion_topic_id": 13666,
       "groups": [
         "releases-dashgate"
       ],
       "include_prereleases": false,
       "name": "DashGate",
-      "repo": "kha-kis/dashgate"
+      "repo": "kha-kis/dashgate",
+      "topic_id": 13665
     },
     {
+      "activated_at": "2026-12-11T20:57:08.897301+00:00",
       "app_reference": "dinatos",
+      "category_id": 2342,
+      "discussion_topic_id": 13669,
       "groups": [
         "releases-dinatos"
       ],
       "include_prereleases": false,
       "name": "Dinatos",
-      "repo": "bergercookie/dinatos"
+      "repo": "bergercookie/dinatos",
+      "topic_id": 13668
     },
     {
+      "activated_at": "2026-12-11T20:57:15.455738+00:00",
       "app_reference": "farebot",
+      "category_id": 2343,
+      "discussion_topic_id": 13672,
       "groups": [
         "releases-farebot"
       ],
       "include_prereleases": false,
       "name": "FareBot",
-      "repo": "nikosklms/farebot"
+      "repo": "nikosklms/farebot",
+      "topic_id": 13671
     },
     {
+      "activated_at": "2026-12-11T20:57:21.660901+00:00",
       "app_reference": "frameleaf",
+      "category_id": 2344,
+      "discussion_topic_id": 13675,
       "groups": [
         "releases-frameleaf"
       ],
       "include_prereleases": false,
       "name": "Frameleaf",
-      "repo": "frameleaf/frameleaf-app"
+      "repo": "frameleaf/frameleaf-app",
+      "topic_id": 13674
     },
     {
+      "activated_at": "2026-12-11T20:57:27.914919+00:00",
       "app_reference": "librepaper",
+      "category_id": 2345,
+      "discussion_topic_id": 13678,
       "groups": [
         "releases-librepaper"
       ],
       "include_prereleases": false,
       "name": "LibrePaper",
-      "repo": "librepaper/librepaper"
+      "repo": "librepaper/librepaper",
+      "topic_id": 13677
     },
     {
       "app_reference": "openvpm",
+      "category_id": 2346,
       "groups": [
         "releases-openvpm"
       ],
       "include_prereleases": false,
       "name": "OpenVPM",
-      "repo": "evangauer/openvpm"
+      "provisioning": true,
+      "repo": "evangauer/openvpm",
+      "topic_id": 13680
     },
     {
       "app_reference": "overlook",

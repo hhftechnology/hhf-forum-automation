@@ -22038,6 +22038,236 @@
       "name": "Event Schedule",
       "repo": "eventschedule/eventschedule",
       "topic_id": 13575
+    },
+    {
+      "category_id": 2323,
+      "discussion_topic_id": 13612,
+      "groups": [
+        "releases-ghostfile"
+      ],
+      "name": "GhostFile",
+      "repo": "jon6fingrs/ghostfile",
+      "topic_id": 13611
+    },
+    {
+      "category_id": 2324,
+      "discussion_topic_id": 13615,
+      "groups": [
+        "releases-jellyfin-plugin-localposts"
+      ],
+      "name": "Jellyfin.Plugin.LocalPosts",
+      "repo": "noonamer/jellyfin.plugin.localposters",
+      "topic_id": 13614
+    },
+    {
+      "category_id": 2325,
+      "discussion_topic_id": 13618,
+      "groups": [
+        "releases-justdo"
+      ],
+      "name": "JustDo",
+      "repo": "justdoinc/justdo",
+      "topic_id": 13617
+    },
+    {
+      "category_id": 2326,
+      "discussion_topic_id": 13621,
+      "groups": [
+        "releases-sharebox"
+      ],
+      "name": "ShareBox",
+      "repo": "zalaso/sharebox",
+      "topic_id": 13620
+    },
+    {
+      "category_id": 2327,
+      "discussion_topic_id": 13624,
+      "groups": [
+        "releases-strafe"
+      ],
+      "name": "Strafe",
+      "repo": "strafechat/web.strafe.chat",
+      "topic_id": 13623
+    },
+    {
+      "category_id": 2328,
+      "discussion_topic_id": 13627,
+      "groups": [
+        "releases-zoomies"
+      ],
+      "name": "Zoomies",
+      "repo": "eyupio/zoomies",
+      "topic_id": 13626
+    },
+    {
+      "category_id": 2329,
+      "discussion_topic_id": 13630,
+      "groups": [
+        "releases-better-status-page"
+      ],
+      "name": "Better Status Page",
+      "repo": "belluu/betterstatuspage",
+      "topic_id": 13629
+    },
+    {
+      "category_id": 2330,
+      "discussion_topic_id": 13633,
+      "groups": [
+        "releases-dmkaraoke"
+      ],
+      "name": "DMKaraoke",
+      "repo": "vttc08/demucs-karaoke-app",
+      "topic_id": 13632
+    },
+    {
+      "category_id": 2331,
+      "discussion_topic_id": 13636,
+      "groups": [
+        "releases-gofer"
+      ],
+      "name": "Gofer",
+      "repo": "cristianadrielbraun/gofer",
+      "topic_id": 13635
+    },
+    {
+      "category_id": 2332,
+      "discussion_topic_id": 13639,
+      "groups": [
+        "releases-handheld-hub"
+      ],
+      "name": "Handheld Hub",
+      "repo": "guconstantino/handheld-hub",
+      "topic_id": 13638
+    },
+    {
+      "category_id": 2333,
+      "discussion_topic_id": 13642,
+      "groups": [
+        "releases-helpdock"
+      ],
+      "name": "Helpdock",
+      "repo": "docker-hunterpedia/helpdock",
+      "topic_id": 13641
+    },
+    {
+      "category_id": 2334,
+      "discussion_topic_id": 13645,
+      "groups": [
+        "releases-hotly"
+      ],
+      "name": "Hotly",
+      "repo": "designathotly/hotly-os",
+      "topic_id": 13644
+    },
+    {
+      "category_id": 2335,
+      "discussion_topic_id": 13648,
+      "groups": [
+        "releases-jotter"
+      ],
+      "name": "Jotter",
+      "repo": "muatasim-aswad/jotter",
+      "topic_id": 13647
+    },
+    {
+      "category_id": 2336,
+      "discussion_topic_id": 13651,
+      "groups": [
+        "releases-mailrelay"
+      ],
+      "name": "mailrelay",
+      "repo": "gowthamgts/mailrelay",
+      "topic_id": 13650
+    },
+    {
+      "category_id": 2337,
+      "discussion_topic_id": 13654,
+      "groups": [
+        "releases-silentsuite"
+      ],
+      "name": "SilentSuite",
+      "repo": "silent-suite/silentsuite",
+      "topic_id": 13653
+    },
+    {
+      "category_id": 2338,
+      "discussion_topic_id": 13657,
+      "groups": [
+        "releases-tiko"
+      ],
+      "name": "tiko",
+      "repo": "tiko-run/tiko",
+      "topic_id": 13656
+    },
+    {
+      "category_id": 2339,
+      "discussion_topic_id": 13660,
+      "groups": [
+        "releases-uptime-city"
+      ],
+      "name": "Uptime City",
+      "repo": "matthieusb/uptime-city",
+      "topic_id": 13659
+    },
+    {
+      "category_id": 2340,
+      "discussion_topic_id": 13663,
+      "groups": [
+        "releases-bield"
+      ],
+      "name": "Bield",
+      "repo": "manasseh-fikadu/bield",
+      "topic_id": 13662
+    },
+    {
+      "category_id": 2341,
+      "discussion_topic_id": 13666,
+      "groups": [
+        "releases-dashgate"
+      ],
+      "name": "DashGate",
+      "repo": "kha-kis/dashgate",
+      "topic_id": 13665
+    },
+    {
+      "category_id": 2342,
+      "discussion_topic_id": 13669,
+      "groups": [
+        "releases-dinatos"
+      ],
+      "name": "Dinatos",
+      "repo": "bergercookie/dinatos",
+      "topic_id": 13668
+    },
+    {
+      "category_id": 2343,
+      "discussion_topic_id": 13672,
+      "groups": [
+        "releases-farebot"
+      ],
+      "name": "FareBot",
+      "repo": "nikosklms/farebot",
+      "topic_id": 13671
+    },
+    {
+      "category_id": 2344,
+      "discussion_topic_id": 13675,
+      "groups": [
+        "releases-frameleaf"
+      ],
+      "name": "Frameleaf",
+      "repo": "frameleaf/frameleaf-app",
+      "topic_id": 13674
+    },
+    {
+      "category_id": 2345,
+      "discussion_topic_id": 13678,
+      "groups": [
+        "releases-librepaper"
+      ],
+      "name": "LibrePaper",
+      "repo": "librepaper/librepaper",
+      "topic_id": 13677
     }
   ]
 }
