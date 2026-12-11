@@ -21568,6 +21568,236 @@
       "name": "Intellidollar",
       "repo": "tannernelson16/intellidollar",
       "topic_id": 13371
+    },
+    {
+      "category_id": 2276,
+      "discussion_topic_id": 13407,
+      "groups": [
+        "releases-resume-ai"
+      ],
+      "name": "Resume AI",
+      "repo": "thiago4int/resume-ai",
+      "topic_id": 13406
+    },
+    {
+      "category_id": 2277,
+      "discussion_topic_id": 13410,
+      "groups": [
+        "releases-shoptopus"
+      ],
+      "name": "Shoptopus",
+      "repo": "rolandtreiber/shoptopus",
+      "topic_id": 13409
+    },
+    {
+      "category_id": 2278,
+      "discussion_topic_id": 13413,
+      "groups": [
+        "releases-simple-site-monitor"
+      ],
+      "name": "Simple Site Monitor",
+      "repo": "darthtigerson/simple-site-monitor",
+      "topic_id": 13412
+    },
+    {
+      "category_id": 2279,
+      "discussion_topic_id": 13416,
+      "groups": [
+        "releases-vigiloauth"
+      ],
+      "name": "VigiloAuth",
+      "repo": "vigiloauth/vigilo",
+      "topic_id": 13415
+    },
+    {
+      "category_id": 2280,
+      "discussion_topic_id": 13419,
+      "groups": [
+        "releases-berb"
+      ],
+      "name": "Berb",
+      "repo": "nihaocami/berb",
+      "topic_id": 13418
+    },
+    {
+      "category_id": 2281,
+      "discussion_topic_id": 13422,
+      "groups": [
+        "releases-bookgrab"
+      ],
+      "name": "BookGrab",
+      "repo": "johnpc/bookgrab",
+      "topic_id": 13421
+    },
+    {
+      "category_id": 2282,
+      "discussion_topic_id": 13425,
+      "groups": [
+        "releases-bookologia"
+      ],
+      "name": "Bookologia",
+      "repo": "blankresearch/bookologia",
+      "topic_id": 13424
+    },
+    {
+      "category_id": 2283,
+      "discussion_topic_id": 13428,
+      "groups": [
+        "releases-intellissh"
+      ],
+      "name": "IntelliSSH",
+      "repo": "clusterzx/intellissh",
+      "topic_id": 13427
+    },
+    {
+      "category_id": 2284,
+      "discussion_topic_id": 13431,
+      "groups": [
+        "releases-jellyfin-collection-im-d911"
+      ],
+      "name": "Jellyfin Collection Image Generator",
+      "repo": "johnpc/jellyfin-plugin-collection-image-generator",
+      "topic_id": 13430
+    },
+    {
+      "category_id": 2285,
+      "discussion_topic_id": 13434,
+      "groups": [
+        "releases-linky"
+      ],
+      "name": "Linky",
+      "repo": "goncalopolido/linky",
+      "topic_id": 13433
+    },
+    {
+      "category_id": 2286,
+      "discussion_topic_id": 13437,
+      "groups": [
+        "releases-simply-tweeted"
+      ],
+      "name": "Simply Tweeted",
+      "repo": "timotme/simplytweeted",
+      "topic_id": 13436
+    },
+    {
+      "category_id": 2287,
+      "discussion_topic_id": 13440,
+      "groups": [
+        "releases-wrtag"
+      ],
+      "name": "wrtag",
+      "repo": "sentriz/wrtag",
+      "topic_id": 13439
+    },
+    {
+      "category_id": 2288,
+      "discussion_topic_id": 13443,
+      "groups": [
+        "releases-analog"
+      ],
+      "name": "Analog",
+      "repo": "orangecoloured/analog",
+      "topic_id": 13442
+    },
+    {
+      "category_id": 2289,
+      "discussion_topic_id": 13446,
+      "groups": [
+        "releases-db-ui"
+      ],
+      "name": "db-ui",
+      "repo": "n7olkachev/db-ui",
+      "topic_id": 13445
+    },
+    {
+      "category_id": 2290,
+      "discussion_topic_id": 13449,
+      "groups": [
+        "releases-evsy"
+      ],
+      "name": "Evsy",
+      "repo": "ivanskv2000/evsy",
+      "topic_id": 13448
+    },
+    {
+      "category_id": 2291,
+      "discussion_topic_id": 13452,
+      "groups": [
+        "releases-frigate-snap-sync"
+      ],
+      "name": "Frigate Snap-Sync",
+      "repo": "thequantumphysicist/frigate-snap-sync",
+      "topic_id": 13451
+    },
+    {
+      "category_id": 2292,
+      "discussion_topic_id": 13455,
+      "groups": [
+        "releases-plex-suggester"
+      ],
+      "name": "Plex Suggester",
+      "repo": "theinfamoustoto/plex-suggester",
+      "topic_id": 13454
+    },
+    {
+      "category_id": 2293,
+      "discussion_topic_id": 13458,
+      "groups": [
+        "releases-plexarrs-telegram-bot"
+      ],
+      "name": "PlexArrs Telegram Bot",
+      "repo": "uniextra/plexarrs",
+      "topic_id": 13457
+    },
+    {
+      "category_id": 2294,
+      "discussion_topic_id": 13461,
+      "groups": [
+        "releases-prxy"
+      ],
+      "name": "Prxy",
+      "repo": "madh93/prxy",
+      "topic_id": 13460
+    },
+    {
+      "category_id": 2295,
+      "discussion_topic_id": 13464,
+      "groups": [
+        "releases-python-manager"
+      ],
+      "name": "Python Manager",
+      "repo": "prismatex/python-manager",
+      "topic_id": 13463
+    },
+    {
+      "category_id": 2296,
+      "discussion_topic_id": 13467,
+      "groups": [
+        "releases-qrding"
+      ],
+      "name": "QRding",
+      "repo": "rishikanthc/qrding",
+      "topic_id": 13466
+    },
+    {
+      "category_id": 2297,
+      "discussion_topic_id": 13470,
+      "groups": [
+        "releases-quadparts"
+      ],
+      "name": "QuadParts",
+      "repo": "hasmeni/quadparts",
+      "topic_id": 13469
+    },
+    {
+      "category_id": 2298,
+      "discussion_topic_id": 13473,
+      "groups": [
+        "releases-sapienai"
+      ],
+      "name": "sapienAI",
+      "repo": "academic-id/sapienai",
+      "topic_id": 13472
     }
   ]
 }
