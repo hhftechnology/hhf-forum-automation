@@ -21328,6 +21328,246 @@
       "name": "FreshVibes",
       "repo": "tryallthethings/freshvibes",
       "topic_id": 13262
+    },
+    {
+      "category_id": 2252,
+      "discussion_topic_id": 13303,
+      "groups": [
+        "releases-karaoke-for-jellyfin"
+      ],
+      "name": "Karaoke for Jellyfin",
+      "repo": "johnpc/karaoke-for-jellyfin",
+      "topic_id": 13265
+    },
+    {
+      "category_id": 2253,
+      "discussion_topic_id": 13306,
+      "groups": [
+        "releases-marchat"
+      ],
+      "name": "marchat",
+      "repo": "cod-e-codes/marchat",
+      "topic_id": 13305
+    },
+    {
+      "category_id": 2254,
+      "discussion_topic_id": 13309,
+      "groups": [
+        "releases-brian-rss"
+      ],
+      "name": "Brian RSS",
+      "repo": "a-chris/brian-rss",
+      "topic_id": 13308
+    },
+    {
+      "category_id": 2255,
+      "discussion_topic_id": 13312,
+      "groups": [
+        "releases-docker-wake-up"
+      ],
+      "name": "Docker Wake-Up",
+      "repo": "jelliott2021/dockerwakeup",
+      "topic_id": 13311
+    },
+    {
+      "category_id": 2256,
+      "discussion_topic_id": 13315,
+      "groups": [
+        "releases-git-stats"
+      ],
+      "name": "git-stats",
+      "repo": "taylorwilsdon/git-clone-stats",
+      "topic_id": 13314
+    },
+    {
+      "category_id": 2257,
+      "discussion_topic_id": 13318,
+      "groups": [
+        "releases-gitmirrors"
+      ],
+      "name": "GitMirrors",
+      "repo": "ioalexander/gitmirrors",
+      "topic_id": 13317
+    },
+    {
+      "category_id": 2258,
+      "discussion_topic_id": 13321,
+      "groups": [
+        "releases-haus"
+      ],
+      "name": "Haus",
+      "repo": "remvze/haus",
+      "topic_id": 13320
+    },
+    {
+      "category_id": 2259,
+      "discussion_topic_id": 13324,
+      "groups": [
+        "releases-kubeforge"
+      ],
+      "name": "KubeForge",
+      "repo": "kubenote/kubeforge",
+      "topic_id": 13323
+    },
+    {
+      "category_id": 2260,
+      "discussion_topic_id": 13327,
+      "groups": [
+        "releases-linkarr"
+      ],
+      "name": "Linkarr",
+      "repo": "itsmejoeeey/linkarr",
+      "topic_id": 13326
+    },
+    {
+      "category_id": 2261,
+      "discussion_topic_id": 13330,
+      "groups": [
+        "releases-memos-public-proxy"
+      ],
+      "name": "Memos Public Proxy",
+      "repo": "clnhlzmn/memos-public-proxy",
+      "topic_id": 13329
+    },
+    {
+      "category_id": 2262,
+      "discussion_topic_id": 13333,
+      "groups": [
+        "releases-netmirror"
+      ],
+      "name": "NetMirror",
+      "repo": "catcat-blog/netmirror",
+      "topic_id": 13332
+    },
+    {
+      "category_id": 2263,
+      "discussion_topic_id": 13336,
+      "groups": [
+        "releases-nzb-dav"
+      ],
+      "name": "Nzb DAV",
+      "repo": "nzbdav-dev/nzbdav",
+      "topic_id": 13335
+    },
+    {
+      "category_id": 2264,
+      "discussion_topic_id": 13339,
+      "groups": [
+        "releases-vowvault"
+      ],
+      "name": "VowVault",
+      "repo": "chartmann1590/vowvault",
+      "topic_id": 13338
+    },
+    {
+      "category_id": 2265,
+      "discussion_topic_id": 13342,
+      "groups": [
+        "releases-arbok"
+      ],
+      "name": "Arbok",
+      "repo": "mr-karan/arbok",
+      "topic_id": 13341
+    },
+    {
+      "category_id": 2266,
+      "discussion_topic_id": 13345,
+      "groups": [
+        "releases-backup-suite"
+      ],
+      "name": "Backup Suite",
+      "repo": "lduesing/backup-suite",
+      "topic_id": 13344
+    },
+    {
+      "category_id": 2267,
+      "discussion_topic_id": 13348,
+      "groups": [
+        "releases-ptbot"
+      ],
+      "name": "PTBot",
+      "repo": "jacoknapp/ptbot",
+      "topic_id": 13347
+    },
+    {
+      "category_id": 2268,
+      "discussion_topic_id": 13351,
+      "groups": [
+        "releases-cactoide"
+      ],
+      "name": "Cactoide",
+      "repo": "polaroi8d/cactoide",
+      "topic_id": 13350
+    },
+    {
+      "category_id": 2269,
+      "discussion_topic_id": 13354,
+      "groups": [
+        "releases-freeresend"
+      ],
+      "name": "FreeResend",
+      "repo": "eibrahim/freeresend",
+      "topic_id": 13353
+    },
+    {
+      "category_id": 2270,
+      "discussion_topic_id": 13357,
+      "groups": [
+        "releases-fuzzy-catalog"
+      ],
+      "name": "Fuzzy Catalog",
+      "repo": "jfro/fuzzy_catalog",
+      "topic_id": 13356
+    },
+    {
+      "category_id": 2271,
+      "discussion_topic_id": 13360,
+      "groups": [
+        "releases-griffith"
+      ],
+      "name": "Griffith",
+      "repo": "si7li/griffith-voice",
+      "topic_id": 13359
+    },
+    {
+      "category_id": 2272,
+      "discussion_topic_id": 13363,
+      "groups": [
+        "releases-growchief"
+      ],
+      "name": "GrowChief",
+      "repo": "growchief/growchief",
+      "topic_id": 13362
+    },
+    {
+      "category_id": 2273,
+      "discussion_topic_id": 13366,
+      "groups": [
+        "releases-harbor-guard"
+      ],
+      "name": "Harbor Guard",
+      "repo": "harborguard/harborguard",
+      "topic_id": 13365
+    },
+    {
+      "category_id": 2274,
+      "discussion_topic_id": 13369,
+      "groups": [
+        "releases-inspectarr"
+      ],
+      "name": "Inspectarr",
+      "repo": "adamhl8/inspectarr",
+      "topic_id": 13368
+    },
+    {
+      "category_id": 2275,
+      "discussion_topic_id": 13372,
+      "groups": [
+        "releases-intellidollar"
+      ],
+      "name": "Intellidollar",
+      "repo": "tannernelson16/intellidollar",
+      "topic_id": 13371
     }
   ]
 }

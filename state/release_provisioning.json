@@ -27701,223 +27701,316 @@
       "topic_id": 13262
     },
     {
+      "activated_at": "2026-12-11T03:54:22.310819+00:00",
       "app_reference": "karaoke-for-jellyfin",
       "category_id": 2252,
+      "discussion_topic_id": 13303,
       "groups": [
         "releases-karaoke-for-jellyfin"
       ],
       "include_prereleases": false,
       "name": "Karaoke for Jellyfin",
-      "provisioning": true,
       "repo": "johnpc/karaoke-for-jellyfin",
       "topic_id": 13265
     },
     {
+      "activated_at": "2026-12-11T03:54:28.125688+00:00",
       "app_reference": "marchat",
+      "category_id": 2253,
+      "discussion_topic_id": 13306,
       "groups": [
         "releases-marchat"
       ],
       "include_prereleases": false,
       "name": "marchat",
-      "repo": "cod-e-codes/marchat"
+      "repo": "cod-e-codes/marchat",
+      "topic_id": 13305
     },
     {
+      "activated_at": "2026-12-11T03:54:33.802406+00:00",
       "app_reference": "brian-rss",
+      "category_id": 2254,
+      "discussion_topic_id": 13309,
       "groups": [
         "releases-brian-rss"
       ],
       "include_prereleases": false,
       "name": "Brian RSS",
-      "repo": "a-chris/brian-rss"
+      "repo": "a-chris/brian-rss",
+      "topic_id": 13308
     },
     {
+      "activated_at": "2026-12-11T03:54:39.661015+00:00",
       "app_reference": "docker-wake-up",
+      "category_id": 2255,
+      "discussion_topic_id": 13312,
       "groups": [
         "releases-docker-wake-up"
       ],
       "include_prereleases": false,
       "name": "Docker Wake-Up",
-      "repo": "jelliott2021/dockerwakeup"
+      "repo": "jelliott2021/dockerwakeup",
+      "topic_id": 13311
     },
     {
+      "activated_at": "2026-12-11T03:55:22.200389+00:00",
       "app_reference": "git-stats",
+      "category_id": 2256,
+      "discussion_topic_id": 13315,
       "groups": [
         "releases-git-stats"
       ],
       "include_prereleases": false,
       "name": "git-stats",
-      "repo": "taylorwilsdon/git-clone-stats"
+      "repo": "taylorwilsdon/git-clone-stats",
+      "topic_id": 13314
     },
     {
+      "activated_at": "2026-12-11T03:55:29.735583+00:00",
       "app_reference": "gitmirrors",
+      "category_id": 2257,
+      "discussion_topic_id": 13318,
       "groups": [
         "releases-gitmirrors"
       ],
       "include_prereleases": false,
       "name": "GitMirrors",
-      "repo": "ioalexander/gitmirrors"
+      "repo": "ioalexander/gitmirrors",
+      "topic_id": 13317
     },
     {
+      "activated_at": "2026-12-11T03:55:36.650043+00:00",
       "app_reference": "haus",
+      "category_id": 2258,
+      "discussion_topic_id": 13321,
       "groups": [
         "releases-haus"
       ],
       "include_prereleases": false,
       "name": "Haus",
-      "repo": "remvze/haus"
+      "repo": "remvze/haus",
+      "topic_id": 13320
     },
     {
+      "activated_at": "2026-12-11T03:55:42.331588+00:00",
       "app_reference": "kubeforge",
+      "category_id": 2259,
+      "discussion_topic_id": 13324,
       "groups": [
         "releases-kubeforge"
       ],
       "include_prereleases": false,
       "name": "KubeForge",
-      "repo": "kubenote/kubeforge"
+      "repo": "kubenote/kubeforge",
+      "topic_id": 13323
     },
     {
+      "activated_at": "2026-12-11T03:56:23.959977+00:00",
       "app_reference": "linkarr",
+      "category_id": 2260,
+      "discussion_topic_id": 13327,
       "groups": [
         "releases-linkarr"
       ],
       "include_prereleases": false,
       "name": "Linkarr",
-      "repo": "itsmejoeeey/linkarr"
+      "repo": "itsmejoeeey/linkarr",
+      "topic_id": 13326
     },
     {
+      "activated_at": "2026-12-11T03:56:30.878764+00:00",
       "app_reference": "memos-public-proxy",
+      "category_id": 2261,
+      "discussion_topic_id": 13330,
       "groups": [
         "releases-memos-public-proxy"
       ],
       "include_prereleases": false,
       "name": "Memos Public Proxy",
-      "repo": "clnhlzmn/memos-public-proxy"
+      "repo": "clnhlzmn/memos-public-proxy",
+      "topic_id": 13329
     },
     {
+      "activated_at": "2026-12-11T03:56:36.861281+00:00",
       "app_reference": "netmirror",
+      "category_id": 2262,
+      "discussion_topic_id": 13333,
       "groups": [
         "releases-netmirror"
       ],
       "include_prereleases": false,
       "name": "NetMirror",
-      "repo": "catcat-blog/netmirror"
+      "repo": "catcat-blog/netmirror",
+      "topic_id": 13332
     },
     {
+      "activated_at": "2026-12-11T03:56:43.363847+00:00",
       "app_reference": "nzb-dav",
+      "category_id": 2263,
+      "discussion_topic_id": 13336,
       "groups": [
         "releases-nzb-dav"
       ],
       "include_prereleases": false,
       "name": "Nzb DAV",
-      "repo": "nzbdav-dev/nzbdav"
+      "repo": "nzbdav-dev/nzbdav",
+      "topic_id": 13335
     },
     {
+      "activated_at": "2026-12-11T03:57:25.045558+00:00",
       "app_reference": "vowvault",
+      "category_id": 2264,
+      "discussion_topic_id": 13339,
       "groups": [
         "releases-vowvault"
       ],
       "include_prereleases": false,
       "name": "VowVault",
-      "repo": "chartmann1590/vowvault"
+      "repo": "chartmann1590/vowvault",
+      "topic_id": 13338
     },
     {
+      "activated_at": "2026-12-11T03:57:32.227807+00:00",
       "app_reference": "arbok",
+      "category_id": 2265,
+      "discussion_topic_id": 13342,
       "groups": [
         "releases-arbok"
       ],
       "include_prereleases": false,
       "name": "Arbok",
-      "repo": "mr-karan/arbok"
+      "repo": "mr-karan/arbok",
+      "topic_id": 13341
     },
     {
+      "activated_at": "2026-12-11T03:57:38.032553+00:00",
       "app_reference": "backup-suite",
+      "category_id": 2266,
+      "discussion_topic_id": 13345,
       "groups": [
         "releases-backup-suite"
       ],
       "include_prereleases": false,
       "name": "Backup Suite",
-      "repo": "lduesing/backup-suite"
+      "repo": "lduesing/backup-suite",
+      "topic_id": 13344
     },
     {
+      "activated_at": "2026-12-11T03:57:43.817246+00:00",
       "app_reference": "ptbot",
+      "category_id": 2267,
+      "discussion_topic_id": 13348,
       "groups": [
         "releases-ptbot"
       ],
       "include_prereleases": false,
       "name": "PTBot",
-      "repo": "jacoknapp/ptbot"
+      "repo": "jacoknapp/ptbot",
+      "topic_id": 13347
     },
     {
+      "activated_at": "2026-12-11T03:58:26.522656+00:00",
       "app_reference": "cactoide",
+      "category_id": 2268,
+      "discussion_topic_id": 13351,
       "groups": [
         "releases-cactoide"
       ],
       "include_prereleases": false,
       "name": "Cactoide",
-      "repo": "polaroi8d/cactoide"
+      "repo": "polaroi8d/cactoide",
+      "topic_id": 13350
     },
     {
+      "activated_at": "2026-12-11T03:58:33.368623+00:00",
       "app_reference": "freeresend",
+      "category_id": 2269,
+      "discussion_topic_id": 13354,
       "groups": [
         "releases-freeresend"
       ],
       "include_prereleases": false,
       "name": "FreeResend",
-      "repo": "eibrahim/freeresend"
+      "repo": "eibrahim/freeresend",
+      "topic_id": 13353
     },
     {
+      "activated_at": "2026-12-11T03:58:38.954584+00:00",
       "app_reference": "fuzzy-catalog",
+      "category_id": 2270,
+      "discussion_topic_id": 13357,
       "groups": [
         "releases-fuzzy-catalog"
       ],
       "include_prereleases": false,
       "name": "Fuzzy Catalog",
-      "repo": "jfro/fuzzy_catalog"
+      "repo": "jfro/fuzzy_catalog",
+      "topic_id": 13356
     },
     {
+      "activated_at": "2026-12-11T03:58:44.589900+00:00",
       "app_reference": "griffith",
+      "category_id": 2271,
+      "discussion_topic_id": 13360,
       "groups": [
         "releases-griffith"
       ],
       "include_prereleases": false,
       "name": "Griffith",
-      "repo": "si7li/griffith-voice"
+      "repo": "si7li/griffith-voice",
+      "topic_id": 13359
     },
     {
+      "activated_at": "2026-12-11T03:59:28.752320+00:00",
       "app_reference": "growchief",
+      "category_id": 2272,
+      "discussion_topic_id": 13363,
       "groups": [
         "releases-growchief"
       ],
       "include_prereleases": false,
       "name": "GrowChief",
-      "repo": "growchief/growchief"
+      "repo": "growchief/growchief",
+      "topic_id": 13362
     },
     {
+      "activated_at": "2026-12-11T03:59:35.984743+00:00",
       "app_reference": "harbor-guard",
+      "category_id": 2273,
+      "discussion_topic_id": 13366,
       "groups": [
         "releases-harbor-guard"
       ],
       "include_prereleases": false,
       "name": "Harbor Guard",
-      "repo": "harborguard/harborguard"
+      "repo": "harborguard/harborguard",
+      "topic_id": 13365
     },
     {
+      "activated_at": "2026-12-11T03:59:41.762976+00:00",
       "app_reference": "inspectarr",
+      "category_id": 2274,
+      "discussion_topic_id": 13369,
       "groups": [
         "releases-inspectarr"
       ],
       "include_prereleases": false,
       "name": "Inspectarr",
-      "repo": "adamhl8/inspectarr"
+      "repo": "adamhl8/inspectarr",
+      "topic_id": 13368
     },
     {
+      "activated_at": "2026-12-11T03:59:47.520858+00:00",
       "app_reference": "intellidollar",
+      "category_id": 2275,
+      "discussion_topic_id": 13372,
       "groups": [
         "releases-intellidollar"
       ],
       "include_prereleases": false,
       "name": "Intellidollar",
-      "repo": "tannernelson16/intellidollar"
+      "repo": "tannernelson16/intellidollar",
+      "topic_id": 13371
     },
     {
       "app_reference": "resume-ai",
@@ -27926,6 +28019,7 @@
       ],
       "include_prereleases": false,
       "name": "Resume AI",
+      "provisioning": true,
       "repo": "thiago4int/resume-ai"
     },
     {
