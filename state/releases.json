@@ -277,7 +277,7 @@
     "cloudflare/cloudflared": "2026.12.0",
     "cloudpanel-io/cloudpanel-ce": "v2.5.4",
     "clovalink/clovalink": "V0.1.6",
-    "clusterzx/paperless-ai": "v4.9.3",
+    "clusterzx/paperless-ai": "v4.9.4",
     "cmintey/wishlist": "v0.70.0",
     "codeberg.org/bookstack/bookstack": "v26.12",
     "codeberg.org/danb/rss": "v2.2.5",
@@ -466,7 +466,7 @@
     "ellite/wallos": "v6.1.0",
     "emlopezr/trackwatch": "2.1.2",
     "emoncms/emoncms": "12.2.1",
-    "enchant97/note-mark": "v1.1.2",
+    "enchant97/note-mark": "v1.1.3",
     "endurain-project/endurain": "v0.21.2",
     "ente/ente": "ente-cli-v0.4.8",
     "epoupon/lms": "v3.83.1",
@@ -594,7 +594,7 @@
     "gitlab.com/rtraceio/web/flink": "2.6.0-rc02",
     "gitlab.com/shinobi-systems/shinobi": "lastv2build",
     "gitlab.com/storyteller-platform/storyteller": "epub-v1.1.2",
-    "gitroomhq/postiz-app": "v2.26.2",
+    "gitroomhq/postiz-app": "v2.26.4",
     "giuseppe99barchetta/suggestarr": "v3.7.0",
     "gjessing1/epub-bookprep": "v1.0.7",
     "gladysassistant/gladys": "v5.3.7",
@@ -1074,7 +1074,7 @@
     "mumble-voip/mumble": "v1.5.939",
     "murtaza-nasir/maestro": "v0.1.10-alpha",
     "murtaza-nasir/speakr": "v0.12.0",
-    "music-assistant/server": "2.10.15",
+    "music-assistant/server": "2.10.16",
     "mutantmarine/unofficialkometagui": "v1.0.3",
     "mvfc/backvault": "v3.0.3",
     "mxpv/podsync": "v2.8.0",
@@ -1098,10 +1098,10 @@
     "nextcloud/forms": "v5.4.6",
     "nextcloud/mail": "v1.13.0",
     "nextcloud/news": "29.0.0",
-    "nextcloud/notes": "v6.1.1",
+    "nextcloud/notes": "v6.1.2",
     "nextcloud/richdocuments": "v9.2.4",
-    "nextcloud/server": "v35.0.3",
-    "nextcloud/spreed": "v25.0.8",
+    "nextcloud/server": "v35.0.4",
+    "nextcloud/spreed": "v25.0.9",
     "nextcloud/tables": "v2.5.0",
     "nextcloud/tasks": "v0.18.1",
     "nextgearslab/dashcord": "v1.9.0",
@@ -1121,10 +1121,10 @@
     "njic/medassist": "v0.16.2",
     "nkanaev/yarr": "v2.9",
     "nlnetlabs/unbound": "release-1.26.3",
-    "nocobase/nocobase": "v2.2.56",
+    "nocobase/nocobase": "v2.2.58",
     "nocodb/nocodb": "2026.11.0",
     "node-red/node-red": "5.0.10",
-    "nodebb/nodebb": "v4.16.10",
+    "nodebb/nodebb": "v4.17.0",
     "nodejsmith/hassette": "v0.70.0",
     "nodemode-dev/form.md": "v0.63.0",
     "nonobzh22/cinevault-lite": "v1.1.3",
@@ -1160,10 +1160,10 @@
     "olaproeis/ironpad": "v0.4.0",
     "oldany/dropmind": "v2.0.1",
     "olimic1000/vinylflow": "v0.2.0-beta19",
-    "olivetin/olivetin": "3000.24.0",
+    "olivetin/olivetin": "3000.24.1",
     "olivierlambert/calrs": "v2.0.0",
     "ombi-app/ombi": "v4.53.10",
-    "oneuptime/oneuptime": "18.5.0",
+    "oneuptime/oneuptime": "18.6.0",
     "onix-systems/fira": "v1.0.8-with-server",
     "onllm-dev/onwatch": "v2.15.0",
     "open-noodle/gallery": "v5.11.1",
@@ -1172,7 +1172,7 @@
     "open-web-analytics/open-web-analytics": "2.0.1",
     "open-webui/open-webui": "v0.14.0",
     "openbao/openbao": "v2.7.3",
-    "openclaw/openclaw": "v2026.12.6",
+    "openclaw/openclaw": "v2026.12.8",
     "opencloud-eu/opencloud": "v9.1.2",
     "openconstruct/peersuite": "1.0",
     "opencut-app/opencut": "v0.3.0",
@@ -1196,7 +1196,7 @@
     "ovumcy/ovumcy-web": "v2.4.1",
     "owenlejeune/arrmatey": "v1.2.3",
     "owncast/owncast": "v0.3.0",
-    "owncloud/core": "v10.16.8",
+    "owncloud/core": "v7.0.15",
     "owncloud/ocis": "v8.2.4",
     "owntracks/frontend": "v2.15.3",
     "owntracks/recorder": "1.0.7",
@@ -1209,19 +1209,19 @@
     "panonim/renamed": "a.2",
     "pansalut/koffan": "v2.20.0",
     "pantanet96/accessflow": "v1.8.3",
-    "paperless-ngx/paperless-ngx": "v3.5.1",
+    "paperless-ngx/paperless-ngx": "v3.6.0",
     "papermark/papermark": "v0.22.0",
     "papermerge/papermerge-core": "3.5.3",
     "papi-ux/polaris": "v1.5.0",
     "papra-hq/papra": "@papra/cli@0.2.6",
     "paradedb/paradedb": "v0.27.2",
     "parkejunior/jellycc-cli": "v0.6.0",
-    "parseablehq/parseable": "v3.2.8",
-    "passbolt/passbolt_api": "v5.18.0",
+    "parseablehq/parseable": "v3.2.9",
+    "passbolt/passbolt_api": "v5.19.0",
     "patchmon/patchmon": "v2.1.8",
     "patrickkfkan/reddit-dl": "v1.1.2",
     "paulojf/bpm-tagger": "v2.22.0",
-    "payloadcms/payload": "v3.95.0",
+    "payloadcms/payload": "v3.96.0",
     "pbogre/jetlog": "v1.2",
     "pdfcrafttool/pdfcraft": "v2026.12.01-599f9f9",
     "peanutprotocol/peanutsplit": "v0.1.0",
@@ -1263,7 +1263,7 @@
     "plausible/analytics": "v3.2.2",
     "pley-media-server/pley": "release-2026-12-10",
     "plutonhq/pluton": "pluton-v0.25.0",
-    "pocket-id/pocket-id": "v2.19.3",
+    "pocket-id/pocket-id": "v3.0.0",
     "pokled/nodyx": "v2.13.0",
     "polius/filesync": "v.5.3.0",
     "polius/vault": "v2.1.4",
@@ -1390,7 +1390,7 @@
     "saihgupr/homeassistanttimemachine": "v2.5.1",
     "sakowicz/actual-budget-prometheus-exporter": "1.3.3",
     "samr1/fittrackee": "v1.4.0",
-    "samtv12345/podfetch": "v6.0.1",
+    "samtv12345/podfetch": "v6.1.0",
     "samuelclay/newsblur": "v0.2.2",
     "sanjeet990/astroluma": "v1.0.2",
     "sanyam-g/airpipe": "v5.2.0",
@@ -1488,7 +1488,7 @@
     "statamic/cms": "v6.44.2",
     "statping-ng/statping-ng": "v0.93.0",
     "steam-headless/docker-steam-headless": "0.2.0",
-    "stefanpejcic/openpanel": "2.0.33",
+    "stefanpejcic/openpanel": "caddy-coraza-2.11.9-r2",
     "stephondoestech/unraid-config-guardian": "v1.6.4",
     "stffnb/edentext": "v0.16.0",
     "stirling-tools/stirling-pdf": "v3.5.0",
@@ -1594,7 +1594,7 @@
     "tiddlywiki/tiddlywiki5": "v5.4.1",
     "tiehfood/thrifty": "v1.12.1",
     "tiehfood/xpferd": "v1.3.1",
-    "timothepoznanski/poznote": "7.2.1",
+    "timothepoznanski/poznote": "7.2.2",
     "timwitzdam/gitsave": "1.4.0",
     "tinyauthapp/tinyauth": "v5.2.0",
     "tirrenotechnologies/tirreno": "v1.0.0-alpha",
@@ -1714,7 +1714,7 @@
     "yannicschuller/flowplan": "v0.14.0",
     "yash91sharma/billa-gates": "v2.1.0",
     "ylianst/meshcentral": "1.3.2",
-    "yoloyash/overtchat": "desktop-v0.17.1",
+    "yoloyash/overtchat": "mobile-v1.31.0",
     "yooooomi/your_spotify": "1.20.0",
     "yourls/yourls": "1.10.6",
     "yourselfhosted/slash": "v0.5.3",
@@ -1739,7 +1739,7 @@
     "zibbp/ganymede": "v5.1.0",
     "zimengxiong/excalidash": "v0.7.0",
     "zitadel/zitadel": "v4.22.0",
-    "zoeyvid/npmplus": "2026-11-18-r1",
+    "zoeyvid/npmplus": "2026-12-09-r2",
     "zonelessdev/zoneless": "v0.1.0",
     "zoneminder/zoneminder": "1.38.6",
     "zoriya/kyoo": "v5.4.0",
@@ -1780,7 +1780,7 @@
     }
   },
   "polling": {
-    "next": "music-assistant/server",
+    "next": "prometheus/prometheus",
     "pending": true
   },
   "tracking": {
@@ -24205,7 +24205,8 @@
         "465935286",
         "466915343",
         "469132034",
-        "471359796"
+        "471359796",
+        "477394660"
       ]
     },
     "cmintey/wishlist": {
@@ -38199,7 +38200,8 @@
         "41951997",
         "41505967",
         "41081086",
-        "40963285"
+        "40963285",
+        "476747343"
       ]
     },
     "endurain-project/endurain": {
@@ -55658,7 +55660,9 @@
         "174072057",
         "172984757",
         "464870991",
-        "472009949"
+        "472009949",
+        "477216132",
+        "477543892"
       ]
     },
     "giuseppe99barchetta/suggestarr": {
@@ -95157,7 +95161,8 @@
         "31435096",
         "31418761",
         "461126473",
-        "466561796"
+        "466561796",
+        "477294864"
       ]
     },
     "mutantmarine/unofficialkometagui": {
@@ -98010,7 +98015,8 @@
         "6913181",
         "6910271",
         "5152577",
-        "4906472"
+        "4906472",
+        "477262782"
       ]
     },
     "nextcloud/richdocuments": {
@@ -98542,7 +98548,10 @@
         "3886166",
         "3588911",
         "3487806",
-        "3439094"
+        "3439094",
+        "476727433",
+        "476753627",
+        "476764459"
       ]
     },
     "nextcloud/spreed": {
@@ -98837,7 +98846,10 @@
         "4910772",
         "4906630",
         "4775007",
-        "4759875"
+        "4759875",
+        "476952574",
+        "476992825",
+        "477031654"
       ]
     },
     "nextcloud/tables": {
@@ -100631,7 +100643,8 @@
         "173126699",
         "465820800",
         "468567498",
-        "471081362"
+        "471081362",
+        "476423623"
       ]
     },
     "nocodb/nocodb": {
@@ -101300,7 +101313,8 @@
         "2893781",
         "2843375",
         "2800499",
-        "475457456"
+        "475457456",
+        "477139610"
       ]
     },
     "nodejsmith/hassette": {
@@ -102805,7 +102819,8 @@
         "43487759",
         "43181513",
         "466557343",
-        "467638743"
+        "467638743",
+        "477255657"
       ]
     },
     "olivierlambert/calrs": {
@@ -104260,7 +104275,8 @@
         "466196526",
         "467679361",
         "471917538",
-        "475255194"
+        "475255194",
+        "476138506"
       ]
     },
     "onix-systems/fira": {
@@ -105016,7 +105032,9 @@
         "470014799",
         "471630771",
         "473503046",
-        "474694169"
+        "474694169",
+        "475947278",
+        "477272980"
       ]
     },
     "opencloud-eu/opencloud": {
@@ -106185,7 +106203,15 @@
         "350115173",
         "350115053",
         "350114923",
-        "350114827"
+        "350114827",
+        "476573094",
+        "476574097",
+        "476575099",
+        "476575920",
+        "476576671",
+        "476577052",
+        "476577629",
+        "476578222"
       ]
     },
     "owncloud/ocis": {
@@ -106717,7 +106743,8 @@
         "73112987",
         "66524132",
         "65269234",
-        "61553854"
+        "61553854",
+        "477587316"
       ]
     },
     "papermark/papermark": {
@@ -107322,7 +107349,8 @@
         "77648084",
         "76823466",
         "76174219",
-        "461358153"
+        "461358153",
+        "476847041"
       ]
     },
     "passbolt/passbolt_api": {
@@ -107445,7 +107473,8 @@
         "3837229",
         "3597323",
         "3568753",
-        "3568772"
+        "3568772",
+        "476765621"
       ]
     },
     "patchmon/patchmon": {
@@ -108027,7 +108056,8 @@
         "40632711",
         "39847953",
         "39788564",
-        "474043543"
+        "474043543",
+        "477282174"
       ]
     },
     "pbogre/jetlog": {
@@ -110912,7 +110942,8 @@
         "170913630",
         "170061528",
         "170042057",
-        "169858680"
+        "169858680",
+        "477297632"
       ]
     },
     "poisonarp/simpletrack": {
@@ -125930,7 +125961,8 @@
         "98601710",
         "98584539",
         "466907973",
-        "466925897"
+        "466925897",
+        "477786941"
       ]
     },
     "samuelclay/newsblur": {
@@ -132419,7 +132451,9 @@
         "368419698",
         "460177799",
         "460841364",
-        "475492387"
+        "475492387",
+        "476891573",
+        "477913072"
       ]
     },
     "stephondoestech/unraid-config-guardian": {
@@ -139281,7 +139315,8 @@
         "471569455",
         "472125517",
         "475021059",
-        "475842211"
+        "475842211",
+        "477364929"
       ]
     },
     "timwitzdam/gitsave": {
@@ -152280,7 +152315,12 @@
         "468905769",
         "468923390",
         "471564678",
-        "471552143"
+        "471552143",
+        "476478021",
+        "476481351",
+        "476498550",
+        "476491221",
+        "476509297"
       ]
     },
     "yooooomi/your_spotify": {
@@ -155017,7 +155057,8 @@
         "114817538",
         "111500952",
         "108785649",
-        "105401583"
+        "105401583",
+        "476545083"
       ]
     },
     "zonelessdev/zoneless": {

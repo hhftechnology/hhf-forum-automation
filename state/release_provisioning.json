@@ -28312,222 +28312,316 @@
       "topic_id": 13472
     },
     {
+      "activated_at": "2026-12-11T13:07:07.841151+00:00",
       "app_reference": "sysh",
       "category_id": 2299,
+      "discussion_topic_id": 13507,
       "groups": [
         "releases-sysh"
       ],
       "include_prereleases": false,
       "name": "SYSH",
-      "provisioning": true,
-      "repo": "barmiro/sysh"
+      "repo": "barmiro/sysh",
+      "topic_id": 13475
     },
     {
+      "activated_at": "2026-12-11T13:07:14.159877+00:00",
       "app_reference": "turron",
+      "category_id": 2300,
+      "discussion_topic_id": 13510,
       "groups": [
         "releases-turron"
       ],
       "include_prereleases": false,
       "name": "Turron",
-      "repo": "fl1s/turron"
+      "repo": "fl1s/turron",
+      "topic_id": 13509
     },
     {
+      "activated_at": "2026-12-11T13:07:20.483167+00:00",
       "app_reference": "wicketkeeper",
+      "category_id": 2301,
+      "discussion_topic_id": 13513,
       "groups": [
         "releases-wicketkeeper"
       ],
       "include_prereleases": false,
       "name": "Wicketkeeper",
-      "repo": "a-ve/wicketkeeper"
+      "repo": "a-ve/wicketkeeper",
+      "topic_id": 13512
     },
     {
+      "activated_at": "2026-12-11T13:07:26.818391+00:00",
       "app_reference": "tradingview-fetcher",
+      "category_id": 2302,
+      "discussion_topic_id": 13516,
       "groups": [
         "releases-tradingview-fetcher"
       ],
       "include_prereleases": false,
       "name": "TradingView Fetcher",
-      "repo": "dovudo/tradingview-websocket"
+      "repo": "dovudo/tradingview-websocket",
+      "topic_id": 13515
     },
     {
+      "activated_at": "2026-12-11T13:08:08.201510+00:00",
       "app_reference": "url-shortener",
+      "category_id": 2303,
+      "discussion_topic_id": 13519,
       "groups": [
         "releases-url-shortener"
       ],
       "include_prereleases": false,
       "name": "URL Shortener",
-      "repo": "lbodlev888/url_shortener"
+      "repo": "lbodlev888/url_shortener",
+      "topic_id": 13518
     },
     {
+      "activated_at": "2026-12-11T13:08:14.480232+00:00",
       "app_reference": "wolnut",
+      "category_id": 2304,
+      "discussion_topic_id": 13522,
       "groups": [
         "releases-wolnut"
       ],
       "include_prereleases": false,
       "name": "WOLNUT",
-      "repo": "hardwarehaven/wolnut"
+      "repo": "hardwarehaven/wolnut",
+      "topic_id": 13521
     },
     {
+      "activated_at": "2026-12-11T13:08:20.558371+00:00",
       "app_reference": "kurpod",
+      "category_id": 2305,
+      "discussion_topic_id": 13525,
       "groups": [
         "releases-kurpod"
       ],
       "include_prereleases": false,
       "name": "Kurpod",
-      "repo": "srv1n/kurpod"
+      "repo": "srv1n/kurpod",
+      "topic_id": 13524
     },
     {
+      "activated_at": "2026-12-11T13:08:26.690251+00:00",
       "app_reference": "leiaguard",
+      "category_id": 2306,
+      "discussion_topic_id": 13528,
       "groups": [
         "releases-leiaguard"
       ],
       "include_prereleases": false,
       "name": "LeiaGuard",
-      "repo": "arashvakil/leiaguard"
+      "repo": "arashvakil/leiaguard",
+      "topic_id": 13527
     },
     {
+      "activated_at": "2026-12-11T13:09:08.953790+00:00",
       "app_reference": "moley",
+      "category_id": 2307,
+      "discussion_topic_id": 13531,
       "groups": [
         "releases-moley"
       ],
       "include_prereleases": false,
       "name": "Moley",
-      "repo": "stupside/moley"
+      "repo": "stupside/moley",
+      "topic_id": 13530
     },
     {
+      "activated_at": "2026-12-11T13:09:15.482930+00:00",
       "app_reference": "next-blog",
+      "category_id": 2308,
+      "discussion_topic_id": 13534,
       "groups": [
         "releases-next-blog"
       ],
       "include_prereleases": false,
       "name": "next-blog",
-      "repo": "ddoemonn/next-blog"
+      "repo": "ddoemonn/next-blog",
+      "topic_id": 13533
     },
     {
+      "activated_at": "2026-12-11T13:09:21.656046+00:00",
       "app_reference": "oopsbudgeter",
+      "category_id": 2309,
+      "discussion_topic_id": 13537,
       "groups": [
         "releases-oopsbudgeter"
       ],
       "include_prereleases": false,
       "name": "OopsBudgeter",
-      "repo": "oopsapps/oopsbudgeter"
+      "repo": "oopsapps/oopsbudgeter",
+      "topic_id": 13536
     },
     {
+      "activated_at": "2026-12-11T13:09:27.791636+00:00",
       "app_reference": "openfile",
+      "category_id": 2310,
+      "discussion_topic_id": 13540,
       "groups": [
         "releases-openfile"
       ],
       "include_prereleases": false,
       "name": "OpenFile",
-      "repo": "openfiletax/openfile"
+      "repo": "openfiletax/openfile",
+      "topic_id": 13539
     },
     {
+      "activated_at": "2026-12-11T13:10:10.061205+00:00",
       "app_reference": "cfex",
+      "category_id": 2311,
+      "discussion_topic_id": 13543,
       "groups": [
         "releases-cfex"
       ],
       "include_prereleases": false,
       "name": "cfex",
-      "repo": "muthuishere/cfex-cli"
+      "repo": "muthuishere/cfex-cli",
+      "topic_id": 13542
     },
     {
+      "activated_at": "2026-12-11T13:10:16.301580+00:00",
       "app_reference": "cyberdock",
+      "category_id": 2312,
+      "discussion_topic_id": 13546,
       "groups": [
         "releases-cyberdock"
       ],
       "include_prereleases": false,
       "name": "CyberDock",
-      "repo": "ramborogers/cyberdock"
+      "repo": "ramborogers/cyberdock",
+      "topic_id": 13545
     },
     {
+      "activated_at": "2026-12-11T13:10:22.411714+00:00",
       "app_reference": "dirigent",
+      "category_id": 2313,
+      "discussion_topic_id": 13549,
       "groups": [
         "releases-dirigent"
       ],
       "include_prereleases": false,
       "name": "Dirigent",
-      "repo": "derdavidbohl/dirigent-spring"
+      "repo": "derdavidbohl/dirigent-spring",
+      "topic_id": 13548
     },
     {
+      "activated_at": "2026-12-11T13:10:28.469188+00:00",
       "app_reference": "booksearcher",
+      "category_id": 2314,
+      "discussion_topic_id": 13552,
       "groups": [
         "releases-booksearcher"
       ],
       "include_prereleases": false,
       "name": "BookSearcher",
-      "repo": "gaodes/booksearcher"
+      "repo": "gaodes/booksearcher",
+      "topic_id": 13551
     },
     {
+      "activated_at": "2026-12-11T13:11:10.990277+00:00",
       "app_reference": "shoutrrr-web",
+      "category_id": 2315,
+      "discussion_topic_id": 13555,
       "groups": [
         "releases-shoutrrr-web"
       ],
       "include_prereleases": false,
       "name": "shoutrrr-web",
-      "repo": "wlad031/shoutrrr-web"
+      "repo": "wlad031/shoutrrr-web",
+      "topic_id": 13554
     },
     {
+      "activated_at": "2026-12-11T13:11:17.111199+00:00",
       "app_reference": "spotspot",
+      "category_id": 2316,
+      "discussion_topic_id": 13558,
       "groups": [
         "releases-spotspot"
       ],
       "include_prereleases": false,
       "name": "SpotSpot",
-      "repo": "mattblackonly/spotspot"
+      "repo": "mattblackonly/spotspot",
+      "topic_id": 13557
     },
     {
+      "activated_at": "2026-12-11T13:11:23.205623+00:00",
       "app_reference": "talkflow-n8n",
+      "category_id": 2317,
+      "discussion_topic_id": 13561,
       "groups": [
         "releases-talkflow-n8n"
       ],
       "include_prereleases": false,
       "name": "TalkFlow n8n",
-      "repo": "jimmartinquisitive/talkflow-n8n"
+      "repo": "jimmartinquisitive/talkflow-n8n",
+      "topic_id": 13560
     },
     {
+      "activated_at": "2026-12-11T13:11:29.332526+00:00",
       "app_reference": "umami-alerts",
+      "category_id": 2318,
+      "discussion_topic_id": 13564,
       "groups": [
         "releases-umami-alerts"
       ],
       "include_prereleases": false,
       "name": "Umami Alerts",
-      "repo": "thunderbottom/umami-alerts"
+      "repo": "thunderbottom/umami-alerts",
+      "topic_id": 13563
     },
     {
+      "activated_at": "2026-12-11T13:12:11.741218+00:00",
       "app_reference": "upgist",
+      "category_id": 2319,
+      "discussion_topic_id": 13567,
       "groups": [
         "releases-upgist"
       ],
       "include_prereleases": false,
       "name": "UpGist",
-      "repo": "zachatrocity/upgist"
+      "repo": "zachatrocity/upgist",
+      "topic_id": 13566
     },
     {
+      "activated_at": "2026-12-11T13:12:17.988061+00:00",
       "app_reference": "atmoify",
+      "category_id": 2320,
+      "discussion_topic_id": 13570,
       "groups": [
         "releases-atmoify"
       ],
       "include_prereleases": false,
       "name": "Atmoify",
-      "repo": "bluegoosemedia/atmoify"
+      "repo": "bluegoosemedia/atmoify",
+      "topic_id": 13569
     },
     {
+      "activated_at": "2026-12-11T13:12:24.194740+00:00",
       "app_reference": "drag-and-drop-email-designer",
+      "category_id": 2321,
+      "discussion_topic_id": 13573,
       "groups": [
         "releases-drag-and-drop-email-de-fe17"
       ],
       "include_prereleases": false,
       "name": "Drag-and-Drop Email Designer",
-      "repo": "sendwithses/drag-and-drop-email-designer"
+      "repo": "sendwithses/drag-and-drop-email-designer",
+      "topic_id": 13572
     },
     {
+      "activated_at": "2026-12-11T13:12:34.888188+00:00",
       "app_reference": "event-schedule",
+      "category_id": 2322,
+      "discussion_topic_id": 13576,
       "groups": [
         "releases-event-schedule"
       ],
       "include_prereleases": false,
       "name": "Event Schedule",
-      "repo": "eventschedule/eventschedule"
+      "repo": "eventschedule/eventschedule",
+      "topic_id": 13575
     },
     {
       "app_reference": "ghostfile",
@@ -28536,6 +28630,7 @@
       ],
       "include_prereleases": false,
       "name": "GhostFile",
+      "provisioning": true,
       "repo": "jon6fingrs/ghostfile"
     },
     {
