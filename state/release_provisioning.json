@@ -28923,223 +28923,316 @@
       "topic_id": 13677
     },
     {
+      "activated_at": "2026-12-12T02:56:06.405834+00:00",
       "app_reference": "openvpm",
       "category_id": 2346,
+      "discussion_topic_id": 13718,
       "groups": [
         "releases-openvpm"
       ],
       "include_prereleases": false,
       "name": "OpenVPM",
-      "provisioning": true,
       "repo": "evangauer/openvpm",
       "topic_id": 13680
     },
     {
+      "activated_at": "2026-12-12T02:56:12.998770+00:00",
       "app_reference": "overlook",
+      "category_id": 2347,
+      "discussion_topic_id": 13721,
       "groups": [
         "releases-overlook"
       ],
       "include_prereleases": false,
       "name": "Overlook",
-      "repo": "bnlqn/overlook"
+      "repo": "bnlqn/overlook",
+      "topic_id": 13720
     },
     {
+      "activated_at": "2026-12-12T02:56:19.674171+00:00",
       "app_reference": "passgate",
+      "category_id": 2348,
+      "discussion_topic_id": 13724,
       "groups": [
         "releases-passgate"
       ],
       "include_prereleases": false,
       "name": "PassGate",
-      "repo": "axon07/passgate"
+      "repo": "axon07/passgate",
+      "topic_id": 13723
     },
     {
+      "activated_at": "2026-12-12T02:56:36.638341+00:00",
       "app_reference": "plain-week",
+      "category_id": 2349,
+      "discussion_topic_id": 13727,
       "groups": [
         "releases-plain-week"
       ],
       "include_prereleases": false,
       "name": "Plain Week",
-      "repo": "victor-falcon/plain-week"
+      "repo": "victor-falcon/plain-week",
+      "topic_id": 13726
     },
     {
+      "activated_at": "2026-12-12T02:57:07.545740+00:00",
       "app_reference": "runsten",
+      "category_id": 2350,
+      "discussion_topic_id": 13730,
       "groups": [
         "releases-runsten"
       ],
       "include_prereleases": false,
       "name": "Runsten",
-      "repo": "runsten-app/runsten"
+      "repo": "runsten-app/runsten",
+      "topic_id": 13729
     },
     {
+      "activated_at": "2026-12-12T02:57:14.289921+00:00",
       "app_reference": "sora-to-ki",
+      "category_id": 2351,
+      "discussion_topic_id": 13733,
       "groups": [
         "releases-sora-to-ki"
       ],
       "include_prereleases": false,
       "name": "sora-to-ki",
-      "repo": "koimsurai/sora-to-ki"
+      "repo": "koimsurai/sora-to-ki",
+      "topic_id": 13732
     },
     {
+      "activated_at": "2026-12-12T02:57:20.982182+00:00",
       "app_reference": "twigex",
+      "category_id": 2352,
+      "discussion_topic_id": 13736,
       "groups": [
         "releases-twigex"
       ],
       "include_prereleases": false,
       "name": "Twigex",
-      "repo": "twigex/twigex"
+      "repo": "twigex/twigex",
+      "topic_id": 13735
     },
     {
+      "activated_at": "2026-12-12T02:57:37.091417+00:00",
       "app_reference": "bureaucat",
+      "category_id": 2353,
+      "discussion_topic_id": 13739,
       "groups": [
         "releases-bureaucat"
       ],
       "include_prereleases": false,
       "name": "Bureaucat",
-      "repo": "bureaucatorg/bureaucat"
+      "repo": "bureaucatorg/bureaucat",
+      "topic_id": 13738
     },
     {
+      "activated_at": "2026-12-12T02:58:08.318365+00:00",
       "app_reference": "gami-fied",
+      "category_id": 2354,
+      "discussion_topic_id": 13742,
       "groups": [
         "releases-gami-fied"
       ],
       "include_prereleases": false,
       "name": "Gami.Fied",
-      "repo": "gami-fied/gami.fied"
+      "repo": "gami-fied/gami.fied",
+      "topic_id": 13741
     },
     {
+      "activated_at": "2026-12-12T02:58:14.982674+00:00",
       "app_reference": "igloo",
+      "category_id": 2355,
+      "discussion_topic_id": 13745,
       "groups": [
         "releases-igloo"
       ],
       "include_prereleases": false,
       "name": "Igloo",
-      "repo": "akkio-inc/igloo"
+      "repo": "akkio-inc/igloo",
+      "topic_id": 13744
     },
     {
+      "activated_at": "2026-12-12T02:58:23.050282+00:00",
       "app_reference": "eenvo",
+      "category_id": 2356,
+      "discussion_topic_id": 13748,
       "groups": [
         "releases-eenvo"
       ],
       "include_prereleases": false,
       "name": "Eenvo",
-      "repo": "ivucicev/eenvo.io"
+      "repo": "ivucicev/eenvo.io",
+      "topic_id": 13747
     },
     {
+      "activated_at": "2026-12-12T02:58:37.975089+00:00",
       "app_reference": "dayotter",
+      "category_id": 2357,
+      "discussion_topic_id": 13751,
       "groups": [
         "releases-dayotter"
       ],
       "include_prereleases": false,
       "name": "DayOtter",
-      "repo": "dayotter/dayotter"
+      "repo": "dayotter/dayotter",
+      "topic_id": 13750
     },
     {
+      "activated_at": "2026-12-12T02:59:09.204282+00:00",
       "app_reference": "kosh",
+      "category_id": 2358,
+      "discussion_topic_id": 13754,
       "groups": [
         "releases-kosh"
       ],
       "include_prereleases": false,
       "name": "Kosh",
-      "repo": "kzekiue/kosh"
+      "repo": "kzekiue/kosh",
+      "topic_id": 13753
     },
     {
+      "activated_at": "2026-12-12T02:59:15.920372+00:00",
       "app_reference": "lockstep",
+      "category_id": 2359,
+      "discussion_topic_id": 13757,
       "groups": [
         "releases-lockstep"
       ],
       "include_prereleases": false,
       "name": "Lockstep",
-      "repo": "caglaryalcin/lockstep"
+      "repo": "caglaryalcin/lockstep",
+      "topic_id": 13756
     },
     {
+      "activated_at": "2026-12-12T02:59:23.882838+00:00",
       "app_reference": "minimamemosa",
+      "category_id": 2360,
+      "discussion_topic_id": 13760,
       "groups": [
         "releases-minimamemosa"
       ],
       "include_prereleases": false,
       "name": "MinimaMemosa",
-      "repo": "niteenautade/minimamemosa"
+      "repo": "niteenautade/minimamemosa",
+      "topic_id": 13759
     },
     {
+      "activated_at": "2026-12-12T02:59:49.426456+00:00",
       "app_reference": "omnisight",
+      "category_id": 2361,
+      "discussion_topic_id": 13763,
       "groups": [
         "releases-omnisight"
       ],
       "include_prereleases": false,
       "name": "OmniSight",
-      "repo": "caglaryalcin/omnisight"
+      "repo": "caglaryalcin/omnisight",
+      "topic_id": 13762
     },
     {
+      "activated_at": "2026-12-12T03:00:10.299415+00:00",
       "app_reference": "paperless-starfruit",
+      "category_id": 2362,
+      "discussion_topic_id": 13766,
       "groups": [
         "releases-paperless-starfruit"
       ],
       "include_prereleases": false,
       "name": "Paperless Starfruit",
-      "repo": "sabbaken/paperless-starfruit"
+      "repo": "sabbaken/paperless-starfruit",
+      "topic_id": 13765
     },
     {
+      "activated_at": "2026-12-12T03:00:18.282329+00:00",
       "app_reference": "reverb",
+      "category_id": 2363,
+      "discussion_topic_id": 13769,
       "groups": [
         "releases-reverb"
       ],
       "include_prereleases": false,
       "name": "Reverb",
-      "repo": "maxjb-xyz/reverb"
+      "repo": "maxjb-xyz/reverb",
+      "topic_id": 13768
     },
     {
+      "activated_at": "2026-12-12T03:00:33.896476+00:00",
       "app_reference": "runwisp",
+      "category_id": 2364,
+      "discussion_topic_id": 13772,
       "groups": [
         "releases-runwisp"
       ],
       "include_prereleases": false,
       "name": "RunWisp",
-      "repo": "runwisp/runwisp"
+      "repo": "runwisp/runwisp",
+      "topic_id": 13771
     },
     {
+      "activated_at": "2026-12-12T03:00:50.337911+00:00",
       "app_reference": "dockdash",
+      "category_id": 2365,
+      "discussion_topic_id": 13775,
       "groups": [
         "releases-dockdash"
       ],
       "include_prereleases": false,
       "name": "DockDash",
-      "repo": "dougmaitelli/dockdash"
+      "repo": "dougmaitelli/dockdash",
+      "topic_id": 13774
     },
     {
+      "activated_at": "2026-12-12T03:01:10.448872+00:00",
       "app_reference": "doupro",
+      "category_id": 2366,
+      "discussion_topic_id": 13778,
       "groups": [
         "releases-doupro"
       ],
       "include_prereleases": false,
       "name": "DoUpRo",
-      "repo": "arnaudcharles/doupro"
+      "repo": "arnaudcharles/doupro",
+      "topic_id": 13777
     },
     {
+      "activated_at": "2026-12-12T03:01:19.410672+00:00",
       "app_reference": "onerep",
+      "category_id": 2367,
+      "discussion_topic_id": 13781,
       "groups": [
         "releases-onerep"
       ],
       "include_prereleases": false,
       "name": "OneRep",
-      "repo": "an2tha/onerep"
+      "repo": "an2tha/onerep",
+      "topic_id": 13780
     },
     {
+      "activated_at": "2026-12-12T03:01:33.604814+00:00",
       "app_reference": "openanalytics",
+      "category_id": 2368,
+      "discussion_topic_id": 13784,
       "groups": [
         "releases-openanalytics"
       ],
       "include_prereleases": false,
       "name": "OpenAnalytics",
-      "repo": "openlabs-so/openanalytics"
+      "repo": "openlabs-so/openanalytics",
+      "topic_id": 13783
     },
     {
+      "activated_at": "2026-12-12T03:01:50.654954+00:00",
       "app_reference": "popcorn-vote",
+      "category_id": 2369,
+      "discussion_topic_id": 13787,
       "groups": [
         "releases-popcorn-vote"
       ],
       "include_prereleases": false,
       "name": "Popcorn Vote",
-      "repo": "stadicus/popcorn-vote"
+      "repo": "stadicus/popcorn-vote",
+      "topic_id": 13786
     },
     {
       "app_reference": "port-light",
@@ -29148,6 +29241,7 @@
       ],
       "include_prereleases": false,
       "name": "Port-Light",
+      "provisioning": true,
       "repo": "stepaniah/port-light"
     },
     {
