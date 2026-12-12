@@ -1,0 +1,336 @@
+{
+  "archived": [],
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12T17:06:55Z",
+  "inventory": {
+    "apps": 2713,
+    "source": "config/releases.yml"
+  },
+  "inventory_delta": {
+    "added": [
+      "aapanel",
+      "apache-airflow",
+      "attendee",
+      "bagisto",
+      "beatsync",
+      "campfire",
+      "cap-screen-recorder",
+      "chroma",
+      "devdocs",
+      "dragonfly",
+      "ever-gauzy",
+      "faraday",
+      "feeddeck",
+      "file-transfer-go",
+      "firezone",
+      "fleetbase",
+      "fluentd",
+      "foxel",
+      "frappe-helpdesk",
+      "frappe-hr",
+      "gowa",
+      "halo",
+      "hashicorp-consul",
+      "hashicorp-vault",
+      "hatchet",
+      "hauk",
+      "hcb",
+      "helm-dashboard",
+      "hiddify-manager",
+      "hyperion-ng",
+      "insforge",
+      "instantdb",
+      "invoify",
+      "jina-reader",
+      "json-crack",
+      "kvideo",
+      "label-studio",
+      "latitude",
+      "letterdrop",
+      "loopforge",
+      "magicmirror",
+      "mailflare",
+      "manticore-search",
+      "midday",
+      "milvus",
+      "no-as-a-service",
+      "openrag",
+      "ragflow",
+      "red-discordbot",
+      "rqbit",
+      "subarr",
+      "telegraf",
+      "telegraph-image",
+      "titiler",
+      "vane",
+      "wttr-in",
+      "xboard",
+      "yao",
+      "zadig",
+      "zero-mail"
+    ],
+    "removed": []
+  },
+  "new": [],
+  "parts": [
+    "runs/2026-12-11-part-001.json",
+    "runs/2026-12-11-part-002.json",
+    "runs/2026-12-11-part-003.json",
+    "runs/2026-12-11-part-004.json",
+    "runs/2026-12-11-part-005.json"
+  ],
+  "schema_version": 1,
+  "source_coverage": {
+    "ecosystems": {
+      "added": 3438,
+      "answered": 2711,
+      "last_successful_window": {
+        "end": "2026-12-12T00:00:00Z",
+        "start": "2026-12-11T00:00:00Z"
+      },
+      "reason": null,
+      "repos": 2711,
+      "status": "ok"
+    },
+    "ghsa": {
+      "completed": 237,
+      "cursor_age_days": 0,
+      "eligible": 2711,
+      "last_completed_sweep_at": null,
+      "last_progress_at": "2026-12-11T00:00:00Z",
+      "last_successful_window": null,
+      "next_index": 237,
+      "private_advisories_skipped": 0,
+      "reason": "request_budget",
+      "scanned": 237,
+      "stalled_runs": 0,
+      "stalled_since": null,
+      "status": "partial",
+      "sweep_id": "3c84c61eda69fc49:2026-12-11",
+      "sweep_started_on": "2026-12-11"
+    },
+    "kev": {
+      "entries": 1826,
+      "last_successful_window": {
+        "end": "2026-12-12T00:00:00Z",
+        "start": "2026-12-11T00:00:00Z"
+      },
+      "status": "ok"
+    },
+    "nvd": {
+      "last_successful_window": {
+        "end": "2026-12-12T00:00:00Z",
+        "start": "2026-12-11T00:00:00Z"
+      },
+      "modified_records": 1387,
+      "published_records": 447,
+      "reason": null,
+      "status": "ok"
+    },
+    "osv": {
+      "attempted_packages": 2711,
+      "batches": 3,
+      "detail_attempted": 0,
+      "detail_failed": 0,
+      "failed_batches": 0,
+      "failed_packages": 0,
+      "last_successful_window": {
+        "end": "2026-12-12T00:00:00Z",
+        "start": "2026-12-11T00:00:00Z"
+      },
+      "status": "ok",
+      "successful_packages": 2711
+    }
+  },
+  "source_coverage_warnings": [],
+  "sources": {
+    "ecosystems_added": 3438,
+    "ecosystems_confirmed": 347,
+    "ecosystems_errors": 0,
+    "ecosystems_repos": 2711,
+    "ecosystems_version_errors": 39,
+    "ecosystems_versions": 265,
+    "ghsa_advisories": 519,
+    "ghsa_budget_hit": true,
+    "ghsa_checked": true,
+    "ghsa_error": null,
+    "ghsa_next_index": 237,
+    "ghsa_private_skipped": 0,
+    "ghsa_repos_scanned": 237,
+    "kev_entries": 1826,
+    "latest_release_checked": 326,
+    "latest_release_failed": [
+      {
+        "app_reference": "authentik",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "bifrost",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "chitchatter",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "cobalt",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "convert-to-it",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "dokuwiki",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "dub",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "dumbdrop",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "duplicati",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "fizzy",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "fosrl/helm-charts",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "frames",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "gitlab",
+        "error": "not_github"
+      },
+      {
+        "app_reference": "kubetail",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "meeplestats",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "notesnook",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "openemr",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "pgadmin",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "phpmyadmin",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "postmarks",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "renamed",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "sanity",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "searxng",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "serect",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "sherlog-canvas",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "spreadsheet",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "tiny-tiny-rss",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "transactions",
+        "error": "no_version_tag"
+      },
+      {
+        "app_reference": "weblate",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "xen-orchestra",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "xwiki",
+        "error": "unparseable_tag"
+      },
+      {
+        "app_reference": "crafty-controller",
+        "error": "not_github"
+      },
+      {
+        "app_reference": "shinobi",
+        "error": "not_github"
+      }
+    ],
+    "nvd_file": null,
+    "nvd_modified_checked": 1387,
+    "nvd_modified_reconciled": 281,
+    "nvd_pulled": 447,
+    "osv_queried": 2711,
+    "osv_records_in_window": 0
+  },
+  "state_after": {
+    "archived": 10784,
+    "critical_open": 311,
+    "kev_open": 58,
+    "open": 3682
+  },
+  "summary": {
+    "archived": 1854,
+    "by_confidence": {
+      "cpe": 37,
+      "ghsa": 22,
+      "repo": 1,
+      "text": 3736
+    },
+    "kev_new": 4,
+    "name_matches_by_reason": {
+      "blocklist": 3154,
+      "dotted_name": 5,
+      "hyphen_compound": 34,
+      "passing_mention": 100,
+      "qualified_name": 37,
+      "subject_guard": 65,
+      "term_exclude": 1
+    },
+    "name_matches_set_aside": 3396,
+    "new": 3796,
+    "updated": 348
+  },
+  "updated": [],
+  "window": {
+    "end": "2026-12-12T00:00:00Z",
+    "start": "2026-12-11T00:00:00Z"
+  }
+}
