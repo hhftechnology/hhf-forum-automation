@@ -29534,222 +29534,316 @@
       "topic_id": 13896
     },
     {
+      "activated_at": "2026-12-12T11:05:09.072494+00:00",
       "app_reference": "uptime-kotlin",
       "category_id": 2393,
+      "discussion_topic_id": 13936,
       "groups": [
         "releases-uptime-kotlin"
       ],
       "include_prereleases": false,
       "name": "Uptime Kotlin",
-      "provisioning": true,
-      "repo": "theomeunier/uptime-kotlin"
+      "repo": "theomeunier/uptime-kotlin",
+      "topic_id": 13899
     },
     {
+      "activated_at": "2026-12-12T11:05:15.461102+00:00",
       "app_reference": "arcadeia",
+      "category_id": 2394,
+      "discussion_topic_id": 13939,
       "groups": [
         "releases-arcadeia"
       ],
       "include_prereleases": false,
       "name": "Arcadeia",
-      "repo": "travelonium/arcadeia"
+      "repo": "travelonium/arcadeia",
+      "topic_id": 13938
     },
     {
+      "activated_at": "2026-12-12T11:05:21.764991+00:00",
       "app_reference": "artbucket",
+      "category_id": 2395,
+      "discussion_topic_id": 13942,
       "groups": [
         "releases-artbucket"
       ],
       "include_prereleases": false,
       "name": "Artbucket",
-      "repo": "pwnera/artbucket"
+      "repo": "pwnera/artbucket",
+      "topic_id": 13941
     },
     {
+      "activated_at": "2026-12-12T11:05:28.090939+00:00",
       "app_reference": "folio",
+      "category_id": 2396,
+      "discussion_topic_id": 13945,
       "groups": [
         "releases-folio"
       ],
       "include_prereleases": false,
       "name": "Folio",
-      "repo": "evergreen-it-dev/folio"
+      "repo": "evergreen-it-dev/folio",
+      "topic_id": 13944
     },
     {
+      "activated_at": "2026-12-12T11:06:08.939248+00:00",
       "app_reference": "homecenter",
+      "category_id": 2397,
+      "discussion_topic_id": 13948,
       "groups": [
         "releases-homecenter"
       ],
       "include_prereleases": false,
       "name": "HomeCenter",
-      "repo": "yatzin/home-center"
+      "repo": "yatzin/home-center",
+      "topic_id": 13947
     },
     {
+      "activated_at": "2026-12-12T11:06:16.472660+00:00",
       "app_reference": "imago",
+      "category_id": 2398,
+      "discussion_topic_id": 13951,
       "groups": [
         "releases-imago"
       ],
       "include_prereleases": false,
       "name": "IMAGO",
-      "repo": "paulomarques742/imago"
+      "repo": "paulomarques742/imago",
+      "topic_id": 13950
     },
     {
+      "activated_at": "2026-12-12T11:06:26.716165+00:00",
       "app_reference": "immerle",
+      "category_id": 2399,
+      "discussion_topic_id": 13954,
       "groups": [
         "releases-immerle"
       ],
       "include_prereleases": false,
       "name": "Immerle",
-      "repo": "immerle/immerle"
+      "repo": "immerle/immerle",
+      "topic_id": 13953
     },
     {
+      "activated_at": "2026-12-12T11:06:32.961550+00:00",
       "app_reference": "aldine",
+      "category_id": 2400,
+      "discussion_topic_id": 13957,
       "groups": [
         "releases-aldine"
       ],
       "include_prereleases": false,
       "name": "Aldine",
-      "repo": "trahloff/aldine"
+      "repo": "trahloff/aldine",
+      "topic_id": 13956
     },
     {
+      "activated_at": "2026-12-12T11:07:09.804214+00:00",
       "app_reference": "yarrtube",
+      "category_id": 2401,
+      "discussion_topic_id": 13960,
       "groups": [
         "releases-yarrtube"
       ],
       "include_prereleases": false,
       "name": "Yarrtube",
-      "repo": "sergigp/yarrtube"
+      "repo": "sergigp/yarrtube",
+      "topic_id": 13959
     },
     {
+      "activated_at": "2026-12-12T11:07:17.324640+00:00",
       "app_reference": "ballast",
+      "category_id": 2402,
+      "discussion_topic_id": 13963,
       "groups": [
         "releases-ballast"
       ],
       "include_prereleases": false,
       "name": "Ballast",
-      "repo": "bryanmanio/ballast"
+      "repo": "bryanmanio/ballast",
+      "topic_id": 13962
     },
     {
+      "activated_at": "2026-12-12T11:07:26.884776+00:00",
       "app_reference": "guardou",
+      "category_id": 2403,
+      "discussion_topic_id": 13966,
       "groups": [
         "releases-guardou"
       ],
       "include_prereleases": false,
       "name": "Guardou",
-      "repo": "guardouapp/guardou"
+      "repo": "guardouapp/guardou",
+      "topic_id": 13965
     },
     {
+      "activated_at": "2026-12-12T11:07:33.122725+00:00",
       "app_reference": "listick",
+      "category_id": 2404,
+      "discussion_topic_id": 13969,
       "groups": [
         "releases-listick"
       ],
       "include_prereleases": false,
       "name": "Listick",
-      "repo": "listicktv/listick"
+      "repo": "listicktv/listick",
+      "topic_id": 13968
     },
     {
+      "activated_at": "2026-12-12T11:08:10.948797+00:00",
       "app_reference": "inkvoice",
+      "category_id": 2405,
+      "discussion_topic_id": 13972,
       "groups": [
         "releases-inkvoice"
       ],
       "include_prereleases": false,
       "name": "Inkvoice",
-      "repo": "pigontech/inkvoice"
+      "repo": "pigontech/inkvoice",
+      "topic_id": 13971
     },
     {
+      "activated_at": "2026-12-12T11:08:18.632748+00:00",
       "app_reference": "odograph",
+      "category_id": 2406,
+      "discussion_topic_id": 13975,
       "groups": [
         "releases-odograph"
       ],
       "include_prereleases": false,
       "name": "Odograph",
-      "repo": "meandrousshark/odograph"
+      "repo": "meandrousshark/odograph",
+      "topic_id": 13974
     },
     {
+      "activated_at": "2026-12-12T11:08:27.241095+00:00",
       "app_reference": "only-tdy",
+      "category_id": 2407,
+      "discussion_topic_id": 13978,
       "groups": [
         "releases-only-tdy"
       ],
       "include_prereleases": false,
       "name": "only-tdy",
-      "repo": "muatasim-aswad/only-tdy"
+      "repo": "muatasim-aswad/only-tdy",
+      "topic_id": 13977
     },
     {
+      "activated_at": "2026-12-12T11:08:33.514698+00:00",
       "app_reference": "paper",
+      "category_id": 2408,
+      "discussion_topic_id": 13981,
       "groups": [
         "releases-paper"
       ],
       "include_prereleases": false,
       "name": "Paper",
-      "repo": "cliophate/paper-reader"
+      "repo": "cliophate/paper-reader",
+      "topic_id": 13980
     },
     {
+      "activated_at": "2026-12-12T11:09:12.074579+00:00",
       "app_reference": "stride",
+      "category_id": 2409,
+      "discussion_topic_id": 13984,
       "groups": [
         "releases-stride"
       ],
       "include_prereleases": false,
       "name": "Stride",
-      "repo": "advxolltm/stride"
+      "repo": "advxolltm/stride",
+      "topic_id": 13983
     },
     {
+      "activated_at": "2026-12-12T11:09:19.640284+00:00",
       "app_reference": "synology-calendar-sync",
+      "category_id": 2410,
+      "discussion_topic_id": 13987,
       "groups": [
         "releases-synology-calendar-sync"
       ],
       "include_prereleases": false,
       "name": "synology-calendar-sync",
-      "repo": "palocay/synology-calendar-sync"
+      "repo": "palocay/synology-calendar-sync",
+      "topic_id": 13986
     },
     {
+      "activated_at": "2026-12-12T11:09:28.271968+00:00",
       "app_reference": "dockprobe",
+      "category_id": 2411,
+      "discussion_topic_id": 13990,
       "groups": [
         "releases-dockprobe"
       ],
       "include_prereleases": false,
       "name": "DockProbe",
-      "repo": "deep-on/dockprobe"
+      "repo": "deep-on/dockprobe",
+      "topic_id": 13989
     },
     {
+      "activated_at": "2026-12-12T11:09:34.416470+00:00",
       "app_reference": "easytranscriber",
+      "category_id": 2412,
+      "discussion_topic_id": 13993,
       "groups": [
         "releases-easytranscriber"
       ],
       "include_prereleases": false,
       "name": "EasyTranscriber",
-      "repo": "readtedium/easy-transcriber"
+      "repo": "readtedium/easy-transcriber",
+      "topic_id": 13992
     },
     {
+      "activated_at": "2026-12-12T11:10:13.157849+00:00",
       "app_reference": "headendarr",
+      "category_id": 2413,
+      "discussion_topic_id": 13996,
       "groups": [
         "releases-headendarr"
       ],
       "include_prereleases": false,
       "name": "Headendarr",
-      "repo": "headendarr/headendarr"
+      "repo": "headendarr/headendarr",
+      "topic_id": 13995
     },
     {
+      "activated_at": "2026-12-12T11:10:21.478915+00:00",
       "app_reference": "heddle",
+      "category_id": 2414,
+      "discussion_topic_id": 13999,
       "groups": [
         "releases-heddle"
       ],
       "include_prereleases": false,
       "name": "Heddle",
-      "repo": "goweft/heddle"
+      "repo": "goweft/heddle",
+      "topic_id": 13998
     },
     {
+      "activated_at": "2026-12-12T11:10:29.362289+00:00",
       "app_reference": "holyclaude",
+      "category_id": 2415,
+      "discussion_topic_id": 14002,
       "groups": [
         "releases-holyclaude"
       ],
       "include_prereleases": false,
       "name": "HolyClaude",
-      "repo": "coderluii/holyclaude"
+      "repo": "coderluii/holyclaude",
+      "topic_id": 14001
     },
     {
+      "activated_at": "2026-12-12T11:10:37.206531+00:00",
       "app_reference": "houndarr",
+      "category_id": 2416,
+      "discussion_topic_id": 14005,
       "groups": [
         "releases-houndarr"
       ],
       "include_prereleases": false,
       "name": "Houndarr",
-      "repo": "av1155/houndarr"
+      "repo": "av1155/houndarr",
+      "topic_id": 14004
     },
     {
       "app_reference": "jarvis-dashboard",
@@ -29758,6 +29852,7 @@
       ],
       "include_prereleases": false,
       "name": "Jarvis Dashboard",
+      "provisioning": true,
       "repo": "animesh98/jarvis-dashboard"
     },
     {
