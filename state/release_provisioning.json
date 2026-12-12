@@ -29235,220 +29235,313 @@
       "topic_id": 13786
     },
     {
+      "activated_at": "2026-12-12T09:02:34.034021+00:00",
       "app_reference": "port-light",
+      "category_id": 2370,
+      "discussion_topic_id": 13831,
       "groups": [
         "releases-port-light"
       ],
       "include_prereleases": false,
       "name": "Port-Light",
-      "provisioning": true,
-      "repo": "stepaniah/port-light"
+      "repo": "stepaniah/port-light",
+      "topic_id": 13830
     },
     {
+      "activated_at": "2026-12-12T09:02:40.829036+00:00",
       "app_reference": "quicklogger",
+      "category_id": 2371,
+      "discussion_topic_id": 13834,
       "groups": [
         "releases-quicklogger"
       ],
       "include_prereleases": false,
       "name": "quicklogger",
-      "repo": "varunpan/quicklogger"
+      "repo": "varunpan/quicklogger",
+      "topic_id": 13833
     },
     {
+      "activated_at": "2026-12-12T09:02:47.729566+00:00",
       "app_reference": "sunred",
+      "category_id": 2372,
+      "discussion_topic_id": 13837,
       "groups": [
         "releases-sunred"
       ],
       "include_prereleases": false,
       "name": "Sunred",
-      "repo": "fuegoio/sunred"
+      "repo": "fuegoio/sunred",
+      "topic_id": 13836
     },
     {
+      "activated_at": "2026-12-12T09:03:27.413232+00:00",
       "app_reference": "svrx-pinry",
+      "category_id": 2373,
+      "discussion_topic_id": 13840,
       "groups": [
         "releases-svrx-pinry"
       ],
       "include_prereleases": false,
       "name": "SVRx Pinry",
-      "repo": "sruinz/svrx-pinry"
+      "repo": "sruinz/svrx-pinry",
+      "topic_id": 13839
     },
     {
+      "activated_at": "2026-12-12T09:03:34.568695+00:00",
       "app_reference": "candlr",
+      "category_id": 2374,
+      "discussion_topic_id": 13843,
       "groups": [
         "releases-candlr"
       ],
       "include_prereleases": false,
       "name": "Candlr",
-      "repo": "ellite/candlr"
+      "repo": "ellite/candlr",
+      "topic_id": 13842
     },
     {
+      "activated_at": "2026-12-12T09:03:41.515254+00:00",
       "app_reference": "compdesk",
+      "category_id": 2375,
+      "discussion_topic_id": 13846,
       "groups": [
         "releases-compdesk"
       ],
       "include_prereleases": false,
       "name": "CompDesk",
-      "repo": "tahahydra/compdesk"
+      "repo": "tahahydra/compdesk",
+      "topic_id": 13845
     },
     {
+      "activated_at": "2026-12-12T09:03:49.590995+00:00",
       "app_reference": "dewarr",
+      "category_id": 2376,
+      "discussion_topic_id": 13849,
       "groups": [
         "releases-dewarr"
       ],
       "include_prereleases": false,
       "name": "Dewarr",
-      "repo": "logabell/dewarr"
+      "repo": "logabell/dewarr",
+      "topic_id": 13848
     },
     {
+      "activated_at": "2026-12-12T09:04:29.592932+00:00",
       "app_reference": "hakopod",
+      "category_id": 2377,
+      "discussion_topic_id": 13852,
       "groups": [
         "releases-hakopod"
       ],
       "include_prereleases": false,
       "name": "Hakopod",
-      "repo": "hakopod/hakopod"
+      "repo": "hakopod/hakopod",
+      "topic_id": 13851
     },
     {
+      "activated_at": "2026-12-12T09:04:37.304571+00:00",
       "app_reference": "jelly-crowd",
+      "category_id": 2378,
+      "discussion_topic_id": 13855,
       "groups": [
         "releases-jelly-crowd"
       ],
       "include_prereleases": false,
       "name": "Jelly Crowd",
-      "repo": "loklakh-s/jellycrowd"
+      "repo": "loklakh-s/jellycrowd",
+      "topic_id": 13854
     },
     {
+      "activated_at": "2026-12-12T09:04:48.427002+00:00",
       "app_reference": "kitab-link",
+      "category_id": 2379,
+      "discussion_topic_id": 13858,
       "groups": [
         "releases-kitab-link"
       ],
       "include_prereleases": false,
       "name": "Kitab Link",
-      "repo": "kurohiko-id/kitab-link-self-hosted"
+      "repo": "kurohiko-id/kitab-link-self-hosted",
+      "topic_id": 13857
     },
     {
+      "activated_at": "2026-12-12T09:04:55.586654+00:00",
       "app_reference": "mc-gamertime",
+      "category_id": 2380,
+      "discussion_topic_id": 13861,
       "groups": [
         "releases-mc-gamertime"
       ],
       "include_prereleases": false,
       "name": "MC GamerTime",
-      "repo": "strandgaard96/mc-gamertime"
+      "repo": "strandgaard96/mc-gamertime",
+      "topic_id": 13860
     },
     {
+      "activated_at": "2026-12-12T09:05:29.658657+00:00",
       "app_reference": "metamagic",
+      "category_id": 2381,
+      "discussion_topic_id": 13864,
       "groups": [
         "releases-metamagic"
       ],
       "include_prereleases": false,
       "name": "MetaMagic",
-      "repo": "drxen00/metamagic"
+      "repo": "drxen00/metamagic",
+      "topic_id": 13863
     },
     {
+      "activated_at": "2026-12-12T09:05:38.036476+00:00",
       "app_reference": "patzer",
+      "category_id": 2382,
+      "discussion_topic_id": 13867,
       "groups": [
         "releases-patzer"
       ],
       "include_prereleases": false,
       "name": "Patzer",
-      "repo": "sikamikanikobg/patzer"
+      "repo": "sikamikanikobg/patzer",
+      "topic_id": 13866
     },
     {
+      "activated_at": "2026-12-12T09:05:49.472036+00:00",
       "app_reference": "rackdaddy",
+      "category_id": 2383,
+      "discussion_topic_id": 13870,
       "groups": [
         "releases-rackdaddy"
       ],
       "include_prereleases": false,
       "name": "RackDaddy",
-      "repo": "rackdaddydcim/rackdaddy-lab"
+      "repo": "rackdaddydcim/rackdaddy-lab",
+      "topic_id": 13869
     },
     {
+      "activated_at": "2026-12-12T09:05:56.212512+00:00",
       "app_reference": "wamf",
+      "category_id": 2384,
+      "discussion_topic_id": 13873,
       "groups": [
         "releases-wamf"
       ],
       "include_prereleases": false,
       "name": "WAMF",
-      "repo": "wamf-project/wamf"
+      "repo": "wamf-project/wamf",
+      "topic_id": 13872
     },
     {
+      "activated_at": "2026-12-12T09:06:31.299425+00:00",
       "app_reference": "blank-box",
+      "category_id": 2385,
+      "discussion_topic_id": 13876,
       "groups": [
         "releases-blank-box"
       ],
       "include_prereleases": false,
       "name": "Blank Box",
-      "repo": "blankboxcode/blankbox-community"
+      "repo": "blankboxcode/blankbox-community",
+      "topic_id": 13875
     },
     {
+      "activated_at": "2026-12-12T09:06:38.561884+00:00",
       "app_reference": "bookplate",
+      "category_id": 2386,
+      "discussion_topic_id": 13879,
       "groups": [
         "releases-bookplate"
       ],
       "include_prereleases": false,
       "name": "Bookplate",
-      "repo": "leophh/bookplate"
+      "repo": "leophh/bookplate",
+      "topic_id": 13878
     },
     {
+      "activated_at": "2026-12-12T09:06:50.618863+00:00",
       "app_reference": "feedme",
+      "category_id": 2387,
+      "discussion_topic_id": 13882,
       "groups": [
         "releases-feedme"
       ],
       "include_prereleases": false,
       "name": "feedme",
-      "repo": "ardi4s/feedme"
+      "repo": "ardi4s/feedme",
+      "topic_id": 13881
     },
     {
+      "activated_at": "2026-12-12T09:06:57.476220+00:00",
       "app_reference": "house-planner",
+      "category_id": 2388,
+      "discussion_topic_id": 13885,
       "groups": [
         "releases-house-planner"
       ],
       "include_prereleases": false,
       "name": "House Planner",
-      "repo": "egmalt/house-planner"
+      "repo": "egmalt/house-planner",
+      "topic_id": 13884
     },
     {
+      "activated_at": "2026-12-12T09:07:32.155608+00:00",
       "app_reference": "markdown-preview-editor",
+      "category_id": 2389,
+      "discussion_topic_id": 13888,
       "groups": [
         "releases-markdown-preview-editor"
       ],
       "include_prereleases": false,
       "name": "Markdown Preview Editor",
-      "repo": "ovasendin/markdown_preview_editor"
+      "repo": "ovasendin/markdown_preview_editor",
+      "topic_id": 13887
     },
     {
+      "activated_at": "2026-12-12T09:07:38.954648+00:00",
       "app_reference": "resonand",
+      "category_id": 2390,
+      "discussion_topic_id": 13891,
       "groups": [
         "releases-resonand"
       ],
       "include_prereleases": false,
       "name": "Resonand",
-      "repo": "resonand-app/resonand"
+      "repo": "resonand-app/resonand",
+      "topic_id": 13890
     },
     {
+      "activated_at": "2026-12-12T09:07:51.437002+00:00",
       "app_reference": "songhive",
+      "category_id": 2391,
+      "discussion_topic_id": 13894,
       "groups": [
         "releases-songhive"
       ],
       "include_prereleases": false,
       "name": "Songhive",
-      "repo": "blacklight/songhive"
+      "repo": "blacklight/songhive",
+      "topic_id": 13893
     },
     {
+      "activated_at": "2026-12-12T09:07:57.995198+00:00",
       "app_reference": "statup",
+      "category_id": 2392,
+      "discussion_topic_id": 13897,
       "groups": [
         "releases-statup"
       ],
       "include_prereleases": false,
       "name": "Statup",
-      "repo": "karl-cta/statup"
+      "repo": "karl-cta/statup",
+      "topic_id": 13896
     },
     {
       "app_reference": "uptime-kotlin",
+      "category_id": 2393,
       "groups": [
         "releases-uptime-kotlin"
       ],
       "include_prereleases": false,
       "name": "Uptime Kotlin",
+      "provisioning": true,
       "repo": "theomeunier/uptime-kotlin"
     },
     {
