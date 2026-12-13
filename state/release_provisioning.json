@@ -30366,184 +30366,264 @@
       "topic_id": 14145
     },
     {
+      "activated_at": "2026-12-13T02:53:59.155261+00:00",
       "app_reference": "harmonist",
+      "category_id": 2457,
+      "discussion_topic_id": 14155,
       "groups": [
         "releases-harmonist"
       ],
       "include_prereleases": false,
       "name": "Harmonist",
-      "repo": "randomphrase/harmonist"
+      "repo": "randomphrase/harmonist",
+      "topic_id": 14154
     },
     {
+      "activated_at": "2026-12-13T02:54:05.769098+00:00",
       "app_reference": "intro-quiz",
+      "category_id": 2458,
+      "discussion_topic_id": 14158,
       "groups": [
         "releases-intro-quiz"
       ],
       "include_prereleases": false,
       "name": "Intro Quiz",
-      "repo": "colfin22/intro-quiz"
+      "repo": "colfin22/intro-quiz",
+      "topic_id": 14157
     },
     {
+      "activated_at": "2026-12-13T02:54:12.266787+00:00",
       "app_reference": "kasa-studio",
+      "category_id": 2459,
+      "discussion_topic_id": 14161,
       "groups": [
         "releases-kasa-studio"
       ],
       "include_prereleases": false,
       "name": "Kasa Studio",
-      "repo": "menahishayan/kasa-studio"
+      "repo": "menahishayan/kasa-studio",
+      "topic_id": 14160
     },
     {
+      "activated_at": "2026-12-13T02:54:53.845851+00:00",
       "app_reference": "mediashelf",
+      "category_id": 2460,
+      "discussion_topic_id": 14164,
       "groups": [
         "releases-mediashelf"
       ],
       "include_prereleases": false,
       "name": "MediaShelf",
-      "repo": "ghltshubh/mediashelf"
+      "repo": "ghltshubh/mediashelf",
+      "topic_id": 14163
     },
     {
+      "activated_at": "2026-12-13T02:55:02.793812+00:00",
       "app_reference": "opengym",
+      "category_id": 2461,
+      "discussion_topic_id": 14167,
       "groups": [
         "releases-opengym"
       ],
       "include_prereleases": false,
       "name": "openGym",
-      "repo": "duartesantos8/opengym"
+      "repo": "duartesantos8/opengym",
+      "topic_id": 14166
     },
     {
+      "activated_at": "2026-12-13T02:55:09.994342+00:00",
       "app_reference": "orcacd",
+      "category_id": 2462,
+      "discussion_topic_id": 14170,
       "groups": [
         "releases-orcacd"
       ],
       "include_prereleases": false,
       "name": "OrcaCD",
-      "repo": "orcacd/orca-cd"
+      "repo": "orcacd/orca-cd",
+      "topic_id": 14169
     },
     {
+      "activated_at": "2026-12-13T02:55:17.080832+00:00",
       "app_reference": "rasputin",
+      "category_id": 2463,
+      "discussion_topic_id": 14173,
       "groups": [
         "releases-rasputin"
       ],
       "include_prereleases": false,
       "name": "Rasputin",
-      "repo": "geekdojo/rasputin-control-plane"
+      "repo": "geekdojo/rasputin-control-plane",
+      "topic_id": 14172
     },
     {
+      "activated_at": "2026-12-13T02:55:54.898427+00:00",
       "app_reference": "shortlist",
+      "category_id": 2464,
+      "discussion_topic_id": 14176,
       "groups": [
         "releases-shortlist"
       ],
       "include_prereleases": false,
       "name": "Shortlist",
-      "repo": "stevezau/shortlist"
+      "repo": "stevezau/shortlist",
+      "topic_id": 14175
     },
     {
+      "activated_at": "2026-12-13T02:56:04.242716+00:00",
       "app_reference": "coneshare",
+      "category_id": 2465,
+      "discussion_topic_id": 14179,
       "groups": [
         "releases-coneshare"
       ],
       "include_prereleases": false,
       "name": "Coneshare",
-      "repo": "coneshare/coneshare"
+      "repo": "coneshare/coneshare",
+      "topic_id": 14178
     },
     {
+      "activated_at": "2026-12-13T02:56:10.843215+00:00",
       "app_reference": "dumpsterr",
+      "category_id": 2466,
+      "discussion_topic_id": 14182,
       "groups": [
         "releases-dumpsterr"
       ],
       "include_prereleases": false,
       "name": "dumpsterr",
-      "repo": "chase-roohms/dumpsterr"
+      "repo": "chase-roohms/dumpsterr",
+      "topic_id": 14181
     },
     {
+      "activated_at": "2026-12-13T02:56:17.482674+00:00",
       "app_reference": "back-me-up-scotty",
+      "category_id": 2467,
+      "discussion_topic_id": 14185,
       "groups": [
         "releases-back-me-up-scotty"
       ],
       "include_prereleases": false,
       "name": "Back Me Up Scotty",
-      "repo": "back-me-up-scotty/bmus"
+      "repo": "back-me-up-scotty/bmus",
+      "topic_id": 14184
     },
     {
+      "activated_at": "2026-12-13T02:56:56.559923+00:00",
       "app_reference": "backlogia",
+      "category_id": 2468,
+      "discussion_topic_id": 14188,
       "groups": [
         "releases-backlogia"
       ],
       "include_prereleases": false,
       "name": "Backlogia",
-      "repo": "sam1am/backlogia"
+      "repo": "sam1am/backlogia",
+      "topic_id": 14187
     },
     {
+      "activated_at": "2026-12-13T02:57:05.316132+00:00",
       "app_reference": "crooner",
+      "category_id": 2469,
+      "discussion_topic_id": 14191,
       "groups": [
         "releases-crooner"
       ],
       "include_prereleases": false,
       "name": "Crooner",
-      "repo": "agjini/crooner"
+      "repo": "agjini/crooner",
+      "topic_id": 14190
     },
     {
+      "activated_at": "2026-12-13T02:57:12.405362+00:00",
       "app_reference": "deckarr",
+      "category_id": 2470,
+      "discussion_topic_id": 14194,
       "groups": [
         "releases-deckarr"
       ],
       "include_prereleases": false,
       "name": "Deckarr",
-      "repo": "iregados/deckarr"
+      "repo": "iregados/deckarr",
+      "topic_id": 14193
     },
     {
+      "activated_at": "2026-12-13T02:57:19.589176+00:00",
       "app_reference": "docker-cloudflare-tunnel-sync",
+      "category_id": 2471,
+      "discussion_topic_id": 14197,
       "groups": [
         "releases-docker-cloudflare-tunn-ca0b"
       ],
       "include_prereleases": false,
       "name": "docker-cloudflare-tunnel-sync",
-      "repo": "darkdragon14/docker-cloudflare-tunnel-sync"
+      "repo": "darkdragon14/docker-cloudflare-tunnel-sync",
+      "topic_id": 14196
     },
     {
+      "activated_at": "2026-12-13T02:57:57.737383+00:00",
       "app_reference": "job-ops",
+      "category_id": 2472,
+      "discussion_topic_id": 14200,
       "groups": [
         "releases-job-ops"
       ],
       "include_prereleases": false,
       "name": "Job-Ops",
-      "repo": "dakheera47/job-ops"
+      "repo": "dakheera47/job-ops",
+      "topic_id": 14199
     },
     {
+      "activated_at": "2026-12-13T02:58:05.243167+00:00",
       "app_reference": "ko-pellet",
+      "category_id": 2473,
+      "discussion_topic_id": 14203,
       "groups": [
         "releases-ko-pellet"
       ],
       "include_prereleases": false,
       "name": "ko-pellet",
-      "repo": "tiscin/ko-pellet"
+      "repo": "tiscin/ko-pellet",
+      "topic_id": 14202
     },
     {
+      "activated_at": "2026-12-13T02:58:14.327292+00:00",
       "app_reference": "lidbrainz",
+      "category_id": 2474,
+      "discussion_topic_id": 14206,
       "groups": [
         "releases-lidbrainz"
       ],
       "include_prereleases": false,
       "name": "LidBrainz",
-      "repo": "dual-shock/lidbrainz"
+      "repo": "dual-shock/lidbrainz",
+      "topic_id": 14205
     },
     {
+      "activated_at": "2026-12-13T02:58:22.747316+00:00",
       "app_reference": "markstack",
+      "category_id": 2475,
+      "discussion_topic_id": 14209,
       "groups": [
         "releases-markstack"
       ],
       "include_prereleases": false,
       "name": "MarkStack",
-      "repo": "kineticenforcer/markstack"
+      "repo": "kineticenforcer/markstack",
+      "topic_id": 14208
     },
     {
+      "activated_at": "2026-12-13T02:58:59.419012+00:00",
       "app_reference": "podcastdn",
+      "category_id": 2476,
+      "discussion_topic_id": 14212,
       "groups": [
         "releases-podcastdn"
       ],
       "include_prereleases": false,
       "name": "PodCastDN",
-      "repo": "notclickable-jordan/podcastdn"
+      "repo": "notclickable-jordan/podcastdn",
+      "topic_id": 14211
     },
     {
       "app_reference": "rackpeek",
@@ -30552,187 +30632,274 @@
       ],
       "include_prereleases": false,
       "name": "RackPeek",
+      "provisioning": true,
+      "provisioning_error": "icon_http_403",
+      "provisioning_retry": {
+        "failures": 1,
+        "reason": "icon_http_403",
+        "retry_after": "2026-12-13T06:59:01.675928+00:00"
+      },
       "repo": "timmoth/rackpeek"
     },
     {
+      "activated_at": "2026-12-13T02:59:10.206746+00:00",
       "app_reference": "scoutarr",
+      "category_id": 2477,
+      "discussion_topic_id": 14215,
       "groups": [
         "releases-scoutarr"
       ],
       "include_prereleases": false,
       "name": "Scoutarr",
-      "repo": "sufxgit/scoutarr"
+      "repo": "sufxgit/scoutarr",
+      "topic_id": 14214
     },
     {
+      "activated_at": "2026-12-13T02:59:17.459103+00:00",
       "app_reference": "sendrec",
+      "category_id": 2478,
+      "discussion_topic_id": 14218,
       "groups": [
         "releases-sendrec"
       ],
       "include_prereleases": false,
       "name": "SendRec",
-      "repo": "sendrec/sendrec"
+      "repo": "sendrec/sendrec",
+      "topic_id": 14217
     },
     {
+      "activated_at": "2026-12-13T02:59:25.967128+00:00",
       "app_reference": "temps",
+      "category_id": 2479,
+      "discussion_topic_id": 14221,
       "groups": [
         "releases-temps"
       ],
       "include_prereleases": false,
       "name": "Temps",
-      "repo": "gotempsh/temps"
+      "repo": "gotempsh/temps",
+      "topic_id": 14220
     },
     {
+      "activated_at": "2026-12-13T03:00:03.361192+00:00",
       "app_reference": "terrain-to-stl",
+      "category_id": 2480,
+      "discussion_topic_id": 14224,
       "groups": [
         "releases-terrain-to-stl"
       ],
       "include_prereleases": false,
       "name": "Terrain to STL",
-      "repo": "modelrift/terrain-to-3d"
+      "repo": "modelrift/terrain-to-3d",
+      "topic_id": 14223
     },
     {
+      "activated_at": "2026-12-13T03:00:11.829133+00:00",
       "app_reference": "torqvoice",
+      "category_id": 2481,
+      "discussion_topic_id": 14227,
       "groups": [
         "releases-torqvoice"
       ],
       "include_prereleases": false,
       "name": "Torqvoice",
-      "repo": "torqvoice/torqvoice"
+      "repo": "torqvoice/torqvoice",
+      "topic_id": 14226
     },
     {
+      "activated_at": "2026-12-13T03:00:20.118397+00:00",
       "app_reference": "komodo-cd",
+      "category_id": 2482,
+      "discussion_topic_id": 14230,
       "groups": [
         "releases-komodo-cd"
       ],
       "include_prereleases": false,
       "name": "Komodo-CD",
-      "repo": "nonetss/komodo-cd"
+      "repo": "nonetss/komodo-cd",
+      "topic_id": 14229
     },
     {
+      "activated_at": "2026-12-13T03:00:28.468218+00:00",
       "app_reference": "lightpanda",
+      "category_id": 2483,
+      "discussion_topic_id": 14233,
       "groups": [
         "releases-lightpanda"
       ],
       "include_prereleases": false,
       "name": "Lightpanda",
-      "repo": "lightpanda-io/browser"
+      "repo": "lightpanda-io/browser",
+      "topic_id": 14232
     },
     {
+      "activated_at": "2026-12-13T03:01:05.801976+00:00",
       "app_reference": "clawtalk",
+      "category_id": 2484,
+      "discussion_topic_id": 14236,
       "groups": [
         "releases-clawtalk"
       ],
       "include_prereleases": false,
       "name": "ClawTalk",
-      "repo": "sam-david/clawtalk-ios"
+      "repo": "sam-david/clawtalk-ios",
+      "topic_id": 14235
     },
     {
+      "activated_at": "2026-12-13T03:01:12.659214+00:00",
       "app_reference": "cyberdeck",
+      "category_id": 2485,
+      "discussion_topic_id": 14239,
       "groups": [
         "releases-cyberdeck"
       ],
       "include_prereleases": false,
       "name": "CyberDeck",
-      "repo": "sarogamedev/cyberdeck"
+      "repo": "sarogamedev/cyberdeck",
+      "topic_id": 14238
     },
     {
+      "activated_at": "2026-12-13T03:01:20.818498+00:00",
       "app_reference": "digarr",
+      "category_id": 2486,
+      "discussion_topic_id": 14242,
       "groups": [
         "releases-digarr"
       ],
       "include_prereleases": false,
       "name": "Digarr",
-      "repo": "iuliandita/digarr"
+      "repo": "iuliandita/digarr",
+      "topic_id": 14241
     },
     {
+      "activated_at": "2026-12-13T03:01:30.449236+00:00",
       "app_reference": "oscarr",
+      "category_id": 2487,
+      "discussion_topic_id": 14245,
       "groups": [
         "releases-oscarr"
       ],
       "include_prereleases": false,
       "name": "Oscarr",
-      "repo": "arediss/oscarr"
+      "repo": "arediss/oscarr",
+      "topic_id": 14244
     },
     {
+      "activated_at": "2026-12-13T03:02:06.431669+00:00",
       "app_reference": "scrumboy",
+      "category_id": 2488,
+      "discussion_topic_id": 14248,
       "groups": [
         "releases-scrumboy"
       ],
       "include_prereleases": false,
       "name": "Scrumboy",
-      "repo": "markrai/scrumboy"
+      "repo": "markrai/scrumboy",
+      "topic_id": 14247
     },
     {
+      "activated_at": "2026-12-13T03:02:14.186250+00:00",
       "app_reference": "sylve",
+      "category_id": 2489,
+      "discussion_topic_id": 14251,
       "groups": [
         "releases-sylve"
       ],
       "include_prereleases": false,
       "name": "Sylve",
-      "repo": "alchemillahq/sylve"
+      "repo": "alchemillahq/sylve",
+      "topic_id": 14250
     },
     {
+      "activated_at": "2026-12-13T03:02:21.932944+00:00",
       "app_reference": "tickle",
+      "category_id": 2490,
+      "discussion_topic_id": 14254,
       "groups": [
         "releases-tickle"
       ],
       "include_prereleases": false,
       "name": "tickle",
-      "repo": "theshaneobrien/tickle"
+      "repo": "theshaneobrien/tickle",
+      "topic_id": 14253
     },
     {
+      "activated_at": "2026-12-13T03:02:30.980690+00:00",
       "app_reference": "velomate",
+      "category_id": 2491,
+      "discussion_topic_id": 14257,
       "groups": [
         "releases-velomate"
       ],
       "include_prereleases": false,
       "name": "VeloMate",
-      "repo": "elduty/velomate"
+      "repo": "elduty/velomate",
+      "topic_id": 14256
     },
     {
+      "activated_at": "2026-12-13T03:03:06.461135+00:00",
       "app_reference": "vibenetbackup",
+      "category_id": 2492,
+      "discussion_topic_id": 14260,
       "groups": [
         "releases-vibenetbackup"
       ],
       "include_prereleases": false,
       "name": "VIBENetBackup",
-      "repo": "kulunkilabs/vibenetbackup"
+      "repo": "kulunkilabs/vibenetbackup",
+      "topic_id": 14259
     },
     {
+      "activated_at": "2026-12-13T03:03:15.128961+00:00",
       "app_reference": "wiregui",
+      "category_id": 2493,
+      "discussion_topic_id": 14263,
       "groups": [
         "releases-wiregui"
       ],
       "include_prereleases": false,
       "name": "WireGUI",
-      "repo": "bartei/wiregui"
+      "repo": "bartei/wiregui",
+      "topic_id": 14262
     },
     {
+      "activated_at": "2026-12-13T03:03:22.804886+00:00",
       "app_reference": "livrarr",
+      "category_id": 2494,
+      "discussion_topic_id": 14266,
       "groups": [
         "releases-livrarr"
       ],
       "include_prereleases": false,
       "name": "Livrarr",
-      "repo": "kkodecs/livrarr"
+      "repo": "kkodecs/livrarr",
+      "topic_id": 14265
     },
     {
+      "activated_at": "2026-12-13T03:03:31.699555+00:00",
       "app_reference": "onecamp",
+      "category_id": 2495,
+      "discussion_topic_id": 14269,
       "groups": [
         "releases-onecamp"
       ],
       "include_prereleases": false,
       "name": "OneCamp",
-      "repo": "onemana-soft/onecamp-fe"
+      "repo": "onemana-soft/onecamp-fe",
+      "topic_id": 14268
     },
     {
+      "activated_at": "2026-12-13T03:04:08.554217+00:00",
       "app_reference": "qarote",
+      "category_id": 2496,
+      "discussion_topic_id": 14272,
       "groups": [
         "releases-qarote"
       ],
       "include_prereleases": false,
       "name": "Qarote",
-      "repo": "getqarote/qarote"
+      "repo": "getqarote/qarote",
+      "topic_id": 14271
     },
     {
       "app_reference": "rewind",
