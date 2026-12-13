@@ -31484,221 +31484,313 @@
       "topic_id": 14447
     },
     {
+      "activated_at": "2026-12-13T17:40:42.475930+00:00",
       "app_reference": "sando",
       "category_id": 2543,
+      "discussion_topic_id": 14487,
       "groups": [
         "releases-sando"
       ],
       "include_prereleases": false,
       "name": "Sando",
-      "provisioning": true,
-      "repo": "mayberryjp/sando"
+      "repo": "mayberryjp/sando",
+      "topic_id": 14486
     },
     {
+      "activated_at": "2026-12-13T17:40:50.267778+00:00",
       "app_reference": "senlo",
+      "category_id": 2544,
+      "discussion_topic_id": 14490,
       "groups": [
         "releases-senlo"
       ],
       "include_prereleases": false,
       "name": "Senlo",
-      "repo": "igorfilippov3/senlo"
+      "repo": "igorfilippov3/senlo",
+      "topic_id": 14489
     },
     {
+      "activated_at": "2026-12-13T17:40:57.893984+00:00",
       "app_reference": "spotify-to-plex",
+      "category_id": 2545,
+      "discussion_topic_id": 14493,
       "groups": [
         "releases-spotify-to-plex"
       ],
       "include_prereleases": false,
       "name": "Spotify to Plex",
-      "repo": "jjdenhertog/spotify-to-plex"
+      "repo": "jjdenhertog/spotify-to-plex",
+      "topic_id": 14492
     },
     {
+      "activated_at": "2026-12-13T17:41:38.355489+00:00",
       "app_reference": "thinkread",
+      "category_id": 2546,
+      "discussion_topic_id": 14496,
       "groups": [
         "releases-thinkread"
       ],
       "include_prereleases": false,
       "name": "ThinkRead",
-      "repo": "nikunjsingh93/thinkread-ebook-reader"
+      "repo": "nikunjsingh93/thinkread-ebook-reader",
+      "topic_id": 14495
     },
     {
+      "activated_at": "2026-12-13T17:41:45.022087+00:00",
       "app_reference": "your-letterboxd",
+      "category_id": 2547,
+      "discussion_topic_id": 14499,
       "groups": [
         "releases-your-letterboxd"
       ],
       "include_prereleases": false,
       "name": "Your Letterboxd",
-      "repo": "yuyangchee98/your_letterboxd"
+      "repo": "yuyangchee98/your_letterboxd",
+      "topic_id": 14498
     },
     {
+      "activated_at": "2026-12-13T17:41:51.362751+00:00",
       "app_reference": "chalkboard",
+      "category_id": 2548,
+      "discussion_topic_id": 14502,
       "groups": [
         "releases-chalkboard"
       ],
       "include_prereleases": false,
       "name": "Chalkboard",
-      "repo": "kugie-app/chalkboard.id"
+      "repo": "kugie-app/chalkboard.id",
+      "topic_id": 14501
     },
     {
+      "activated_at": "2026-12-13T17:41:59.019564+00:00",
       "app_reference": "self-hosted-search-engine",
+      "category_id": 2549,
+      "discussion_topic_id": 14505,
       "groups": [
         "releases-self-hosted-search-engine"
       ],
       "include_prereleases": false,
       "name": "Self-Hosted Search Engine",
-      "repo": "aflin/self_hosted_search_engine"
+      "repo": "aflin/self_hosted_search_engine",
+      "topic_id": 14504
     },
     {
+      "activated_at": "2026-12-13T17:42:38.754569+00:00",
       "app_reference": "snippets-library",
+      "category_id": 2550,
+      "discussion_topic_id": 14508,
       "groups": [
         "releases-snippets-library"
       ],
       "include_prereleases": false,
       "name": "Snippets Library",
-      "repo": "cojocaru-david/snippetslibrary.com"
+      "repo": "cojocaru-david/snippetslibrary.com",
+      "topic_id": 14507
     },
     {
+      "activated_at": "2026-12-13T17:42:46.668771+00:00",
       "app_reference": "subsync",
+      "category_id": 2551,
+      "discussion_topic_id": 14511,
       "groups": [
         "releases-subsync"
       ],
       "include_prereleases": false,
       "name": "SubSync",
-      "repo": "treyg/subsync"
+      "repo": "treyg/subsync",
+      "topic_id": 14510
     },
     {
+      "activated_at": "2026-12-13T17:42:52.948647+00:00",
       "app_reference": "tcg-timer",
+      "category_id": 2552,
+      "discussion_topic_id": 14514,
       "groups": [
         "releases-tcg-timer"
       ],
       "include_prereleases": false,
       "name": "TCG Timer",
-      "repo": "starg33kertcg/tcg_timer"
+      "repo": "starg33kertcg/tcg_timer",
+      "topic_id": 14513
     },
     {
+      "activated_at": "2026-12-13T17:42:59.643088+00:00",
       "app_reference": "texlyre",
+      "category_id": 2553,
+      "discussion_topic_id": 14517,
       "groups": [
         "releases-texlyre"
       ],
       "include_prereleases": false,
       "name": "TeXlyre",
-      "repo": "texlyre/texlyre"
+      "repo": "texlyre/texlyre",
+      "topic_id": 14516
     },
     {
+      "activated_at": "2026-12-13T17:43:38.801757+00:00",
       "app_reference": "vibe-kanban",
+      "category_id": 2554,
+      "discussion_topic_id": 14520,
       "groups": [
         "releases-vibe-kanban"
       ],
       "include_prereleases": false,
       "name": "Vibe-Kanban",
-      "repo": "bloopai/vibe-kanban"
+      "repo": "bloopai/vibe-kanban",
+      "topic_id": 14519
     },
     {
+      "activated_at": "2026-12-13T17:43:47.349060+00:00",
       "app_reference": "wikiloop-galaxy",
+      "category_id": 2555,
+      "discussion_topic_id": 14523,
       "groups": [
         "releases-wikiloop-galaxy"
       ],
       "include_prereleases": false,
       "name": "WikiLoop Galaxy",
-      "repo": "wikiloop/galaxy"
+      "repo": "wikiloop/galaxy",
+      "topic_id": 14522
     },
     {
+      "activated_at": "2026-12-13T17:43:53.626970+00:00",
       "app_reference": "zipleague",
+      "category_id": 2556,
+      "discussion_topic_id": 14526,
       "groups": [
         "releases-zipleague"
       ],
       "include_prereleases": false,
       "name": "ZipLeague",
-      "repo": "lucalumetti/zipleague"
+      "repo": "lucalumetti/zipleague",
+      "topic_id": 14525
     },
     {
+      "activated_at": "2026-12-13T17:43:59.811459+00:00",
       "app_reference": "chordmini",
+      "category_id": 2557,
+      "discussion_topic_id": 14529,
       "groups": [
         "releases-chordmini"
       ],
       "include_prereleases": false,
       "name": "ChordMini",
-      "repo": "ptnghia-j/chordminiapp"
+      "repo": "ptnghia-j/chordminiapp",
+      "topic_id": 14528
     },
     {
+      "activated_at": "2026-12-13T17:44:39.349424+00:00",
       "app_reference": "glass-keep",
+      "category_id": 2558,
+      "discussion_topic_id": 14532,
       "groups": [
         "releases-glass-keep"
       ],
       "include_prereleases": false,
       "name": "Glass Keep",
-      "repo": "nikunjsingh93/react-glass-keep"
+      "repo": "nikunjsingh93/react-glass-keep",
+      "topic_id": 14531
     },
     {
+      "activated_at": "2026-12-13T17:44:48.823868+00:00",
       "app_reference": "homepage-project",
+      "category_id": 2559,
+      "discussion_topic_id": 14535,
       "groups": [
         "releases-homepage-project"
       ],
       "include_prereleases": false,
       "name": "Homepage Project",
-      "repo": "muxbh28/server-homepage"
+      "repo": "muxbh28/server-homepage",
+      "topic_id": 14534
     },
     {
+      "activated_at": "2026-12-13T17:44:54.733058+00:00",
       "app_reference": "paperless-ngx-uploader",
+      "category_id": 2560,
+      "discussion_topic_id": 14538,
       "groups": [
         "releases-paperless-ngx-uploader"
       ],
       "include_prereleases": false,
       "name": "Paperless-NGX Uploader",
-      "repo": "gmag11/paperless_ngx_uploader"
+      "repo": "gmag11/paperless_ngx_uploader",
+      "topic_id": 14537
     },
     {
+      "activated_at": "2026-12-13T17:45:00.531130+00:00",
       "app_reference": "pyload-qt",
+      "category_id": 2561,
+      "discussion_topic_id": 14541,
       "groups": [
         "releases-pyload-qt"
       ],
       "include_prereleases": false,
       "name": "pyload-qt",
-      "repo": "milahu/pyload-qt"
+      "repo": "milahu/pyload-qt",
+      "topic_id": 14540
     },
     {
+      "activated_at": "2026-12-13T17:45:40.709348+00:00",
       "app_reference": "rwmarkable",
+      "category_id": 2562,
+      "discussion_topic_id": 14544,
       "groups": [
         "releases-rwmarkable"
       ],
       "include_prereleases": false,
       "name": "rwMarkable",
-      "repo": "fccview/rwmarkable"
+      "repo": "fccview/rwmarkable",
+      "topic_id": 14543
     },
     {
+      "activated_at": "2026-12-13T17:45:50.685910+00:00",
       "app_reference": "tamreen",
+      "category_id": 2563,
+      "discussion_topic_id": 14547,
       "groups": [
         "releases-tamreen"
       ],
       "include_prereleases": false,
       "name": "Tamreen",
-      "repo": "cybrarist/tamreen"
+      "repo": "cybrarist/tamreen",
+      "topic_id": 14546
     },
     {
+      "activated_at": "2026-12-13T17:45:56.911736+00:00",
       "app_reference": "title-tidy",
+      "category_id": 2564,
+      "discussion_topic_id": 14550,
       "groups": [
         "releases-title-tidy"
       ],
       "include_prereleases": false,
       "name": "Title Tidy",
-      "repo": "digital-shane/title-tidy"
+      "repo": "digital-shane/title-tidy",
+      "topic_id": 14549
     },
     {
+      "activated_at": "2026-12-13T17:46:04.434752+00:00",
       "app_reference": "barkeep",
+      "category_id": 2565,
+      "discussion_topic_id": 14553,
       "groups": [
         "releases-barkeep"
       ],
       "include_prereleases": false,
       "name": "BarKeep",
-      "repo": "nckslvrmn/bar_keep"
+      "repo": "nckslvrmn/bar_keep",
+      "topic_id": 14552
     },
     {
       "app_reference": "zedis",
+      "category_id": 2566,
       "groups": [
         "releases-zedis"
       ],
       "include_prereleases": false,
       "name": "Zedis",
+      "provisioning": true,
       "repo": "barddoo/zedis"
     },
     {
