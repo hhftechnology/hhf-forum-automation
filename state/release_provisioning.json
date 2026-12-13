@@ -31783,222 +31783,316 @@
       "topic_id": 14552
     },
     {
+      "activated_at": "2026-12-13T20:43:52.967332+00:00",
       "app_reference": "zedis",
       "category_id": 2566,
+      "discussion_topic_id": 14596,
       "groups": [
         "releases-zedis"
       ],
       "include_prereleases": false,
       "name": "Zedis",
-      "provisioning": true,
-      "repo": "barddoo/zedis"
+      "repo": "barddoo/zedis",
+      "topic_id": 14555
     },
     {
+      "activated_at": "2026-12-13T20:43:58.458121+00:00",
       "app_reference": "4ev-link",
+      "category_id": 2567,
+      "discussion_topic_id": 14599,
       "groups": [
         "releases-4ev-link"
       ],
       "include_prereleases": false,
       "name": "4ev.link",
-      "repo": "4ev-link/4ev.link"
+      "repo": "4ev-link/4ev.link",
+      "topic_id": 14598
     },
     {
+      "activated_at": "2026-12-13T20:44:03.802445+00:00",
       "app_reference": "darts-scorer-application",
+      "category_id": 2568,
+      "discussion_topic_id": 14602,
       "groups": [
         "releases-darts-scorer-application"
       ],
       "include_prereleases": false,
       "name": "Darts Scorer Application",
-      "repo": "gsbrown/darts-app"
+      "repo": "gsbrown/darts-app",
+      "topic_id": 14601
     },
     {
+      "activated_at": "2026-12-13T20:44:09.079999+00:00",
       "app_reference": "discord-quest-watcher",
+      "category_id": 2569,
+      "discussion_topic_id": 14605,
       "groups": [
         "releases-discord-quest-watcher"
       ],
       "include_prereleases": false,
       "name": "Discord Quest Watcher",
-      "repo": "xhos/discord-quest-watcher"
+      "repo": "xhos/discord-quest-watcher",
+      "topic_id": 14604
     },
     {
+      "activated_at": "2026-12-13T20:44:54.771616+00:00",
       "app_reference": "dockmon",
+      "category_id": 2570,
+      "discussion_topic_id": 14608,
       "groups": [
         "releases-dockmon"
       ],
       "include_prereleases": false,
       "name": "DockMon",
-      "repo": "darthnorse/dockmon"
+      "repo": "darthnorse/dockmon",
+      "topic_id": 14607
     },
     {
+      "activated_at": "2026-12-13T20:45:00.296565+00:00",
       "app_reference": "family-chess",
+      "category_id": 2571,
+      "discussion_topic_id": 14611,
       "groups": [
         "releases-family-chess"
       ],
       "include_prereleases": false,
       "name": "Family Chess",
-      "repo": "kelvinq/family-chess"
+      "repo": "kelvinq/family-chess",
+      "topic_id": 14610
     },
     {
+      "activated_at": "2026-12-13T20:45:05.779080+00:00",
       "app_reference": "hassl",
+      "category_id": 2572,
+      "discussion_topic_id": 14614,
       "groups": [
         "releases-hassl"
       ],
       "include_prereleases": false,
       "name": "HASSL",
-      "repo": "adanowitz/hassl"
+      "repo": "adanowitz/hassl",
+      "topic_id": 14613
     },
     {
+      "activated_at": "2026-12-13T20:45:11.171537+00:00",
       "app_reference": "journalot",
+      "category_id": 2573,
+      "discussion_topic_id": 14617,
       "groups": [
         "releases-journalot"
       ],
       "include_prereleases": false,
       "name": "Journalot",
-      "repo": "jtaylortech/journalot"
+      "repo": "jtaylortech/journalot",
+      "topic_id": 14616
     },
     {
+      "activated_at": "2026-12-13T20:45:55.702911+00:00",
       "app_reference": "max-money-market-funds",
+      "category_id": 2574,
+      "discussion_topic_id": 14620,
       "groups": [
         "releases-max-money-market-funds"
       ],
       "include_prereleases": false,
       "name": "Max Money Market Funds",
-      "repo": "jasonyang-ee/mmmf"
+      "repo": "jasonyang-ee/mmmf",
+      "topic_id": 14619
     },
     {
+      "activated_at": "2026-12-13T20:46:01.299856+00:00",
       "app_reference": "newsgoat",
+      "category_id": 2575,
+      "discussion_topic_id": 14623,
       "groups": [
         "releases-newsgoat"
       ],
       "include_prereleases": false,
       "name": "NewsGoat",
-      "repo": "jarv/newsgoat"
+      "repo": "jarv/newsgoat",
+      "topic_id": 14622
     },
     {
+      "activated_at": "2026-12-13T20:46:06.829123+00:00",
       "app_reference": "noet",
+      "category_id": 2576,
+      "discussion_topic_id": 14626,
       "groups": [
         "releases-noet"
       ],
       "include_prereleases": false,
       "name": "Noet",
-      "repo": "rishikanthc/noet"
+      "repo": "rishikanthc/noet",
+      "topic_id": 14625
     },
     {
+      "activated_at": "2026-12-13T20:46:12.303032+00:00",
       "app_reference": "sni-proxy",
+      "category_id": 2577,
+      "discussion_topic_id": 14629,
       "groups": [
         "releases-sni-proxy"
       ],
       "include_prereleases": false,
       "name": "SNI Proxy",
-      "repo": "reddec/sni-proxy"
+      "repo": "reddec/sni-proxy",
+      "topic_id": 14628
     },
     {
+      "activated_at": "2026-12-13T20:46:56.606332+00:00",
       "app_reference": "tier-list-maker",
+      "category_id": 2578,
+      "discussion_topic_id": 14632,
       "groups": [
         "releases-tier-list-maker"
       ],
       "include_prereleases": false,
       "name": "Tier List Maker",
-      "repo": "zhangchenchen/tier_list_maker"
+      "repo": "zhangchenchen/tier_list_maker",
+      "topic_id": 14631
     },
     {
+      "activated_at": "2026-12-13T20:47:03.501985+00:00",
       "app_reference": "tubetimeout",
+      "category_id": 2579,
+      "discussion_topic_id": 14635,
       "groups": [
         "releases-tubetimeout"
       ],
       "include_prereleases": false,
       "name": "TubeTimeout",
-      "repo": "relloyd/tubetimeout"
+      "repo": "relloyd/tubetimeout",
+      "topic_id": 14634
     },
     {
+      "activated_at": "2026-12-13T20:47:09.061906+00:00",
       "app_reference": "ultimate-audiobooks",
+      "category_id": 2580,
+      "discussion_topic_id": 14638,
       "groups": [
         "releases-ultimate-audiobooks"
       ],
       "include_prereleases": false,
       "name": "Ultimate Audiobooks",
-      "repo": "thovin/ultimate-audiobooks"
+      "repo": "thovin/ultimate-audiobooks",
+      "topic_id": 14637
     },
     {
+      "activated_at": "2026-12-13T20:47:14.520027+00:00",
       "app_reference": "vikunja-voice-assistant",
+      "category_id": 2581,
+      "discussion_topic_id": 14641,
       "groups": [
         "releases-vikunja-voice-assistant"
       ],
       "include_prereleases": false,
       "name": "Vikunja Voice Assistant",
-      "repo": "neohuncho/vikunja-voice-assistant"
+      "repo": "neohuncho/vikunja-voice-assistant",
+      "topic_id": 14640
     },
     {
+      "activated_at": "2026-12-13T20:47:58.628355+00:00",
       "app_reference": "wake-lxc",
+      "category_id": 2582,
+      "discussion_topic_id": 14644,
       "groups": [
         "releases-wake-lxc"
       ],
       "include_prereleases": false,
       "name": "Wake-LXC",
-      "repo": "itsddpanda/pub_wake_lxc"
+      "repo": "itsddpanda/pub_wake_lxc",
+      "topic_id": 14643
     },
     {
+      "activated_at": "2026-12-13T20:48:04.200488+00:00",
       "app_reference": "thinkdashboard",
+      "category_id": 2583,
+      "discussion_topic_id": 14647,
       "groups": [
         "releases-thinkdashboard"
       ],
       "include_prereleases": false,
       "name": "ThinkDashboard",
-      "repo": "matiasdesuu/thinkdashboard"
+      "repo": "matiasdesuu/thinkdashboard",
+      "topic_id": 14646
     },
     {
+      "activated_at": "2026-12-13T20:48:09.665444+00:00",
       "app_reference": "logwhisperer",
+      "category_id": 2584,
+      "discussion_topic_id": 14650,
       "groups": [
         "releases-logwhisperer"
       ],
       "include_prereleases": false,
       "name": "LogWhisperer",
-      "repo": "binary-knight/logwhisperer"
+      "repo": "binary-knight/logwhisperer",
+      "topic_id": 14649
     },
     {
+      "activated_at": "2026-12-13T20:48:15.020321+00:00",
       "app_reference": "lumenone",
+      "category_id": 2585,
+      "discussion_topic_id": 14653,
       "groups": [
         "releases-lumenone"
       ],
       "include_prereleases": false,
       "name": "LumenOne",
-      "repo": "lumenlabss/lumenone"
+      "repo": "lumenlabss/lumenone",
+      "topic_id": 14652
     },
     {
+      "activated_at": "2026-12-13T20:48:58.698852+00:00",
       "app_reference": "datetime-app",
+      "category_id": 2586,
+      "discussion_topic_id": 14656,
       "groups": [
         "releases-datetime-app"
       ],
       "include_prereleases": false,
       "name": "Datetime.app",
-      "repo": "airyland/datetime.app"
+      "repo": "airyland/datetime.app",
+      "topic_id": 14655
     },
     {
+      "activated_at": "2026-12-13T20:49:04.297016+00:00",
       "app_reference": "fintrack",
+      "category_id": 2587,
+      "discussion_topic_id": 14659,
       "groups": [
         "releases-fintrack"
       ],
       "include_prereleases": false,
       "name": "Fintrack",
-      "repo": "ashishkapoor/fintrack"
+      "repo": "ashishkapoor/fintrack",
+      "topic_id": 14658
     },
     {
+      "activated_at": "2026-12-13T20:49:10.733486+00:00",
       "app_reference": "gitea-mirror",
+      "category_id": 2588,
+      "discussion_topic_id": 14662,
       "groups": [
         "releases-gitea-mirror"
       ],
       "include_prereleases": false,
       "name": "Gitea Mirror",
-      "repo": "arunavo4/gitea-mirror"
+      "repo": "arunavo4/gitea-mirror",
+      "topic_id": 14661
     },
     {
+      "activated_at": "2026-12-13T20:49:16.082693+00:00",
       "app_reference": "gosync",
+      "category_id": 2589,
+      "discussion_topic_id": 14665,
       "groups": [
         "releases-gosync"
       ],
       "include_prereleases": false,
       "name": "GOSync",
-      "repo": "efeckc17/gosync"
+      "repo": "efeckc17/gosync",
+      "topic_id": 14664
     },
     {
       "app_reference": "kurup",
@@ -32007,6 +32101,7 @@
       ],
       "include_prereleases": false,
       "name": "Kurup",
+      "provisioning": true,
       "repo": "davistdaniel/kurup"
     },
     {
