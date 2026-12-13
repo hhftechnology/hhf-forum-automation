@@ -30902,219 +30902,313 @@
       "topic_id": 14271
     },
     {
+      "activated_at": "2026-12-13T03:41:48.131073+00:00",
       "app_reference": "rewind",
+      "category_id": 2497,
+      "discussion_topic_id": 14275,
       "groups": [
         "releases-rewind"
       ],
       "include_prereleases": false,
       "name": "Rewind",
-      "repo": "bernardogiordano/rewind"
+      "repo": "bernardogiordano/rewind",
+      "topic_id": 14274
     },
     {
+      "activated_at": "2026-12-13T03:41:54.340311+00:00",
       "app_reference": "taskpony",
+      "category_id": 2498,
+      "discussion_topic_id": 14278,
       "groups": [
         "releases-taskpony"
       ],
       "include_prereleases": false,
       "name": "Taskpony",
-      "repo": "digdilem/taskpony"
+      "repo": "digdilem/taskpony",
+      "topic_id": 14277
     },
     {
+      "activated_at": "2026-12-13T03:42:00.607048+00:00",
       "app_reference": "yet-another-rclone-dashboard",
+      "category_id": 2499,
+      "discussion_topic_id": 14281,
       "groups": [
         "releases-yet-another-rclone-das-fa1c"
       ],
       "include_prereleases": false,
       "name": "Yet Another Rclone Dashboard",
-      "repo": "outlook84/yet-another-rclone-dashboard"
+      "repo": "outlook84/yet-another-rclone-dashboard",
+      "topic_id": 14280
     },
     {
+      "activated_at": "2026-12-13T03:42:42.742940+00:00",
       "app_reference": "zublo",
+      "category_id": 2500,
+      "discussion_topic_id": 14284,
       "groups": [
         "releases-zublo"
       ],
       "include_prereleases": false,
       "name": "Zublo",
-      "repo": "danielalves96/zublo"
+      "repo": "danielalves96/zublo",
+      "topic_id": 14283
     },
     {
+      "activated_at": "2026-12-13T03:42:49.277681+00:00",
       "app_reference": "cinerr",
+      "category_id": 2501,
+      "discussion_topic_id": 14287,
       "groups": [
         "releases-cinerr"
       ],
       "include_prereleases": false,
       "name": "Cinerr",
-      "repo": "alexkouzel/cinerr"
+      "repo": "alexkouzel/cinerr",
+      "topic_id": 14286
     },
     {
+      "activated_at": "2026-12-13T03:42:55.560202+00:00",
       "app_reference": "dutyduke",
+      "category_id": 2502,
+      "discussion_topic_id": 14290,
       "groups": [
         "releases-dutyduke"
       ],
       "include_prereleases": false,
       "name": "DutyDuke",
-      "repo": "bitnoise/dutyduke"
+      "repo": "bitnoise/dutyduke",
+      "topic_id": 14289
     },
     {
+      "activated_at": "2026-12-13T03:43:01.742914+00:00",
       "app_reference": "gomodel",
+      "category_id": 2503,
+      "discussion_topic_id": 14293,
       "groups": [
         "releases-gomodel"
       ],
       "include_prereleases": false,
       "name": "GoModel",
-      "repo": "enterpilot/gomodel"
+      "repo": "enterpilot/gomodel",
+      "topic_id": 14292
     },
     {
+      "activated_at": "2026-12-13T03:43:43.743149+00:00",
       "app_reference": "greenlight",
+      "category_id": 2504,
+      "discussion_topic_id": 14296,
       "groups": [
         "releases-greenlight"
       ],
       "include_prereleases": false,
       "name": "Greenlight",
-      "repo": "tscibilia/greenlight"
+      "repo": "tscibilia/greenlight",
+      "topic_id": 14295
     },
     {
+      "activated_at": "2026-12-13T03:43:51.479935+00:00",
       "app_reference": "groly",
+      "category_id": 2505,
+      "discussion_topic_id": 14299,
       "groups": [
         "releases-groly"
       ],
       "include_prereleases": false,
       "name": "Groly",
-      "repo": "peterthepeter/groly"
+      "repo": "peterthepeter/groly",
+      "topic_id": 14298
     },
     {
+      "activated_at": "2026-12-13T03:43:57.703033+00:00",
       "app_reference": "homelabinfo",
+      "category_id": 2506,
+      "discussion_topic_id": 14302,
       "groups": [
         "releases-homelabinfo"
       ],
       "include_prereleases": false,
       "name": "HomeLabInfo",
-      "repo": "gregluffy/homelabinfo"
+      "repo": "gregluffy/homelabinfo",
+      "topic_id": 14301
     },
     {
+      "activated_at": "2026-12-13T03:44:04.171428+00:00",
       "app_reference": "plugnpin",
+      "category_id": 2507,
+      "discussion_topic_id": 14305,
       "groups": [
         "releases-plugnpin"
       ],
       "include_prereleases": false,
       "name": "PlugNPiN",
-      "repo": "deepspace2/plugnpin"
+      "repo": "deepspace2/plugnpin",
+      "topic_id": 14304
     },
     {
+      "activated_at": "2026-12-13T03:44:45.180502+00:00",
       "app_reference": "sailarr-installer",
+      "category_id": 2508,
+      "discussion_topic_id": 14308,
       "groups": [
         "releases-sailarr-installer"
       ],
       "include_prereleases": false,
       "name": "Sailarr Installer",
-      "repo": "javipege/sailarr-installer"
+      "repo": "javipege/sailarr-installer",
+      "topic_id": 14307
     },
     {
+      "activated_at": "2026-12-13T03:44:51.586679+00:00",
       "app_reference": "newton-tournament-manager",
+      "category_id": 2509,
+      "discussion_topic_id": 14311,
       "groups": [
         "releases-newton-tournament-manager"
       ],
       "include_prereleases": false,
       "name": "NewTon Tournament Manager",
-      "repo": "skrodahl/newton"
+      "repo": "skrodahl/newton",
+      "topic_id": 14310
     },
     {
+      "activated_at": "2026-12-13T03:44:58.944392+00:00",
       "app_reference": "scuttle",
+      "category_id": 2510,
+      "discussion_topic_id": 14314,
       "groups": [
         "releases-scuttle"
       ],
       "include_prereleases": false,
       "name": "Scuttle",
-      "repo": "whimsypingu/scuttle"
+      "repo": "whimsypingu/scuttle",
+      "topic_id": 14313
     },
     {
+      "activated_at": "2026-12-13T03:45:06.152848+00:00",
       "app_reference": "soulsolid",
+      "category_id": 2511,
+      "discussion_topic_id": 14317,
       "groups": [
         "releases-soulsolid"
       ],
       "include_prereleases": false,
       "name": "Soulsolid",
-      "repo": "contre95/soulsolid"
+      "repo": "contre95/soulsolid",
+      "topic_id": 14316
     },
     {
+      "activated_at": "2026-12-13T03:45:47.167359+00:00",
       "app_reference": "uptimekit",
+      "category_id": 2512,
+      "discussion_topic_id": 14320,
       "groups": [
         "releases-uptimekit"
       ],
       "include_prereleases": false,
       "name": "UptimeKit",
-      "repo": "abhixdd/uptimekit"
+      "repo": "abhixdd/uptimekit",
+      "topic_id": 14319
     },
     {
+      "activated_at": "2026-12-13T03:45:53.586445+00:00",
       "app_reference": "veterinarian",
+      "category_id": 2513,
+      "discussion_topic_id": 14323,
       "groups": [
         "releases-veterinarian"
       ],
       "include_prereleases": false,
       "name": "Veterinarian",
-      "repo": "asocpro/veterinarian"
+      "repo": "asocpro/veterinarian",
+      "topic_id": 14322
     },
     {
+      "activated_at": "2026-12-13T03:46:01.092215+00:00",
       "app_reference": "bettershift",
+      "category_id": 2514,
+      "discussion_topic_id": 14326,
       "groups": [
         "releases-bettershift"
       ],
       "include_prereleases": false,
       "name": "BetterShift",
-      "repo": "pantelx/bettershift"
+      "repo": "pantelx/bettershift",
+      "topic_id": 14325
     },
     {
+      "activated_at": "2026-12-13T03:46:07.285938+00:00",
       "app_reference": "gameshelf",
+      "category_id": 2515,
+      "discussion_topic_id": 14329,
       "groups": [
         "releases-gameshelf"
       ],
       "include_prereleases": false,
       "name": "GameShelf",
-      "repo": "shannonwetnight/gameshelf"
+      "repo": "shannonwetnight/gameshelf",
+      "topic_id": 14328
     },
     {
+      "activated_at": "2026-12-13T03:46:48.699316+00:00",
       "app_reference": "iprememberme",
+      "category_id": 2516,
+      "discussion_topic_id": 14332,
       "groups": [
         "releases-iprememberme"
       ],
       "include_prereleases": false,
       "name": "IPRememberMe",
-      "repo": "circuitguy/iprememberme"
+      "repo": "circuitguy/iprememberme",
+      "topic_id": 14331
     },
     {
+      "activated_at": "2026-12-13T03:46:56.686371+00:00",
       "app_reference": "kamiyomu",
+      "category_id": 2517,
+      "discussion_topic_id": 14335,
       "groups": [
         "releases-kamiyomu"
       ],
       "include_prereleases": false,
       "name": "KamiYomu",
-      "repo": "kamiyomu/kamiyomu"
+      "repo": "kamiyomu/kamiyomu",
+      "topic_id": 14334
     },
     {
+      "activated_at": "2026-12-13T03:47:03.086983+00:00",
       "app_reference": "modular-homelab-dashboard",
+      "category_id": 2518,
+      "discussion_topic_id": 14338,
       "groups": [
         "releases-modular-homelab-dashboard"
       ],
       "include_prereleases": false,
       "name": "Modular Homelab Dashboard",
-      "repo": "kellojo/modular-homelab-dashboard"
+      "repo": "kellojo/modular-homelab-dashboard",
+      "topic_id": 14337
     },
     {
+      "activated_at": "2026-12-13T03:47:11.940378+00:00",
       "app_reference": "musivault",
+      "category_id": 2519,
+      "discussion_topic_id": 14341,
       "groups": [
         "releases-musivault"
       ],
       "include_prereleases": false,
       "name": "Musivault",
-      "repo": "jeanball/musivault"
+      "repo": "jeanball/musivault",
+      "topic_id": 14340
     },
     {
       "app_reference": "mylarmobile",
+      "category_id": 2520,
       "groups": [
         "releases-mylarmobile"
       ],
       "include_prereleases": false,
       "name": "MylarMobile",
+      "provisioning": true,
       "repo": "rthaines211/mylarmobile"
     },
     {
