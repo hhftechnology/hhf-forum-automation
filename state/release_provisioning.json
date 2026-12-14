@@ -32394,222 +32394,316 @@
       "topic_id": 14765
     },
     {
+      "activated_at": "2026-12-14T07:12:07.073189+00:00",
       "app_reference": "pocket2linkding",
       "category_id": 2613,
+      "discussion_topic_id": 14808,
       "groups": [
         "releases-pocket2linkding"
       ],
       "include_prereleases": false,
       "name": "Pocket2Linkding",
-      "provisioning": true,
-      "repo": "hkclark/pocket2linkding"
+      "repo": "hkclark/pocket2linkding",
+      "topic_id": 14768
     },
     {
+      "activated_at": "2026-12-14T07:12:14.468515+00:00",
       "app_reference": "re-director",
+      "category_id": 2614,
+      "discussion_topic_id": 14811,
       "groups": [
         "releases-re-director"
       ],
       "include_prereleases": false,
       "name": "re:Director",
-      "repo": "re-director/re-director"
+      "repo": "re-director/re-director",
+      "topic_id": 14810
     },
     {
+      "activated_at": "2026-12-14T07:12:20.499622+00:00",
       "app_reference": "server-tools",
+      "category_id": 2615,
+      "discussion_topic_id": 14814,
       "groups": [
         "releases-server-tools"
       ],
       "include_prereleases": false,
       "name": "Server Tools",
-      "repo": "shrikshel/server-tools"
+      "repo": "shrikshel/server-tools",
+      "topic_id": 14813
     },
     {
+      "activated_at": "2026-12-14T07:12:26.574231+00:00",
       "app_reference": "steam-idler",
+      "category_id": 2616,
+      "discussion_topic_id": 14817,
       "groups": [
         "releases-steam-idler"
       ],
       "include_prereleases": false,
       "name": "Steam-Idler",
-      "repo": "kostad02/steam-idler"
+      "repo": "kostad02/steam-idler",
+      "topic_id": 14816
     },
     {
+      "activated_at": "2026-12-14T07:13:08.432601+00:00",
       "app_reference": "tocry",
+      "category_id": 2617,
+      "discussion_topic_id": 14820,
       "groups": [
         "releases-tocry"
       ],
       "include_prereleases": false,
       "name": "ToCry",
-      "repo": "ralsina/tocry"
+      "repo": "ralsina/tocry",
+      "topic_id": 14819
     },
     {
+      "activated_at": "2026-12-14T07:13:14.457113+00:00",
       "app_reference": "equilibrium",
+      "category_id": 2618,
+      "discussion_topic_id": 14823,
       "groups": [
         "releases-equilibrium"
       ],
       "include_prereleases": false,
       "name": "Equilibrium",
-      "repo": "leoklaus/equilibrium"
+      "repo": "leoklaus/equilibrium",
+      "topic_id": 14822
     },
     {
+      "activated_at": "2026-12-14T07:13:20.474315+00:00",
       "app_reference": "foks",
+      "category_id": 2619,
+      "discussion_topic_id": 14826,
       "groups": [
         "releases-foks"
       ],
       "include_prereleases": false,
       "name": "FOKS",
-      "repo": "foks-proj/go-foks"
+      "repo": "foks-proj/go-foks",
+      "topic_id": 14825
     },
     {
+      "activated_at": "2026-12-14T07:13:26.505023+00:00",
       "app_reference": "home-assistant-python-typer",
+      "category_id": 2620,
+      "discussion_topic_id": 14829,
       "groups": [
         "releases-home-assistant-python-typer"
       ],
       "include_prereleases": false,
       "name": "Home Assistant Python Typer",
-      "repo": "ten0/homeassistant_python_typer"
+      "repo": "ten0/homeassistant_python_typer",
+      "topic_id": 14828
     },
     {
+      "activated_at": "2026-12-14T07:14:09.608920+00:00",
       "app_reference": "homelab-visualizer",
+      "category_id": 2621,
+      "discussion_topic_id": 14832,
       "groups": [
         "releases-homelab-visualizer"
       ],
       "include_prereleases": false,
       "name": "Homelab Visualizer",
-      "repo": "pradt/homelab-visualiser"
+      "repo": "pradt/homelab-visualiser",
+      "topic_id": 14831
     },
     {
+      "activated_at": "2026-12-14T07:14:15.562872+00:00",
       "app_reference": "jellyfin-poster-manager",
+      "category_id": 2622,
+      "discussion_topic_id": 14835,
       "groups": [
         "releases-jellyfin-poster-manager"
       ],
       "include_prereleases": false,
       "name": "Jellyfin Poster Manager",
-      "repo": "thecommishdeuce/tpdb_jellyfinpostermanager"
+      "repo": "thecommishdeuce/tpdb_jellyfinpostermanager",
+      "topic_id": 14834
     },
     {
+      "activated_at": "2026-12-14T07:14:21.455930+00:00",
       "app_reference": "kv",
+      "category_id": 2623,
+      "discussion_topic_id": 14838,
       "groups": [
         "releases-kv"
       ],
       "include_prereleases": false,
       "name": "kv",
-      "repo": "ralsina/kv"
+      "repo": "ralsina/kv",
+      "topic_id": 14837
     },
     {
+      "activated_at": "2026-12-14T07:14:27.380559+00:00",
       "app_reference": "luci-mobile",
+      "category_id": 2624,
+      "discussion_topic_id": 14841,
       "groups": [
         "releases-luci-mobile"
       ],
       "include_prereleases": false,
       "name": "LuCI Mobile",
-      "repo": "cogwheel0/luci-mobile"
+      "repo": "cogwheel0/luci-mobile",
+      "topic_id": 14840
     },
     {
+      "activated_at": "2026-12-14T07:15:10.526490+00:00",
       "app_reference": "materia",
+      "category_id": 2625,
+      "discussion_topic_id": 14844,
       "groups": [
         "releases-materia"
       ],
       "include_prereleases": false,
       "name": "Materia",
-      "repo": "stryan/materia"
+      "repo": "stryan/materia",
+      "topic_id": 14843
     },
     {
+      "activated_at": "2026-12-14T07:15:16.490972+00:00",
       "app_reference": "media-journal",
+      "category_id": 2626,
+      "discussion_topic_id": 14847,
       "groups": [
         "releases-media-journal"
       ],
       "include_prereleases": false,
       "name": "Media Journal",
-      "repo": "mihail-pop/media-journal"
+      "repo": "mihail-pop/media-journal",
+      "topic_id": 14846
     },
     {
+      "activated_at": "2026-12-14T07:15:22.451444+00:00",
       "app_reference": "mediaserver",
+      "category_id": 2627,
+      "discussion_topic_id": 14850,
       "groups": [
         "releases-mediaserver"
       ],
       "include_prereleases": false,
       "name": "MediaServer",
-      "repo": "aminnausin/mediaserver"
+      "repo": "aminnausin/mediaserver",
+      "topic_id": 14849
     },
     {
+      "activated_at": "2026-12-14T07:15:28.439117+00:00",
       "app_reference": "immich-gallery-for-apple-tv",
+      "category_id": 2628,
+      "discussion_topic_id": 14853,
       "groups": [
         "releases-immich-gallery-for-apple-tv"
       ],
       "include_prereleases": false,
       "name": "Immich Gallery for Apple TV",
-      "repo": "mensadilabs/immich-gallery"
+      "repo": "mensadilabs/immich-gallery",
+      "topic_id": 14852
     },
     {
+      "activated_at": "2026-12-14T07:16:10.662449+00:00",
       "app_reference": "jellyfomo",
+      "category_id": 2629,
+      "discussion_topic_id": 14856,
       "groups": [
         "releases-jellyfomo"
       ],
       "include_prereleases": false,
       "name": "Jellyfomo",
-      "repo": "mycroftsnm/jellyfomo"
+      "repo": "mycroftsnm/jellyfomo",
+      "topic_id": 14855
     },
     {
+      "activated_at": "2026-12-14T07:16:18.267206+00:00",
       "app_reference": "loandash",
+      "category_id": 2630,
+      "discussion_topic_id": 14859,
       "groups": [
         "releases-loandash"
       ],
       "include_prereleases": false,
       "name": "LoanDash",
-      "repo": "hamzamix/loandash"
+      "repo": "hamzamix/loandash",
+      "topic_id": 14858
     },
     {
+      "activated_at": "2026-12-14T07:16:24.266776+00:00",
       "app_reference": "microfolio",
+      "category_id": 2631,
+      "discussion_topic_id": 14862,
       "groups": [
         "releases-microfolio"
       ],
       "include_prereleases": false,
       "name": "Microfolio",
-      "repo": "aker-dev/microfolio"
+      "repo": "aker-dev/microfolio",
+      "topic_id": 14861
     },
     {
+      "activated_at": "2026-12-14T07:16:30.267020+00:00",
       "app_reference": "pkgdex",
+      "category_id": 2632,
+      "discussion_topic_id": 14865,
       "groups": [
         "releases-pkgdex"
       ],
       "include_prereleases": false,
       "name": "Pkgdex",
-      "repo": "cipherdothost/pkgdex"
+      "repo": "cipherdothost/pkgdex",
+      "topic_id": 14864
     },
     {
+      "activated_at": "2026-12-14T07:17:11.236226+00:00",
       "app_reference": "linkbuddy",
+      "category_id": 2633,
+      "discussion_topic_id": 14868,
       "groups": [
         "releases-linkbuddy"
       ],
       "include_prereleases": false,
       "name": "LinkBuddy",
-      "repo": "peterto/linkbuddy"
+      "repo": "peterto/linkbuddy",
+      "topic_id": 14867
     },
     {
+      "activated_at": "2026-12-14T07:17:18.491827+00:00",
       "app_reference": "open-playground",
+      "category_id": 2634,
+      "discussion_topic_id": 14871,
       "groups": [
         "releases-open-playground"
       ],
       "include_prereleases": false,
       "name": "Open Playground",
-      "repo": "prvnsmpth/open-playground"
+      "repo": "prvnsmpth/open-playground",
+      "topic_id": 14870
     },
     {
+      "activated_at": "2026-12-14T07:17:24.583739+00:00",
       "app_reference": "suhaibserver",
+      "category_id": 2635,
+      "discussion_topic_id": 14874,
       "groups": [
         "releases-suhaibserver"
       ],
       "include_prereleases": false,
       "name": "SuhaibServer",
-      "repo": "suhaibinator/suhaibserver"
+      "repo": "suhaibinator/suhaibserver",
+      "topic_id": 14873
     },
     {
+      "activated_at": "2026-12-14T07:17:30.652100+00:00",
       "app_reference": "telescope",
+      "category_id": 2636,
+      "discussion_topic_id": 14877,
       "groups": [
         "releases-telescope"
       ],
       "include_prereleases": false,
       "name": "Telescope",
-      "repo": "iamtelescope/telescope"
+      "repo": "iamtelescope/telescope",
+      "topic_id": 14876
     },
     {
       "app_reference": "booktr",
@@ -32618,6 +32712,7 @@
       ],
       "include_prereleases": false,
       "name": "BookTr",
+      "provisioning": true,
       "repo": "aceberg/booktr"
     },
     {
