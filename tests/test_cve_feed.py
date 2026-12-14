@@ -863,3 +863,60 @@ def test_load_run_doc_refuses_missing_part(tmp_path):
     (tmp_path / parts[0]).unlink()
     with pytest.raises(ValueError, match="missing or malformed"):
         cve.load_run_doc(tmp_path, "2026-12-02")
+
+
+def test_nvd_bare_may_neither_creates_a_candidate_nor_claims_the_subject():
+    may = {"name": "May", "repo": "dannymcc/may", "repo_slug": "may",
+           "app_reference": "may"}
+    other = {"name": "Gitea", "repo": "go-gitea/gitea", "repo_slug": "gitea",
+             "app_reference": "gitea"}
+    apps = [may, other]
+    by_key, terms = cve.build_indexes(apps)
+    rows = [
+        {"cve": {"id": f"CVE-2026-{index}", "descriptions": [
+            {"lang": "en", "value": description}
+        ]}}
+        for index, description in enumerate([
+            "A request may be delayed.",
+            "A request may cause Gitea to stop responding.",
+            "May be intermittent when the connection closes.",
+        ], start=90001)
+    ]
+
+    hits, review, _ = cve.match_nvd(
+        rows, apps, by_key, terms, "2026-12-14", set()
+    )
+    assert set(hits) == {("CVE-2026-90002", "gitea")}
+    assert not review
+
+
+def test_nvd_exact_may_identities_still_match_and_respect_staff_ignores():
+    app = {"name": "May", "repo": "dannymcc/may", "repo_slug": "may",
+           "app_reference": "may"}
+    by_key, terms = cve.build_indexes([app])
+    rows = [
+        {"cve": {"id": "CVE-2026-90004", "descriptions": [
+            {"lang": "en", "value": "A request may time out in dannymcc/may."}
+        ]}},
+        {"cve": {"id": "CVE-2026-90005", "descriptions": [
+            {"lang": "en", "value": "The process may exit unexpectedly."}
+        ], "configurations": [{"nodes": [{"cpeMatch": [
+            {"vulnerable": True, "criteria":
+             "cpe:2.3:a:dannymcc:may:*:*:*:*:*:*:*:*"}
+        ]}]}]}},
+    ]
+
+    hits, review, _ = cve.match_nvd(
+        rows, [app], by_key, terms, "2026-12-14", set()
+    )
+    assert {key: value["confidence"] for key, value in hits.items()} == {
+        ("CVE-2026-90004", "may"): "repo",
+        ("CVE-2026-90005", "may"): "cpe",
+    }
+    assert not review
+
+    hits, review, _ = cve.match_nvd(
+        rows, [app], by_key, terms, "2026-12-14", set(hits)
+    )
+    assert not hits
+    assert not review
