@@ -33005,222 +33005,316 @@
       "topic_id": 14960
     },
     {
+      "activated_at": "2026-12-14T14:58:14.077904+00:00",
       "app_reference": "qwenpaw",
       "category_id": 2660,
+      "discussion_topic_id": 15012,
       "groups": [
         "releases-qwenpaw"
       ],
       "include_prereleases": false,
       "name": "QwenPaw",
-      "provisioning": true,
-      "repo": "agentscope-ai/qwenpaw"
+      "repo": "agentscope-ai/qwenpaw",
+      "topic_id": 14963
     },
     {
+      "activated_at": "2026-12-14T14:58:21.165509+00:00",
       "app_reference": "tunnelto",
+      "category_id": 2661,
+      "discussion_topic_id": 15015,
       "groups": [
         "releases-tunnelto"
       ],
       "include_prereleases": false,
       "name": "tunnelto",
-      "repo": "agrinman/tunnelto"
+      "repo": "agrinman/tunnelto",
+      "topic_id": 15014
     },
     {
+      "activated_at": "2026-12-14T14:58:29.334905+00:00",
       "app_reference": "goaccess",
+      "category_id": 2662,
+      "discussion_topic_id": 15018,
       "groups": [
         "releases-goaccess"
       ],
       "include_prereleases": false,
       "name": "GoAccess",
-      "repo": "allinurl/goaccess"
+      "repo": "allinurl/goaccess",
+      "topic_id": 15017
     },
     {
+      "activated_at": "2026-12-14T14:58:36.309317+00:00",
       "app_reference": "apache-cloudberry",
+      "category_id": 2663,
+      "discussion_topic_id": 15021,
       "groups": [
         "releases-apache-cloudberry"
       ],
       "include_prereleases": false,
       "name": "Apache Cloudberry",
-      "repo": "apache/cloudberry"
+      "repo": "apache/cloudberry",
+      "topic_id": 15020
     },
     {
+      "activated_at": "2026-12-14T14:59:15.848005+00:00",
       "app_reference": "webvideo2nas",
+      "category_id": 2664,
+      "discussion_topic_id": 15024,
       "groups": [
         "releases-webvideo2nas"
       ],
       "include_prereleases": false,
       "name": "WebVideo2NAS",
-      "repo": "asdfghj1237890/webvideo2nas"
+      "repo": "asdfghj1237890/webvideo2nas",
+      "topic_id": 15023
     },
     {
+      "activated_at": "2026-12-14T14:59:23.200173+00:00",
       "app_reference": "deepwiki-open",
+      "category_id": 2665,
+      "discussion_topic_id": 15027,
       "groups": [
         "releases-deepwiki-open"
       ],
       "include_prereleases": false,
       "name": "DeepWiki Open",
-      "repo": "asyncfuncai/deepwiki-open"
+      "repo": "asyncfuncai/deepwiki-open",
+      "topic_id": 15026
     },
     {
+      "activated_at": "2026-12-14T14:59:31.792907+00:00",
       "app_reference": "qui",
+      "category_id": 2666,
+      "discussion_topic_id": 15030,
       "groups": [
         "releases-qui"
       ],
       "include_prereleases": false,
       "name": "qui",
-      "repo": "autobrr/qui"
+      "repo": "autobrr/qui",
+      "topic_id": 15029
     },
     {
+      "activated_at": "2026-12-14T14:59:38.832657+00:00",
       "app_reference": "reclip",
+      "category_id": 2667,
+      "discussion_topic_id": 15033,
       "groups": [
         "releases-reclip"
       ],
       "include_prereleases": false,
       "name": "ReClip",
-      "repo": "averygan/reclip"
+      "repo": "averygan/reclip",
+      "topic_id": 15032
     },
     {
+      "activated_at": "2026-12-14T15:00:16.587543+00:00",
       "app_reference": "artex",
+      "category_id": 2668,
+      "discussion_topic_id": 15036,
       "groups": [
         "releases-artex"
       ],
       "include_prereleases": false,
       "name": "ARTEX",
-      "repo": "baarai/artex"
+      "repo": "baarai/artex",
+      "topic_id": 15035
     },
     {
+      "activated_at": "2026-12-14T15:00:25.027362+00:00",
       "app_reference": "bag-of-words",
+      "category_id": 2669,
+      "discussion_topic_id": 15039,
       "groups": [
         "releases-bag-of-words"
       ],
       "include_prereleases": false,
       "name": "Bag of Words",
-      "repo": "bagofwords1/bagofwords"
+      "repo": "bagofwords1/bagofwords",
+      "topic_id": 15038
     },
     {
+      "activated_at": "2026-12-14T15:00:33.467293+00:00",
       "app_reference": "borgmatic",
+      "category_id": 2670,
+      "discussion_topic_id": 15042,
       "groups": [
         "releases-borgmatic"
       ],
       "include_prereleases": false,
       "name": "borgmatic",
-      "repo": "borgmatic-collective/borgmatic"
+      "repo": "borgmatic-collective/borgmatic",
+      "topic_id": 15041
     },
     {
+      "activated_at": "2026-12-14T15:01:10.783201+00:00",
       "app_reference": "btcpay-server",
+      "category_id": 2671,
+      "discussion_topic_id": 15045,
       "groups": [
         "releases-btcpay-server"
       ],
       "include_prereleases": false,
       "name": "BTCPay Server",
-      "repo": "btcpayserver/btcpayserver"
+      "repo": "btcpayserver/btcpayserver",
+      "topic_id": 15044
     },
     {
+      "activated_at": "2026-12-14T15:01:18.731814+00:00",
       "app_reference": "docker-android",
+      "category_id": 2672,
+      "discussion_topic_id": 15048,
       "groups": [
         "releases-docker-android"
       ],
       "include_prereleases": false,
       "name": "Docker-Android",
-      "repo": "budtmo/docker-android"
+      "repo": "budtmo/docker-android",
+      "topic_id": 15047
     },
     {
+      "activated_at": "2026-12-14T15:01:27.771180+00:00",
       "app_reference": "wrenai",
+      "category_id": 2673,
+      "discussion_topic_id": 15051,
       "groups": [
         "releases-wrenai"
       ],
       "include_prereleases": false,
       "name": "WrenAI",
-      "repo": "canner/wrenai"
+      "repo": "canner/wrenai",
+      "topic_id": 15050
     },
     {
+      "activated_at": "2026-12-14T15:01:35.210217+00:00",
       "app_reference": "sms-gateway-for-android",
+      "category_id": 2674,
+      "discussion_topic_id": 15054,
       "groups": [
         "releases-sms-gateway-for-android"
       ],
       "include_prereleases": false,
       "name": "SMS Gateway for Android",
-      "repo": "capcom6/android-sms-gateway"
+      "repo": "capcom6/android-sms-gateway",
+      "topic_id": 15053
     },
     {
+      "activated_at": "2026-12-14T15:02:11.670343+00:00",
       "app_reference": "serviceradar",
+      "category_id": 2675,
+      "discussion_topic_id": 15057,
       "groups": [
         "releases-serviceradar"
       ],
       "include_prereleases": false,
       "name": "ServiceRadar",
-      "repo": "carverauto/serviceradar"
+      "repo": "carverauto/serviceradar",
+      "topic_id": 15056
     },
     {
+      "activated_at": "2026-12-14T15:02:19.223336+00:00",
       "app_reference": "centrifugo",
+      "category_id": 2676,
+      "discussion_topic_id": 15060,
       "groups": [
         "releases-centrifugo"
       ],
       "include_prereleases": false,
       "name": "Centrifugo",
-      "repo": "centrifugal/centrifugo"
+      "repo": "centrifugal/centrifugo",
+      "topic_id": 15059
     },
     {
+      "activated_at": "2026-12-14T15:02:27.784106+00:00",
       "app_reference": "opencode-manager",
+      "category_id": 2677,
+      "discussion_topic_id": 15063,
       "groups": [
         "releases-opencode-manager"
       ],
       "include_prereleases": false,
       "name": "OpenCode Manager",
-      "repo": "chriswritescode-dev/opencode-manager"
+      "repo": "chriswritescode-dev/opencode-manager",
+      "topic_id": 15062
     },
     {
+      "activated_at": "2026-12-14T15:02:36.313346+00:00",
       "app_reference": "agentic-inbox",
+      "category_id": 2678,
+      "discussion_topic_id": 15066,
       "groups": [
         "releases-agentic-inbox"
       ],
       "include_prereleases": false,
       "name": "Agentic Inbox",
-      "repo": "cloudflare/agentic-inbox"
+      "repo": "cloudflare/agentic-inbox",
+      "topic_id": 15065
     },
     {
+      "activated_at": "2026-12-14T15:03:12.913409+00:00",
       "app_reference": "composerize",
+      "category_id": 2679,
+      "discussion_topic_id": 15069,
       "groups": [
         "releases-composerize"
       ],
       "include_prereleases": false,
       "name": "Composerize",
-      "repo": "composerize/composerize"
+      "repo": "composerize/composerize",
+      "topic_id": 15068
     },
     {
+      "activated_at": "2026-12-14T15:03:20.374629+00:00",
       "app_reference": "convoy-panel",
+      "category_id": 2680,
+      "discussion_topic_id": 15072,
       "groups": [
         "releases-convoy-panel"
       ],
       "include_prereleases": false,
       "name": "Convoy Panel",
-      "repo": "convoypanel/panel"
+      "repo": "convoypanel/panel",
+      "topic_id": 15071
     },
     {
+      "activated_at": "2026-12-14T15:03:29.022973+00:00",
       "app_reference": "openbot",
+      "category_id": 2681,
+      "discussion_topic_id": 15075,
       "groups": [
         "releases-openbot"
       ],
       "include_prereleases": false,
       "name": "OpenBot",
-      "repo": "copilotkit/openbot"
+      "repo": "copilotkit/openbot",
+      "topic_id": 15074
     },
     {
+      "activated_at": "2026-12-14T15:03:37.742766+00:00",
       "app_reference": "coroot",
+      "category_id": 2682,
+      "discussion_topic_id": 15078,
       "groups": [
         "releases-coroot"
       ],
       "include_prereleases": false,
       "name": "Coroot",
-      "repo": "coroot/coroot"
+      "repo": "coroot/coroot",
+      "topic_id": 15077
     },
     {
       "app_reference": "itsaplan",
+      "category_id": 2683,
+      "discussion_topic_id": 15081,
       "groups": [
         "releases-itsaplan"
       ],
       "include_prereleases": false,
       "name": "It's a Plan",
-      "repo": "croffasia/itsaplan"
+      "provisioning": true,
+      "repo": "croffasia/itsaplan",
+      "topic_id": 15080
     },
     {
       "app_reference": "bisheng",

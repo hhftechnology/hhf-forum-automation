@@ -44,6 +44,7 @@
     "adamhl8/inspectarr": "v1.3.5",
     "adamwhy2k/qb-queuemeta": "v1.0.0",
     "adembc/lazyssh": "v0.3.0",
+    "adiiverma40/tunelog": "v1.0.0",
     "adinhodovic/compass": "0.14.1",
     "adminsyspro/proxcenter-ui": "v1.6.0",
     "adn8naiagent/f1replaytiming": "v2.5.1",
@@ -69,6 +70,7 @@
     "alam00000/bentopdf": "v2.8.12",
     "alangrainger/immich-public-proxy": "v4.2.0",
     "albertasaftei/plumio": "v2.13.1",
+    "alchemillahq/sylve": "v0.3.1",
     "aleksilassila/reiverr": "v3.0.0-beta.1",
     "aletech-solutions/open-atlas-node": "0.1.2",
     "alex289/marp-collab": "marp-collab@0.8.0",
@@ -94,7 +96,7 @@
     "anagraphy/roampage": "v1.1.2",
     "analogj/scrutiny": "v0.10.0",
     "ancsemi/haven": "v4.32.0",
-    "andes90/collabmd": "v0.1.59",
+    "andes90/collabmd": "v0.1.60",
     "andreasmolnardev/dashwise": "v1.0-rc3",
     "andrewpaglusch/flashpaper": "v2.6.1",
     "andrii-kryvoviaz/slink": "v1.14.7",
@@ -119,6 +121,7 @@
     "archivebox/archivebox": "v0.9.77",
     "ardi4s/feedme": "v0.3.0",
     "ardoviniandrea/viniplay": "v0.12.0",
+    "arediss/oscarr": "v0.10.0",
     "arianrhodsandlot/retroassembly": "v7.260719.1051",
     "arkeep-io/arkeep": "v0.13.2",
     "armendzekjiri/brainitive": "v1.54.0",
@@ -159,6 +162,7 @@
     "azolfagharj/dloadbox": "alpha-2.2.9",
     "babarot/oksskolten": "v0.5.1",
     "babybuddy/babybuddy": "v2.11.0",
+    "back-me-up-scotty/bmus": "27.1",
     "backuppc/backuppc": "4.4.0",
     "badraxas/plexdl": "v0.1.0",
     "bakito/adguardhome-sync": "v0.10.2",
@@ -168,6 +172,7 @@
     "bangertech/bambucam": "v1.0.4",
     "baptistearno/typebot.io": "v3.19.1",
     "barmiro/sysh": "1.0.0",
+    "bartei/wiregui": "v1.2.1",
     "bartmoss22/kiroshi": "v0.1.0",
     "bartvantuijn/noton": "v1.0.21",
     "basecamp/fizzy": "fizzy@b46f0fc",
@@ -182,6 +187,7 @@
     "benjaminjonard/koillection": "1.9.1",
     "bergercookie/dinatos": "v0.2.1",
     "bernardoamorimalvarenga/envforge": "v0.1.3",
+    "bernardogiordano/rewind": "1.3.1",
     "beryju/gravity": "v0.34.0",
     "besstiolle/timeline": "v0.4.2",
     "bestnite/engram": "v0.4.0",
@@ -197,6 +203,7 @@
     "biolend83/tubehaus": "app-v2.9.0",
     "birdnet-team/birdnet-analyzer": "v3.0.0",
     "bitmagnet-io/bitmagnet": "v0.10.0",
+    "bitnoise/dutyduke": "v0.0.1",
     "bitwarden/server": "v2026.11.3",
     "bknd-io/bknd": "v0.22.0",
     "bkupidura/dead-man-hand": "0.4.2",
@@ -204,7 +211,7 @@
     "blakeblackshear/frigate": "v0.18.4",
     "blankboxcode/blankbox-community": "v1.0.1",
     "bleedingxiko/ghosthub": "v5.3.0",
-    "blessedrebus/krawl": "v3.0.0",
+    "blessedrebus/krawl": "v3.0.1",
     "blindpassasjer/gigboy": "v0.4.0",
     "blinkospace/blinko": "1.8.9",
     "blob42/gosuki": "v1.4.2",
@@ -265,6 +272,7 @@
     "chaphasilor/jellyfin-rewind": "2025.1.1",
     "chartbrew/chartbrew": "v6.0.2",
     "chartdb/chartdb": "v1.21.0",
+    "chase-roohms/dumpsterr": "v1.6.0",
     "chattocorp/chatto": "authling/v0.6.0",
     "chatwoot/chatwoot": "v4.20.3",
     "cheatsnake/airstation": "1.4.1",
@@ -277,6 +285,7 @@
     "chocomeow/vocard": "v2.7.3",
     "chr0nzz/traefik-manager": "v1.16.2",
     "chrisbenincasa/tunarr": "v2026.11.3",
+    "chriscohnen/islandr": "v1.6.0",
     "chrispybacon-dev/dockflare": "v3.1.6",
     "christianoooooo/sharely": "v1.4.0",
     "chrisvel/tududi": "v2.1.7",
@@ -297,7 +306,7 @@
     "clnhlzmn/memos-public-proxy": "v0.0.4",
     "clockwinder/rainwavediscordbot": "v1.0.3",
     "cloud-in-a-bottle/cloud-in-a-bottle": "v0.3.4",
-    "cloudbyday90/classifarr": "v0.49.5-beta",
+    "cloudbyday90/classifarr": "v0.49.6-beta",
     "cloudflare/cloudflared": "2026.12.0",
     "cloudpanel-io/cloudpanel-ce": "v2.5.4",
     "clovalink/clovalink": "V0.1.6",
@@ -332,10 +341,14 @@
     "coffeetron832/giraffile": "version2.7.0",
     "colanode/colanode": "v0.4.7",
     "colfin22/car-costs": "v1.19.2",
+    "colfin22/intro-quiz": "v1.33.0",
+    "composebastion-admin/composebastion": "v1.2.0",
     "composecraft/composecraft": "v1.1.3",
     "computer-geek64/emboxd": "v0.1.2",
+    "coneshare/coneshare": "v2.0.0",
     "connorgallopo/tracearr": "v3.3.0",
     "continuwuity/continuwuity": "v26.9.4",
+    "contre95/soulsolid": "v0.30.0",
     "conversejs/converse.js": "v14.0.1",
     "cooklang/cookcli": "v0.42.0",
     "coollabsio/coolify": "v4.7.10",
@@ -349,7 +362,7 @@
     "cpvalente/ontime": "v4.16.1",
     "crazy-max/diun": "v4.34.0",
     "crazy-max/ftpgrab": "v7.14.0",
-    "cristianadrielbraun/gofer": "v0.26.0",
+    "cristianadrielbraun/gofer": "v0.27.0",
     "crocodilestick/calibre-web-automated": "v4.0.8",
     "crocofied/portnote": "v1.2.0",
     "cronitorio/cronitor-cli": "34.0",
@@ -365,13 +378,16 @@
     "dadaloop82/evershelf": "v2.2.35",
     "dagucloud/dagu": "helm-dagu-2.0.12",
     "dahanitamar/docknest": "v3.0.10",
+    "dakheera47/job-ops": "v0.14.0",
     "dakoller/markdown-epub-converter": "v0.1.0",
     "damian-krychowski/plikshare": "v1.2.3",
     "damongolding/immich-kiosk": "v0.48.1",
     "dani-garcia/vaultwarden": "1.37.5",
     "dani3l0/honey": "v2.5.1",
+    "danielalves96/zublo": "v0.6.0",
     "danielbrendel/hortusfox-web": "v6.4",
     "danielpereod/opdshelf": "v2026.12.13-e054a59",
+    "danielsyauqi/seeder": "v2.1.1",
     "danileau/prettypleaseprint": "v0.5.0",
     "danmed/phpindex": "1.6",
     "dannybouwers/trala": "v0.20.2",
@@ -380,6 +396,7 @@
     "daquino94/rss-telegram": "1.0.2",
     "dark-alex-17/managarr": "v0.8.2",
     "darkatek7/sonoscontrol": "v1.1.1",
+    "darkdragon14/docker-cloudflare-tunnel-sync": "v1.0.0",
     "darkdragon14/volumevault": "v2.0.15",
     "darkrock-studios/hammer-editor": "v4.0.3",
     "databasus/databasus": "v3.80.0",
@@ -398,6 +415,7 @@
     "deemkeen/stegodon": "v1.9.1",
     "deep-on/dockprobe": "v1.0.0",
     "deepblue597/sixpath": "v2.1.0",
+    "deepspace2/plugnpin": "v1.1.0",
     "deeztek/hermes-secure-email-gateway": "v261130",
     "defguard/defguard": "v2.2.1",
     "degoog-org/degoog": "1.3.0",
@@ -420,7 +438,9 @@
     "dialmasterorg/youtarr": "v1.97.2",
     "diced/zipline": "v4.8.4",
     "dictionarry-hub/profilarr": "v2.3.1",
+    "diegoguidaf/pulseweaver": "v0.7.0",
     "dietrichmax/docker-staticmaps": "v0.11.11",
+    "digdilem/taskpony": "v.0.6",
     "dimkr/tootik": "v0.25.8",
     "diogovalentte/homarr-iframes": "v1.27.0",
     "diogovalentte/mantium": "v6.12.1",
@@ -455,8 +475,8 @@
     "donkie/spoolman": "v0.27.1",
     "donutware/fladder": "v0.12.1",
     "dotnetfactory/fluid-calendar": "v1.5.0",
-    "dougdonohoe/ddphotos": "v1.34.16",
-    "dougmaitelli/dockdash": "v1.8.4",
+    "dougdonohoe/ddphotos": "v1.34.17",
+    "dougmaitelli/dockdash": "v1.8.5",
     "dovecot/core": "2.4.5",
     "dracarys18/cartero": "v0.7.11",
     "drakkan/sftpgo": "v2.8.0",
@@ -471,6 +491,8 @@
     "droppedneedle/droppedneedle": "v3.4.0",
     "drytrix/timetracker": "v5.24.0",
     "dsgnr/portchecker.io": "v4.2.0",
+    "dual-shock/lidbrainz": "v0.2.1",
+    "duartesantos8/opengym": "v1.4.7",
     "duelion/homebox-companion": "v3.2.2",
     "dullage/flatnotes": "v5.5.5",
     "dumbwareio/dumbassets": "v1.0.11",
@@ -496,6 +518,7 @@
     "eikek/sharry": "v1.17.0",
     "einaeffchen/omoide": "v0.7.10",
     "eitchtee/wygiwyh": "0.28.0",
+    "elduty/velomate": "v1.10.0",
     "electerious/ackee": "v3.7.2",
     "element-hq/synapse": "v1.167.0",
     "eljojo/rememory": "v0.0.25",
@@ -507,6 +530,7 @@
     "enchant97/note-mark": "v1.1.3",
     "endurain-project/endurain": "v0.21.2",
     "ente/ente": "ente-cli-v0.4.8",
+    "enterpilot/gomodel": "v0.2.12",
     "epoupon/lms": "v3.84.0",
     "ergochat/ergo": "v2.19.1",
     "ericerkz/kept": "v1.9.10",
@@ -520,7 +544,7 @@
     "evcc-io/evcc": "0.321.0",
     "event-catalog/eventcatalog": "@eventcatalog/sdk@2.35.0",
     "eventschedule/eventschedule": "v1.0.155",
-    "evergreen-it-dev/folio": "v0.4.8",
+    "evergreen-it-dev/folio": "v0.4.9",
     "evershopcommerce/evershop": "v2.4.0",
     "evert/h4w": "v0.2.0",
     "every-app/open-seo": "v0.1.35",
@@ -582,7 +606,7 @@
     "framagit.org/kaihuri/mobilizon": "5.3.0",
     "framagit.org/les/gancio": "v2.0.0-beta.9",
     "framagit.org/pollaris/pollaris": "1.2.3",
-    "frameleaf/frameleaf-app": "frameleaf-v1.3.11",
+    "frameleaf/frameleaf-app": "frameleaf-v1.3.12",
     "frappe/erpnext": "v16.63.0",
     "frederikemmer/medialyze": "v0.21.0",
     "fredrikburmester/streamystats": "v2.22.3",
@@ -592,7 +616,7 @@
     "friendica/friendica": "2026.05-1",
     "fscorrupt/posterizarr": "4.0.10",
     "fuzzygrim/yamtrack": "v0.26.3",
-    "g-grbz/gharmonize": "v2.2.0",
+    "g-grbz/gharmonize": "v2.3.0",
     "g1ibby/auto-vpn": "v0.2.0",
     "gabehf/koito": "v0.3.2",
     "galaksiotech/kontoj": "v2.0",
@@ -608,6 +632,7 @@
     "gavndev/codetta": "v0.19.7",
     "gchq/cyberchef": "v11.7.0",
     "gcstr/dockform": "v0.10.0",
+    "geekdojo/rasputin-control-plane": "v2026.11.3",
     "gelatinescreams/the-one-file": "V4.2.2-V2.1.2",
     "genebo98/tradetally": "v2.18.0",
     "gerardpollorebozado/social-to-mealie": "v1.8.2",
@@ -618,16 +643,20 @@
     "getmaxun/maxun": "v0.1.2",
     "getmydia/mydia": "v0.20.0",
     "getomnico/omni": "v0.1.31",
+    "getperga/perga-api": "v1.2.10",
+    "getqarote/qarote": "v1.2.0",
     "getsentry/sentry": "api@3.35.0",
     "getumbrel/umbrel": "2.0.1",
     "getwud/wud": "9.10.1",
     "gezuka77/slotpoll": "v1.2.5",
     "ghjj123/brainrotguard": "v1.33.0",
-    "ghobs91/mediora": "v1.0.9",
+    "ghltshubh/mediashelf": "v0.1.14",
+    "ghobs91/mediora": "v1.0.16",
     "ghostfolio/ghostfolio": "3.105.0",
     "ghostwriters/dockstarter": "v1.20261209.2",
     "gilbertchen/duplicacy": "v3.3.1",
     "gimanh/taskview-community": "v1.58.2",
+    "giorobert88/financial-dashboard": "v0.3.0",
     "gisiahq/gisia": "v1.5.2",
     "gitea.baerentsen.space/frederikbaerentsen/bricktracker": "v1.4.3",
     "gitea.baerentsen.space/frederikbaerentsen/comicopds": "v1.1",
@@ -640,6 +669,7 @@
     "gitlab.com/shinobi-systems/shinobi": "lastv2build",
     "gitlab.com/storyteller-platform/storyteller": "mobile-v2.13.1",
     "gitroomhq/postiz-app": "v2.26.4",
+    "giuliopanda/milk-admin": "0.9.8",
     "giuseppe99barchetta/suggestarr": "v3.7.0",
     "gjessing1/epub-bookprep": "v1.0.7",
     "gladysassistant/gladys": "v5.3.7",
@@ -661,6 +691,7 @@
     "goobyfrs/goobydesk": "v1.1.1",
     "google/cadvisor": "v0.61.1",
     "got3nks/amutorrent": "v3.11.0",
+    "gotempsh/temps": "v0.0.8",
     "gotenberg/gotenberg": "v9.13.0",
     "gotify/server": "v3.2.0",
     "gotson/komga": "1.30.3",
@@ -673,6 +704,7 @@
     "grashjs/cmms": "v1.9.0",
     "gravitational/teleport": "v18.11.10",
     "greeneffect/sympli-rss-fusion": "v1.1.0",
+    "gregluffy/homelabinfo": "v1.0.0.22",
     "grimmory-tools/grimmory": "v3.6.0",
     "gristlabs/grist-core": "v1.7.23",
     "grocy/grocy": "v4.7.1",
@@ -711,7 +743,7 @@
     "hedgedoc/hedgedoc": "1.12.3",
     "henriquesebastiao/downtify": "3.15.0",
     "henrygd/beszel": "v0.21.2",
-    "henrypenton/train_dashboard": "v2.2.1",
+    "henrypenton/train_dashboard": "v2.2.2",
     "heroiclabs/nakama": "v3.42.0",
     "hexguardsec/playroom-selfhosted": "v2.1.3",
     "heyform/heyform": "v3.0.8",
@@ -752,6 +784,7 @@
     "icereed/paperless-gpt": "v0.31.0",
     "icoretech/airbroke": "v1.4.13",
     "icoretech/wootty": "wootty-v0.3.4",
+    "idhamsy/openshortlink": "v0.11.2",
     "ignisda/ryot": "v10.6.0",
     "iib0011/omni-tools": "v0.7.0",
     "iliashad/orcah-studio": "0.40.1",
@@ -760,6 +793,7 @@
     "immich-app/immich": "v3.4.2",
     "immich-power-tools/immich-power-tools": "v0.26.0",
     "immichframe/immichframe": "v1.0.40.0",
+    "immortalbob/mnemolis": "v3.56.1",
     "inbucket/inbucket": "v3.2.0",
     "inbuxa/inbuxa-server": "v2026.12.12",
     "infisical/infisical": "v0.167.26",
@@ -775,6 +809,7 @@
     "invoicerr-app/invoicerr": "v1.4.5c",
     "invoiceshelf/invoiceshelf": "2.4.9",
     "iongpt/boxarr": "v2.4.0",
+    "iregados/deckarr": "0.8",
     "ironcalc/ironcalc": "v0.9.1",
     "ismaildakrory/immich-memories-notify": "v3.4.1",
     "isolinear-labs/neosynth": "v1.2.5",
@@ -784,6 +819,7 @@
     "itskovacs/wingfit": "5.3.1",
     "itsmeares/staaash": "v2.1.0",
     "itsmejoeeey/linkarr": "0.1.1",
+    "iuliandita/digarr": "v2.4.0",
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.43.0",
     "jaapjan14/darkroom-log": "v1.5.101",
@@ -798,6 +834,7 @@
     "jamesread/stencilbox": "2.16.0",
     "janeczku/calibre-web": "0.6.27",
     "jangajones/pve-notebuddy": "1.5.0",
+    "janpuc/browserr": "v1.2.0",
     "jaredharper1/sortarr": "v0.9.0",
     "jarvis2f/telegram-files": "0.4.1",
     "jarynclouatre/bindery": "v4.3.2",
@@ -809,6 +846,7 @@
     "javedh-dev/tracktor": "2.2.0",
     "jaye773/youtube-summarizer": "v1.0.0",
     "jaypyles/dashboard": "v1.4.4",
+    "jeanball/musivault": "v1.16.2",
     "jeffcaldwellca/mkcertweb": "v5.0.1",
     "jellydeck/moocup": "1.0.53",
     "jellyfin/jellyfin": "v12.4",
@@ -868,6 +906,7 @@
     "jvdillon/netv": "v0.6.5",
     "k0lin/loglynx": "v2.0.0",
     "kalfasyan/desto": "v0.9.1",
+    "kamiyomu/kamiyomu": "1.4.0",
     "kanba-co/kanba": "1.0.8",
     "kanboard/kanboard": "v1.2.58",
     "kanidm/kanidm": "v1.12.3",
@@ -884,6 +923,7 @@
     "kasmtech/kasmvnc": "v1.5.2",
     "kaybi-gh/k7": "v1.20.0",
     "keepassxreboot/keepassxc": "2.8.0",
+    "kellojo/modular-homelab-dashboard": "v2.0.1",
     "kennethsible/mkvpriority": "v2.4.0",
     "kenwetech/restoqit": "v1.6.0",
     "kenwetech/self-hosted-instance-checker": "v2.5.0",
@@ -923,7 +963,7 @@
     "kozea/radicale": "v3.9.3",
     "krakend/krakend-ce": "v3.0.7",
     "krapfalat/kellerlog": "v1.5.0",
-    "krelltunez/dayglance": "v5.19.0",
+    "krelltunez/dayglance": "v5.20.0",
     "krelltunez/lifeglance": "v5.4.0",
     "krillsson/monitee-agent": "0.51.1",
     "kritihq/kriti-images": "v0.3.1",
@@ -932,6 +972,7 @@
     "kubero-dev/kubero": "v3.1.1",
     "kubetail-org/kubetail": "desktop/v0.1.2",
     "kugie-app/summit": "v1.0.1",
+    "kulunkilabs/vibenetbackup": "v1.6.8",
     "kumarvivek1752/themeclipper": "v1.0.1",
     "kungze/wovenet": "v1.0.1",
     "kurohiko-id/kitab-link-self-hosted": "v0.10.2",
@@ -943,6 +984,7 @@
     "l4rm4nd/vouchervault": "v1.32.0",
     "laitco/opnsense-gateway-healthcheck": "1.0",
     "laitco/tailscale-healthcheck": "1.4.2",
+    "lamarios/newsku": "1.5.0",
     "lamarios/spendspentspent": "2.15.1",
     "lancommander/lancommander": "v2.2.1",
     "laudspeaker/laudspeaker": "v.1.7.0",
@@ -967,12 +1009,13 @@
     "lessify/localess": "v4.1.0",
     "letsrevel/revel-backend": "v3.15.0",
     "libredb/libredb-studio": "libredb-studio-0.1.124",
-    "librepaper/librepaper": "v0.0.97",
+    "librepaper/librepaper": "v0.0.98",
     "librephotos/librephotos": "1.8.0",
     "librespeed/speedtest": "v6.3.2",
     "libretranslate/libretranslate": "v1.10.0",
     "librum-reader/librum": "v.0.12.2",
     "lidarr/lidarr": "v3.1.6.5079",
+    "lightpanda-io/browser": "1.0.9",
     "liketrek/trek": "v5.3.0",
     "lin-snow/ech0": "v6.0.0",
     "lingarr-translate/lingarr": "1.5.0",
@@ -986,7 +1029,7 @@
     "lissy93/dashy": "4.10.0",
     "lissy93/domain-locker": "v0.3.0",
     "lissy93/web-check": "2.4.0",
-    "listicktv/listick": "v0.22.3",
+    "listicktv/listick": "v0.24.0",
     "litlyx/litlyx": "v0.0.19",
     "liveblog/liveblog": "v3.94.2",
     "livebook-dev/livebook": "v0.19.12",
@@ -1015,13 +1058,14 @@
     "loriage/review": "v1.0.1-AppStore",
     "lostb053/statistarr": "v2.0.3",
     "lostb1t/gelato": "v0.26.31.1",
+    "lostb1t/remux": "v0.44.0",
     "louislam/akaigrid": "1.4.0",
     "louislam/dockge": "1.5.0",
     "louislam/its-mytabs": "1.8.0",
     "louislam/uptime-kuma": "2.5.13",
     "lowcarbdev/sbv": "v0.1.13",
     "lowercasename/gathio": "v1.7.1",
-    "lucasdillmann/nginx-ignition": "2.52.0",
+    "lucasdillmann/nginx-ignition": "2.53.0",
     "ludvigaman/minvid": "Release1.2",
     "lukevella/rallly": "v4.17.2",
     "lumepart/explo": "v1.2.0",
@@ -1034,6 +1078,7 @@
     "lyqht/mini-qr": "v0.35.0",
     "m00grin/ph-intercept": "v1.7.1",
     "m1k1o/neko": "v3.2.0",
+    "m1ndgames/openfishing": "v1.3.0",
     "m3ue/m3u-editor": "v0.14.9",
     "maathimself/mailflow": "v4.5.3",
     "macarooni-man/auto-mcs": "v2.4.1",
@@ -1053,6 +1098,7 @@
     "manan-santoki/backslash": "v0.1.0",
     "manasseh-fikadu/bield": "v0.10.0",
     "manasvinyadav/lantern": "v0.72.0",
+    "mannders00/reticle": "v1.3.0",
     "manualdousuario/marreta": "3.0.7",
     "manualdousuario/sintoniza": "4.0.2",
     "manyfold3d/manyfold": "v0.154.4",
@@ -1060,9 +1106,10 @@
     "marcmylemans/privateglue-public": "v0.10.1",
     "marcpope/borgbackupserver": "v2.102.2",
     "markbeep/audiobookrequest": "v2.0.3",
+    "markrai/scrumboy": "v3.48.0",
     "markusthiel/lumio": "v0.102.1",
     "marmelab/atomic-crm": "v2.0.0",
-    "martynvdijke/sandwitches": "v3.22.0",
+    "martynvdijke/sandwitches": "v3.22.1",
     "marvinvr/docktail": "1.9.0",
     "mastodon/mastodon": "v4.4.31",
     "materialious/materialious": "1.19.12",
@@ -1070,7 +1117,7 @@
     "mathesar-foundation/mathesar": "0.12.0",
     "matomo-org/matomo": "6.0.0",
     "matszwe02/ytdlp_web_player": "v1.3.4",
-    "mattblackonly/spotspot": "v02.16.9",
+    "mattblackonly/spotspot": "v03.0.0",
     "mattblackonly/tubetube": "v1.1.12",
     "mattboston/sms-gateway": "0.1.5",
     "mattboxx/clipboard-bridge": "v1.0.14",
@@ -1088,6 +1135,7 @@
     "mayswind/ezbookkeeping": "v2.2.0",
     "mbinorg/mbin": "v1.11.2",
     "mbombeck/healthlog": "v1.50.1",
+    "mcgeezy/relaytv": "v0.14.1",
     "mddanish/vaultos": "v1.24.1",
     "mealie-recipes/mealie": "v3.33.0",
     "meandrousshark/odograph": "v1.8.0",
@@ -1098,7 +1146,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.1",
-    "melosso/beacon": "v2.0.0",
+    "melosso/beacon": "v2.0.1",
     "melosso/portway": "v0.14.2",
     "meme-search/meme-search": "v2.3.2",
     "memtly/memtly.community": "1.0.7.7",
@@ -1130,6 +1178,7 @@
     "mnfst/llm-gateway": "manifest@6.32.0",
     "modom-ofn/auth-portal": "v2.0.7",
     "moghtech/komodo": "v2.4.0",
+    "mohamedelashri/snipo": "v2.2.8",
     "mohitgauniyal/instbyte": "v1.14.0",
     "monetr/monetr": "v1.22.4",
     "monicahq/monica": "v4.1.2",
@@ -1172,7 +1221,7 @@
     "ndsrf/wine-tasting-game": "v1.6.0",
     "need4swede/portall": "v2.0.4",
     "neodb-social/neodb": "0.22.0",
-    "neptunehub/audiomuse-ai": "v3.8.1",
+    "neptunehub/audiomuse-ai": "v3.8.2",
     "nesaku/biblioreads": "v4.7.0",
     "netalertx/netalertx": "v26.11.1",
     "netbirdio/netbird": "v0.85.1",
@@ -1212,6 +1261,8 @@
     "nodebb/nodebb": "v4.17.0",
     "nodejsmith/hassette": "v0.70.0",
     "nodemode-dev/form.md": "v0.67.0",
+    "nonetss/komodo-cd": "v2.3.0",
+    "nonetss/playbook-runner": "v0.16.0",
     "nonobzh22/cinevault-lite": "v1.1.3",
     "nook24/lagident": "1.1.0",
     "noonamer/jellyfin.plugin.localposters": "0.2.0.2",
@@ -1276,6 +1327,7 @@
     "opf/openproject": "v18.0.2",
     "opnform/opnform": "v2.8.9",
     "orangecoloured/analog": "v0.2.3",
+    "orcacd/orca-cd": "v0.6.0",
     "orellazri/laterfeed": "v0.2.1",
     "orhun/rustypaste": "v0.18.2",
     "origamivault/origamivault": "v1.0.1",
@@ -1283,8 +1335,10 @@
     "osmanahmadxai/syncle": "v1.5.0",
     "osticket/osticket": "v1.18.5",
     "outline/outline": "v1.13.0",
+    "outlook84/yet-another-rclone-dashboard": "v0.4.4",
     "ovasendin/markdown_preview_editor": "v1.0.0",
     "overleaf/overleaf": "v0.1.3",
+    "ovidiuvio/relic": "v0.6.3",
     "ovumcy/ovumcy-web": "v2.5.0",
     "owenlejeune/arrmatey": "v1.2.3",
     "owlcaribou/swurapp": "v1.2.1",
@@ -1303,6 +1357,7 @@
     "panonim/renamed": "a.2",
     "pansalut/koffan": "v2.20.0",
     "pantanet96/accessflow": "v1.8.3",
+    "pantelx/bettershift": "v3.3.0",
     "paperless-ngx/paperless-ngx": "v3.6.0",
     "papermark/papermark": "v0.22.0",
     "papermerge/papermerge-core": "3.5.3",
@@ -1329,6 +1384,7 @@
     "perminder-klair/subwave": "v1.36.0",
     "perses/perses": "v0.55.1",
     "perstarkse/minne": "v1.0.5",
+    "peterthepeter/groly": "v1.1.1",
     "petervdpas/goop2": "v2.4.60",
     "petio-team/petio": "v0.5.5",
     "pglombardo/passwordpusher": "v2.20.1",
@@ -1342,7 +1398,7 @@
     "picccassso/ariami": "v5.4.0",
     "pickles4evaaaa/mybibliotheca": "v3.0.4",
     "pietheinstrengholt/rssmonster": "v2.3.0",
-    "pigontech/inkvoice": "v0.6.0",
+    "pigontech/inkvoice": "v0.6.1",
     "pikoci/pikoci": "v0.8.0",
     "pineappledr/vigil": "v3.9.2",
     "pinkary-project/pinkary.com": "v2.8.0",
@@ -1374,7 +1430,8 @@
     "posthog/posthog": "hog/v1.2.1",
     "pounat/absorb": "v1.14.0",
     "pouzor/homelable": "v3.8.0",
-    "prefect421/mvidarr": "v1.2.1",
+    "prasadpatil25/mindspark": "MindSparkV1.1.6",
+    "prefect421/mvidarr": "v1.2.2",
     "prequel-dev/preq": "v0.1.34",
     "prestashop/prestashop": "9.2.1",
     "privatebin/privatebin": "2.1.1",
@@ -1391,6 +1448,7 @@
     "psviderski/uncloud": "v0.22.0",
     "psviderski/unregistry": "v0.4.3",
     "pterodactyl/panel": "v2.0.0",
+    "ptweezy/cronstable": "1.2.77",
     "pulsejet/memories": "v11.1.4",
     "pvcnt/mergeable": "v0.10.0",
     "pwnera/artbucket": "v2.8.0",
@@ -1416,6 +1474,7 @@
     "ralex91/razzia": "4.1.2",
     "ralsina/grafito": "v1.7.0",
     "ralve-org/rabbitscout": "v2.0.0",
+    "randomphrase/harmonist": "v1.36.1",
     "rapidforge-io/rapidforge": "v0.16.0",
     "rare-magma/sommelierr": "latest",
     "rargames/4gaboards": "v3.3.17",
@@ -1424,7 +1483,7 @@
     "raydak-labs/configarr": "v1.41.1",
     "rclone/rclone": "v1.76.1",
     "rcourtman/pulse": "helm-chart-6.10.0",
-    "rdeangel/instradaogm": "v2.0.0",
+    "rdeangel/instradaogm": "v2.0.1",
     "reactive-resume/reactive-resume": "v6.1.2",
     "reaparr/reaparr": "v0.40.0",
     "receipt-wrangler/receipt-wrangler": "v7.3.0",
@@ -1467,6 +1526,7 @@
     "roobyx/mish": "v1.22.0",
     "rotki/rotki": "v1.44.3",
     "roundcube/roundcubemail": "1.7.7",
+    "roziscoding/jack": "v0.5.0",
     "rozumek29/releasewatcher": "v1.9.0",
     "rpgeeganage/pii-guard": "v1.1.0",
     "rrbarrero/pass-web": "v0.1.0",
@@ -1474,7 +1534,7 @@
     "rss-bridge/rss-bridge": "2025-08-05",
     "rundeck/rundeck": "v6.4.0",
     "runs-on/runs-on": "v3.8.0",
-    "runsten-app/runsten": "v0.48.0",
+    "runsten-app/runsten": "v0.49.0",
     "runtipi/runtipi": "v4.12.0",
     "runwisp/runwisp": "v1.13.0",
     "rustfs/rustfs": "1.0.7",
@@ -1484,6 +1544,7 @@
     "ryanmccartney/robinson": "v0.3.1",
     "rybbit-io/rybbit": "v2.10.0",
     "rzru/nightingale": "v1.5.0",
+    "rzuasti/oott": "v0.2.4",
     "s1t5/mail-archiver": "2611.3",
     "sabbaken/paperless-starfruit": "v1.6.0",
     "sablierapp/sablier": "v1.22.1",
@@ -1498,6 +1559,7 @@
     "samuelclay/newsblur": "v0.2.2",
     "sanjeet990/astroluma": "v1.0.2",
     "sanyam-g/airpipe": "v5.2.0",
+    "sarogamedev/cyberdeck": "V1.0.5",
     "sassanix/warracker": "1.0.9",
     "sathvik-rao/clipcascade": "v3.5.1",
     "satya-sovan/docker-autoheal": "v1.2.0",
@@ -1521,6 +1583,7 @@
     "semaphore-chat/semaphore-chat": "v0.13.4",
     "semaphoreio/semaphore": "v1.6.0",
     "semaphoreui/semaphore": "v2.20.23",
+    "sendrec/sendrec": "v1.99.0",
     "sentriz/wrtag": "v0.34.0",
     "seoes/proval": "0.5.0",
     "sergi0g/cup": "v3.6.0",
@@ -1529,9 +1592,11 @@
     "seriousm4x/upsnap": "5.7.5",
     "sethcottle/littlelink": "v3.11.0",
     "seuros/kaunta": "v0.123.0",
+    "sfcyris/soniqboom": "v2.5.0",
     "sgrappelli/pronto": "v1.2.1",
     "sh4den/montscan": "v2.1.0",
     "shaarli/shaarli": "v0.16.11",
+    "shannonwetnight/gameshelf": "v2.1.3",
     "sharkord/sharkord": "v0.0.34",
     "shawnbure/elm-chat": "v0.1.2",
     "shellhub-io/shellhub": "v0.33.0",
@@ -1562,6 +1627,7 @@
     "sissbruecker/linkding": "v1.47.0",
     "siyuan-note/siyuan": "v3.9.0",
     "skorokithakis/soliloquy": "v0.4.0",
+    "skrodahl/newton": "v5.5.2",
     "skyfay/dbackup": "v5.1.0",
     "skyfay/skysend": "v3.4.0",
     "slamanna212/matchexec": "v0.9.1",
@@ -1599,18 +1665,22 @@
     "statping-ng/statping-ng": "v0.93.0",
     "steam-headless/docker-steam-headless": "0.2.0",
     "stefanpejcic/openpanel": "caddy-coraza-2.11.9-r2",
+    "stefexec/calyx": "v1.3.0",
     "stepaniah/port-light": "v0.9.3",
     "stephondoestech/unraid-config-guardian": "v1.6.4",
+    "stevezau/shortlist": "v1.18.1",
     "stffnb/edentext": "v0.17.0",
     "stirling-tools/stirling-pdf": "v3.6.0",
     "stoatchat/stoatchat": "v0.16.6",
     "storybookjs/storybook": "v11.0.5",
     "strandgaard96/mc-gamertime": "v0.4.0",
+    "studio-saelix/sencho": "v0.98.7",
     "stuffanthings/qbit_manage": "v5.0.0",
     "stumpapp/stump": "v0.1.14",
     "stupside/moley": "v2.9.0",
     "successible/cleanslate": "v4.35.0",
     "sudashiii/sake": "webapp/v2026.07.10.1",
+    "sufxgit/scoutarr": "v1.1.0",
     "suitenumerique/docs": "v6.1.1",
     "suitenumerique/meet": "v1.39.0",
     "suitux/tagr": "v1.22.0",
@@ -1639,7 +1709,7 @@
     "syncwavedev/syncwave": "v0.0.30",
     "sysadminsmedia/homebox": "v0.27.1",
     "szabodanika/microbin": "v2.1.0",
-    "tahahydra/compdesk": "v0.9.0-beta.6.1",
+    "tahahydra/compdesk": "v0.9.0-beta.7",
     "tailscale/tailscale": "v1.106.5",
     "tale/headplane": "v0.8.3",
     "tandoorrecipes/recipes": "2.7.9",
@@ -1653,6 +1723,7 @@
     "teableio/teable": "release.2026-12-12T13-09-16Z.4315",
     "tebwritescode/subwaysurfers-text-multi": "v1.3.0",
     "tech-kev/sharedmoments": "v2.0.3",
+    "techdox/trove": "v0.18.1",
     "technitiumsoftware/dnsserver": "v15.6.2",
     "technomancer702/nodecast-tv": "v2.2.8",
     "techsquidtv/cliparr": "v3.1.3",
@@ -1714,13 +1785,15 @@
     "tiddlywiki/tiddlywiki5": "v5.4.1",
     "tiehfood/thrifty": "v1.12.1",
     "tiehfood/xpferd": "v1.3.1",
-    "tiko-run/tiko": "v2026.12.0",
+    "tiko-run/tiko": "v2026.12.1",
+    "timmoth/rackpeek": "RackPeek-2.3.0",
     "timothepoznanski/poznote": "7.4.0",
     "timotme/simplytweeted": "v0.2",
     "timwitzdam/gitsave": "1.4.0",
     "timzaak/notir": "v0.1.10",
     "tinyauthapp/tinyauth": "v5.2.0",
     "tirrenotechnologies/tirreno": "v1.0.0-alpha",
+    "tiscin/ko-pellet": "v1.0.0",
     "titandrive/yarnl": "v0.11.6",
     "tmdinosaurcenter/kiosk-guestbook": "v2.4.0",
     "tobiasmarschner/ferrishare": "v1.1.3",
@@ -1732,9 +1805,11 @@
     "tombursch/kitchenowl": "v0.9.1",
     "tomfriart/untube": "v1.5.8",
     "tooljet/tooljet": "v4.0.13-lts",
+    "torqvoice/torqvoice": "v1.2.80",
     "torsher-app/torsher": "v1.11.0",
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.1",
+    "traceapps/cooktrace": "v1.4.1",
     "traceapps/nutritrace": "v1.4.0",
     "tracewayapp/traceway": "cli/v2.1.20",
     "traefik/traefik": "v3.8.2",
@@ -1750,6 +1825,7 @@
     "tryallthethings/freshvibes": "1.9.3",
     "tryghost/ghost": "v6.83.0",
     "trypostit/trypost": "v2.1.0",
+    "tscibilia/greenlight": "v1.3.5",
     "ttlequals0/minuspod": "v2.104.17",
     "tubearchivist/tubearchivist": "v0.6.1",
     "turbootzz/freshdock": "v1.8.0",
@@ -1777,6 +1853,7 @@
     "usekaneo/kaneo": "v2.52.0",
     "usememos/memos": "26.11.3",
     "usertour/usertour": "v0.9.9",
+    "utopusc/livinity-io": "v1.1.14",
     "v1ck3s/octo-fiesta": "v0.11",
     "vacuula/vacuula": "v1.1.1",
     "valkey-io/valkey": "9.0.9",
@@ -1788,7 +1865,7 @@
     "varthe/redirecterr": "2.0.1",
     "varunpan/quicklogger": "v0.3.5",
     "vectordotdev/vector": "v0.63.0",
-    "vemetric/favicon-api": "v1.2.0",
+    "vemetric/favicon-api": "v1.2.1",
     "venkyr77/jellarr": "v0.1.0",
     "vernemq/vernemq": "2.2.1",
     "versity/versitygw": "v1.12.0",
@@ -1798,6 +1875,7 @@
     "victoriametrics/victoriametrics": "v1.158.0",
     "vigiloauth/vigilo": "v2.13.1",
     "vijeeshr/quickretro": "v2.0.0",
+    "vishwajit1610/resonance": "v1.0.0",
     "vitodeploy/vito": "4.3.0",
     "vityaschel/lufin": "v1.0.0",
     "vladkens/ghstats": "v0.12.1",
@@ -1837,8 +1915,10 @@
     "wow-signal-dev/metadata-remote": "v1.3.1",
     "wrecks-code/komga-sync-comic-ratings": "v2.4",
     "writefreely/writefreely": "v0.17.3",
+    "wyolet/relay": "v0.31.1",
     "x0lie/pia-tun": "v1.1.5",
     "xdpirate/calorific": "353eb41",
+    "xiao-villamor/printstash": "v0.17.1",
     "xibosignage/xibo": "v2026.12.1",
     "xpipe-io/xpipe": "25.0",
     "xwiki/xwiki-platform": "xwiki-platform-18.4.9",
@@ -1864,6 +1944,7 @@
     "zane-ops/zane-ops": "v1.15.2",
     "zavy86/wikidocs": "2.0.8",
     "zblesk/obskurnee": "5.1",
+    "zcag/tela": "v0.12.3",
     "zeetlex/knitting-library": "1.0.3",
     "zellux/paperwise": "v0.10.1",
     "zen-logic/file-hunter": "v1.4.16",
@@ -1916,7 +1997,7 @@
     }
   },
   "polling": {
-    "next": "kungze/wovenet",
+    "next": "bonn93/unifi-time-machine",
     "pending": true
   },
   "tracking": {
@@ -3607,6 +3688,9 @@
         "466669556"
       ]
     },
+    "abhixdd/uptimekit": {
+      "seen": []
+    },
     "abishekmuthian/open-payment-host": {
       "seen": []
     },
@@ -4165,6 +4249,11 @@
         "246320505",
         "243707649",
         "243675979"
+      ]
+    },
+    "adiiverma40/tunelog": {
+      "seen": [
+        "373865985"
       ]
     },
     "adinhodovic/compass": {
@@ -4776,6 +4865,9 @@
         "4226185"
       ]
     },
+    "agjini/crooner": {
+      "seen": []
+    },
     "agregarr/agregarr": {
       "seen": [
         "297834711",
@@ -5227,6 +5319,9 @@
         "478432851"
       ]
     },
+    "akhil-rana/qbitdebrid": {
+      "seen": []
+    },
     "akitaonrails/frankmd": {
       "seen": [
         "469893117",
@@ -5518,6 +5613,18 @@
         "283676528",
         "282774741",
         "481445277"
+      ]
+    },
+    "alchemillahq/sylve": {
+      "seen": [
+        "384099189",
+        "375652122",
+        "303904194",
+        "302794104",
+        "302546921",
+        "302182639",
+        "297096317",
+        "296759750"
       ]
     },
     "aleksilassila/reiverr": {
@@ -5922,6 +6029,9 @@
         "461559940",
         "463998673"
       ]
+    },
+    "alexkouzel/cinerr": {
+      "seen": []
     },
     "alexrosbach/lanlens": {
       "seen": [
@@ -7445,7 +7555,8 @@
         "302428656",
         "302428639",
         "302428621",
-        "302428604"
+        "302428604",
+        "481717768"
       ]
     },
     "andomeder/rektube": {
@@ -7640,6 +7751,9 @@
         "200741160",
         "198228407"
       ]
+    },
+    "animesh98/jarvis-dashboard": {
+      "seen": []
     },
     "anndrox/brew-web": {
       "seen": [
@@ -9152,6 +9266,35 @@
         "476425447"
       ]
     },
+    "arediss/oscarr": {
+      "seen": [
+        "430336781",
+        "383400202",
+        "380916164",
+        "365727428",
+        "358735050",
+        "355400219",
+        "325413521",
+        "325379330",
+        "320044035",
+        "319655460",
+        "316919152",
+        "314284641",
+        "313670349",
+        "313663015",
+        "313655941",
+        "313627786",
+        "313620005",
+        "313594994",
+        "309028963",
+        "308578373",
+        "308564003",
+        "307885466",
+        "306767240",
+        "305453779",
+        "305346404"
+      ]
+    },
     "arianrhodsandlot/retroassembly": {
       "seen": [
         "356317094",
@@ -9598,6 +9741,9 @@
         "432967028",
         "432723539"
       ]
+    },
+    "asocpro/veterinarian": {
+      "seen": []
     },
     "aspain/git-sweaty": {
       "seen": []
@@ -10137,6 +10283,9 @@
         "47946832",
         "467400593"
       ]
+    },
+    "authula/authula": {
+      "seen": []
     },
     "auto3t/auto3t": {
       "seen": [
@@ -10853,6 +11002,11 @@
         "9066265"
       ]
     },
+    "back-me-up-scotty/bmus": {
+      "seen": [
+        "271967497"
+      ]
+    },
     "backuppc/backuppc": {
       "seen": [
         "27755433",
@@ -11177,6 +11331,31 @@
     },
     "barqawiz/iot_watering_system": {
       "seen": []
+    },
+    "bartei/wiregui": {
+      "seen": [
+        "428415144",
+        "428405478",
+        "397434093",
+        "373364601",
+        "372103526",
+        "345544188",
+        "345533492",
+        "345520719",
+        "319985058",
+        "319982172",
+        "313019265",
+        "310747173",
+        "310744833",
+        "307120189",
+        "307116206",
+        "306788430",
+        "306329959",
+        "304954369",
+        "304953067",
+        "304952236",
+        "304945933"
+      ]
     },
     "bartmoss22/kiroshi": {
       "seen": [
@@ -13267,6 +13446,25 @@
         "221695381"
       ]
     },
+    "bernardogiordano/rewind": {
+      "seen": [
+        "473702362",
+        "471199660",
+        "466921290",
+        "460906855",
+        "408256498",
+        "404008427",
+        "314085649",
+        "313772527",
+        "312907674",
+        "311914147",
+        "310840684",
+        "309539984",
+        "307862077",
+        "307417321",
+        "307407043"
+      ]
+    },
     "beryju/gravity": {
       "seen": [
         "437692320",
@@ -14009,6 +14207,9 @@
         "454193643"
       ]
     },
+    "binarycodes/calculators": {
+      "seen": []
+    },
     "binwiederhier/ntfy": {
       "seen": [
         "456794677",
@@ -14308,6 +14509,11 @@
         "130117544",
         "129056194",
         "128186209"
+      ]
+    },
+    "bitnoise/dutyduke": {
+      "seen": [
+        "301802880"
       ]
     },
     "bitwarden/server": {
@@ -14743,7 +14949,8 @@
         "295168592",
         "293011760",
         "291847344",
-        "281123481"
+        "281123481",
+        "480920982"
       ]
     },
     "blindpassasjer/gigboy": {
@@ -21916,6 +22123,26 @@
     "chartmann1590/vowvault": {
       "seen": []
     },
+    "chase-roohms/dumpsterr": {
+      "seen": [
+        "309990773",
+        "302637821",
+        "296480251",
+        "279176835",
+        "279165567",
+        "278386883",
+        "278375227",
+        "278350895",
+        "278134305",
+        "276500963",
+        "275887323",
+        "275784085",
+        "275755435",
+        "275682539",
+        "275681528",
+        "275681173"
+      ]
+    },
     "chattocorp/chatto": {
       "seen": [
         "456534117",
@@ -22862,6 +23089,39 @@
         "165931231"
       ]
     },
+    "chriscohnen/islandr": {
+      "seen": [
+        "470285848",
+        "461756185",
+        "461656088",
+        "453870108",
+        "446385135",
+        "445130822",
+        "423559734",
+        "423524299",
+        "408938208",
+        "397739726",
+        "392169599",
+        "388027037",
+        "387485894",
+        "383149023",
+        "375181730",
+        "374981093",
+        "374683085",
+        "371328459",
+        "367297526",
+        "364376713",
+        "363444656",
+        "358749306",
+        "356666857",
+        "356173792",
+        "352939316",
+        "352688814",
+        "352445619",
+        "349185574",
+        "349176605"
+      ]
+    },
     "chrispybacon-dev/dockflare": {
       "seen": [
         "392330250",
@@ -23128,6 +23388,9 @@
       ]
     },
     "circled-me/server": {
+      "seen": []
+    },
+    "circuitguy/iprememberme": {
       "seen": []
     },
     "cisco-talos/clamav": {
@@ -24433,6 +24696,9 @@
         "444817214"
       ]
     },
+    "cliqrelay/cliqrelay": {
+      "seen": []
+    },
     "clnhlzmn/memos-public-proxy": {
       "seen": [
         "430081883"
@@ -24484,7 +24750,8 @@
         "324502017",
         "323984783",
         "323971863",
-        "323813052"
+        "323813052",
+        "480783997"
       ]
     },
     "cloudflare/cloudflared": {
@@ -27715,6 +27982,90 @@
         "358110202"
       ]
     },
+    "colfin22/intro-quiz": {
+      "seen": [
+        "451335879",
+        "442901227",
+        "439522304",
+        "431860880",
+        "367424251",
+        "367027491",
+        "367013468",
+        "366696093",
+        "366662911",
+        "366594436",
+        "364972829",
+        "364938123",
+        "359330352",
+        "359325571",
+        "359234563",
+        "359224298",
+        "359216368",
+        "359208756",
+        "359203479",
+        "358140148",
+        "358053322",
+        "354343459",
+        "354095730",
+        "354079355",
+        "354079346",
+        "353436747",
+        "353211716",
+        "352501412",
+        "352500976",
+        "352364711",
+        "352340224",
+        "351979884",
+        "351975080",
+        "351971750",
+        "351454677",
+        "351402674",
+        "351370176",
+        "351172532",
+        "351153976",
+        "351151272",
+        "351137531",
+        "351114383",
+        "351057674",
+        "351052855",
+        "350935133",
+        "350914220",
+        "350908551",
+        "350855234",
+        "350853295",
+        "350851247",
+        "350800874",
+        "350792489",
+        "350778690",
+        "350776577",
+        "350602695",
+        "350571687",
+        "350543421",
+        "350523727",
+        "350426745"
+      ]
+    },
+    "composebastion-admin/composebastion": {
+      "seen": [
+        "371927122",
+        "366915022",
+        "366823531",
+        "366762679",
+        "366664782",
+        "356194048",
+        "356320142",
+        "356320136",
+        "356320129",
+        "345031820",
+        "356320121",
+        "356320115",
+        "342554342",
+        "342545615",
+        "356320108",
+        "356320106",
+        "342386451"
+      ]
+    },
     "composecraft/composecraft": {
       "seen": [
         "272265276",
@@ -27728,6 +28079,36 @@
         "270566192",
         "219357998",
         "203249485"
+      ]
+    },
+    "coneshare/coneshare": {
+      "seen": [
+        "474676466",
+        "445335353",
+        "441662078",
+        "431433633",
+        "404549648",
+        "399739693",
+        "386102337",
+        "383837460",
+        "377017563",
+        "372378165",
+        "360212280",
+        "359669872",
+        "351861791",
+        "347257723",
+        "344467891",
+        "334183332",
+        "328435138",
+        "320235697",
+        "318720621",
+        "310983183",
+        "310145407",
+        "305915267",
+        "294706832",
+        "293948267",
+        "287991075",
+        "283976130"
       ]
     },
     "connorgallopo/tracearr": {
@@ -27848,6 +28229,126 @@
         "459972191",
         "459972305",
         "459972522"
+      ]
+    },
+    "contre95/soulsolid": {
+      "seen": [
+        "463237049",
+        "437014270",
+        "422715022",
+        "422662713",
+        "416090088",
+        "416083165",
+        "415925196",
+        "415770701",
+        "415769793",
+        "391407315",
+        "363800120",
+        "347749215",
+        "342341517",
+        "341082335",
+        "341064292",
+        "341041369",
+        "340132248",
+        "338833492",
+        "338804183",
+        "337032637",
+        "335625733",
+        "323149878",
+        "323114982",
+        "321396555",
+        "320396580",
+        "319953827",
+        "319934459",
+        "313725590",
+        "313348715",
+        "313300433",
+        "311417454",
+        "311413875",
+        "310002428",
+        "301272363",
+        "300987762",
+        "300978617",
+        "300962145",
+        "300932964",
+        "300930962",
+        "300926700",
+        "300812558",
+        "292452283",
+        "287930973",
+        "287891425",
+        "287839295",
+        "287493525",
+        "286556534",
+        "286542603",
+        "282780627",
+        "275970642",
+        "273470435",
+        "273089212",
+        "273000806",
+        "272933007",
+        "272930828",
+        "271793855",
+        "271431217",
+        "271100304",
+        "270771184",
+        "270762522",
+        "267854817",
+        "267842373",
+        "267748907",
+        "266991967",
+        "266550877",
+        "266417717",
+        "266219628",
+        "264903725",
+        "264554573",
+        "264464108",
+        "263919644",
+        "263547440",
+        "263518627",
+        "263437044",
+        "263433137",
+        "263287182",
+        "263116911",
+        "262676815",
+        "262671276",
+        "262576106",
+        "262277439",
+        "262133814",
+        "262076174",
+        "261561203",
+        "261550935",
+        "261545959",
+        "261531396",
+        "260714767",
+        "260692993",
+        "259695611",
+        "259694089",
+        "258639971",
+        "258639068",
+        "258516790",
+        "257328975",
+        "257325310",
+        "257323153",
+        "257289973",
+        "257236434",
+        "257234785",
+        "257217292",
+        "257216838",
+        "257216335",
+        "257110492",
+        "257079943",
+        "256123561",
+        "255623055",
+        "255605998",
+        "255602478",
+        "253406651",
+        "253399722",
+        "253382052",
+        "253357944",
+        "253337080",
+        "252263510",
+        "252262563"
       ]
     },
     "conversejs/converse.js": {
@@ -29792,7 +30293,8 @@
         "407459404",
         "407429787",
         "407409199",
-        "403340854"
+        "403340854",
+        "480058619"
       ]
     },
     "crocodilestick/calibre-web-automated": {
@@ -30948,6 +31450,64 @@
         "417781452"
       ]
     },
+    "dakheera47/job-ops": {
+      "seen": [
+        "425713747",
+        "391083350",
+        "389077503",
+        "376990685",
+        "376737976",
+        "358211282",
+        "343640903",
+        "336807623",
+        "332199990",
+        "327967273",
+        "323134830",
+        "320121918",
+        "320091917",
+        "319631612",
+        "316426657",
+        "313203500",
+        "310297102",
+        "308037578",
+        "307670753",
+        "305116947",
+        "302395954",
+        "297933387",
+        "295230095",
+        "293913766",
+        "290593287",
+        "289140553",
+        "288828488",
+        "288508299",
+        "288193307",
+        "287753868",
+        "287336511",
+        "286632453",
+        "285887905",
+        "285453910",
+        "285032341",
+        "284943791",
+        "284523970",
+        "284147644",
+        "284090927",
+        "284037040",
+        "281850158",
+        "281473196",
+        "281193286",
+        "281190459",
+        "280361547",
+        "279891775",
+        "279721821",
+        "279355414",
+        "279198440",
+        "279179026",
+        "278709640",
+        "278368904",
+        "278043766",
+        "277643690"
+      ]
+    },
     "dakoller/markdown-epub-converter": {
       "seen": [
         "245944707"
@@ -31238,6 +31798,16 @@
         "124837148"
       ]
     },
+    "danielalves96/zublo": {
+      "seen": [
+        "393819137",
+        "381477030",
+        "375957425",
+        "375704356",
+        "374701824",
+        "301530603"
+      ]
+    },
     "danielbrendel/hortusfox-web": {
       "seen": [
         "420172861",
@@ -31295,6 +31865,15 @@
         "442358780",
         "442360532",
         "480755131"
+      ]
+    },
+    "danielsyauqi/seeder": {
+      "seen": [
+        "405691031",
+        "388154593",
+        "341810455",
+        "340034565",
+        "339975923"
       ]
     },
     "danileau/prettypleaseprint": {
@@ -31540,6 +32119,18 @@
         "425531947",
         "425457388",
         "424862331"
+      ]
+    },
+    "darkdragon14/docker-cloudflare-tunnel-sync": {
+      "seen": [
+        "332013255",
+        "314184943",
+        "306246749",
+        "288355883",
+        "285004701",
+        "279654945",
+        "279653413",
+        "279111447"
       ]
     },
     "darkdragon14/volumevault": {
@@ -32804,6 +33395,26 @@
         "282165658"
       ]
     },
+    "deepspace2/plugnpin": {
+      "seen": [
+        "460549606",
+        "350338671",
+        "331179804",
+        "316894587",
+        "313425310",
+        "281120856",
+        "275703141",
+        "266773878",
+        "262168150",
+        "255323957",
+        "253439724",
+        "252785652",
+        "245954868",
+        "242716064",
+        "240358408",
+        "240294353"
+      ]
+    },
     "deeztek/hermes-secure-email-gateway": {
       "seen": [
         "455488813",
@@ -33781,6 +34392,17 @@
         "123078067"
       ]
     },
+    "diegoguidaf/pulseweaver": {
+      "seen": [
+        "422114812",
+        "366892449",
+        "347641607",
+        "345437522",
+        "343984706",
+        "318586506",
+        "304741290"
+      ]
+    },
     "dietrichmax/docker-staticmaps": {
       "seen": [
         "408394424",
@@ -33811,6 +34433,17 @@
         "199692246",
         "426621188",
         "479346622"
+      ]
+    },
+    "digdilem/taskpony": {
+      "seen": [
+        "291812875",
+        "281654149",
+        "275277042",
+        "273177493",
+        "272066171",
+        "272051235",
+        "270202262"
       ]
     },
     "dimkr/tootik": {
@@ -36736,7 +37369,8 @@
         "305453368",
         "305108631",
         "305058683",
-        "305057593"
+        "305057593",
+        "479498442"
       ]
     },
     "dougmaitelli/dockdash": {
@@ -36784,7 +37418,8 @@
         "343191086",
         "339261406",
         "339135928",
-        "335802132"
+        "335802132",
+        "480034578"
       ]
     },
     "dovecot/core": {
@@ -37651,6 +38286,53 @@
         "50429133"
       ]
     },
+    "dual-shock/lidbrainz": {
+      "seen": [
+        "278132149",
+        "277947501"
+      ]
+    },
+    "duartesantos8/opengym": {
+      "seen": [
+        "463385133",
+        "445493665",
+        "432568841",
+        "424329455",
+        "421633748",
+        "409061151",
+        "407966052",
+        "405971913",
+        "398308459",
+        "392555769",
+        "387717330",
+        "387710263",
+        "386913753",
+        "386913702",
+        "386913647",
+        "386913598",
+        "386913573",
+        "386913543",
+        "386913523",
+        "386913489",
+        "386913470",
+        "386913450",
+        "386913424",
+        "386913385",
+        "386913359",
+        "372372559",
+        "372232423",
+        "365003272",
+        "363553222",
+        "363095999",
+        "359759396",
+        "358644137",
+        "358592135",
+        "358044948",
+        "357684272",
+        "357275494",
+        "480815830"
+      ]
+    },
     "dubinc/dub.link": {
       "seen": []
     },
@@ -38483,6 +39165,21 @@
         "192444625",
         "192443954",
         "192443824"
+      ]
+    },
+    "elduty/velomate": {
+      "seen": [
+        "437778376",
+        "437199952",
+        "437200250",
+        "380474503",
+        "340395168",
+        "339602557",
+        "308098671",
+        "307648514",
+        "302585704",
+        "301333282",
+        "299882032"
       ]
     },
     "electerious/ackee": {
@@ -39641,6 +40338,133 @@
         "466367648",
         "467480884",
         "475030912"
+      ]
+    },
+    "enterpilot/gomodel": {
+      "seen": [
+        "478600923",
+        "472746890",
+        "468424813",
+        "467713787",
+        "465355448",
+        "460933967",
+        "456109191",
+        "450325729",
+        "446233299",
+        "438464996",
+        "436315990",
+        "429309655",
+        "428157837",
+        "426303797",
+        "423222312",
+        "422536432",
+        "420699783",
+        "417984411",
+        "417972264",
+        "414438757",
+        "411324448",
+        "408423309",
+        "405496758",
+        "402374217",
+        "397411003",
+        "395793575",
+        "394098194",
+        "392539373",
+        "391682042",
+        "390297911",
+        "389366248",
+        "387304722",
+        "385101067",
+        "383694794",
+        "383627208",
+        "382741180",
+        "381515903",
+        "381223118",
+        "379390210",
+        "377897699",
+        "376772213",
+        "375992225",
+        "374518438",
+        "373796011",
+        "373455903",
+        "371404241",
+        "371128267",
+        "370800580",
+        "368557104",
+        "367569103",
+        "367234396",
+        "367221049",
+        "366827598",
+        "366260587",
+        "365134668",
+        "363634732",
+        "363032747",
+        "362623956",
+        "361636321",
+        "361044168",
+        "360131527",
+        "360122396",
+        "359849233",
+        "359552910",
+        "358161441",
+        "358035456",
+        "357415346",
+        "356755998",
+        "356414447",
+        "355813521",
+        "354641198",
+        "352246690",
+        "351139943",
+        "349600051",
+        "348963702",
+        "347149313",
+        "346326002",
+        "346216152",
+        "344676237",
+        "341577712",
+        "340773687",
+        "340259601",
+        "339551617",
+        "339035278",
+        "337834956",
+        "336893900",
+        "334142535",
+        "332278985",
+        "330667187",
+        "327078160",
+        "324522878",
+        "323989088",
+        "321347747",
+        "320205944",
+        "319883799",
+        "319153591",
+        "318461775",
+        "315973942",
+        "315118305",
+        "314906840",
+        "314293223",
+        "313651094",
+        "312112190",
+        "311643967",
+        "310908759",
+        "310898737",
+        "308271840",
+        "307862280",
+        "306331678",
+        "304609665",
+        "300143361",
+        "299911085",
+        "297576821",
+        "296352674",
+        "291799029",
+        "290515939",
+        "290045404",
+        "288721793",
+        "288330968",
+        "287600088",
+        "281986920",
+        "278017148",
+        "273953495"
       ]
     },
     "eodowd/libresail": {
@@ -42588,7 +43412,8 @@
         "415029900",
         "413503857",
         "412294061",
-        "400985804"
+        "400985804",
+        "480240892"
       ]
     },
     "evershopcommerce/evershop": {
@@ -49560,7 +50385,9 @@
         "424455361",
         "424453024",
         "479227745",
-        "479253953"
+        "479253953",
+        "479970603",
+        "480017423"
       ]
     },
     "frappe/erpnext": {
@@ -52620,7 +53447,8 @@
         "262741430",
         "261414021",
         "260849787",
-        "260309790"
+        "260309790",
+        "479682655"
       ]
     },
     "g1ibby/auto-vpn": {
@@ -53682,6 +54510,60 @@
         "245382010"
       ]
     },
+    "geekdojo/rasputin-control-plane": {
+      "seen": [
+        "454101458",
+        "447417790",
+        "442580759",
+        "434790062",
+        "431056332",
+        "430260225",
+        "427322391",
+        "424822005",
+        "417740267",
+        "414103811",
+        "406969280",
+        "403112982",
+        "397924841",
+        "397457001",
+        "389653704",
+        "388420391",
+        "388064709",
+        "386310718",
+        "379406505",
+        "371188118",
+        "368158899",
+        "367009071",
+        "366312400",
+        "365802190",
+        "361993845",
+        "361893456",
+        "361442816",
+        "360184826",
+        "356395715",
+        "352925110",
+        "352773351",
+        "351597081",
+        "341963381",
+        "341671796",
+        "341664093",
+        "341569792",
+        "341486277",
+        "341031325",
+        "340983412",
+        "339074644",
+        "339054850",
+        "339012684",
+        "338844285",
+        "338730989",
+        "338685034",
+        "338613220",
+        "338339625",
+        "336910942",
+        "336305357",
+        "331099717"
+      ]
+    },
     "gelatinescreams/the-one-file": {
       "seen": [
         "443753295",
@@ -54360,6 +55242,42 @@
         "477831812"
       ]
     },
+    "getperga/perga-api": {
+      "seen": [
+        "472715690",
+        "463818656",
+        "454591651",
+        "451745709",
+        "445548807",
+        "442135697",
+        "436879883",
+        "422173505",
+        "417597519",
+        "387879773",
+        "360007312",
+        "353760503",
+        "320129623",
+        "316736139",
+        "309722726",
+        "308017208",
+        "300856563",
+        "297203641",
+        "294211893",
+        "275842121",
+        "266444189"
+      ]
+    },
+    "getqarote/qarote": {
+      "seen": [
+        "304647550",
+        "292921851",
+        "292741192",
+        "292146416",
+        "291659914",
+        "289581893",
+        "289566561"
+      ]
+    },
     "getsentry/sentry": {
       "seen": [
         "459849582",
@@ -54856,6 +55774,15 @@
         "288877856"
       ]
     },
+    "ghltshubh/mediashelf": {
+      "seen": [
+        "374851148",
+        "374811769",
+        "374810527",
+        "368152867",
+        "358421216"
+      ]
+    },
     "ghobs91/mediora": {
       "seen": [
         "453652300",
@@ -54867,7 +55794,13 @@
         "389841188",
         "389562166",
         "389026208",
-        "389025958"
+        "389025958",
+        "479998127",
+        "480010026",
+        "480282402",
+        "480287866",
+        "480498989",
+        "480509139"
       ]
     },
     "ghostfolio/ghostfolio": {
@@ -55883,6 +56816,14 @@
         "279502490",
         "276148455",
         "275315441"
+      ]
+    },
+    "giorobert88/financial-dashboard": {
+      "seen": [
+        "432864211",
+        "402190975",
+        "365176563",
+        "345559840"
       ]
     },
     "gisiahq/gisia": {
@@ -57195,6 +58136,22 @@
         "472009949",
         "477216132",
         "477543892"
+      ]
+    },
+    "giuliopanda/milk-admin": {
+      "seen": [
+        "303263061",
+        "293698392",
+        "286595893",
+        "283017204",
+        "279782233",
+        "275624202",
+        "271026706",
+        "264932616",
+        "261245867",
+        "240584720",
+        "233670585",
+        "228754297"
       ]
     },
     "giuseppe99barchetta/suggestarr": {
@@ -58730,6 +59687,17 @@
         "270775694",
         "264606194",
         "478060422"
+      ]
+    },
+    "gotempsh/temps": {
+      "seen": [
+        "303583110",
+        "298958975",
+        "291418595",
+        "287308735",
+        "286977975",
+        "276461665",
+        "257404800"
       ]
     },
     "gotenberg/gotenberg": {
@@ -60999,6 +61967,29 @@
     "greg-randall/memento-mori": {
       "seen": []
     },
+    "gregluffy/homelabinfo": {
+      "seen": [
+        "466941475",
+        "466916181",
+        "409206028",
+        "409196610",
+        "356322499",
+        "345513177",
+        "329694457",
+        "317421431",
+        "316908489",
+        "316756456",
+        "316747374",
+        "316518723",
+        "316036961",
+        "313628846",
+        "313451999",
+        "310871983",
+        "308988380",
+        "308969190",
+        "307897391"
+      ]
+    },
     "gregtwallace/certwarden": {
       "seen": []
     },
@@ -61851,6 +62842,9 @@
         "273571545",
         "478192473"
       ]
+    },
+    "gulian/rewatch": {
+      "seen": []
     },
     "gururagavendra/gmail-cleaner": {
       "seen": [
@@ -64092,7 +65086,8 @@
         "258003773",
         "257398760",
         "257288656",
-        "257221792"
+        "257221792",
+        "481450010"
       ]
     },
     "heroiclabs/nakama": {
@@ -66631,6 +67626,22 @@
         "473831935"
       ]
     },
+    "idhamsy/openshortlink": {
+      "seen": [
+        "405514992",
+        "405505124",
+        "405460668",
+        "348952068",
+        "342670310",
+        "335530175",
+        "334710059",
+        "275718600",
+        "274065856",
+        "273611743",
+        "481316870",
+        "481342762"
+      ]
+    },
     "igladi/pi-dnstack": {
       "seen": []
     },
@@ -67355,6 +68366,136 @@
         "146682087",
         "144504821",
         "143076614"
+      ]
+    },
+    "immortalbob/mnemolis": {
+      "seen": [
+        "349254647",
+        "349251187",
+        "348999745",
+        "348959854",
+        "348942690",
+        "348700753",
+        "348568069",
+        "348561611",
+        "348558033",
+        "348375686",
+        "348281197",
+        "347971593",
+        "347821073",
+        "347809429",
+        "347625796",
+        "345832781",
+        "345830322",
+        "345791762",
+        "345788589",
+        "345764010",
+        "345741875",
+        "345702319",
+        "345684558",
+        "345607126",
+        "345599800",
+        "345559637",
+        "345540581",
+        "345530119",
+        "345431933",
+        "345277175",
+        "345113633",
+        "345109399",
+        "345058145",
+        "345053766",
+        "345044829",
+        "345037170",
+        "345030219",
+        "345020613",
+        "344887529",
+        "344876455",
+        "344722002",
+        "344686133",
+        "344472333",
+        "344464821",
+        "344462152",
+        "344400661",
+        "344389913",
+        "344384341",
+        "344300803",
+        "344277365",
+        "344096082",
+        "344090186",
+        "344078427",
+        "343946026",
+        "343941317",
+        "343934426",
+        "343926716",
+        "343922629",
+        "343920784",
+        "343917953",
+        "343915619",
+        "343912148",
+        "343909807",
+        "343907074",
+        "343902504",
+        "343865359",
+        "343861210",
+        "343856956",
+        "343855601",
+        "343855181",
+        "343850024",
+        "343846398",
+        "343842967",
+        "343831865",
+        "343824193",
+        "343814216",
+        "343727544",
+        "343720598",
+        "343713351",
+        "343701628",
+        "343690600",
+        "343543635",
+        "343529152",
+        "343520187",
+        "342863317",
+        "342611297",
+        "342602272",
+        "342528716",
+        "342524988",
+        "342515238",
+        "342423174",
+        "342364952",
+        "342353625",
+        "342326195",
+        "342318024",
+        "342314710",
+        "342306647",
+        "342300768",
+        "342236297",
+        "342233197",
+        "342228249",
+        "342224412",
+        "342130967",
+        "342024493",
+        "341892046",
+        "341707334",
+        "341703123",
+        "341698379",
+        "341629821",
+        "341619717",
+        "341586562",
+        "341582337",
+        "341497199",
+        "341464638",
+        "341407489",
+        "341082546",
+        "341070136",
+        "340730984",
+        "340678067",
+        "340456985",
+        "340447978",
+        "340354086",
+        "340320417",
+        "339875567",
+        "339834317",
+        "339816687"
       ]
     },
     "imputnet/cobalt": {
@@ -69792,6 +70933,15 @@
         "243134209"
       ]
     },
+    "iregados/deckarr": {
+      "seen": [
+        "479087222",
+        "476619842",
+        "471670537",
+        "470651872",
+        "480929994"
+      ]
+    },
     "ironcalc/ironcalc": {
       "seen": [
         "419604341",
@@ -70155,6 +71305,256 @@
       "seen": [
         "235410251",
         "230267921"
+      ]
+    },
+    "iuliandita/digarr": {
+      "seen": [
+        "462375428",
+        "444899831",
+        "436267659",
+        "432964914",
+        "422362588",
+        "414430671",
+        "413822181",
+        "404390369",
+        "392245807",
+        "389941626",
+        "388510345",
+        "371458106",
+        "361546035",
+        "356295395",
+        "354391349",
+        "349137127",
+        "347721255",
+        "347170318",
+        "343798414",
+        "343770672",
+        "343745339",
+        "343595465",
+        "343491630",
+        "343338982",
+        "343290325",
+        "343164342",
+        "343123482",
+        "343054494",
+        "342899146",
+        "317909313",
+        "317750511",
+        "313653099",
+        "311305710",
+        "311266244",
+        "310896715",
+        "310882723",
+        "310855001",
+        "310840095",
+        "310832315",
+        "310782506",
+        "310766482",
+        "310756269",
+        "310747798",
+        "310737625",
+        "310721154",
+        "310702301",
+        "310692884",
+        "310684096",
+        "310668666",
+        "310560140",
+        "309589575",
+        "309221680",
+        "309072495",
+        "309064322",
+        "309049869",
+        "309041814",
+        "309032486",
+        "309018411",
+        "308999106",
+        "308990781",
+        "308911832",
+        "308907620",
+        "308903858",
+        "308588575",
+        "308578765",
+        "308560257",
+        "308553148",
+        "308511502",
+        "308483269",
+        "308457033",
+        "308355458",
+        "308096571",
+        "308053770",
+        "308045067",
+        "308039016",
+        "308028869",
+        "308014250",
+        "307996251",
+        "307986682",
+        "307929768",
+        "307919215",
+        "307780169",
+        "307773393",
+        "307441462",
+        "307321519",
+        "307134755",
+        "306987436",
+        "306968678",
+        "306838617",
+        "306542203",
+        "306465202",
+        "306001241",
+        "305501418",
+        "305273935",
+        "305216914",
+        "305216113",
+        "305214061",
+        "305212228",
+        "305206749",
+        "305183136",
+        "305159312",
+        "305149993",
+        "305118795",
+        "305115621",
+        "304076467",
+        "304070940",
+        "303644903",
+        "303463425",
+        "303455482",
+        "303451867",
+        "303441764",
+        "303335494",
+        "303334773",
+        "303333576",
+        "303332521",
+        "303314752",
+        "303313113",
+        "303311954",
+        "303114059",
+        "303108317",
+        "303095165",
+        "302907271",
+        "302900616",
+        "302898859",
+        "302898058",
+        "302897246",
+        "302896213",
+        "302890351",
+        "302889938",
+        "302888918",
+        "302886972",
+        "302884672",
+        "302882908",
+        "302880259",
+        "302876214",
+        "302475307",
+        "302432455",
+        "302414902",
+        "302339392",
+        "302138286",
+        "302126601",
+        "302094502",
+        "302093802",
+        "300135059",
+        "300104552",
+        "300084257",
+        "300075715",
+        "299987556",
+        "299969035",
+        "299953932",
+        "299914832",
+        "299913853",
+        "299906831",
+        "299906508",
+        "299903533",
+        "299900910",
+        "299897659",
+        "299894991",
+        "299894461",
+        "299894289",
+        "299892994",
+        "299892590",
+        "299891179",
+        "299889160",
+        "299888450",
+        "299887837",
+        "299887275",
+        "299886859",
+        "299886428",
+        "299884396",
+        "299883457",
+        "299882757",
+        "299881435",
+        "299880364",
+        "299878152",
+        "299835337",
+        "299822623",
+        "299820605",
+        "299819478",
+        "299816095",
+        "299805969",
+        "299803037",
+        "299798994",
+        "299796702",
+        "299790404",
+        "299790014",
+        "299784192",
+        "299780346",
+        "299775031",
+        "299654631",
+        "299651874",
+        "299382532",
+        "299380628",
+        "299378278",
+        "299370270",
+        "299369009",
+        "299366215",
+        "299365362",
+        "299364295",
+        "299360089",
+        "299357748",
+        "299356212",
+        "299351154",
+        "299347429",
+        "299323394",
+        "299229285",
+        "299226794",
+        "299221701",
+        "299218956",
+        "299199879",
+        "299198505",
+        "299196721",
+        "299105280",
+        "299097251",
+        "299085035",
+        "298912239",
+        "298651594",
+        "298621982",
+        "298592318",
+        "298585952",
+        "298582800",
+        "298568856",
+        "298551463",
+        "298544537",
+        "298541718",
+        "298538393",
+        "298429727",
+        "298422531",
+        "298417483",
+        "298411021",
+        "298409219",
+        "298405388",
+        "298399185",
+        "298397166",
+        "298394319",
+        "298384791",
+        "298379907",
+        "298378779",
+        "298378770",
+        "298378758",
+        "298378746",
+        "298378736",
+        "298378714",
+        "298308965",
+        "298212673",
+        "298202712"
       ]
     },
     "iv-org/invidious": {
@@ -71228,6 +72628,18 @@
         "289717798"
       ]
     },
+    "janpuc/browserr": {
+      "seen": [
+        "349486365",
+        "346454586",
+        "346336746",
+        "346230509",
+        "346000470",
+        "345994922",
+        "345952613",
+        "345236387"
+      ]
+    },
     "jaredharper1/sortarr": {
       "seen": [
         "316795088",
@@ -71451,6 +72863,9 @@
         "475170322"
       ]
     },
+    "javipege/sailarr-installer": {
+      "seen": []
+    },
     "jaye773/youtube-summarizer": {
       "seen": [
         "226837899"
@@ -71504,6 +72919,38 @@
     },
     "jaysea20/media-maid": {
       "seen": []
+    },
+    "jeanball/musivault": {
+      "seen": [
+        "449445286",
+        "449442749",
+        "449432668",
+        "402214682",
+        "402201171",
+        "363419899",
+        "335482772",
+        "316785261",
+        "307868725",
+        "307865774",
+        "299777799",
+        "277646311",
+        "273661149",
+        "272050074",
+        "272048920",
+        "271967413",
+        "271899117",
+        "270059337",
+        "270058253",
+        "270052501",
+        "269919222",
+        "269917130",
+        "269746811",
+        "269737197",
+        "269337935",
+        "268928155",
+        "268716458",
+        "268716336"
+      ]
     },
     "jeffcaldwellca/mkcertweb": {
       "seen": [
@@ -75813,6 +77260,25 @@
         "217784649"
       ]
     },
+    "kamiyomu/kamiyomu": {
+      "seen": [
+        "380148203",
+        "374138640",
+        "363115952",
+        "358440237",
+        "354817981",
+        "354202009",
+        "309131955",
+        "286429620",
+        "283186224",
+        "281736166",
+        "275846899",
+        "273613900",
+        "272061438",
+        "266214473",
+        "265863704"
+      ]
+    },
     "kanba-co/kanba": {
       "seen": [
         "239094767",
@@ -76713,6 +78179,29 @@
         "5495291",
         "5377181",
         "5232440"
+      ]
+    },
+    "kellojo/modular-homelab-dashboard": {
+      "seen": [
+        "474396394",
+        "474373023",
+        "414181321",
+        "414135737",
+        "292237591",
+        "279025577",
+        "273704742",
+        "273700858",
+        "273390226",
+        "272017588",
+        "271959319",
+        "271868673",
+        "271250727",
+        "270192879",
+        "268431268",
+        "268141024",
+        "268020176",
+        "268019299",
+        "267602931"
       ]
     },
     "kennethsible/mkvpriority": {
@@ -77988,6 +79477,9 @@
         "471956936"
       ]
     },
+    "kineticenforcer/markstack": {
+      "seen": []
+    },
     "kingdaniel4747/musicload": {
       "seen": [
         "448753248",
@@ -78316,6 +79808,9 @@
         "254163981",
         "253816990"
       ]
+    },
+    "kkodecs/livrarr": {
+      "seen": []
     },
     "klausmeyer/docker-registry-browser": {
       "seen": [
@@ -79689,7 +81184,8 @@
         "294163707",
         "293993089",
         "292671416",
-        "292282293"
+        "292282293",
+        "481053294"
       ]
     },
     "krelltunez/lifeglance": {
@@ -79893,6 +81389,9 @@
         "230288299"
       ]
     },
+    "ksrikanthcnc/steam-game-manager": {
+      "seen": []
+    },
     "kubenote/kubeforge": {
       "seen": []
     },
@@ -80065,6 +81564,17 @@
     "kugie-app/summit": {
       "seen": [
         "275167991"
+      ]
+    },
+    "kulunkilabs/vibenetbackup": {
+      "seen": [
+        "313504709",
+        "313049283",
+        "307397435",
+        "300389230",
+        "300382588",
+        "300370287",
+        "296946320"
       ]
     },
     "kumarvivek1752/themeclipper": {
@@ -80510,6 +82020,68 @@
     },
     "lakefox/lfx": {
       "seen": []
+    },
+    "lamarios/newsku": {
+      "seen": [
+        "474654153",
+        "473366315",
+        "473247891",
+        "467140895",
+        "443098401",
+        "437870726",
+        "436301052",
+        "420578338",
+        "397507370",
+        "392311963",
+        "392012321",
+        "391922231",
+        "389853617",
+        "389818854",
+        "388147150",
+        "378852783",
+        "370963290",
+        "370693334",
+        "350815351",
+        "349092571",
+        "348370243",
+        "320092231",
+        "311674351",
+        "310816932",
+        "310634794",
+        "288951054",
+        "273379352",
+        "273333570",
+        "273152004",
+        "273064690",
+        "272608691",
+        "272122663",
+        "271996480",
+        "271352692",
+        "271000870",
+        "270689628",
+        "269812953",
+        "268710178",
+        "268063930",
+        "268061221",
+        "268057729",
+        "267938864",
+        "267933299",
+        "267761858",
+        "267695625",
+        "267391961",
+        "267388676",
+        "266679536",
+        "266320895",
+        "266188410",
+        "266188245",
+        "266183747",
+        "266177524",
+        "266122958",
+        "265954198",
+        "265776591",
+        "265762130",
+        "265709712"
+      ]
     },
     "lamarios/spendspentspent": {
       "seen": [
@@ -82314,7 +83886,8 @@
         "401219708",
         "401059449",
         "400918897",
-        "400641197"
+        "400641197",
+        "480025372"
       ]
     },
     "librephotos/librephotos": {
@@ -82497,6 +84070,42 @@
         "41608009",
         "32542950",
         "19989002"
+      ]
+    },
+    "lightpanda-io/browser": {
+      "seen": [
+        "478079578",
+        "469017573",
+        "460546085",
+        "452762929",
+        "444168648",
+        "434973430",
+        "421635850",
+        "413938673",
+        "401714696",
+        "389154678",
+        "379895291",
+        "371275111",
+        "359777982",
+        "355605290",
+        "347588674",
+        "343318605",
+        "339994710",
+        "329528164",
+        "321910666",
+        "313214133",
+        "304698675",
+        "301442968",
+        "296975342",
+        "292632798",
+        "288104387",
+        "285127451",
+        "281019672",
+        "277864387",
+        "275068166",
+        "274937229",
+        "165618769",
+        "481401259"
       ]
     },
     "liketrek/trek": {
@@ -84206,7 +85815,10 @@
         "420673092",
         "420545702",
         "420140661",
-        "420013302"
+        "420013302",
+        "480862875",
+        "480869900",
+        "480917271"
       ]
     },
     "litlyx/litlyx": {
@@ -85629,6 +87241,72 @@
         "245358666"
       ]
     },
+    "lostb1t/remux": {
+      "seen": [
+        "479176980",
+        "472551731",
+        "470117233",
+        "469222365",
+        "465221378",
+        "454412894",
+        "446103235",
+        "445451872",
+        "437387169",
+        "430417312",
+        "422760596",
+        "422727101",
+        "422662485",
+        "415608005",
+        "404765531",
+        "404371549",
+        "399806308",
+        "398917304",
+        "395430904",
+        "392003984",
+        "389676941",
+        "386848647",
+        "385425064",
+        "381821284",
+        "379881938",
+        "379583086",
+        "377751640",
+        "374200926",
+        "371057860",
+        "369125333",
+        "368774294",
+        "368156168",
+        "368112552",
+        "365726746",
+        "365638257",
+        "364665499",
+        "363848140",
+        "363820855",
+        "363788104",
+        "363774229",
+        "363322703",
+        "360560149",
+        "360432822",
+        "359830990",
+        "357321775",
+        "355358749",
+        "352039217",
+        "351014550",
+        "349198667",
+        "348459836",
+        "347243015",
+        "344201367",
+        "344018012",
+        "343429742",
+        "342496992",
+        "339158531",
+        "337737733",
+        "337106447",
+        "331889071",
+        "324923186",
+        "320117578",
+        "320078355"
+      ]
+    },
     "louislam/akaigrid": {
       "seen": [
         "353958320",
@@ -85925,7 +87603,8 @@
         "190089733",
         "189562101",
         "188602331",
-        "188279141"
+        "188279141",
+        "480036182"
       ]
     },
     "ludvigaman/minvid": {
@@ -86541,6 +88220,15 @@
         "44269076",
         "40849303",
         "36547005"
+      ]
+    },
+    "m1ndgames/openfishing": {
+      "seen": [
+        "445629370",
+        "444839299",
+        "431714691",
+        "431377028",
+        "348817909"
       ]
     },
     "m3ue/m3u-editor": {
@@ -87683,6 +89371,15 @@
     "manihindrich/h6082": {
       "seen": []
     },
+    "mannders00/reticle": {
+      "seen": [
+        "442306946",
+        "363846676",
+        "348994404",
+        "348985002",
+        "348983996"
+      ]
+    },
     "manosmrgk/nevermiss": {
       "seen": []
     },
@@ -88531,6 +90228,54 @@
         "460525972"
       ]
     },
+    "markrai/scrumboy": {
+      "seen": [
+        "476853818",
+        "473199615",
+        "471374914",
+        "461187864",
+        "457063852",
+        "444857716",
+        "426814270",
+        "422374528",
+        "416774190",
+        "414409253",
+        "407879619",
+        "396814823",
+        "391590911",
+        "390778805",
+        "390740118",
+        "390032554",
+        "387999033",
+        "383826967",
+        "383662118",
+        "378249175",
+        "376853102",
+        "376620267",
+        "376537058",
+        "373221932",
+        "373071150",
+        "372768783",
+        "371914357",
+        "369600848",
+        "369565388",
+        "368903994",
+        "368304759",
+        "363786920",
+        "363525794",
+        "363154010",
+        "363087770",
+        "361423534",
+        "361262879",
+        "360673216",
+        "360004826",
+        "359483196",
+        "358707370",
+        "358214683",
+        "358090402",
+        "357438539"
+      ]
+    },
     "markusthiel/lumio": {
       "seen": [
         "456540478",
@@ -88951,7 +90696,8 @@
         "477374036",
         "478852031",
         "478953042",
-        "479295385"
+        "479295385",
+        "479553443"
       ]
     },
     "marvinvr/docktail": {
@@ -89995,7 +91741,10 @@
         "200384469",
         "200380531",
         "200375634",
-        "200147136"
+        "200147136",
+        "480057010",
+        "481289065",
+        "481289708"
       ]
     },
     "mattblackonly/tubetube": {
@@ -91914,6 +93663,41 @@
         "479344245"
       ]
     },
+    "mcgeezy/relaytv": {
+      "seen": [
+        "472368624",
+        "469685491",
+        "461178697",
+        "458928267",
+        "458789126",
+        "454587449",
+        "429151376",
+        "417568908",
+        "416462465",
+        "409167388",
+        "405896509",
+        "386694898",
+        "383279434",
+        "379158958",
+        "379152684",
+        "376851384",
+        "374985728",
+        "373459773",
+        "367314956",
+        "357801077",
+        "357036463",
+        "356965246",
+        "356474755",
+        "356445386",
+        "356163283",
+        "352861664",
+        "349072251",
+        "346942892",
+        "346052050",
+        "345964598",
+        "345838523"
+      ]
+    },
     "mddanish/vaultos": {
       "seen": [
         "473358798",
@@ -92717,7 +94501,8 @@
         "283426459",
         "283335214",
         "283331660",
-        "283307260"
+        "283307260",
+        "480342591"
       ]
     },
     "melosso/portway": {
@@ -92807,6 +94592,9 @@
         "314176633",
         "313598772"
       ]
+    },
+    "menahishayan/kasa-studio": {
+      "seen": []
     },
     "mergd/discorss": {
       "seen": []
@@ -95624,6 +97412,9 @@
         "476974385"
       ]
     },
+    "modelrift/terrain-to-3d": {
+      "seen": []
+    },
     "modom-ofn/auth-portal": {
       "seen": [
         "444420275",
@@ -95716,6 +97507,63 @@
         "478376782"
       ]
     },
+    "mohamedelashri/snipo": {
+      "seen": [
+        "471584558",
+        "462445641",
+        "461536981",
+        "461458075",
+        "461013279",
+        "455929531",
+        "454780543",
+        "437111666",
+        "436367852",
+        "434715040",
+        "434633926",
+        "430175856",
+        "429944631",
+        "423461141",
+        "397155753",
+        "383716014",
+        "375502851",
+        "356124971",
+        "353696100",
+        "353271053",
+        "352609878",
+        "349125872",
+        "340132388",
+        "335458736",
+        "320040706",
+        "313763343",
+        "306605480",
+        "305872791",
+        "299921067",
+        "295486269",
+        "294776372",
+        "289206451",
+        "289201840",
+        "286813287",
+        "286605255",
+        "286427695",
+        "282799922",
+        "282255586",
+        "281163948",
+        "274908500",
+        "274045318",
+        "273940663",
+        "273068977",
+        "272945688",
+        "272848600",
+        "272813136",
+        "272624990",
+        "268530895",
+        "268526404",
+        "268364002",
+        "268334410",
+        "268324918",
+        "268203409"
+      ]
+    },
     "mohammadmaso/kherad": {
       "seen": []
     },
@@ -95745,6 +97593,9 @@
         "288121252",
         "287581760"
       ]
+    },
+    "moid-m/moidify": {
+      "seen": []
     },
     "monetr/monetr": {
       "seen": [
@@ -98984,7 +100835,8 @@
         "255859098",
         "255533062",
         "252620906",
-        "478657829"
+        "478657829",
+        "479448695"
       ]
     },
     "nesaku/biblioreads": {
@@ -103962,6 +105814,40 @@
         "481100830"
       ]
     },
+    "nonetss/komodo-cd": {
+      "seen": [
+        "438397792",
+        "411374634",
+        "408171908",
+        "408153738",
+        "408138296",
+        "408122881",
+        "407882026",
+        "399766151",
+        "399764443",
+        "399761709",
+        "399474505"
+      ]
+    },
+    "nonetss/playbook-runner": {
+      "seen": [
+        "435091700",
+        "434112195",
+        "434010681",
+        "433929928",
+        "405710547",
+        "403093471",
+        "402942423",
+        "399099956",
+        "399057127",
+        "399031004",
+        "399030989",
+        "399030974",
+        "367839457",
+        "367783673",
+        "364218919"
+      ]
+    },
     "nonobzh22/cinevault-lite": {
       "seen": [
         "288278751",
@@ -104154,6 +106040,9 @@
         "96242105",
         "96096659"
       ]
+    },
+    "notclickable-jordan/podcastdn": {
+      "seen": []
     },
     "notclickable-jordan/starbase-80": {
       "seen": []
@@ -105633,6 +107522,9 @@
       ]
     },
     "omeryusufyagci/fast-music-remover": {
+      "seen": []
+    },
+    "onemana-soft/onecamp-fe": {
       "seen": []
     },
     "oneuptime/oneuptime": {
@@ -108374,6 +110266,18 @@
     "orayemre/notemod": {
       "seen": []
     },
+    "orcacd/orca-cd": {
+      "seen": [
+        "458193765",
+        "426567519",
+        "360386867",
+        "358817357",
+        "356642525",
+        "356322824",
+        "350891749",
+        "349694803"
+      ]
+    },
     "orellazri/laterfeed": {
       "seen": [
         "287105232",
@@ -108735,6 +110639,28 @@
         "9868962"
       ]
     },
+    "outlook84/yet-another-rclone-dashboard": {
+      "seen": [
+        "334098240",
+        "323797232",
+        "323032018",
+        "322326500",
+        "313520880",
+        "312521261",
+        "307358300",
+        "305381672",
+        "304912640",
+        "304524676",
+        "304475436",
+        "302992613",
+        "302928659",
+        "302849517",
+        "302817923",
+        "302644554",
+        "302628005",
+        "302272278"
+      ]
+    },
     "ovasendin/markdown_preview_editor": {
       "seen": [
         "397357775"
@@ -108746,6 +110672,46 @@
         "937678",
         "590292",
         "500683"
+      ]
+    },
+    "ovidiuvio/relic": {
+      "seen": [
+        "396076614",
+        "396033204",
+        "356345156",
+        "354027086",
+        "350496489",
+        "305095807",
+        "303304024",
+        "303202570",
+        "302905106",
+        "302897469",
+        "302895431",
+        "302695362",
+        "299917945",
+        "299915931",
+        "299758502",
+        "299489637",
+        "299163941",
+        "298958116",
+        "298609299",
+        "298189772",
+        "297185578",
+        "297180581",
+        "281896152",
+        "279746164",
+        "278930579",
+        "273067182",
+        "272904864",
+        "272892979",
+        "272799840",
+        "270223787",
+        "270218563",
+        "270037653",
+        "269168307",
+        "268471161",
+        "268394540",
+        "268111974"
       ]
     },
     "ovumcy/ovumcy-web": {
@@ -109303,6 +111269,31 @@
         "475666820",
         "475666843",
         "475666862"
+      ]
+    },
+    "pantelx/bettershift": {
+      "seen": [
+        "392554130",
+        "391409253",
+        "388678090",
+        "387675710",
+        "305188266",
+        "277625044",
+        "275734528",
+        "273995645",
+        "273971350",
+        "272598936",
+        "271618304",
+        "270143507",
+        "270135110",
+        "270089492",
+        "268492523",
+        "268064040",
+        "267607048",
+        "267228865",
+        "267223381",
+        "267169398",
+        "267156329"
       ]
     },
     "paperless-ngx/paperless-ngx": {
@@ -111609,6 +113600,90 @@
         "216690767"
       ]
     },
+    "peterthepeter/groly": {
+      "seen": [
+        "467685811",
+        "460331824",
+        "419964525",
+        "398923196",
+        "398273189",
+        "387516545",
+        "387511786",
+        "387509043",
+        "386880693",
+        "382856047",
+        "364368205",
+        "360896418",
+        "358500948",
+        "341367538",
+        "341207075",
+        "338944906",
+        "336218825",
+        "335884702",
+        "335808356",
+        "335476842",
+        "335474929",
+        "335377150",
+        "335358752",
+        "334849066",
+        "334193935",
+        "333347297",
+        "333086704",
+        "330729079",
+        "330329681",
+        "330018139",
+        "328275469",
+        "328058767",
+        "327865076",
+        "326209551",
+        "324849665",
+        "324255788",
+        "324159911",
+        "323870894",
+        "323869288",
+        "323856836",
+        "323767947",
+        "323764709",
+        "323631921",
+        "323390531",
+        "323374568",
+        "323240401",
+        "320560211",
+        "319988625",
+        "319695562",
+        "318961720",
+        "318956858",
+        "318891898",
+        "318285224",
+        "317691331",
+        "317068889",
+        "317061010",
+        "316843324",
+        "316838184",
+        "316836803",
+        "316346517",
+        "316307856",
+        "314452714",
+        "312152295",
+        "312062643",
+        "311596012",
+        "310751960",
+        "310710408",
+        "310706330",
+        "310660311",
+        "310561543",
+        "310448016",
+        "310331154",
+        "310231630",
+        "309754023",
+        "309490862",
+        "308275787",
+        "308045917",
+        "307861288",
+        "307858666",
+        "307857754"
+      ]
+    },
     "petervdpas/goop2": {
       "seen": [
         "305588431",
@@ -112810,7 +114885,8 @@
         "411935418",
         "386099184",
         "376311878",
-        "343164443"
+        "343164443",
+        "479822390"
       ]
     },
     "pikoci/pikoci": {
@@ -113351,6 +115427,9 @@
         "470567008",
         "477351745"
       ]
+    },
+    "pixload/darkroom": {
+      "seen": []
     },
     "placard-app/core": {
       "seen": [
@@ -121386,6 +123465,24 @@
         "294938759"
       ]
     },
+    "prasadpatil25/mindspark": {
+      "seen": [
+        "470051508",
+        "438395519",
+        "423478946",
+        "399166413",
+        "395235012",
+        "385596451",
+        "380523118",
+        "378213720",
+        "374813867",
+        "372474706",
+        "363660407",
+        "359450057",
+        "352653012",
+        "343521294"
+      ]
+    },
     "prefect421/mvidarr": {
       "seen": [
         "471818492",
@@ -121440,7 +123537,8 @@
         "238090534",
         "238005456",
         "236416837",
-        "235635832"
+        "235635832",
+        "480685571"
       ]
     },
     "prequel-dev/preq": {
@@ -122344,6 +124442,72 @@
         "4245886",
         "463894136",
         "475736639"
+      ]
+    },
+    "ptweezy/cronstable": {
+      "seen": [
+        "472042903",
+        "442688339",
+        "435043946",
+        "431022817",
+        "426625649",
+        "423097231",
+        "420270237",
+        "417976528",
+        "416154424",
+        "415418331",
+        "413504060",
+        "411217732",
+        "411015077",
+        "410536883",
+        "409848459",
+        "402893161",
+        "400718505",
+        "399848858",
+        "399577978",
+        "398575990",
+        "396054851",
+        "388131035",
+        "386866065",
+        "385968346",
+        "384502102",
+        "379432927",
+        "376781331",
+        "376062284",
+        "350631782",
+        "350601573",
+        "350011540",
+        "348798174",
+        "348766006",
+        "348414642",
+        "348387690",
+        "348326187",
+        "348207869",
+        "346436669",
+        "343887421",
+        "343852284",
+        "343823081",
+        "343246677",
+        "343222246",
+        "343203729",
+        "343088879",
+        "342989241",
+        "342642416",
+        "342630373",
+        "342569268",
+        "342559001",
+        "342457637",
+        "342447490",
+        "342441330",
+        "342439423",
+        "342421814",
+        "342418055",
+        "342412117",
+        "342405399",
+        "342403831",
+        "342127348",
+        "341803106",
+        "341784995"
       ]
     },
     "pulsejet/memories": {
@@ -123464,6 +125628,52 @@
     "ramborogers/cyberdock": {
       "seen": []
     },
+    "randomphrase/harmonist": {
+      "seen": [
+        "478810227",
+        "478745097",
+        "456936621",
+        "448841463",
+        "439553736",
+        "430929200",
+        "426091651",
+        "421235599",
+        "418920629",
+        "416801007",
+        "414047222",
+        "410936753",
+        "407084305",
+        "405128974",
+        "404073225",
+        "401209036",
+        "397858866",
+        "396222652",
+        "393380047",
+        "391696467",
+        "390251022",
+        "386502378",
+        "385574350",
+        "384359261",
+        "383047549",
+        "380915688",
+        "378991041",
+        "376070627",
+        "374987338",
+        "374574585",
+        "374414815",
+        "373380287",
+        "372390590",
+        "371402997",
+        "368266331",
+        "367521761",
+        "365002718",
+        "364567601",
+        "363934401",
+        "363059681",
+        "361456429",
+        "352139162"
+      ]
+    },
     "rapidforge-io/rapidforge": {
       "seen": [
         "348338972",
@@ -124212,7 +126422,8 @@
         "322790929",
         "302091817",
         "277636578",
-        "270595641"
+        "270595641",
+        "479847005"
       ]
     },
     "reactive-resume/reactive-resume": {
@@ -127475,6 +129686,15 @@
     "roundup-tracker/roundup": {
       "seen": []
     },
+    "roziscoding/jack": {
+      "seen": [
+        "431895818",
+        "373353687",
+        "363384439",
+        "360114042",
+        "345936863"
+      ]
+    },
     "rozumek29/releasewatcher": {
       "seen": [
         "459751459",
@@ -127559,6 +129779,9 @@
         "7453406",
         "7275702"
       ]
+    },
+    "rthaines211/mylarmobile": {
+      "seen": []
     },
     "rtmmbarbosa/registry-console": {
       "seen": []
@@ -127826,7 +130049,8 @@
         "423682533",
         "423365462",
         "423301182",
-        "405088067"
+        "405088067",
+        "481585111"
       ]
     },
     "runtipi/runtipi": {
@@ -128291,6 +130515,18 @@
         "473932705"
       ]
     },
+    "rzuasti/oott": {
+      "seen": [
+        "343019631",
+        "339709563",
+        "338627329",
+        "336788325",
+        "336673797",
+        "335601896",
+        "335474560",
+        "335434951"
+      ]
+    },
     "s1t5/mail-archiver": {
       "seen": [
         "459216810",
@@ -128726,6 +130962,9 @@
         "475334553"
       ]
     },
+    "sakethkanchi/parley": {
+      "seen": []
+    },
     "sakowicz/actual-budget-prometheus-exporter": {
       "seen": [
         "466583477",
@@ -128762,6 +131001,12 @@
       ]
     },
     "saltcorn/saltcorn": {
+      "seen": []
+    },
+    "sam-david/clawtalk-ios": {
+      "seen": []
+    },
+    "sam1am/backlogia": {
       "seen": []
     },
     "samr1/fittrackee": {
@@ -129028,6 +131273,12 @@
     },
     "sardorml/captureflow": {
       "seen": []
+    },
+    "sarogamedev/cyberdeck": {
+      "seen": [
+        "299898507",
+        "299488981"
+      ]
     },
     "sassanix/warracker": {
       "seen": [
@@ -130505,6 +132756,193 @@
         "3234361"
       ]
     },
+    "sendrec/sendrec": {
+      "seen": [
+        "476612194",
+        "476440704",
+        "473476351",
+        "461869097",
+        "461823580",
+        "444096080",
+        "442779576",
+        "435300229",
+        "435215544",
+        "435155663",
+        "427185983",
+        "419774613",
+        "413716910",
+        "409481608",
+        "409450033",
+        "409428537",
+        "408040755",
+        "403207139",
+        "403197564",
+        "402721229",
+        "402711394",
+        "402564256",
+        "402501107",
+        "402465304",
+        "402450543",
+        "402425132",
+        "402025083",
+        "400322118",
+        "399036933",
+        "399023614",
+        "399013832",
+        "396011674",
+        "395997334",
+        "395979094",
+        "395943031",
+        "395839063",
+        "395816601",
+        "395789978",
+        "395768258",
+        "395746997",
+        "395687285",
+        "394886418",
+        "392960962",
+        "392730877",
+        "392586537",
+        "392551471",
+        "392500837",
+        "392239621",
+        "392166678",
+        "383619137",
+        "383498957",
+        "381448496",
+        "373568717",
+        "371981005",
+        "370449681",
+        "370396461",
+        "365847920",
+        "344112901",
+        "323642045",
+        "318305116",
+        "316901249",
+        "316880211",
+        "316455591",
+        "315734957",
+        "315694603",
+        "309721938",
+        "306592893",
+        "306588384",
+        "304872938",
+        "304870959",
+        "299091777",
+        "295378345",
+        "294194127",
+        "294132581",
+        "294088657",
+        "294041467",
+        "293414617",
+        "293148718",
+        "292497722",
+        "292173222",
+        "291998585",
+        "291993242",
+        "291776973",
+        "291494905",
+        "291374459",
+        "291372010",
+        "291334614",
+        "291272517",
+        "291257538",
+        "291039745",
+        "290764670",
+        "290623428",
+        "290616667",
+        "290338210",
+        "290272409",
+        "290257985",
+        "290254841",
+        "290248500",
+        "290060441",
+        "290043277",
+        "290034845",
+        "289987707",
+        "289957073",
+        "289953232",
+        "289723461",
+        "289719764",
+        "289631189",
+        "289630924",
+        "289627019",
+        "289622708",
+        "289617966",
+        "289518511",
+        "289511069",
+        "289500436",
+        "289476558",
+        "289468709",
+        "289419239",
+        "289401787",
+        "289394422",
+        "289142514",
+        "289138559",
+        "289133150",
+        "289128823",
+        "289127448",
+        "289063979",
+        "289063624",
+        "289054765",
+        "289016473",
+        "289009867",
+        "288893937",
+        "288870948",
+        "288817776",
+        "288769980",
+        "288726829",
+        "288677672",
+        "288286458",
+        "288267744",
+        "288243707",
+        "288193214",
+        "288128896",
+        "288078769",
+        "287459598",
+        "287443392",
+        "287410967",
+        "287323535",
+        "287309871",
+        "287238422",
+        "287022548",
+        "286919860",
+        "286865372",
+        "286861024",
+        "286853386",
+        "286816594",
+        "286167690",
+        "286166456",
+        "286102754",
+        "286027357",
+        "285493715",
+        "285323614",
+        "285261508",
+        "285148960",
+        "285144754",
+        "284893981",
+        "284865912",
+        "284859524",
+        "284857114",
+        "284824192",
+        "284806552",
+        "284768016",
+        "284708394",
+        "284379379",
+        "284357394",
+        "284322950",
+        "284311426",
+        "284311414",
+        "284311400",
+        "284311391",
+        "283734876",
+        "283734859",
+        "283734849",
+        "283734817",
+        "283734792",
+        "480566013"
+      ]
+    },
     "sendwithses/drag-and-drop-email-designer": {
       "seen": []
     },
@@ -130914,6 +133352,54 @@
     "sewera/gift-goose": {
       "seen": []
     },
+    "sfcyris/soniqboom": {
+      "seen": [
+        "471666625",
+        "462046725",
+        "461917233",
+        "459945855",
+        "458992640",
+        "457657537",
+        "455424603",
+        "445572409",
+        "443784533",
+        "439923068",
+        "433409412",
+        "429625186",
+        "421409764",
+        "416646258",
+        "409072444",
+        "406792781",
+        "404299482",
+        "402590129",
+        "397890802",
+        "387441125",
+        "383098506",
+        "382243531",
+        "380209650",
+        "358951869",
+        "355229185",
+        "353788464",
+        "352614350",
+        "351887936",
+        "350693784",
+        "350653593",
+        "348396537",
+        "345937961",
+        "345087714",
+        "344316044",
+        "343272770",
+        "343249796",
+        "341146850",
+        "340875591",
+        "340498391",
+        "336949271",
+        "336377952",
+        "336365385",
+        "336354528",
+        "480188553"
+      ]
+    },
     "sgrappelli/pronto": {
       "seen": [
         "421140376",
@@ -130996,6 +133482,15 @@
         "1055572",
         "1051899",
         "972647"
+      ]
+    },
+    "shannonwetnight/gameshelf": {
+      "seen": [
+        "417139322",
+        "273075341",
+        "271984525",
+        "270662943",
+        "269745315"
       ]
     },
     "sharkord/sharkord": {
@@ -133611,6 +136106,159 @@
         "475498297"
       ]
     },
+    "skrodahl/newton": {
+      "seen": [
+        "446744747",
+        "444819083",
+        "429558979",
+        "421931477",
+        "420501910",
+        "410960094",
+        "409915206",
+        "409760592",
+        "409226161",
+        "408362062",
+        "408298842",
+        "407259045",
+        "406179694",
+        "405152706",
+        "403209416",
+        "402698677",
+        "402690035",
+        "402567792",
+        "397803546",
+        "388025656",
+        "384309876",
+        "384300588",
+        "383720061",
+        "383606902",
+        "350078905",
+        "332992624",
+        "332311270",
+        "329743255",
+        "326257986",
+        "312591128",
+        "311616557",
+        "311548731",
+        "310928169",
+        "310548542",
+        "310277022",
+        "310059605",
+        "309890904",
+        "309857145",
+        "309560650",
+        "309187950",
+        "309286898",
+        "308775498",
+        "308551278",
+        "308245734",
+        "308088619",
+        "307912940",
+        "307728412",
+        "307449423",
+        "307031375",
+        "304851830",
+        "303443975",
+        "303183125",
+        "302861435",
+        "302763797",
+        "302730222",
+        "302690437",
+        "302389705",
+        "302351050",
+        "302266523",
+        "301484308",
+        "300892784",
+        "299967706",
+        "299284050",
+        "298694063",
+        "298430024",
+        "297689748",
+        "296906734",
+        "296560429",
+        "296443671",
+        "295898425",
+        "295382206",
+        "295153438",
+        "295193635",
+        "294572927",
+        "294469427",
+        "294465464",
+        "294475524",
+        "292731151",
+        "284592624",
+        "277556987",
+        "276877286",
+        "276520188",
+        "276350085",
+        "276289409",
+        "275854747",
+        "275837425",
+        "275817664",
+        "275816564",
+        "275758042",
+        "275756592",
+        "275626090",
+        "275504635",
+        "275440631",
+        "275426191",
+        "275421779",
+        "275405236",
+        "275324504",
+        "275183253",
+        "275166645",
+        "274867915",
+        "264644373",
+        "264132358",
+        "263119983",
+        "262914768",
+        "262906303",
+        "260258321",
+        "259406698",
+        "259217826",
+        "259030930",
+        "258847995",
+        "258630787",
+        "258498011",
+        "258202930",
+        "257810916",
+        "257731722",
+        "257445937",
+        "257321314",
+        "256507613",
+        "256304672",
+        "256178010",
+        "255862036",
+        "254289947",
+        "254067751",
+        "253488720",
+        "253479896",
+        "252286080",
+        "252209523",
+        "251947201",
+        "251853029",
+        "251831492",
+        "251580690",
+        "250690270",
+        "250617356",
+        "250530005",
+        "250525027",
+        "250418140",
+        "250146605",
+        "249011496",
+        "248891662",
+        "248883301",
+        "248821331",
+        "248619844",
+        "248605171",
+        "248132201",
+        "247794128",
+        "247114908",
+        "245797486",
+        "245831481",
+        "245517867"
+      ]
+    },
     "skyfay/dbackup": {
       "seen": [
         "455633441",
@@ -135634,6 +138282,18 @@
         "477913072"
       ]
     },
+    "stefexec/calyx": {
+      "seen": [
+        "349263102",
+        "348265508",
+        "342549827",
+        "341992941",
+        "341863387"
+      ]
+    },
+    "stefexec/reframe": {
+      "seen": []
+    },
     "stepaniah/port-light": {
       "seen": [
         "459010184",
@@ -135680,6 +138340,41 @@
         "245948771",
         "243474824",
         "243353353"
+      ]
+    },
+    "stevezau/shortlist": {
+      "seen": [
+        "477145776",
+        "470943484",
+        "470795284",
+        "467008701",
+        "466093650",
+        "438142022",
+        "430339305",
+        "423007520",
+        "419224559",
+        "414280695",
+        "409991749",
+        "408788443",
+        "403285085",
+        "397653132",
+        "395117256",
+        "389518369",
+        "388128286",
+        "377033958",
+        "372294491",
+        "371593979",
+        "371467805",
+        "370827230",
+        "370299458",
+        "369129420",
+        "368381795",
+        "368924725",
+        "368924717",
+        "368924708",
+        "368924705",
+        "480240071",
+        "480949098"
       ]
     },
     "stffnb/edentext": {
@@ -136522,6 +139217,52 @@
     "streetwriters/notesnook-sync-server": {
       "seen": []
     },
+    "studio-saelix/sencho": {
+      "seen": [
+        "477836426",
+        "476171035",
+        "474537834",
+        "465743650",
+        "456182934",
+        "432260215",
+        "424220254",
+        "422018064",
+        "367376903",
+        "366321597",
+        "360031531",
+        "352652104",
+        "349443101",
+        "349412301",
+        "347809357",
+        "347805822",
+        "346644397",
+        "346579709",
+        "346078254",
+        "341760574",
+        "336955997",
+        "336037975",
+        "335279598",
+        "334709632",
+        "333974811",
+        "333705696",
+        "333461558",
+        "332790098",
+        "328384952",
+        "328255840",
+        "328222863",
+        "328196667",
+        "328135146",
+        "328056846",
+        "327632866",
+        "327060440",
+        "326515022",
+        "326122776",
+        "325713541",
+        "325651229",
+        "325476182",
+        "325450822"
+      ]
+    },
     "stuffanthings/qbit_manage": {
       "seen": [
         "436525525",
@@ -136849,6 +139590,15 @@
       "seen": [
         "351961766",
         "305321168"
+      ]
+    },
+    "sufxgit/scoutarr": {
+      "seen": [
+        "299758227",
+        "297240664",
+        "289998715",
+        "289812722",
+        "289079795"
       ]
     },
     "sufyan-motala/transactions": {
@@ -138688,7 +141438,8 @@
         "405186166",
         "402567374",
         "392747707",
-        "364306780"
+        "364306780",
+        "481818287"
       ]
     },
     "tailscale/tailscale": {
@@ -139726,6 +142477,40 @@
         "131483115",
         "130230527",
         "130070140"
+      ]
+    },
+    "techdox/trove": {
+      "seen": [
+        "385980130",
+        "381492890",
+        "360269949",
+        "360189040",
+        "356475737",
+        "356312055",
+        "355545083",
+        "354913736",
+        "354200339",
+        "354087291",
+        "353111627",
+        "352492219",
+        "352127851",
+        "351933460",
+        "351925182",
+        "351910941",
+        "351470335",
+        "351457344",
+        "351414627",
+        "350747406",
+        "350629744",
+        "350112103",
+        "349468496",
+        "349244858",
+        "349127478",
+        "349106058",
+        "349098831",
+        "349067646",
+        "348867212",
+        "348888163"
       ]
     },
     "technitiumsoftware/dnsserver": {
@@ -141934,6 +144719,9 @@
         "225350852"
       ]
     },
+    "theshaneobrien/tickle": {
+      "seen": []
+    },
     "thespaghettidetective/obico-server": {
       "seen": [
         "459011292",
@@ -142420,11 +145208,25 @@
         "407212202",
         "407052733",
         "405993170",
-        "404297773"
+        "404297773",
+        "481403633"
       ]
     },
     "timkicker/github-notifications-rss": {
       "seen": []
+    },
+    "timmoth/rackpeek": {
+      "seen": [
+        "424727044",
+        "395019885",
+        "339037059",
+        "323900610",
+        "307986877",
+        "294438983",
+        "293676473",
+        "291668811",
+        "290778616"
+      ]
     },
     "timothepoznanski/poznote": {
       "seen": [
@@ -142837,6 +145639,11 @@
         "196674836",
         "193207800",
         "469972331"
+      ]
+    },
+    "tiscin/ko-pellet": {
+      "seen": [
+        "278059107"
       ]
     },
     "titandrive/yarnl": {
@@ -143877,6 +146684,92 @@
     "topswagcode/help-motivate-me": {
       "seen": []
     },
+    "torqvoice/torqvoice": {
+      "seen": [
+        "474337127",
+        "473944015",
+        "471022529",
+        "465175983",
+        "461483593",
+        "455752300",
+        "454396920",
+        "451613250",
+        "450334168",
+        "447478316",
+        "446002694",
+        "440777607",
+        "439256359",
+        "433161642",
+        "429340689",
+        "426887415",
+        "425656561",
+        "422668069",
+        "413903643",
+        "409817166",
+        "409508587",
+        "403179543",
+        "401580401",
+        "400670650",
+        "399903124",
+        "395749807",
+        "392364586",
+        "391586919",
+        "389668492",
+        "389170413",
+        "387562539",
+        "385019750",
+        "384144902",
+        "383692768",
+        "381427832",
+        "379095054",
+        "379085886",
+        "375231662",
+        "373103911",
+        "371396304",
+        "370982037",
+        "368055673",
+        "364007995",
+        "360494789",
+        "358831360",
+        "355897857",
+        "341179249",
+        "323753561",
+        "319858450",
+        "317904566",
+        "316427532",
+        "313763525",
+        "313693596",
+        "308013845",
+        "307818499",
+        "307213813",
+        "307100074",
+        "306887889",
+        "306237792",
+        "305423693",
+        "304981259",
+        "302688179",
+        "302432425",
+        "301423642",
+        "300273248",
+        "298531312",
+        "297643429",
+        "297632767",
+        "297547343",
+        "296222076",
+        "295777885",
+        "294840709",
+        "294422164",
+        "294400648",
+        "294123777",
+        "292164541",
+        "291477064",
+        "291137379",
+        "289560561",
+        "288989143",
+        "288852402",
+        "288813125"
+      ]
+    },
     "torsher-app/torsher": {
       "seen": [
         "460506554",
@@ -144007,6 +146900,27 @@
         "1179641",
         "462473069",
         "467809584"
+      ]
+    },
+    "traceapps/cooktrace": {
+      "seen": [
+        "420613715",
+        "401767791",
+        "392421290",
+        "381578001",
+        "368516008",
+        "367103930",
+        "364508316",
+        "364446396",
+        "361469087",
+        "361233249",
+        "359833233",
+        "356182888",
+        "353481746",
+        "352391538",
+        "349184198",
+        "348081223",
+        "344688631"
       ]
     },
     "traceapps/nutritrace": {
@@ -145027,6 +147941,9 @@
       ]
     },
     "tristcoil/hanabira.org": {
+      "seen": []
+    },
+    "tristenlammi/promptly": {
       "seen": []
     },
     "tropical-algae/tablog": {
@@ -146075,6 +148992,20 @@
         "339521967",
         "330437506",
         "328015801"
+      ]
+    },
+    "tscibilia/greenlight": {
+      "seen": [
+        "339252284",
+        "307883156",
+        "307586557",
+        "307555598",
+        "307542280",
+        "307371549",
+        "307306023",
+        "307304589",
+        "307273207",
+        "307243111"
       ]
     },
     "tsparr/hardcover_bookclub": {
@@ -148621,6 +151552,149 @@
         "197906177"
       ]
     },
+    "utopusc/livinity-io": {
+      "seen": [
+        "360307330",
+        "359904683",
+        "359884694",
+        "359656316",
+        "359258194",
+        "359210574",
+        "359149023",
+        "354134044",
+        "352876021",
+        "352865295",
+        "352323255",
+        "352283168",
+        "349270055",
+        "348867449",
+        "348854543",
+        "348845421",
+        "348838269",
+        "348836739",
+        "348831204",
+        "348828051",
+        "348823092",
+        "348808016",
+        "348804223",
+        "348414667",
+        "348390920",
+        "348377840",
+        "348368668",
+        "348309042",
+        "348301511",
+        "348288959",
+        "347808246",
+        "347154624",
+        "345631642",
+        "345624121",
+        "345619029",
+        "345579478",
+        "345571863",
+        "345543566",
+        "345517381",
+        "345498074",
+        "345234881",
+        "345204457",
+        "345164842",
+        "345151848",
+        "345133692",
+        "345119271",
+        "345111632",
+        "345033701",
+        "345006436",
+        "344993618",
+        "344905525",
+        "344858706",
+        "344836122",
+        "344495996",
+        "343768137",
+        "343759227",
+        "343726484",
+        "343711688",
+        "343695643",
+        "343689489",
+        "343672275",
+        "343653638",
+        "343612367",
+        "343261507",
+        "343255346",
+        "343248900",
+        "343245784",
+        "343242257",
+        "343236608",
+        "343219856",
+        "343196427",
+        "343190046",
+        "343128313",
+        "342668468",
+        "342610379",
+        "342600350",
+        "342592134",
+        "342424093",
+        "342415368",
+        "342414212",
+        "342413344",
+        "342407329",
+        "342260076",
+        "342257174",
+        "342254813",
+        "342248551",
+        "342233991",
+        "342228401",
+        "342163368",
+        "342118287",
+        "342069897",
+        "342048609",
+        "342031483",
+        "341771971",
+        "341765616",
+        "341699097",
+        "341686377",
+        "341210881",
+        "341194918",
+        "340910460",
+        "340889804",
+        "340556404",
+        "340550941",
+        "340492331",
+        "340476981",
+        "340453485",
+        "340429993",
+        "340420993",
+        "340403596",
+        "340401916",
+        "340392013",
+        "340385343",
+        "340366210",
+        "339919446",
+        "339899793",
+        "339853782",
+        "339826620",
+        "339800667",
+        "339769605",
+        "339742444",
+        "339690387",
+        "339667330",
+        "339653332",
+        "339347962",
+        "339345176",
+        "339299186",
+        "339292999",
+        "339288026",
+        "339283005",
+        "339276412",
+        "339264892",
+        "339224959",
+        "339215759",
+        "339209257",
+        "339195005",
+        "339102269",
+        "339088652",
+        "339060174",
+        "339059109"
+      ]
+    },
     "v1ck3s/octo-fiesta": {
       "seen": [
         "381508727",
@@ -149001,7 +152075,8 @@
         "464594044",
         "443506018",
         "434419639",
-        "346206873"
+        "346206873",
+        "480379734"
       ]
     },
     "venkyr77/jellarr": {
@@ -150098,6 +153173,11 @@
     },
     "vincepuc99/arlocloud-rpi": {
       "seen": []
+    },
+    "vishwajit1610/resonance": {
+      "seen": [
+        "338967325"
+      ]
     },
     "vitodeploy/vito": {
       "seen": [
@@ -152714,6 +155794,9 @@
         "9026"
       ]
     },
+    "whimsypingu/scuttle": {
+      "seen": []
+    },
     "whiskeycoder/nextt": {
       "seen": []
     },
@@ -155179,6 +158262,56 @@
         "13932677"
       ]
     },
+    "wyolet/relay": {
+      "seen": [
+        "469283543",
+        "456149831",
+        "455674888",
+        "447050370",
+        "446122384",
+        "440034817",
+        "439125128",
+        "427416848",
+        "427201306",
+        "423698340",
+        "416804489",
+        "416763252",
+        "416743431",
+        "416681786",
+        "416556599",
+        "416448001",
+        "416084379",
+        "410162188",
+        "409181556",
+        "409161653",
+        "406245542",
+        "406031693",
+        "404278370",
+        "404207403",
+        "403840424",
+        "403125488",
+        "402776650",
+        "400697213",
+        "399176468",
+        "398378514",
+        "398326495",
+        "394184577",
+        "392646969",
+        "383169978",
+        "375280787",
+        "362130794",
+        "359538224",
+        "359528311",
+        "350052988",
+        "349075886",
+        "347820018",
+        "347796117",
+        "347748069",
+        "347700375",
+        "346020622",
+        "338838831"
+      ]
+    },
     "x0lie/pia-tun": {
       "seen": [
         "459796134",
@@ -155255,6 +158388,44 @@
         "131856237",
         "131896982",
         "131857257"
+      ]
+    },
+    "xiao-villamor/printstash": {
+      "seen": [
+        "477299031",
+        "475667941",
+        "466004749",
+        "428322894",
+        "421298619",
+        "399118125",
+        "383020166",
+        "373864963",
+        "373202404",
+        "369319325",
+        "368673698",
+        "364452319",
+        "358892333",
+        "356372397",
+        "353817297",
+        "352857089",
+        "351810339",
+        "351634307",
+        "351587464",
+        "350523770",
+        "346260324",
+        "346147276",
+        "344591352",
+        "344368113",
+        "344135433",
+        "343555741",
+        "342318747",
+        "341051144",
+        "340331800",
+        "340276708",
+        "340243072",
+        "339796293",
+        "339623575",
+        "339225012"
       ]
     },
     "xibosignage/xibo": {
@@ -156766,6 +159937,19 @@
     },
     "zbrave/vcompose": {
       "seen": []
+    },
+    "zcag/tela": {
+      "seen": [
+        "464909634",
+        "464577003",
+        "429915879",
+        "429599289",
+        "429536370",
+        "411400009",
+        "411304765",
+        "349076569",
+        "481054343"
+      ]
     },
     "zeetlex/knitting-library": {
       "seen": [
