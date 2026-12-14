@@ -965,7 +965,9 @@ def build_indexes(apps):
             if not raw:
                 continue
             t = words(raw)
-            if len(t) >= 3:
+            # Bare "may" is an English verb, not product evidence.
+            # Exact product and repo matching use separate indexes.
+            if len(t) >= 3 and t != "may":
                 terms.setdefault(t, []).append(a)
     return by_key, terms
 
