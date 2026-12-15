@@ -33915,220 +33915,313 @@
       "topic_id": 15269
     },
     {
+      "activated_at": "2026-12-15T11:48:16.663005+00:00",
       "app_reference": "goclaw",
+      "category_id": 2730,
+      "discussion_topic_id": 15307,
       "groups": [
         "releases-goclaw"
       ],
       "include_prereleases": false,
       "name": "GoClaw",
-      "provisioning": true,
-      "repo": "nextlevelbuilder/goclaw"
+      "repo": "nextlevelbuilder/goclaw",
+      "topic_id": 15306
     },
     {
+      "activated_at": "2026-12-15T11:48:23.175999+00:00",
       "app_reference": "omnara",
+      "category_id": 2731,
+      "discussion_topic_id": 15310,
       "groups": [
         "releases-omnara"
       ],
       "include_prereleases": false,
       "name": "Omnara",
-      "repo": "omnara-ai/omnara"
+      "repo": "omnara-ai/omnara",
+      "topic_id": 15309
     },
     {
+      "activated_at": "2026-12-15T11:48:28.594600+00:00",
       "app_reference": "openstock",
+      "category_id": 2732,
+      "discussion_topic_id": 15313,
       "groups": [
         "releases-openstock"
       ],
       "include_prereleases": false,
       "name": "OpenStock",
-      "repo": "open-dev-society/openstock"
+      "repo": "open-dev-society/openstock",
+      "topic_id": 15312
     },
     {
+      "activated_at": "2026-12-15T11:49:11.705302+00:00",
       "app_reference": "openpanel-analytics",
+      "category_id": 2733,
+      "discussion_topic_id": 15316,
       "groups": [
         "releases-openpanel-analytics"
       ],
       "include_prereleases": false,
       "name": "OpenPanel Analytics",
-      "repo": "openpanel-dev/openpanel"
+      "repo": "openpanel-dev/openpanel",
+      "topic_id": 15315
     },
     {
+      "activated_at": "2026-12-15T11:49:17.659080+00:00",
       "app_reference": "openremote",
+      "category_id": 2734,
+      "discussion_topic_id": 15319,
       "groups": [
         "releases-openremote"
       ],
       "include_prereleases": false,
       "name": "OpenRemote",
-      "repo": "openremote/core"
+      "repo": "openremote/core",
+      "topic_id": 15318
     },
     {
+      "activated_at": "2026-12-15T11:49:23.405185+00:00",
       "app_reference": "openreplay",
+      "category_id": 2735,
+      "discussion_topic_id": 15322,
       "groups": [
         "releases-openreplay"
       ],
       "include_prereleases": false,
       "name": "OpenReplay",
-      "repo": "openreplay/openreplay"
+      "repo": "openreplay/openreplay",
+      "topic_id": 15321
     },
     {
+      "activated_at": "2026-12-15T11:49:29.094575+00:00",
       "app_reference": "ovenmediaengine",
+      "category_id": 2736,
+      "discussion_topic_id": 15325,
       "groups": [
         "releases-ovenmediaengine"
       ],
       "include_prereleases": false,
       "name": "OvenMediaEngine",
-      "repo": "ovenmedialabs/ovenmediaengine"
+      "repo": "ovenmedialabs/ovenmediaengine",
+      "topic_id": 15324
     },
     {
+      "activated_at": "2026-12-15T11:50:12.286282+00:00",
       "app_reference": "parse-server",
+      "category_id": 2737,
+      "discussion_topic_id": 15328,
       "groups": [
         "releases-parse-server"
       ],
       "include_prereleases": false,
       "name": "Parse Server",
-      "repo": "parse-community/parse-server"
+      "repo": "parse-community/parse-server",
+      "topic_id": 15327
     },
     {
+      "activated_at": "2026-12-15T11:50:18.871894+00:00",
       "app_reference": "flame",
+      "category_id": 2738,
+      "discussion_topic_id": 15331,
       "groups": [
         "releases-flame"
       ],
       "include_prereleases": false,
       "name": "Flame",
-      "repo": "pawelmalak/flame"
+      "repo": "pawelmalak/flame",
+      "topic_id": 15330
     },
     {
+      "activated_at": "2026-12-15T11:50:24.288960+00:00",
       "app_reference": "piku",
+      "category_id": 2739,
+      "discussion_topic_id": 15334,
       "groups": [
         "releases-piku"
       ],
       "include_prereleases": false,
       "name": "Piku",
-      "repo": "piku/piku"
+      "repo": "piku/piku",
+      "topic_id": 15333
     },
     {
+      "activated_at": "2026-12-15T11:50:29.691931+00:00",
       "app_reference": "craftplan",
+      "category_id": 2740,
+      "discussion_topic_id": 15337,
       "groups": [
         "releases-craftplan"
       ],
       "include_prereleases": false,
       "name": "Craftplan",
-      "repo": "puemos/craftplan"
+      "repo": "puemos/craftplan",
+      "topic_id": 15336
     },
     {
+      "activated_at": "2026-12-15T11:51:13.857870+00:00",
       "app_reference": "chanakya",
+      "category_id": 2741,
+      "discussion_topic_id": 15340,
       "groups": [
         "releases-chanakya"
       ],
       "include_prereleases": false,
       "name": "Chanakya",
-      "repo": "samosa-ai-com/chanakya-local-friend"
+      "repo": "samosa-ai-com/chanakya-local-friend",
+      "topic_id": 15339
     },
     {
+      "activated_at": "2026-12-15T11:51:20.394858+00:00",
       "app_reference": "rustdesk",
+      "category_id": 2742,
+      "discussion_topic_id": 15343,
       "groups": [
         "releases-rustdesk"
       ],
       "include_prereleases": false,
       "name": "RustDesk",
-      "repo": "rustdesk/rustdesk"
+      "repo": "rustdesk/rustdesk",
+      "topic_id": 15342
     },
     {
+      "activated_at": "2026-12-15T11:51:25.816793+00:00",
       "app_reference": "redamon",
+      "category_id": 2743,
+      "discussion_topic_id": 15346,
       "groups": [
         "releases-redamon"
       ],
       "include_prereleases": false,
       "name": "RedAmon",
-      "repo": "samugit83/redamon"
+      "repo": "samugit83/redamon",
+      "topic_id": 15345
     },
     {
+      "activated_at": "2026-12-15T11:51:31.554840+00:00",
       "app_reference": "sandbase-harness",
+      "category_id": 2744,
+      "discussion_topic_id": 15349,
       "groups": [
         "releases-sandbase-harness"
       ],
       "include_prereleases": false,
       "name": "Sandbase Harness",
-      "repo": "sandbaseai/sandbase-harness"
+      "repo": "sandbaseai/sandbase-harness",
+      "topic_id": 15348
     },
     {
+      "activated_at": "2026-12-15T11:52:14.368490+00:00",
       "app_reference": "autogpt",
+      "category_id": 2745,
+      "discussion_topic_id": 15352,
       "groups": [
         "releases-autogpt"
       ],
       "include_prereleases": false,
       "name": "AutoGPT",
-      "repo": "significant-gravitas/autogpt"
+      "repo": "significant-gravitas/autogpt",
+      "topic_id": 15351
     },
     {
+      "activated_at": "2026-12-15T11:52:21.785408+00:00",
       "app_reference": "osiris",
+      "category_id": 2746,
+      "discussion_topic_id": 15355,
       "groups": [
         "releases-osiris"
       ],
       "include_prereleases": false,
       "name": "Osiris",
-      "repo": "simplifaisoul/osiris"
+      "repo": "simplifaisoul/osiris",
+      "topic_id": 15354
     },
     {
+      "activated_at": "2026-12-15T11:52:27.295468+00:00",
       "app_reference": "sim",
+      "category_id": 2747,
+      "discussion_topic_id": 15358,
       "groups": [
         "releases-sim"
       ],
       "include_prereleases": false,
       "name": "Sim",
-      "repo": "simstudioai/sim"
+      "repo": "simstudioai/sim",
+      "topic_id": 15357
     },
     {
+      "activated_at": "2026-12-15T11:52:32.798746+00:00",
       "app_reference": "duckle",
+      "category_id": 2748,
+      "discussion_topic_id": 15361,
       "groups": [
         "releases-duckle"
       ],
       "include_prereleases": false,
       "name": "Duckle",
-      "repo": "slothflowlabs/duckle"
+      "repo": "slothflowlabs/duckle",
+      "topic_id": 15360
     },
     {
+      "activated_at": "2026-12-15T11:53:16.059236+00:00",
       "app_reference": "sourcebot",
+      "category_id": 2749,
+      "discussion_topic_id": 15364,
       "groups": [
         "releases-sourcebot"
       ],
       "include_prereleases": false,
       "name": "Sourcebot",
-      "repo": "sourcebot-dev/sourcebot"
+      "repo": "sourcebot-dev/sourcebot",
+      "topic_id": 15363
     },
     {
+      "activated_at": "2026-12-15T11:53:23.213163+00:00",
       "app_reference": "spr",
+      "category_id": 2750,
+      "discussion_topic_id": 15367,
       "groups": [
         "releases-spr"
       ],
       "include_prereleases": false,
       "name": "SPR",
-      "repo": "spr-networks/super"
+      "repo": "spr-networks/super",
+      "topic_id": 15366
     },
     {
+      "activated_at": "2026-12-15T11:53:29.883135+00:00",
       "app_reference": "toolhive",
+      "category_id": 2751,
+      "discussion_topic_id": 15370,
       "groups": [
         "releases-toolhive"
       ],
       "include_prereleases": false,
       "name": "ToolHive",
-      "repo": "stacklok/toolhive"
+      "repo": "stacklok/toolhive",
+      "topic_id": 15369
     },
     {
+      "activated_at": "2026-12-15T11:53:36.713397+00:00",
       "app_reference": "strapi",
+      "category_id": 2752,
+      "discussion_topic_id": 15373,
       "groups": [
         "releases-strapi"
       ],
       "include_prereleases": false,
       "name": "Strapi",
-      "repo": "strapi/strapi"
+      "repo": "strapi/strapi",
+      "topic_id": 15372
     },
     {
       "app_reference": "fail2ban-report",
+      "category_id": 2753,
       "groups": [
         "releases-fail2ban-report"
       ],
       "include_prereleases": false,
       "name": "Fail2Ban-Report",
+      "provisioning": true,
       "repo": "sublexble/fail2ban-report"
     },
     {

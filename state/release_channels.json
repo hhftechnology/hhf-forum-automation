@@ -26108,6 +26108,236 @@
       "name": "Hermes WebUI",
       "repo": "nesquena/hermes-webui",
       "topic_id": 15269
+    },
+    {
+      "category_id": 2730,
+      "discussion_topic_id": 15307,
+      "groups": [
+        "releases-goclaw"
+      ],
+      "name": "GoClaw",
+      "repo": "nextlevelbuilder/goclaw",
+      "topic_id": 15306
+    },
+    {
+      "category_id": 2731,
+      "discussion_topic_id": 15310,
+      "groups": [
+        "releases-omnara"
+      ],
+      "name": "Omnara",
+      "repo": "omnara-ai/omnara",
+      "topic_id": 15309
+    },
+    {
+      "category_id": 2732,
+      "discussion_topic_id": 15313,
+      "groups": [
+        "releases-openstock"
+      ],
+      "name": "OpenStock",
+      "repo": "open-dev-society/openstock",
+      "topic_id": 15312
+    },
+    {
+      "category_id": 2733,
+      "discussion_topic_id": 15316,
+      "groups": [
+        "releases-openpanel-analytics"
+      ],
+      "name": "OpenPanel Analytics",
+      "repo": "openpanel-dev/openpanel",
+      "topic_id": 15315
+    },
+    {
+      "category_id": 2734,
+      "discussion_topic_id": 15319,
+      "groups": [
+        "releases-openremote"
+      ],
+      "name": "OpenRemote",
+      "repo": "openremote/core",
+      "topic_id": 15318
+    },
+    {
+      "category_id": 2735,
+      "discussion_topic_id": 15322,
+      "groups": [
+        "releases-openreplay"
+      ],
+      "name": "OpenReplay",
+      "repo": "openreplay/openreplay",
+      "topic_id": 15321
+    },
+    {
+      "category_id": 2736,
+      "discussion_topic_id": 15325,
+      "groups": [
+        "releases-ovenmediaengine"
+      ],
+      "name": "OvenMediaEngine",
+      "repo": "ovenmedialabs/ovenmediaengine",
+      "topic_id": 15324
+    },
+    {
+      "category_id": 2737,
+      "discussion_topic_id": 15328,
+      "groups": [
+        "releases-parse-server"
+      ],
+      "name": "Parse Server",
+      "repo": "parse-community/parse-server",
+      "topic_id": 15327
+    },
+    {
+      "category_id": 2738,
+      "discussion_topic_id": 15331,
+      "groups": [
+        "releases-flame"
+      ],
+      "name": "Flame",
+      "repo": "pawelmalak/flame",
+      "topic_id": 15330
+    },
+    {
+      "category_id": 2739,
+      "discussion_topic_id": 15334,
+      "groups": [
+        "releases-piku"
+      ],
+      "name": "Piku",
+      "repo": "piku/piku",
+      "topic_id": 15333
+    },
+    {
+      "category_id": 2740,
+      "discussion_topic_id": 15337,
+      "groups": [
+        "releases-craftplan"
+      ],
+      "name": "Craftplan",
+      "repo": "puemos/craftplan",
+      "topic_id": 15336
+    },
+    {
+      "category_id": 2741,
+      "discussion_topic_id": 15340,
+      "groups": [
+        "releases-chanakya"
+      ],
+      "name": "Chanakya",
+      "repo": "samosa-ai-com/chanakya-local-friend",
+      "topic_id": 15339
+    },
+    {
+      "category_id": 2742,
+      "discussion_topic_id": 15343,
+      "groups": [
+        "releases-rustdesk"
+      ],
+      "name": "RustDesk",
+      "repo": "rustdesk/rustdesk",
+      "topic_id": 15342
+    },
+    {
+      "category_id": 2743,
+      "discussion_topic_id": 15346,
+      "groups": [
+        "releases-redamon"
+      ],
+      "name": "RedAmon",
+      "repo": "samugit83/redamon",
+      "topic_id": 15345
+    },
+    {
+      "category_id": 2744,
+      "discussion_topic_id": 15349,
+      "groups": [
+        "releases-sandbase-harness"
+      ],
+      "name": "Sandbase Harness",
+      "repo": "sandbaseai/sandbase-harness",
+      "topic_id": 15348
+    },
+    {
+      "category_id": 2745,
+      "discussion_topic_id": 15352,
+      "groups": [
+        "releases-autogpt"
+      ],
+      "name": "AutoGPT",
+      "repo": "significant-gravitas/autogpt",
+      "topic_id": 15351
+    },
+    {
+      "category_id": 2746,
+      "discussion_topic_id": 15355,
+      "groups": [
+        "releases-osiris"
+      ],
+      "name": "Osiris",
+      "repo": "simplifaisoul/osiris",
+      "topic_id": 15354
+    },
+    {
+      "category_id": 2747,
+      "discussion_topic_id": 15358,
+      "groups": [
+        "releases-sim"
+      ],
+      "name": "Sim",
+      "repo": "simstudioai/sim",
+      "topic_id": 15357
+    },
+    {
+      "category_id": 2748,
+      "discussion_topic_id": 15361,
+      "groups": [
+        "releases-duckle"
+      ],
+      "name": "Duckle",
+      "repo": "slothflowlabs/duckle",
+      "topic_id": 15360
+    },
+    {
+      "category_id": 2749,
+      "discussion_topic_id": 15364,
+      "groups": [
+        "releases-sourcebot"
+      ],
+      "name": "Sourcebot",
+      "repo": "sourcebot-dev/sourcebot",
+      "topic_id": 15363
+    },
+    {
+      "category_id": 2750,
+      "discussion_topic_id": 15367,
+      "groups": [
+        "releases-spr"
+      ],
+      "name": "SPR",
+      "repo": "spr-networks/super",
+      "topic_id": 15366
+    },
+    {
+      "category_id": 2751,
+      "discussion_topic_id": 15370,
+      "groups": [
+        "releases-toolhive"
+      ],
+      "name": "ToolHive",
+      "repo": "stacklok/toolhive",
+      "topic_id": 15369
+    },
+    {
+      "category_id": 2752,
+      "discussion_topic_id": 15373,
+      "groups": [
+        "releases-strapi"
+      ],
+      "name": "Strapi",
+      "repo": "strapi/strapi",
+      "topic_id": 15372
     }
   ]
 }
