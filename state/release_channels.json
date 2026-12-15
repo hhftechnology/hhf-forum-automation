@@ -25878,6 +25878,236 @@
       "name": "Plano",
       "repo": "katanemo/plano",
       "topic_id": 15191
+    },
+    {
+      "category_id": 2707,
+      "discussion_topic_id": 15204,
+      "groups": [
+        "releases-kandev"
+      ],
+      "name": "Kandev",
+      "repo": "kdlbs/kandev",
+      "topic_id": 15203
+    },
+    {
+      "category_id": 2708,
+      "discussion_topic_id": 15207,
+      "groups": [
+        "releases-kuzzle"
+      ],
+      "name": "Kuzzle",
+      "repo": "kuzzleio/kuzzle",
+      "topic_id": 15206
+    },
+    {
+      "category_id": 2709,
+      "discussion_topic_id": 15210,
+      "groups": [
+        "releases-fastgpt"
+      ],
+      "name": "FastGPT",
+      "repo": "labring/fastgpt",
+      "topic_id": 15209
+    },
+    {
+      "category_id": 2710,
+      "discussion_topic_id": 15213,
+      "groups": [
+        "releases-langfuse"
+      ],
+      "name": "Langfuse",
+      "repo": "langfuse/langfuse",
+      "topic_id": 15212
+    },
+    {
+      "category_id": 2711,
+      "discussion_topic_id": 15216,
+      "groups": [
+        "releases-dify"
+      ],
+      "name": "Dify",
+      "repo": "langgenius/dify",
+      "topic_id": 15215
+    },
+    {
+      "category_id": 2712,
+      "discussion_topic_id": 15219,
+      "groups": [
+        "releases-pi-alert"
+      ],
+      "name": "Pi.Alert",
+      "repo": "leiweibau/pi.alert",
+      "topic_id": 15218
+    },
+    {
+      "category_id": 2713,
+      "discussion_topic_id": 15222,
+      "groups": [
+        "releases-dataease"
+      ],
+      "name": "DataEase",
+      "repo": "dataease/dataease",
+      "topic_id": 15221
+    },
+    {
+      "category_id": 2714,
+      "discussion_topic_id": 15225,
+      "groups": [
+        "releases-domain-monitor"
+      ],
+      "name": "Domain Monitor",
+      "repo": "hosteroid/domain-monitor",
+      "topic_id": 15224
+    },
+    {
+      "category_id": 2715,
+      "discussion_topic_id": 15228,
+      "groups": [
+        "releases-devpush"
+      ],
+      "name": "/dev/push",
+      "repo": "hunvreus/devpush",
+      "topic_id": 15227
+    },
+    {
+      "category_id": 2716,
+      "discussion_topic_id": 15231,
+      "groups": [
+        "releases-setup-ipsec-vpn"
+      ],
+      "name": "IPsec VPN Server Auto Setup",
+      "repo": "hwdsl2/setup-ipsec-vpn",
+      "topic_id": 15230
+    },
+    {
+      "category_id": 2717,
+      "discussion_topic_id": 15234,
+      "groups": [
+        "releases-clickstack"
+      ],
+      "name": "ClickStack",
+      "repo": "clickhouse/clickstack",
+      "topic_id": 15233
+    },
+    {
+      "category_id": 2718,
+      "discussion_topic_id": 15237,
+      "groups": [
+        "releases-casaos"
+      ],
+      "name": "CasaOS",
+      "repo": "icewhaletech/casaos",
+      "topic_id": 15236
+    },
+    {
+      "category_id": 2719,
+      "discussion_topic_id": 15240,
+      "groups": [
+        "releases-lichess"
+      ],
+      "name": "Lichess",
+      "repo": "lichess-org/lila",
+      "topic_id": 15239
+    },
+    {
+      "category_id": 2720,
+      "discussion_topic_id": 15243,
+      "groups": [
+        "releases-lightdash"
+      ],
+      "name": "Lightdash",
+      "repo": "lightdash/lightdash",
+      "topic_id": 15242
+    },
+    {
+      "category_id": 2721,
+      "discussion_topic_id": 15246,
+      "groups": [
+        "releases-twake-drive"
+      ],
+      "name": "Twake Drive",
+      "repo": "linagora/twake-drive",
+      "topic_id": 15245
+    },
+    {
+      "category_id": 2722,
+      "discussion_topic_id": 15249,
+      "groups": [
+        "releases-networking-toolbox"
+      ],
+      "name": "Networking Toolbox",
+      "repo": "lissy93/networking-toolbox",
+      "topic_id": 15248
+    },
+    {
+      "category_id": 2723,
+      "discussion_topic_id": 15252,
+      "groups": [
+        "releases-caddy-docker-proxy"
+      ],
+      "name": "Caddy Docker Proxy",
+      "repo": "lucaslorentz/caddy-docker-proxy",
+      "topic_id": 15251
+    },
+    {
+      "category_id": 2724,
+      "discussion_topic_id": 15255,
+      "groups": [
+        "releases-soduwork"
+      ],
+      "name": "SoduWork",
+      "repo": "mdiri-ai/soduwork",
+      "topic_id": 15254
+    },
+    {
+      "category_id": 2725,
+      "discussion_topic_id": 15258,
+      "groups": [
+        "releases-mediago"
+      ],
+      "name": "MediaGo",
+      "repo": "mediago-dev/mediago",
+      "topic_id": 15257
+    },
+    {
+      "category_id": 2726,
+      "discussion_topic_id": 15261,
+      "groups": [
+        "releases-deskcomm-crm"
+      ],
+      "name": "DeskcommCRM",
+      "repo": "melgarafael/deskcommcrm",
+      "topic_id": 15260
+    },
+    {
+      "category_id": 2727,
+      "discussion_topic_id": 15264,
+      "groups": [
+        "releases-microrealestate"
+      ],
+      "name": "MicroRealEstate",
+      "repo": "microrealestate/microrealestate",
+      "topic_id": 15263
+    },
+    {
+      "category_id": 2728,
+      "discussion_topic_id": 15267,
+      "groups": [
+        "releases-multica"
+      ],
+      "name": "Multica",
+      "repo": "multica-ai/multica",
+      "topic_id": 15266
+    },
+    {
+      "category_id": 2729,
+      "discussion_topic_id": 15270,
+      "groups": [
+        "releases-hermes-webui"
+      ],
+      "name": "Hermes WebUI",
+      "repo": "nesquena/hermes-webui",
+      "topic_id": 15269
     }
   ]
 }

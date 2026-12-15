@@ -33616,212 +33616,303 @@
       "topic_id": 15191
     },
     {
+      "activated_at": "2026-12-15T09:18:20.053759+00:00",
       "app_reference": "kandev",
+      "category_id": 2707,
+      "discussion_topic_id": 15204,
       "groups": [
         "releases-kandev"
       ],
       "include_prereleases": false,
       "name": "Kandev",
-      "provisioning": true,
-      "repo": "kdlbs/kandev"
+      "repo": "kdlbs/kandev",
+      "topic_id": 15203
     },
     {
+      "activated_at": "2026-12-15T09:18:26.378682+00:00",
       "app_reference": "kuzzle",
+      "category_id": 2708,
+      "discussion_topic_id": 15207,
       "groups": [
         "releases-kuzzle"
       ],
       "include_prereleases": false,
       "name": "Kuzzle",
-      "repo": "kuzzleio/kuzzle"
+      "repo": "kuzzleio/kuzzle",
+      "topic_id": 15206
     },
     {
+      "activated_at": "2026-12-15T09:18:34.011983+00:00",
       "app_reference": "fastgpt",
+      "category_id": 2709,
+      "discussion_topic_id": 15210,
       "groups": [
         "releases-fastgpt"
       ],
       "include_prereleases": false,
       "name": "FastGPT",
-      "repo": "labring/fastgpt"
+      "repo": "labring/fastgpt",
+      "topic_id": 15209
     },
     {
+      "activated_at": "2026-12-15T09:19:15.391352+00:00",
       "app_reference": "langfuse",
+      "category_id": 2710,
+      "discussion_topic_id": 15213,
       "groups": [
         "releases-langfuse"
       ],
       "include_prereleases": false,
       "name": "Langfuse",
-      "repo": "langfuse/langfuse"
+      "repo": "langfuse/langfuse",
+      "topic_id": 15212
     },
     {
+      "activated_at": "2026-12-15T09:19:23.907150+00:00",
       "app_reference": "dify",
+      "category_id": 2711,
+      "discussion_topic_id": 15216,
       "groups": [
         "releases-dify"
       ],
       "include_prereleases": false,
       "name": "Dify",
-      "repo": "langgenius/dify"
+      "repo": "langgenius/dify",
+      "topic_id": 15215
     },
     {
+      "activated_at": "2026-12-15T09:19:31.976191+00:00",
       "app_reference": "pi-alert",
+      "category_id": 2712,
+      "discussion_topic_id": 15219,
       "groups": [
         "releases-pi-alert"
       ],
       "include_prereleases": false,
       "name": "Pi.Alert",
-      "repo": "leiweibau/pi.alert"
+      "repo": "leiweibau/pi.alert",
+      "topic_id": 15218
     },
     {
+      "activated_at": "2026-12-15T09:19:42.818710+00:00",
       "app_reference": "dataease",
+      "category_id": 2713,
+      "discussion_topic_id": 15222,
       "groups": [
         "releases-dataease"
       ],
       "include_prereleases": false,
       "name": "DataEase",
-      "repo": "dataease/dataease"
+      "repo": "dataease/dataease",
+      "topic_id": 15221
     },
     {
+      "activated_at": "2026-12-15T09:20:17.591193+00:00",
       "app_reference": "domain-monitor",
+      "category_id": 2714,
+      "discussion_topic_id": 15225,
       "groups": [
         "releases-domain-monitor"
       ],
       "include_prereleases": false,
       "name": "Domain Monitor",
-      "repo": "hosteroid/domain-monitor"
+      "repo": "hosteroid/domain-monitor",
+      "topic_id": 15224
     },
     {
+      "activated_at": "2026-12-15T09:20:26.097550+00:00",
       "app_reference": "devpush",
+      "category_id": 2715,
+      "discussion_topic_id": 15228,
       "groups": [
         "releases-devpush"
       ],
       "include_prereleases": false,
       "name": "/dev/push",
-      "repo": "hunvreus/devpush"
+      "repo": "hunvreus/devpush",
+      "topic_id": 15227
     },
     {
+      "activated_at": "2026-12-15T09:20:34.461224+00:00",
       "app_reference": "setup-ipsec-vpn",
+      "category_id": 2716,
+      "discussion_topic_id": 15231,
       "groups": [
         "releases-setup-ipsec-vpn"
       ],
       "include_prereleases": false,
       "name": "IPsec VPN Server Auto Setup",
-      "repo": "hwdsl2/setup-ipsec-vpn"
+      "repo": "hwdsl2/setup-ipsec-vpn",
+      "topic_id": 15230
     },
     {
+      "activated_at": "2026-12-15T09:20:44.783435+00:00",
       "app_reference": "clickstack",
+      "category_id": 2717,
+      "discussion_topic_id": 15234,
       "groups": [
         "releases-clickstack"
       ],
       "include_prereleases": false,
       "name": "ClickStack",
-      "repo": "clickhouse/clickstack"
+      "repo": "clickhouse/clickstack",
+      "topic_id": 15233
     },
     {
+      "activated_at": "2026-12-15T09:21:18.665720+00:00",
       "app_reference": "casaos",
+      "category_id": 2718,
+      "discussion_topic_id": 15237,
       "groups": [
         "releases-casaos"
       ],
       "include_prereleases": false,
       "name": "CasaOS",
-      "repo": "icewhaletech/casaos"
+      "repo": "icewhaletech/casaos",
+      "topic_id": 15236
     },
     {
+      "activated_at": "2026-12-15T09:21:27.546031+00:00",
       "app_reference": "lichess",
+      "category_id": 2719,
+      "discussion_topic_id": 15240,
       "groups": [
         "releases-lichess"
       ],
       "include_prereleases": false,
       "name": "Lichess",
-      "repo": "lichess-org/lila"
+      "repo": "lichess-org/lila",
+      "topic_id": 15239
     },
     {
+      "activated_at": "2026-12-15T09:21:36.558619+00:00",
       "app_reference": "lightdash",
+      "category_id": 2720,
+      "discussion_topic_id": 15243,
       "groups": [
         "releases-lightdash"
       ],
       "include_prereleases": false,
       "name": "Lightdash",
-      "repo": "lightdash/lightdash"
+      "repo": "lightdash/lightdash",
+      "topic_id": 15242
     },
     {
+      "activated_at": "2026-12-15T09:21:47.607248+00:00",
       "app_reference": "twake-drive",
+      "category_id": 2721,
+      "discussion_topic_id": 15246,
       "groups": [
         "releases-twake-drive"
       ],
       "include_prereleases": false,
       "name": "Twake Drive",
-      "repo": "linagora/twake-drive"
+      "repo": "linagora/twake-drive",
+      "topic_id": 15245
     },
     {
+      "activated_at": "2026-12-15T09:22:23.039237+00:00",
       "app_reference": "networking-toolbox",
+      "category_id": 2722,
+      "discussion_topic_id": 15249,
       "groups": [
         "releases-networking-toolbox"
       ],
       "include_prereleases": false,
       "name": "Networking Toolbox",
-      "repo": "lissy93/networking-toolbox"
+      "repo": "lissy93/networking-toolbox",
+      "topic_id": 15248
     },
     {
+      "activated_at": "2026-12-15T09:22:29.583156+00:00",
       "app_reference": "caddy-docker-proxy",
+      "category_id": 2723,
+      "discussion_topic_id": 15252,
       "groups": [
         "releases-caddy-docker-proxy"
       ],
       "include_prereleases": false,
       "name": "Caddy Docker Proxy",
-      "repo": "lucaslorentz/caddy-docker-proxy"
+      "repo": "lucaslorentz/caddy-docker-proxy",
+      "topic_id": 15251
     },
     {
+      "activated_at": "2026-12-15T09:22:38.320526+00:00",
       "app_reference": "soduwork",
+      "category_id": 2724,
+      "discussion_topic_id": 15255,
       "groups": [
         "releases-soduwork"
       ],
       "include_prereleases": false,
       "name": "SoduWork",
-      "repo": "mdiri-ai/soduwork"
+      "repo": "mdiri-ai/soduwork",
+      "topic_id": 15254
     },
     {
+      "activated_at": "2026-12-15T09:22:48.520174+00:00",
       "app_reference": "mediago",
+      "category_id": 2725,
+      "discussion_topic_id": 15258,
       "groups": [
         "releases-mediago"
       ],
       "include_prereleases": false,
       "name": "MediaGo",
-      "repo": "mediago-dev/mediago"
+      "repo": "mediago-dev/mediago",
+      "topic_id": 15257
     },
     {
+      "activated_at": "2026-12-15T09:23:23.841027+00:00",
       "app_reference": "deskcomm-crm",
+      "category_id": 2726,
+      "discussion_topic_id": 15261,
       "groups": [
         "releases-deskcomm-crm"
       ],
       "include_prereleases": false,
       "name": "DeskcommCRM",
-      "repo": "melgarafael/deskcommcrm"
+      "repo": "melgarafael/deskcommcrm",
+      "topic_id": 15260
     },
     {
+      "activated_at": "2026-12-15T09:23:30.257566+00:00",
       "app_reference": "microrealestate",
+      "category_id": 2727,
+      "discussion_topic_id": 15264,
       "groups": [
         "releases-microrealestate"
       ],
       "include_prereleases": false,
       "name": "MicroRealEstate",
-      "repo": "microrealestate/microrealestate"
+      "repo": "microrealestate/microrealestate",
+      "topic_id": 15263
     },
     {
+      "activated_at": "2026-12-15T09:23:38.929497+00:00",
       "app_reference": "multica",
+      "category_id": 2728,
+      "discussion_topic_id": 15267,
       "groups": [
         "releases-multica"
       ],
       "include_prereleases": false,
       "name": "Multica",
-      "repo": "multica-ai/multica"
+      "repo": "multica-ai/multica",
+      "topic_id": 15266
     },
     {
+      "activated_at": "2026-12-15T09:23:51.053347+00:00",
       "app_reference": "hermes-webui",
+      "category_id": 2729,
+      "discussion_topic_id": 15270,
       "groups": [
         "releases-hermes-webui"
       ],
       "include_prereleases": false,
       "name": "Hermes WebUI",
-      "repo": "nesquena/hermes-webui"
+      "repo": "nesquena/hermes-webui",
+      "topic_id": 15269
     },
     {
       "app_reference": "goclaw",
@@ -33830,6 +33921,7 @@
       ],
       "include_prereleases": false,
       "name": "GoClaw",
+      "provisioning": true,
       "repo": "nextlevelbuilder/goclaw"
     },
     {
