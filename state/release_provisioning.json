@@ -33304,6 +33304,7 @@
       "topic_id": 15077
     },
     {
+      "activated_at": "2026-12-15T03:41:02.982897+00:00",
       "app_reference": "itsaplan",
       "category_id": 2683,
       "discussion_topic_id": 15081,
@@ -33312,216 +33313,307 @@
       ],
       "include_prereleases": false,
       "name": "It's a Plan",
-      "provisioning": true,
       "repo": "croffasia/itsaplan",
       "topic_id": 15080
     },
     {
+      "activated_at": "2026-12-15T03:41:09.571689+00:00",
       "app_reference": "bisheng",
+      "category_id": 2684,
+      "discussion_topic_id": 15126,
       "groups": [
         "releases-bisheng"
       ],
       "include_prereleases": false,
       "name": "BISHENG",
-      "repo": "dataelement/bisheng"
+      "repo": "dataelement/bisheng",
+      "topic_id": 15125
     },
     {
+      "activated_at": "2026-12-15T03:41:16.078137+00:00",
       "app_reference": "next-ai-draw-io",
+      "category_id": 2685,
+      "discussion_topic_id": 15129,
       "groups": [
         "releases-next-ai-draw-io"
       ],
       "include_prereleases": false,
       "name": "Next AI Draw.io",
-      "repo": "dayuanjiang/next-ai-draw-io"
+      "repo": "dayuanjiang/next-ai-draw-io",
+      "topic_id": 15128
     },
     {
+      "activated_at": "2026-12-15T03:41:23.935453+00:00",
       "app_reference": "docker-mailserver",
+      "category_id": 2686,
+      "discussion_topic_id": 15132,
       "groups": [
         "releases-docker-mailserver"
       ],
       "include_prereleases": false,
       "name": "docker-mailserver",
-      "repo": "docker-mailserver/docker-mailserver"
+      "repo": "docker-mailserver/docker-mailserver",
+      "topic_id": 15131
     },
     {
+      "activated_at": "2026-12-15T03:42:03.382251+00:00",
       "app_reference": "dockur-macos",
+      "category_id": 2687,
+      "discussion_topic_id": 15135,
       "groups": [
         "releases-dockur-macos"
       ],
       "include_prereleases": false,
       "name": "macOS in Docker",
-      "repo": "dockur/macos"
+      "repo": "dockur/macos",
+      "topic_id": 15134
     },
     {
+      "activated_at": "2026-12-15T03:42:11.594334+00:00",
       "app_reference": "dockur-windows",
+      "category_id": 2688,
+      "discussion_topic_id": 15138,
       "groups": [
         "releases-dockur-windows"
       ],
       "include_prereleases": false,
       "name": "Windows in Docker",
-      "repo": "dockur/windows"
+      "repo": "dockur/windows",
+      "topic_id": 15137
     },
     {
+      "activated_at": "2026-12-15T03:42:18.141904+00:00",
       "app_reference": "cloudflare-temp-email",
+      "category_id": 2689,
+      "discussion_topic_id": 15141,
       "groups": [
         "releases-cloudflare-temp-email"
       ],
       "include_prereleases": false,
       "name": "Cloudflare Temp Email",
-      "repo": "dreamhunter2333/cloudflare_temp_email"
+      "repo": "dreamhunter2333/cloudflare_temp_email",
+      "topic_id": 15140
     },
     {
+      "activated_at": "2026-12-15T03:42:25.043069+00:00",
       "app_reference": "frankenphp",
+      "category_id": 2690,
+      "discussion_topic_id": 15144,
       "groups": [
         "releases-frankenphp"
       ],
       "include_prereleases": false,
       "name": "FrankenPHP",
-      "repo": "php/frankenphp"
+      "repo": "php/frankenphp",
+      "topic_id": 15143
     },
     {
+      "activated_at": "2026-12-15T03:43:03.454271+00:00",
       "app_reference": "experiential",
+      "category_id": 2691,
+      "discussion_topic_id": 15147,
       "groups": [
         "releases-experiential"
       ],
       "include_prereleases": false,
       "name": "Experiential",
-      "repo": "experientiallabs/experiential"
+      "repo": "experientiallabs/experiential",
+      "topic_id": 15146
     },
     {
+      "activated_at": "2026-12-15T03:43:11.517536+00:00",
       "app_reference": "prompts-chat",
+      "category_id": 2692,
+      "discussion_topic_id": 15150,
       "groups": [
         "releases-prompts-chat"
       ],
       "include_prereleases": false,
       "name": "prompts.chat",
-      "repo": "f/prompts.chat"
+      "repo": "f/prompts.chat",
+      "topic_id": 15149
     },
     {
+      "activated_at": "2026-12-15T03:43:18.867763+00:00",
       "app_reference": "frp",
+      "category_id": 2693,
+      "discussion_topic_id": 15153,
       "groups": [
         "releases-frp"
       ],
       "include_prereleases": false,
       "name": "frp",
-      "repo": "fatedier/frp"
+      "repo": "fatedier/frp",
+      "topic_id": 15152
     },
     {
+      "activated_at": "2026-12-15T03:43:26.644245+00:00",
       "app_reference": "featbit",
+      "category_id": 2694,
+      "discussion_topic_id": 15156,
       "groups": [
         "releases-featbit"
       ],
       "include_prereleases": false,
       "name": "FeatBit",
-      "repo": "featbit/featbit"
+      "repo": "featbit/featbit",
+      "topic_id": 15155
     },
     {
+      "activated_at": "2026-12-15T03:44:05.282907+00:00",
       "app_reference": "minisearch",
+      "category_id": 2695,
+      "discussion_topic_id": 15159,
       "groups": [
         "releases-minisearch"
       ],
       "include_prereleases": false,
       "name": "MiniSearch",
-      "repo": "felladrin/minisearch"
+      "repo": "felladrin/minisearch",
+      "topic_id": 15158
     },
     {
+      "activated_at": "2026-12-15T03:44:13.224356+00:00",
       "app_reference": "lago",
+      "category_id": 2696,
+      "discussion_topic_id": 15162,
       "groups": [
         "releases-lago"
       ],
       "include_prereleases": false,
       "name": "Lago",
-      "repo": "getlago/lago"
+      "repo": "getlago/lago",
+      "topic_id": 15161
     },
     {
+      "activated_at": "2026-12-15T03:44:20.373437+00:00",
       "app_reference": "netmaker",
+      "category_id": 2697,
+      "discussion_topic_id": 15165,
       "groups": [
         "releases-netmaker"
       ],
       "include_prereleases": false,
       "name": "Netmaker",
-      "repo": "gravitl/netmaker"
+      "repo": "gravitl/netmaker",
+      "topic_id": 15164
     },
     {
+      "activated_at": "2026-12-15T03:44:27.821953+00:00",
       "app_reference": "hashicorp-nomad",
+      "category_id": 2698,
+      "discussion_topic_id": 15168,
       "groups": [
         "releases-hashicorp-nomad"
       ],
       "include_prereleases": false,
       "name": "HashiCorp Nomad",
-      "repo": "hashicorp/nomad"
+      "repo": "hashicorp/nomad",
+      "topic_id": 15167
     },
     {
+      "activated_at": "2026-12-15T03:45:09.633196+00:00",
       "app_reference": "hledger",
+      "category_id": 2699,
+      "discussion_topic_id": 15171,
       "groups": [
         "releases-hledger"
       ],
       "include_prereleases": false,
       "name": "hledger",
-      "repo": "hledgerorg/hledger"
+      "repo": "hledgerorg/hledger",
+      "topic_id": 15170
     },
     {
+      "activated_at": "2026-12-15T03:45:22.763548+00:00",
       "app_reference": "hoppscotch",
+      "category_id": 2700,
+      "discussion_topic_id": 15174,
       "groups": [
         "releases-hoppscotch"
       ],
       "include_prereleases": false,
       "name": "Hoppscotch",
-      "repo": "hoppscotch/hoppscotch"
+      "repo": "hoppscotch/hoppscotch",
+      "topic_id": 15173
     },
     {
+      "activated_at": "2026-12-15T03:45:31.594571+00:00",
       "app_reference": "isso",
+      "category_id": 2701,
+      "discussion_topic_id": 15177,
       "groups": [
         "releases-isso"
       ],
       "include_prereleases": false,
       "name": "Isso",
-      "repo": "isso-comments/isso"
+      "repo": "isso-comments/isso",
+      "topic_id": 15176
     },
     {
+      "activated_at": "2026-12-15T03:45:40.635416+00:00",
       "app_reference": "feishin",
+      "category_id": 2702,
+      "discussion_topic_id": 15180,
       "groups": [
         "releases-feishin"
       ],
       "include_prereleases": false,
       "name": "Feishin",
-      "repo": "jeffvli/feishin"
+      "repo": "jeffvli/feishin",
+      "topic_id": 15179
     },
     {
+      "activated_at": "2026-12-15T03:46:13.306739+00:00",
       "app_reference": "tapflow",
+      "category_id": 2703,
+      "discussion_topic_id": 15183,
       "groups": [
         "releases-tapflow"
       ],
       "include_prereleases": false,
       "name": "Tapflow",
-      "repo": "jo-duchan/tapflow"
+      "repo": "jo-duchan/tapflow",
+      "topic_id": 15182
     },
     {
+      "activated_at": "2026-12-15T03:46:25.281401+00:00",
       "app_reference": "hyperswitch",
+      "category_id": 2704,
+      "discussion_topic_id": 15186,
       "groups": [
         "releases-hyperswitch"
       ],
       "include_prereleases": false,
       "name": "Hyperswitch",
-      "repo": "juspay/hyperswitch"
+      "repo": "juspay/hyperswitch",
+      "topic_id": 15185
     },
     {
+      "activated_at": "2026-12-15T03:46:32.339380+00:00",
       "app_reference": "tempfastmail",
+      "category_id": 2705,
+      "discussion_topic_id": 15189,
       "groups": [
         "releases-tempfastmail"
       ],
       "include_prereleases": false,
       "name": "TempFastMail",
-      "repo": "kasteckis/tempfastmail"
+      "repo": "kasteckis/tempfastmail",
+      "topic_id": 15188
     },
     {
+      "activated_at": "2026-12-15T03:46:41.391195+00:00",
       "app_reference": "plano",
+      "category_id": 2706,
+      "discussion_topic_id": 15192,
       "groups": [
         "releases-plano"
       ],
       "include_prereleases": false,
       "name": "Plano",
-      "repo": "katanemo/plano"
+      "repo": "katanemo/plano",
+      "topic_id": 15191
     },
     {
       "app_reference": "kandev",
@@ -33530,6 +33622,7 @@
       ],
       "include_prereleases": false,
       "name": "Kandev",
+      "provisioning": true,
       "repo": "kdlbs/kandev"
     },
     {
