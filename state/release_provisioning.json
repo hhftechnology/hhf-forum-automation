@@ -34812,223 +34812,316 @@
       "topic_id": 15592
     },
     {
+      "activated_at": "2026-12-16T06:10:18.403830+00:00",
       "app_reference": "devdocs",
       "category_id": 2799,
+      "discussion_topic_id": 15631,
       "groups": [
         "releases-devdocs"
       ],
       "include_prereleases": false,
       "name": "DevDocs",
-      "provisioning": true,
       "repo": "freecodecamp/devdocs",
       "topic_id": 15595
     },
     {
+      "activated_at": "2026-12-16T06:10:24.717449+00:00",
       "app_reference": "beatsync",
+      "category_id": 2800,
+      "discussion_topic_id": 15634,
       "groups": [
         "releases-beatsync"
       ],
       "include_prereleases": false,
       "name": "Beatsync",
-      "repo": "freeman-jiang/beatsync"
+      "repo": "freeman-jiang/beatsync",
+      "topic_id": 15633
     },
     {
+      "activated_at": "2026-12-16T06:10:30.896940+00:00",
       "app_reference": "hcb",
+      "category_id": 2801,
+      "discussion_topic_id": 15637,
       "groups": [
         "releases-hcb"
       ],
       "include_prereleases": false,
       "name": "HCB",
-      "repo": "hackclub/hcb"
+      "repo": "hackclub/hcb",
+      "topic_id": 15636
     },
     {
+      "activated_at": "2026-12-16T06:10:37.002089+00:00",
       "app_reference": "halo",
+      "category_id": 2802,
+      "discussion_topic_id": 15640,
       "groups": [
         "releases-halo"
       ],
       "include_prereleases": false,
       "name": "Halo",
-      "repo": "halo-dev/halo"
+      "repo": "halo-dev/halo",
+      "topic_id": 15639
     },
     {
+      "activated_at": "2026-12-16T06:11:19.474803+00:00",
       "app_reference": "hashicorp-consul",
+      "category_id": 2803,
+      "discussion_topic_id": 15643,
       "groups": [
         "releases-hashicorp-consul"
       ],
       "include_prereleases": false,
       "name": "HashiCorp Consul",
-      "repo": "hashicorp/consul"
+      "repo": "hashicorp/consul",
+      "topic_id": 15642
     },
     {
+      "activated_at": "2026-12-16T06:11:26.973837+00:00",
       "app_reference": "hashicorp-vault",
+      "category_id": 2804,
+      "discussion_topic_id": 15646,
       "groups": [
         "releases-hashicorp-vault"
       ],
       "include_prereleases": false,
       "name": "HashiCorp Vault",
-      "repo": "hashicorp/vault"
+      "repo": "hashicorp/vault",
+      "topic_id": 15645
     },
     {
+      "activated_at": "2026-12-16T06:11:33.131692+00:00",
       "app_reference": "hatchet",
+      "category_id": 2805,
+      "discussion_topic_id": 15649,
       "groups": [
         "releases-hatchet"
       ],
       "include_prereleases": false,
       "name": "Hatchet",
-      "repo": "hatchet-dev/hatchet"
+      "repo": "hatchet-dev/hatchet",
+      "topic_id": 15648
     },
     {
+      "activated_at": "2026-12-16T06:11:39.230542+00:00",
       "app_reference": "hiddify-manager",
+      "category_id": 2806,
+      "discussion_topic_id": 15652,
       "groups": [
         "releases-hiddify-manager"
       ],
       "include_prereleases": false,
       "name": "Hiddify Manager",
-      "repo": "hiddify/hiddify-manager"
+      "repo": "hiddify/hiddify-manager",
+      "topic_id": 15651
     },
     {
+      "activated_at": "2026-12-16T06:12:21.593417+00:00",
       "app_reference": "mailflare",
+      "category_id": 2807,
+      "discussion_topic_id": 15655,
       "groups": [
         "releases-mailflare"
       ],
       "include_prereleases": false,
       "name": "MailFlare",
-      "repo": "hieunc229/mailflare"
+      "repo": "hieunc229/mailflare",
+      "topic_id": 15654
     },
     {
+      "activated_at": "2026-12-16T06:12:27.836195+00:00",
       "app_reference": "no-as-a-service",
+      "category_id": 2808,
+      "discussion_topic_id": 15658,
       "groups": [
         "releases-no-as-a-service"
       ],
       "include_prereleases": false,
       "name": "No-as-a-Service",
-      "repo": "hotheadhacker/no-as-a-service"
+      "repo": "hotheadhacker/no-as-a-service",
+      "topic_id": 15657
     },
     {
+      "activated_at": "2026-12-16T06:12:35.308159+00:00",
       "app_reference": "label-studio",
+      "category_id": 2809,
+      "discussion_topic_id": 15661,
       "groups": [
         "releases-label-studio"
       ],
       "include_prereleases": false,
       "name": "Label Studio",
-      "repo": "humansignal/label-studio"
+      "repo": "humansignal/label-studio",
+      "topic_id": 15660
     },
     {
+      "activated_at": "2026-12-16T06:12:41.542835+00:00",
       "app_reference": "hyperion-ng",
+      "category_id": 2810,
+      "discussion_topic_id": 15664,
       "groups": [
         "releases-hyperion-ng"
       ],
       "include_prereleases": false,
       "name": "Hyperion.NG",
-      "repo": "hyperion-project/hyperion.ng"
+      "repo": "hyperion-project/hyperion.ng",
+      "topic_id": 15663
     },
     {
+      "activated_at": "2026-12-16T06:13:23.381115+00:00",
       "app_reference": "letterdrop",
+      "category_id": 2811,
+      "discussion_topic_id": 15667,
       "groups": [
         "releases-letterdrop"
       ],
       "include_prereleases": false,
       "name": "LetterDrop",
-      "repo": "i365dev/letterdrop"
+      "repo": "i365dev/letterdrop",
+      "topic_id": 15666
     },
     {
+      "activated_at": "2026-12-16T06:13:30.309104+00:00",
       "app_reference": "rqbit",
+      "category_id": 2812,
+      "discussion_topic_id": 15670,
       "groups": [
         "releases-rqbit"
       ],
       "include_prereleases": false,
       "name": "rqbit",
-      "repo": "ikatson/rqbit"
+      "repo": "ikatson/rqbit",
+      "topic_id": 15669
     },
     {
+      "activated_at": "2026-12-16T06:13:36.781614+00:00",
       "app_reference": "ragflow",
+      "category_id": 2813,
+      "discussion_topic_id": 15673,
       "groups": [
         "releases-ragflow"
       ],
       "include_prereleases": false,
       "name": "RAGFlow",
-      "repo": "infiniflow/ragflow"
+      "repo": "infiniflow/ragflow",
+      "topic_id": 15672
     },
     {
+      "activated_at": "2026-12-16T06:13:44.433670+00:00",
       "app_reference": "telegraf",
+      "category_id": 2814,
+      "discussion_topic_id": 15676,
       "groups": [
         "releases-telegraf"
       ],
       "include_prereleases": false,
       "name": "Telegraf",
-      "repo": "influxdata/telegraf"
+      "repo": "influxdata/telegraf",
+      "topic_id": 15675
     },
     {
+      "activated_at": "2026-12-16T06:14:23.930177+00:00",
       "app_reference": "faraday",
+      "category_id": 2815,
+      "discussion_topic_id": 15679,
       "groups": [
         "releases-faraday"
       ],
       "include_prereleases": false,
       "name": "Faraday",
-      "repo": "infobyte/faraday"
+      "repo": "infobyte/faraday",
+      "topic_id": 15678
     },
     {
+      "activated_at": "2026-12-16T06:14:31.569442+00:00",
       "app_reference": "insforge",
+      "category_id": 2816,
+      "discussion_topic_id": 15682,
       "groups": [
         "releases-insforge"
       ],
       "include_prereleases": false,
       "name": "InsForge",
-      "repo": "insforge/insforge"
+      "repo": "insforge/insforge",
+      "topic_id": 15681
     },
     {
+      "activated_at": "2026-12-16T06:14:37.827173+00:00",
       "app_reference": "instantdb",
+      "category_id": 2817,
+      "discussion_topic_id": 15685,
       "groups": [
         "releases-instantdb"
       ],
       "include_prereleases": false,
       "name": "InstantDB",
-      "repo": "instantdb/instant"
+      "repo": "instantdb/instant",
+      "topic_id": 15684
     },
     {
+      "activated_at": "2026-12-16T06:14:45.350245+00:00",
       "app_reference": "vane",
+      "category_id": 2818,
+      "discussion_topic_id": 15688,
       "groups": [
         "releases-vane"
       ],
       "include_prereleases": false,
       "name": "Vane",
-      "repo": "itzcrazykns/vane"
+      "repo": "itzcrazykns/vane",
+      "topic_id": 15687
     },
     {
+      "activated_at": "2026-12-16T06:15:25.160072+00:00",
       "app_reference": "jina-reader",
+      "category_id": 2819,
+      "discussion_topic_id": 15691,
       "groups": [
         "releases-jina-reader"
       ],
       "include_prereleases": false,
       "name": "Jina Reader",
-      "repo": "jina-ai/reader"
+      "repo": "jina-ai/reader",
+      "topic_id": 15690
     },
     {
+      "activated_at": "2026-12-16T06:15:32.828151+00:00",
       "app_reference": "zadig",
+      "category_id": 2820,
+      "discussion_topic_id": 15694,
       "groups": [
         "releases-zadig"
       ],
       "include_prereleases": false,
       "name": "Zadig",
-      "repo": "koderover/zadig"
+      "repo": "koderover/zadig",
+      "topic_id": 15693
     },
     {
+      "activated_at": "2026-12-16T06:15:39.096482+00:00",
       "app_reference": "helm-dashboard",
+      "category_id": 2821,
+      "discussion_topic_id": 15697,
       "groups": [
         "releases-helm-dashboard"
       ],
       "include_prereleases": false,
       "name": "Helm Dashboard",
-      "repo": "komodorio/helm-dashboard"
+      "repo": "komodorio/helm-dashboard",
+      "topic_id": 15696
     },
     {
+      "activated_at": "2026-12-16T06:15:45.436389+00:00",
       "app_reference": "kvideo",
+      "category_id": 2822,
+      "discussion_topic_id": 15700,
       "groups": [
         "releases-kvideo"
       ],
       "include_prereleases": false,
       "name": "KVideo",
-      "repo": "kuekhaoyang/kvideo"
+      "repo": "kuekhaoyang/kvideo",
+      "topic_id": 15699
     },
     {
       "app_reference": "openrag",
@@ -35037,6 +35130,7 @@
       ],
       "include_prereleases": false,
       "name": "OpenRAG",
+      "provisioning": true,
       "repo": "langflow-ai/openrag"
     },
     {
