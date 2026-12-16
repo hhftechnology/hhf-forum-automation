@@ -27038,6 +27038,86 @@
       "name": "KVideo",
       "repo": "kuekhaoyang/kvideo",
       "topic_id": 15699
+    },
+    {
+      "category_id": 2823,
+      "discussion_topic_id": 15750,
+      "groups": [
+        "releases-openrag"
+      ],
+      "name": "OpenRAG",
+      "repo": "langflow-ai/openrag",
+      "topic_id": 15749
+    },
+    {
+      "category_id": 2824,
+      "discussion_topic_id": 15753,
+      "groups": [
+        "releases-latitude"
+      ],
+      "name": "Latitude",
+      "repo": "latitude-dev/latitude-llm",
+      "topic_id": 15752
+    },
+    {
+      "category_id": 2825,
+      "discussion_topic_id": 15756,
+      "groups": [
+        "releases-magicmirror"
+      ],
+      "name": "MagicMirror\u00b2",
+      "repo": "magicmirrororg/magicmirror",
+      "topic_id": 15755
+    },
+    {
+      "category_id": 2826,
+      "discussion_topic_id": 15759,
+      "groups": [
+        "releases-zero-mail"
+      ],
+      "name": "Zero",
+      "repo": "mail-0/zero",
+      "topic_id": 15758
+    },
+    {
+      "category_id": 2827,
+      "discussion_topic_id": 15762,
+      "groups": [
+        "releases-manticore-search"
+      ],
+      "name": "Manticore Search",
+      "repo": "manticoresoftware/manticoresearch",
+      "topic_id": 15761
+    },
+    {
+      "category_id": 2828,
+      "discussion_topic_id": 15765,
+      "groups": [
+        "releases-file-transfer-go"
+      ],
+      "name": "File Transfer Go",
+      "repo": "matrixseven/file-transfer-go",
+      "topic_id": 15764
+    },
+    {
+      "category_id": 2829,
+      "discussion_topic_id": 15768,
+      "groups": [
+        "releases-midday"
+      ],
+      "name": "Midday",
+      "repo": "midday-ai/midday",
+      "topic_id": 15767
+    },
+    {
+      "category_id": 2830,
+      "discussion_topic_id": 15771,
+      "groups": [
+        "releases-milvus"
+      ],
+      "name": "Milvus",
+      "repo": "milvus-io/milvus",
+      "topic_id": 15770
     }
   ]
 }

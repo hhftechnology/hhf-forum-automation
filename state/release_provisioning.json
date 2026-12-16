@@ -35124,77 +35124,108 @@
       "topic_id": 15699
     },
     {
+      "activated_at": "2026-12-16T11:44:34.893192+00:00",
       "app_reference": "openrag",
+      "category_id": 2823,
+      "discussion_topic_id": 15750,
       "groups": [
         "releases-openrag"
       ],
       "include_prereleases": false,
       "name": "OpenRAG",
-      "provisioning": true,
-      "repo": "langflow-ai/openrag"
+      "repo": "langflow-ai/openrag",
+      "topic_id": 15749
     },
     {
+      "activated_at": "2026-12-16T11:44:42.032052+00:00",
       "app_reference": "latitude",
+      "category_id": 2824,
+      "discussion_topic_id": 15753,
       "groups": [
         "releases-latitude"
       ],
       "include_prereleases": false,
       "name": "Latitude",
-      "repo": "latitude-dev/latitude-llm"
+      "repo": "latitude-dev/latitude-llm",
+      "topic_id": 15752
     },
     {
+      "activated_at": "2026-12-16T11:44:49.219906+00:00",
       "app_reference": "magicmirror",
+      "category_id": 2825,
+      "discussion_topic_id": 15756,
       "groups": [
         "releases-magicmirror"
       ],
       "include_prereleases": false,
       "name": "MagicMirror\u00b2",
-      "repo": "magicmirrororg/magicmirror"
+      "repo": "magicmirrororg/magicmirror",
+      "topic_id": 15755
     },
     {
+      "activated_at": "2026-12-16T11:45:29.061686+00:00",
       "app_reference": "zero-mail",
+      "category_id": 2826,
+      "discussion_topic_id": 15759,
       "groups": [
         "releases-zero-mail"
       ],
       "include_prereleases": false,
       "name": "Zero",
-      "repo": "mail-0/zero"
+      "repo": "mail-0/zero",
+      "topic_id": 15758
     },
     {
+      "activated_at": "2026-12-16T11:45:36.268401+00:00",
       "app_reference": "manticore-search",
+      "category_id": 2827,
+      "discussion_topic_id": 15762,
       "groups": [
         "releases-manticore-search"
       ],
       "include_prereleases": false,
       "name": "Manticore Search",
-      "repo": "manticoresoftware/manticoresearch"
+      "repo": "manticoresoftware/manticoresearch",
+      "topic_id": 15761
     },
     {
+      "activated_at": "2026-12-16T11:45:43.199555+00:00",
       "app_reference": "file-transfer-go",
+      "category_id": 2828,
+      "discussion_topic_id": 15765,
       "groups": [
         "releases-file-transfer-go"
       ],
       "include_prereleases": false,
       "name": "File Transfer Go",
-      "repo": "matrixseven/file-transfer-go"
+      "repo": "matrixseven/file-transfer-go",
+      "topic_id": 15764
     },
     {
+      "activated_at": "2026-12-16T11:45:50.096044+00:00",
       "app_reference": "midday",
+      "category_id": 2829,
+      "discussion_topic_id": 15768,
       "groups": [
         "releases-midday"
       ],
       "include_prereleases": false,
       "name": "Midday",
-      "repo": "midday-ai/midday"
+      "repo": "midday-ai/midday",
+      "topic_id": 15767
     },
     {
+      "activated_at": "2026-12-16T11:46:29.708389+00:00",
       "app_reference": "milvus",
+      "category_id": 2830,
+      "discussion_topic_id": 15771,
       "groups": [
         "releases-milvus"
       ],
       "include_prereleases": false,
       "name": "Milvus",
-      "repo": "milvus-io/milvus"
+      "repo": "milvus-io/milvus",
+      "topic_id": 15770
     }
   ]
 }
