@@ -34214,221 +34214,313 @@
       "topic_id": 15372
     },
     {
+      "activated_at": "2026-12-15T23:52:20.887700+00:00",
       "app_reference": "fail2ban-report",
       "category_id": 2753,
+      "discussion_topic_id": 15419,
       "groups": [
         "releases-fail2ban-report"
       ],
       "include_prereleases": false,
       "name": "Fail2Ban-Report",
-      "provisioning": true,
-      "repo": "sublexble/fail2ban-report"
+      "repo": "sublexble/fail2ban-report",
+      "topic_id": 15418
     },
     {
+      "activated_at": "2026-12-15T23:52:27.150781+00:00",
       "app_reference": "superplane",
+      "category_id": 2754,
+      "discussion_topic_id": 15422,
       "groups": [
         "releases-superplane"
       ],
       "include_prereleases": false,
       "name": "SuperPlane",
-      "repo": "superplanehq/superplane"
+      "repo": "superplanehq/superplane",
+      "topic_id": 15421
     },
     {
+      "activated_at": "2026-12-15T23:52:33.255963+00:00",
       "app_reference": "superstreamer",
+      "category_id": 2755,
+      "discussion_topic_id": 15425,
       "groups": [
         "releases-superstreamer"
       ],
       "include_prereleases": false,
       "name": "Superstreamer",
-      "repo": "superstreamerapp/superstreamer"
+      "repo": "superstreamerapp/superstreamer",
+      "topic_id": 15424
     },
     {
+      "activated_at": "2026-12-15T23:52:39.294937+00:00",
       "app_reference": "supertokens",
+      "category_id": 2756,
+      "discussion_topic_id": 15428,
       "groups": [
         "releases-supertokens"
       ],
       "include_prereleases": false,
       "name": "SuperTokens",
-      "repo": "supertokens/supertokens-core"
+      "repo": "supertokens/supertokens-core",
+      "topic_id": 15427
     },
     {
+      "activated_at": "2026-12-15T23:53:21.679348+00:00",
       "app_reference": "swiftwave",
+      "category_id": 2757,
+      "discussion_topic_id": 15431,
       "groups": [
         "releases-swiftwave"
       ],
       "include_prereleases": false,
       "name": "SwiftWave",
-      "repo": "swiftwave-org/swiftwave"
+      "repo": "swiftwave-org/swiftwave",
+      "topic_id": 15430
     },
     {
+      "activated_at": "2026-12-15T23:53:27.845552+00:00",
       "app_reference": "tabby",
+      "category_id": 2758,
+      "discussion_topic_id": 15434,
       "groups": [
         "releases-tabby"
       ],
       "include_prereleases": false,
       "name": "Tabby",
-      "repo": "tabbyml/tabby"
+      "repo": "tabbyml/tabby",
+      "topic_id": 15433
     },
     {
+      "activated_at": "2026-12-15T23:53:33.931288+00:00",
       "app_reference": "taskosaur",
+      "category_id": 2759,
+      "discussion_topic_id": 15437,
       "groups": [
         "releases-taskosaur"
       ],
       "include_prereleases": false,
       "name": "Taskosaur",
-      "repo": "taskosaur/taskosaur"
+      "repo": "taskosaur/taskosaur",
+      "topic_id": 15436
     },
     {
+      "activated_at": "2026-12-15T23:53:41.165213+00:00",
       "app_reference": "hanko",
+      "category_id": 2760,
+      "discussion_topic_id": 15440,
       "groups": [
         "releases-hanko"
       ],
       "include_prereleases": false,
       "name": "Hanko",
-      "repo": "teamhanko/hanko"
+      "repo": "teamhanko/hanko",
+      "topic_id": 15439
     },
     {
+      "activated_at": "2026-12-15T23:54:22.598264+00:00",
       "app_reference": "timelinize",
+      "category_id": 2761,
+      "discussion_topic_id": 15443,
       "groups": [
         "releases-timelinize"
       ],
       "include_prereleases": false,
       "name": "Timelinize",
-      "repo": "timelinize/timelinize"
+      "repo": "timelinize/timelinize",
+      "topic_id": 15442
     },
     {
+      "activated_at": "2026-12-15T23:54:28.781708+00:00",
       "app_reference": "trigger-dev",
+      "category_id": 2762,
+      "discussion_topic_id": 15446,
       "groups": [
         "releases-trigger-dev"
       ],
       "include_prereleases": false,
       "name": "Trigger.dev",
-      "repo": "triggerdotdev/trigger.dev"
+      "repo": "triggerdotdev/trigger.dev",
+      "topic_id": 15445
     },
     {
+      "activated_at": "2026-12-15T23:54:36.032787+00:00",
       "app_reference": "typesense",
+      "category_id": 2763,
+      "discussion_topic_id": 15449,
       "groups": [
         "releases-typesense"
       ],
       "include_prereleases": false,
       "name": "Typesense",
-      "repo": "typesense/typesense"
+      "repo": "typesense/typesense",
+      "topic_id": 15448
     },
     {
+      "activated_at": "2026-12-15T23:55:16.508073+00:00",
       "app_reference": "ubicloud",
+      "category_id": 2764,
+      "discussion_topic_id": 15452,
       "groups": [
         "releases-ubicloud"
       ],
       "include_prereleases": false,
       "name": "Ubicloud",
-      "repo": "ubicloud/ubicloud"
+      "repo": "ubicloud/ubicloud",
+      "topic_id": 15451
     },
     {
+      "activated_at": "2026-12-15T23:55:24.151031+00:00",
       "app_reference": "usesend",
+      "category_id": 2765,
+      "discussion_topic_id": 15455,
       "groups": [
         "releases-usesend"
       ],
       "include_prereleases": false,
       "name": "useSend",
-      "repo": "usesend/usesend"
+      "repo": "usesend/usesend",
+      "topic_id": 15454
     },
     {
+      "activated_at": "2026-12-15T23:55:32.322335+00:00",
       "app_reference": "xen-orchestra",
+      "category_id": 2766,
+      "discussion_topic_id": 15458,
       "groups": [
         "releases-xen-orchestra"
       ],
       "include_prereleases": false,
       "name": "Xen Orchestra",
-      "repo": "vatesfr/xen-orchestra"
+      "repo": "vatesfr/xen-orchestra",
+      "topic_id": 15457
     },
     {
+      "activated_at": "2026-12-15T23:55:38.664709+00:00",
       "app_reference": "vexa",
+      "category_id": 2767,
+      "discussion_topic_id": 15461,
       "groups": [
         "releases-vexa"
       ],
       "include_prereleases": false,
       "name": "Vexa",
-      "repo": "vexa-ai/vexa"
+      "repo": "vexa-ai/vexa",
+      "topic_id": 15460
     },
     {
+      "activated_at": "2026-12-15T23:56:17.095403+00:00",
       "app_reference": "luna-translator",
+      "category_id": 2768,
+      "discussion_topic_id": 15464,
       "groups": [
         "releases-luna-translator"
       ],
       "include_prereleases": false,
       "name": "Luna Translator",
-      "repo": "vuilabsai/luna-translator"
+      "repo": "vuilabsai/luna-translator",
+      "topic_id": 15463
     },
     {
+      "activated_at": "2026-12-15T23:56:24.612792+00:00",
       "app_reference": "pentagi",
+      "category_id": 2769,
+      "discussion_topic_id": 15467,
       "groups": [
         "releases-pentagi"
       ],
       "include_prereleases": false,
       "name": "PentAGI",
-      "repo": "vxcontrol/pentagi"
+      "repo": "vxcontrol/pentagi",
+      "topic_id": 15466
     },
     {
+      "activated_at": "2026-12-15T23:56:33.180359+00:00",
       "app_reference": "whisper-money",
+      "category_id": 2770,
+      "discussion_topic_id": 15470,
       "groups": [
         "releases-whisper-money"
       ],
       "include_prereleases": false,
       "name": "Whisper Money",
-      "repo": "whisper-money/whisper-money"
+      "repo": "whisper-money/whisper-money",
+      "topic_id": 15469
     },
     {
+      "activated_at": "2026-12-15T23:56:39.495776+00:00",
       "app_reference": "loopforge",
+      "category_id": 2771,
+      "discussion_topic_id": 15473,
       "groups": [
         "releases-loopforge"
       ],
       "include_prereleases": false,
       "name": "LoopForge",
-      "repo": "tencent/loopforge"
+      "repo": "tencent/loopforge",
+      "topic_id": 15472
     },
     {
+      "activated_at": "2026-12-15T23:57:18.577031+00:00",
       "app_reference": "yao",
+      "category_id": 2772,
+      "discussion_topic_id": 15476,
       "groups": [
         "releases-yao"
       ],
       "include_prereleases": false,
       "name": "Yao",
-      "repo": "yaoapp/yao"
+      "repo": "yaoapp/yao",
+      "topic_id": 15475
     },
     {
+      "activated_at": "2026-12-15T23:57:26.401821+00:00",
       "app_reference": "aapanel",
+      "category_id": 2773,
+      "discussion_topic_id": 15479,
       "groups": [
         "releases-aapanel"
       ],
       "include_prereleases": false,
       "name": "aaPanel",
-      "repo": "aapanel/aapanel"
+      "repo": "aapanel/aapanel",
+      "topic_id": 15478
     },
     {
+      "activated_at": "2026-12-15T23:57:34.154806+00:00",
       "app_reference": "invoify",
+      "category_id": 2774,
+      "discussion_topic_id": 15482,
       "groups": [
         "releases-invoify"
       ],
       "include_prereleases": false,
       "name": "Invoify",
-      "repo": "al1abb/invoify"
+      "repo": "al1abb/invoify",
+      "topic_id": 15481
     },
     {
+      "activated_at": "2026-12-15T23:57:40.674779+00:00",
       "app_reference": "gowa",
+      "category_id": 2775,
+      "discussion_topic_id": 15485,
       "groups": [
         "releases-gowa"
       ],
       "include_prereleases": false,
       "name": "GOWA",
-      "repo": "aldinokemal/go-whatsapp-web-multidevice"
+      "repo": "aldinokemal/go-whatsapp-web-multidevice",
+      "topic_id": 15484
     },
     {
       "app_reference": "apache-airflow",
+      "category_id": 2776,
       "groups": [
         "releases-apache-airflow"
       ],
       "include_prereleases": false,
       "name": "Apache Airflow",
+      "provisioning": true,
       "repo": "apache/airflow"
     },
     {
