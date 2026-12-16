@@ -34513,222 +34513,315 @@
       "topic_id": 15484
     },
     {
+      "activated_at": "2026-12-16T05:28:38.724410+00:00",
       "app_reference": "apache-airflow",
       "category_id": 2776,
+      "discussion_topic_id": 15527,
       "groups": [
         "releases-apache-airflow"
       ],
       "include_prereleases": false,
       "name": "Apache Airflow",
-      "provisioning": true,
-      "repo": "apache/airflow"
+      "repo": "apache/airflow",
+      "topic_id": 15487
     },
     {
+      "activated_at": "2026-12-16T05:28:45.174178+00:00",
       "app_reference": "attendee",
+      "category_id": 2777,
+      "discussion_topic_id": 15530,
       "groups": [
         "releases-attendee"
       ],
       "include_prereleases": false,
       "name": "Attendee",
-      "repo": "attendee-labs/attendee"
+      "repo": "attendee-labs/attendee",
+      "topic_id": 15529
     },
     {
+      "activated_at": "2026-12-16T05:28:51.525311+00:00",
       "app_reference": "json-crack",
+      "category_id": 2778,
+      "discussion_topic_id": 15533,
       "groups": [
         "releases-json-crack"
       ],
       "include_prereleases": false,
       "name": "JSON Crack",
-      "repo": "aykutsarac/jsoncrack.com"
+      "repo": "aykutsarac/jsoncrack.com",
+      "topic_id": 15532
     },
     {
+      "activated_at": "2026-12-16T05:28:59.266657+00:00",
       "app_reference": "bagisto",
+      "category_id": 2779,
+      "discussion_topic_id": 15536,
       "groups": [
         "releases-bagisto"
       ],
       "include_prereleases": false,
       "name": "Bagisto",
-      "repo": "bagisto/bagisto"
+      "repo": "bagisto/bagisto",
+      "topic_id": 15535
     },
     {
+      "activated_at": "2026-12-16T05:29:39.758428+00:00",
       "app_reference": "campfire",
+      "category_id": 2780,
+      "discussion_topic_id": 15539,
       "groups": [
         "releases-campfire"
       ],
       "include_prereleases": false,
       "name": "Campfire",
-      "repo": "basecamp/once-campfire"
+      "repo": "basecamp/once-campfire",
+      "topic_id": 15538
     },
     {
+      "activated_at": "2026-12-16T05:29:47.365212+00:00",
       "app_reference": "hauk",
+      "category_id": 2781,
+      "discussion_topic_id": 15542,
       "groups": [
         "releases-hauk"
       ],
       "include_prereleases": false,
       "name": "Hauk",
-      "repo": "bilde2910/hauk"
+      "repo": "bilde2910/hauk",
+      "topic_id": 15541
     },
     {
+      "activated_at": "2026-12-16T05:29:54.057212+00:00",
       "app_reference": "cap-screen-recorder",
+      "category_id": 2782,
+      "discussion_topic_id": 15545,
       "groups": [
         "releases-cap-screen-recorder"
       ],
       "include_prereleases": false,
       "name": "Cap Screen Recorder",
-      "repo": "capsoftware/cap"
+      "repo": "capsoftware/cap",
+      "topic_id": 15544
     },
     {
+      "activated_at": "2026-12-16T05:30:01.129116+00:00",
       "app_reference": "xboard",
+      "category_id": 2783,
+      "discussion_topic_id": 15548,
       "groups": [
         "releases-xboard"
       ],
       "include_prereleases": false,
       "name": "Xboard",
-      "repo": "cedar2025/xboard"
+      "repo": "cedar2025/xboard",
+      "topic_id": 15547
     },
     {
+      "activated_at": "2026-12-16T05:30:40.778310+00:00",
       "app_reference": "telegraph-image",
+      "category_id": 2784,
+      "discussion_topic_id": 15551,
       "groups": [
         "releases-telegraph-image"
       ],
       "include_prereleases": false,
       "name": "Telegraph-Image",
-      "repo": "cf-pages/telegraph-image"
+      "repo": "cf-pages/telegraph-image",
+      "topic_id": 15550
     },
     {
+      "activated_at": "2026-12-16T05:30:48.599579+00:00",
       "app_reference": "chroma",
+      "category_id": 2785,
+      "discussion_topic_id": 15554,
       "groups": [
         "releases-chroma"
       ],
       "include_prereleases": false,
       "name": "Chroma",
-      "repo": "chroma-core/chroma"
+      "repo": "chroma-core/chroma",
+      "topic_id": 15553
     },
     {
+      "activated_at": "2026-12-16T05:30:55.062059+00:00",
       "app_reference": "wttr-in",
+      "category_id": 2786,
+      "discussion_topic_id": 15557,
       "groups": [
         "releases-wttr-in"
       ],
       "include_prereleases": false,
       "name": "wttr.in",
-      "repo": "chubin/wttr.in"
+      "repo": "chubin/wttr.in",
+      "topic_id": 15556
     },
     {
+      "activated_at": "2026-12-16T05:31:05.937122+00:00",
       "app_reference": "red-discordbot",
+      "category_id": 2787,
+      "discussion_topic_id": 15560,
       "groups": [
         "releases-red-discordbot"
       ],
       "include_prereleases": false,
       "name": "Red-DiscordBot",
-      "repo": "cog-creators/red-discordbot"
+      "repo": "cog-creators/red-discordbot",
+      "topic_id": 15559
     },
     {
+      "activated_at": "2026-12-16T05:31:42.593481+00:00",
       "app_reference": "subarr",
+      "category_id": 2788,
+      "discussion_topic_id": 15563,
       "groups": [
         "releases-subarr"
       ],
       "include_prereleases": false,
       "name": "Subarr",
-      "repo": "derekantrican/subarr"
+      "repo": "derekantrican/subarr",
+      "topic_id": 15562
     },
     {
+      "activated_at": "2026-12-16T05:31:50.236254+00:00",
       "app_reference": "titiler",
+      "category_id": 2789,
+      "discussion_topic_id": 15566,
       "groups": [
         "releases-titiler"
       ],
       "include_prereleases": false,
       "name": "TiTiler",
-      "repo": "developmentseed/titiler"
+      "repo": "developmentseed/titiler",
+      "topic_id": 15565
     },
     {
+      "activated_at": "2026-12-16T05:31:56.527725+00:00",
       "app_reference": "dragonfly",
+      "category_id": 2790,
+      "discussion_topic_id": 15569,
       "groups": [
         "releases-dragonfly"
       ],
       "include_prereleases": false,
       "name": "Dragonfly",
-      "repo": "dragonflydb/dragonfly"
+      "repo": "dragonflydb/dragonfly",
+      "topic_id": 15568
     },
     {
+      "activated_at": "2026-12-16T05:32:35.314424+00:00",
       "app_reference": "foxel",
+      "category_id": 2791,
+      "discussion_topic_id": 15572,
       "groups": [
         "releases-foxel"
       ],
       "include_prereleases": false,
       "name": "Foxel",
-      "repo": "drizzletime/foxel"
+      "repo": "drizzletime/foxel",
+      "topic_id": 15571
     },
     {
+      "activated_at": "2026-12-16T05:32:43.236001+00:00",
       "app_reference": "ever-gauzy",
+      "category_id": 2792,
+      "discussion_topic_id": 15575,
       "groups": [
         "releases-ever-gauzy"
       ],
       "include_prereleases": false,
       "name": "Ever Gauzy",
-      "repo": "ever-co/gauzy"
+      "repo": "ever-co/gauzy",
+      "topic_id": 15574
     },
     {
+      "activated_at": "2026-12-16T05:32:50.876063+00:00",
       "app_reference": "feeddeck",
+      "category_id": 2793,
+      "discussion_topic_id": 15578,
       "groups": [
         "releases-feeddeck"
       ],
       "include_prereleases": false,
       "name": "FeedDeck",
-      "repo": "feeddeck/feeddeck"
+      "repo": "feeddeck/feeddeck",
+      "topic_id": 15577
     },
     {
+      "activated_at": "2026-12-16T05:32:58.208584+00:00",
       "app_reference": "firezone",
+      "category_id": 2794,
+      "discussion_topic_id": 15581,
       "groups": [
         "releases-firezone"
       ],
       "include_prereleases": false,
       "name": "Firezone",
-      "repo": "firezone/firezone"
+      "repo": "firezone/firezone",
+      "topic_id": 15580
     },
     {
+      "activated_at": "2026-12-16T05:33:36.801920+00:00",
       "app_reference": "fleetbase",
+      "category_id": 2795,
+      "discussion_topic_id": 15584,
       "groups": [
         "releases-fleetbase"
       ],
       "include_prereleases": false,
       "name": "Fleetbase",
-      "repo": "fleetbase/fleetbase"
+      "repo": "fleetbase/fleetbase",
+      "topic_id": 15583
     },
     {
+      "activated_at": "2026-12-16T05:33:44.989643+00:00",
       "app_reference": "fluentd",
+      "category_id": 2796,
+      "discussion_topic_id": 15587,
       "groups": [
         "releases-fluentd"
       ],
       "include_prereleases": false,
       "name": "Fluentd",
-      "repo": "fluent/fluentd"
+      "repo": "fluent/fluentd",
+      "topic_id": 15586
     },
     {
+      "activated_at": "2026-12-16T05:33:52.768173+00:00",
       "app_reference": "frappe-helpdesk",
+      "category_id": 2797,
+      "discussion_topic_id": 15590,
       "groups": [
         "releases-frappe-helpdesk"
       ],
       "include_prereleases": false,
       "name": "Helpdesk",
-      "repo": "frappe/helpdesk"
+      "repo": "frappe/helpdesk",
+      "topic_id": 15589
     },
     {
+      "activated_at": "2026-12-16T05:34:00.021784+00:00",
       "app_reference": "frappe-hr",
+      "category_id": 2798,
+      "discussion_topic_id": 15593,
       "groups": [
         "releases-frappe-hr"
       ],
       "include_prereleases": false,
       "name": "Frappe HR",
-      "repo": "frappe/hrms"
+      "repo": "frappe/hrms",
+      "topic_id": 15592
     },
     {
       "app_reference": "devdocs",
+      "category_id": 2799,
       "groups": [
         "releases-devdocs"
       ],
       "include_prereleases": false,
       "name": "DevDocs",
-      "repo": "freecodecamp/devdocs"
+      "provisioning": true,
+      "repo": "freecodecamp/devdocs",
+      "topic_id": 15595
     },
     {
       "app_reference": "beatsync",
