@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 51,
-    "page_id": "fab285376fc825f6599087bb806abdcc55fb1a2cefba17be918bd7866c46a6de"
+    "next_page": 54,
+    "page_id": "23823bc921d5d48e77ec08a5ec420a16c9d4f7a20fa1da8833ca8f458cdea7ac"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -79,7 +79,7 @@
     "alangrainger/immich-public-proxy": "v4.2.0",
     "albertasaftei/plumio": "v2.13.1",
     "alchemillahq/sylve": "v0.3.1",
-    "aldinokemal/go-whatsapp-web-multidevice": "v10.5.0",
+    "aldinokemal/go-whatsapp-web-multidevice": "v10.6.1",
     "aleksilassila/reiverr": "v3.0.0-beta.1",
     "aletech-solutions/open-atlas-node": "0.1.2",
     "alex289/marp-collab": "marp-collab@0.9.0",
@@ -156,7 +156,7 @@
     "athenanetworks/ssh_commander": "v1.0.33",
     "atheos/atheos": "v601",
     "athou/commafeed": "8.0.0",
-    "attendee-labs/attendee": "v1.114.0",
+    "attendee-labs/attendee": "v1.115.3",
     "atuinsh/atuin": "v18.28.0",
     "auanasgheps/whatsapp-backup-tools": "v0.90",
     "aunefyren/poenskelisten": "v2.8.0",
@@ -645,7 +645,7 @@
     "flaggz/mainplate": "1.2",
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v1.8.23.1",
-    "fleetbase/fleetbase": "v0.9.9",
+    "fleetbase/fleetbase": "v0.9.10",
     "flixorui/flixor": "macos-v1.9.6",
     "flo0806/dm-hero": "v1.7.0",
     "floatpane/matcha": "v1.8.1",
@@ -840,7 +840,7 @@
     "hhftechnology/middleware-manager": "v5.0.0",
     "hhftechnology/traefik-log-dashboard": "v3.1.1",
     "hiddify/hiddify-manager": "v14.2.0",
-    "hieunc229/mailflare": "v0.6.1",
+    "hieunc229/mailflare": "v0.6.2",
     "hieventsdev/hi.events": "v2.2.0",
     "higangssh/homebutler": "v1.12.1",
     "hledgerorg/hledger": "2.0",
@@ -1294,7 +1294,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.1",
-    "melgarafael/deskcommcrm": "v1.153.0",
+    "melgarafael/deskcommcrm": "v1.154.0",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -1465,7 +1465,7 @@
     "olivetin/olivetin": "3000.24.1",
     "olivierlambert/calrs": "v2.0.0",
     "ombi-app/ombi": "v4.53.10",
-    "omnara-ai/omnara": "cluster-v0.2.41",
+    "omnara-ai/omnara": "cluster-v0.2.42",
     "oneuptime/oneuptime": "18.7.1",
     "onix-systems/fira": "v1.0.8-with-server",
     "onllm-dev/onwatch": "v2.15.0",
@@ -1820,7 +1820,7 @@
     "simplephotogallery/core": "v2.5.0",
     "simplex-chat/simplex-chat": "v7.1.7",
     "simplifaisoul/osiris": "v5.0.0",
-    "simstudioai/sim": "v0.9.81",
+    "simstudioai/sim": "v0.9.83",
     "sinamics/ztnet": "v0.8.8",
     "sintan1729/chhoto-url": "7.11.14",
     "sirclappington/enq": "v0.2.0",
@@ -1904,7 +1904,7 @@
     "supabase/supabase": "v1.26.08",
     "super-productivity/super-productivity": "v20.3.2",
     "supernova3339/changerawr": "v1.0.7.4",
-    "superplanehq/superplane": "fleet-manager/v0.3.0",
+    "superplanehq/superplane": "runner/v0.6.0",
     "superstreamerapp/superstreamer": "v1.2.0",
     "supertokens/supertokens-core": "v12.5.2",
     "supporterino/photo-organizer": "2.0.0",
@@ -2093,7 +2093,7 @@
     "vansmak/episeerr": "v4.1.5",
     "varthe/redirecterr": "2.0.1",
     "varunpan/quicklogger": "v0.3.5",
-    "vatesfr/xen-orchestra": "xo-lite-v0.28.1",
+    "vatesfr/xen-orchestra": "xo-lite-v0.29.0",
     "vectordotdev/vector": "v0.64.0",
     "vemetric/favicon-api": "v1.2.4",
     "venkyr77/jellarr": "v0.1.0",
@@ -2244,8 +2244,7 @@
     }
   },
   "polling": {
-    "next": "linagora/twake-drive",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -6724,7 +6723,9 @@
         "59422400",
         "59343000",
         "59236949",
-        "484378548"
+        "484378548",
+        "486197458",
+        "486524040"
       ]
     },
     "aleksilassila/reiverr": {
@@ -11467,7 +11468,11 @@
         "293410050",
         "292717847",
         "291912422",
-        "485595195"
+        "485595195",
+        "486736333",
+        "486835774",
+        "486853592",
+        "486877616"
       ]
     },
     "atuinsh/atuin": {
@@ -52594,7 +52599,8 @@
         "107647987",
         "105336759",
         "105202354",
-        "485745237"
+        "485745237",
+        "486242682"
       ]
     },
     "flixorui/flixor": {
@@ -75506,7 +75512,8 @@
         "477833328",
         "477833307",
         "477833286",
-        "477833269"
+        "477833269",
+        "486552830"
       ]
     },
     "hieventsdev/hi.events": {
@@ -119041,7 +119048,8 @@
         "360554215",
         "483337699",
         "484245260",
-        "485178784"
+        "485178784",
+        "486747857"
       ]
     },
     "melosso/beacon": {
@@ -134705,7 +134713,9 @@
         "483946186",
         "483948175",
         "484557198",
-        "484560187"
+        "484560187",
+        "486920632",
+        "486924346"
       ]
     },
     "onemana-soft/onecamp-fe": {
@@ -164542,7 +164552,11 @@
         "249217536",
         "249217516",
         "483996286",
-        "484043289"
+        "484043289",
+        "485912297",
+        "485925108",
+        "486871167",
+        "486888362"
       ]
     },
     "sinamics/ztnet": {
@@ -172099,7 +172113,8 @@
         "272228912",
         "272049424",
         "272049123",
-        "485468151"
+        "485468151",
+        "486875906"
       ]
     },
     "superstreamerapp/superstreamer": {
@@ -185062,7 +185077,8 @@
         "158372647",
         "153527277",
         "149406639",
-        "144154350"
+        "144154350",
+        "486734581"
       ]
     },
     "vchychuzhko/personal-accountant": {
