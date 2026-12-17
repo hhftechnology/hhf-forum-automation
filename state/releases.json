@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 42,
-    "page_id": "ac1c76eed792653d899146eced2181484d9f705fbe0964589e79d2935edf1f86"
+    "next_page": 45,
+    "page_id": "6bebe4850ae6c0efec9a2503c5b56d5af1c270958405c919d8c2b3343f74c8cc"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -10,7 +10,7 @@
     "0x2e/fusion": "v1.3.2",
     "0xerr0r/blocky": "v0.38.0",
     "0xfurai/peekaping": "0.2.0",
-    "0xjacky/nginx-ui": "v3.1.0",
+    "0xjacky/nginx-ui": "v3.2.0",
     "100nandoo/shelfdroid": "0.6.4",
     "11notes/docker-cron": "v1.3.1",
     "11notes/docker-socket-proxy": "v2.2.0",
@@ -684,7 +684,7 @@
     "frappe/erpnext": "v16.64.0",
     "frappe/helpdesk": "v16.3.0",
     "frappe/hrms": "v15.64.13",
-    "frederikemmer/medialyze": "v0.21.0",
+    "frederikemmer/medialyze": "v0.22.0",
     "fredrikburmester/streamystats": "v2.23.0",
     "freescout-help-desk/freescout": "1.8.255",
     "freika/dawarich": "1.25.0",
@@ -745,7 +745,7 @@
     "gitlab.com/rtraceio/web/flink": "2.6.0-rc02",
     "gitlab.com/shinobi-systems/shinobi": "lastv2build",
     "gitlab.com/storyteller-platform/storyteller": "web-v3.0.0-beta.68",
-    "gitroomhq/postiz-app": "v2.26.4",
+    "gitroomhq/postiz-app": "v2.28.0",
     "giuliopanda/milk-admin": "0.9.8",
     "giuseppe99barchetta/suggestarr": "v3.7.0",
     "gjessing1/epub-bookprep": "v1.0.7",
@@ -926,7 +926,7 @@
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.44.0",
     "jaapjan14/darkroom-log": "v1.5.101",
-    "jackett/jackett": "v0.25.188",
+    "jackett/jackett": "v0.25.204",
     "jackysi/pawtunes": "v2.0.0",
     "jacoknapp/eternalvows": "v1.1.5",
     "jacoknapp/ptbot": "v1.3.3",
@@ -1098,7 +1098,7 @@
     "kumarvivek1752/themeclipper": "v1.0.1",
     "kungze/wovenet": "v1.0.1",
     "kurohiko-id/kitab-link-self-hosted": "v0.10.2",
-    "kuvasz-uptime/kuvasz": "4.10.0",
+    "kuvasz-uptime/kuvasz": "4.10.1",
     "kuzzleio/kuzzle": "v2.63.1",
     "kweglinski/omnipoly": "v0.16.0",
     "kyantech/palmr": "v3.3.2-beta",
@@ -1140,7 +1140,7 @@
     "letsrevel/revel-backend": "v3.20.2",
     "libredb/libredb-studio": "libredb-studio-0.1.133",
     "librepaper/librepaper": "v0.0.102",
-    "librephotos/librephotos": "1.8.0",
+    "librephotos/librephotos": "1.9.0",
     "librespeed/speedtest": "v6.3.3",
     "libretranslate/libretranslate": "v1.11.0",
     "librum-reader/librum": "v.0.12.2",
@@ -1231,7 +1231,7 @@
     "mail-in-a-box/mailinabox": "v77",
     "mailcow/mailcow-dockerized": "2026-12",
     "maildev/maildev": "maildev@3.0.0",
-    "mailu/mailu": "2024.06.79",
+    "mailu/mailu": "2024.06.80",
     "maintainerr/maintainerr": "v3.34.0",
     "majorfi/immich-places": "v1.0.23",
     "makeplane/plane": "v1.5.2",
@@ -1265,7 +1265,7 @@
     "mattblackonly/tubetube": "v1.1.12",
     "mattboston/sms-gateway": "0.1.5",
     "mattboxx/clipboard-bridge": "v1.0.14",
-    "mattermost/mattermost": "v12.2.0",
+    "mattermost/mattermost": "v12.1.2",
     "matthieusb/uptime-city": "v0.3.0",
     "mattiapun/subtui": "v2.15.0",
     "mattogodoy/nametag": "v0.69.0",
@@ -1286,10 +1286,10 @@
     "mealie-recipes/mealie": "v3.33.0",
     "meandrousshark/odograph": "v1.8.2",
     "meceware/wapy.dev": "v2.2.0",
-    "medama-io/medama": "v0.6.2",
+    "medama-io/medama": "v0.6.3",
     "mediacms-io/mediacms": "v9.10.1",
     "mediago-dev/mediago": "v3.6.0",
-    "medusajs/medusa": "v2.24.2",
+    "medusajs/medusa": "v2.24.3",
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.1",
@@ -1343,7 +1343,7 @@
     "movim/movim": "v0.35.5",
     "mozzo1000/booklogr": "v1.12.0",
     "mr-karan/arbok": "v0.2.1",
-    "mr-karan/logchef": "v2.8.3",
+    "mr-karan/logchef": "cli-v0.6.0",
     "mrcrin/swiish": "v0.8.1",
     "mrjackwills/oxker": "v0.14.0",
     "mrrobotogit/discoverylastfm": "v2.1.1",
@@ -1383,7 +1383,7 @@
     "neptunehub/audiomuse-ai": "v3.8.2",
     "nesaku/biblioreads": "v4.7.0",
     "nesquena/hermes-webui": "v0.52.797",
-    "netalertx/netalertx": "v26.11.1",
+    "netalertx/netalertx": "v26.12.0",
     "netbirdio/netbird": "v0.85.1",
     "netbox-community/netbox": "v4.7.7",
     "netdata/netdata": "v2.13.0",
@@ -1399,7 +1399,7 @@
     "nextcloud/tasks": "v0.18.1",
     "nextgearslab/dashcord": "v1.9.0",
     "nextlevelbuilder/goclaw": "v3.14.0",
-    "nezhahq/nezha": "v2.12.1",
+    "nezhahq/nezha": "v2.12.2",
     "nezreka/soulsync": "3.7.3",
     "nginx-proxy/nginx-proxy": "1.11.9",
     "nguyenjessev/liquor-locker": "v2.1.1",
@@ -1417,7 +1417,7 @@
     "njic/medassist": "v0.16.2",
     "nkanaev/yarr": "v2.9",
     "nlnetlabs/unbound": "release-1.26.3",
-    "nocobase/nocobase": "v2.2.60",
+    "nocobase/nocobase": "v2.2.61",
     "nocodb/nocodb": "2026.11.0",
     "node-red/node-red": "4.1.19",
     "nodebb/nodebb": "v4.17.0",
@@ -1465,7 +1465,7 @@
     "olivierlambert/calrs": "v2.0.0",
     "ombi-app/ombi": "v4.53.10",
     "omnara-ai/omnara": "cluster-v0.2.41",
-    "oneuptime/oneuptime": "18.7.0",
+    "oneuptime/oneuptime": "18.7.1",
     "onix-systems/fira": "v1.0.8-with-server",
     "onllm-dev/onwatch": "v2.15.0",
     "oopsapps/oopsbudgeter": "v3.0.0",
@@ -1474,9 +1474,9 @@
     "open-uem/openuem-console": "v0.12.0",
     "open-wanderer/wanderer": "v0.21.2",
     "open-web-analytics/open-web-analytics": "2.0.1",
-    "open-webui/open-webui": "v0.14.0",
+    "open-webui/open-webui": "v0.14.1",
     "openbao/openbao": "v2.7.3",
-    "openclaw/openclaw": "v2026.12.13",
+    "openclaw/openclaw": "v2026.12.14",
     "opencloud-eu/opencloud": "v9.1.2",
     "openconstruct/peersuite": "1.0",
     "opencut-app/opencut": "v0.3.0",
@@ -1527,7 +1527,7 @@
     "pansalut/koffan": "v2.20.0",
     "pantanet96/accessflow": "v1.8.3",
     "pantelx/bettershift": "v3.4.0",
-    "paperless-ngx/paperless-ngx": "v3.6.1",
+    "paperless-ngx/paperless-ngx": "v3.6.2",
     "papermark/papermark": "v0.22.0",
     "papermerge/papermerge-core": "3.5.3",
     "papi-ux/polaris": "v1.5.0.1",
@@ -1610,7 +1610,7 @@
     "prasadpatil25/mindspark": "MindSparkV1.1.6",
     "prefect421/mvidarr": "v1.2.2",
     "prequel-dev/preq": "v0.1.34",
-    "prestashop/prestashop": "9.2.1",
+    "prestashop/prestashop": "9.2.2",
     "privatebin/privatebin": "2.1.1",
     "privatecaptcha/privatecaptcha": "v1.48.0",
     "priyanshu-1622/skiff": "v0.4.0",
@@ -2238,7 +2238,7 @@
     }
   },
   "polling": {
-    "next": "jackett/jackett",
+    "next": "heyputer/puter",
     "pending": true
   },
   "tracking": {
@@ -2653,7 +2653,8 @@
         "60914380",
         "460584880",
         "462969538",
-        "474561628"
+        "474561628",
+        "486109681"
       ]
     },
     "100nandoo/shelfdroid": {
@@ -60350,7 +60351,8 @@
         "297687742",
         "297246213",
         "296893020",
-        "296870933"
+        "296870933",
+        "486277149"
       ]
     },
     "fredrikburmester/streamystats": {
@@ -66469,7 +66471,9 @@
         "464870991",
         "472009949",
         "477216132",
-        "477543892"
+        "477543892",
+        "485917669",
+        "486000625"
       ]
     },
     "giuliopanda/milk-admin": {
@@ -83301,7 +83305,8 @@
         "480133531",
         "481159910",
         "482606537",
-        "484350897"
+        "484350897",
+        "485892201"
       ]
     },
     "jackysi/pawtunes": {
@@ -93694,7 +93699,8 @@
         "29784841",
         "29729848",
         "462195168",
-        "475720942"
+        "475720942",
+        "486012039"
       ]
     },
     "kuzzleio/kuzzle": {
@@ -97804,7 +97810,8 @@
         "345267025",
         "342509334",
         "462223751",
-        "474161971"
+        "474161971",
+        "486332860"
       ]
     },
     "librespeed/speedtest": {
@@ -113188,7 +113195,8 @@
         "461718579",
         "469822604",
         "470743061",
-        "476389004"
+        "476389004",
+        "486208400"
       ]
     },
     "maintainerr/maintainerr": {
@@ -116819,7 +116827,13 @@
         "464360028",
         "464422356",
         "464509662",
-        "474886954"
+        "474886954",
+        "484555787",
+        "485918592",
+        "485936267",
+        "486025633",
+        "486126900",
+        "486235954"
       ]
     },
     "matthieusb/uptime-city": {
@@ -118228,7 +118242,8 @@
         "163232546",
         "162874948",
         "162082579",
-        "161889465"
+        "161889465",
+        "485881270"
       ]
     },
     "mediacms-io/mediacms": {
@@ -118531,7 +118546,8 @@
         "460312143",
         "468853652",
         "482877595",
-        "484787957"
+        "484787957",
+        "486029348"
       ]
     },
     "meeb/tubesync": {
@@ -123176,7 +123192,9 @@
         "225120768",
         "224821139",
         "215036080",
-        "215021991"
+        "215021991",
+        "485919444",
+        "485981760"
       ]
     },
     "mrcrin/swiish": {
@@ -127302,7 +127320,8 @@
         "88950738",
         "87755978",
         "462929531",
-        "463848114"
+        "463848114",
+        "485832672"
       ]
     },
     "netbirdio/netbird": {
@@ -130538,7 +130557,8 @@
         "471193409",
         "474961195",
         "479450630",
-        "480164940"
+        "480164940",
+        "485734655"
       ]
     },
     "nezreka/soulsync": {
@@ -131949,7 +131969,8 @@
         "471081362",
         "476423623",
         "480992323",
-        "483235424"
+        "483235424",
+        "486394486"
       ]
     },
     "nocodb/nocodb": {
@@ -135915,7 +135936,8 @@
         "471917538",
         "475255194",
         "476138506",
-        "478979586"
+        "478979586",
+        "486303887"
       ]
     },
     "onix-systems/fira": {
@@ -136486,7 +136508,8 @@
         "143537657",
         "143533754",
         "143293168",
-        "473019436"
+        "473019436",
+        "486094941"
       ]
     },
     "openbao/openbao": {
@@ -136698,7 +136721,8 @@
         "481024449",
         "481352546",
         "482848625",
-        "484488750"
+        "484488750",
+        "485932933"
       ]
     },
     "opencloud-eu/opencloud": {
@@ -138822,7 +138846,8 @@
         "65269234",
         "61553854",
         "477587316",
-        "482521787"
+        "482521787",
+        "485954278"
       ]
     },
     "papermark/papermark": {
@@ -151691,7 +151716,8 @@
         "154088",
         "127299",
         "98464",
-        "70121"
+        "70121",
+        "486126725"
       ]
     },
     "prismatex/python-manager": {
