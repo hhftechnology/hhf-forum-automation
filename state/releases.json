@@ -1,8 +1,5 @@
 {
-  "group_repair": {
-    "next_page": 75,
-    "page_id": "7c9da790492aec0c492808d0d60af3f50c85b988116f54275c9d5db860e03af3"
-  },
+  "group_repair": {},
   "last": {
     "0pandadev/ziit": "v1.3.5",
     "0x101-cyber-security/netlock-rmm": "3.3.0.12",
@@ -238,7 +235,7 @@
     "blankboxcode/blankbox-community": "v1.0.1",
     "bleedingxiko/ghosthub": "v5.3.0",
     "blessedrebus/krawl": "v3.0.1",
-    "blindpassasjer/gigboy": "v0.5.3",
+    "blindpassasjer/gigboy": "v0.5.4",
     "blinkospace/blinko": "1.8.9",
     "blob42/gosuki": "v1.4.2",
     "bloopai/vibe-kanban": "v0.1.48.1796459290",
@@ -363,7 +360,7 @@
     "codeberg.org/nwithan8/plex-prerolls": "4.3.1",
     "codeberg.org/readeck/readeck": "0.23.6",
     "codeberg.org/rimgo/rimgo": "v2.1.0",
-    "codeberg.org/rimu/pyfedi": "v1.9.7",
+    "codeberg.org/rimu/pyfedi": "v1.9.8",
     "codeberg.org/shroff/phylum": "releases/v0.11.2",
     "codeberg.org/silverpill/mitra": "v6.1.0",
     "codeberg.org/superseriousbusiness/gotosocial": "v0.22.6",
@@ -552,7 +549,7 @@
     "drizzletime/foxel": "v2.4.0",
     "drop-oss/drop": "v0.4.0-rc-6",
     "droppedneedle/droppedneedle": "v3.4.0",
-    "drytrix/timetracker": "v5.24.0",
+    "drytrix/timetracker": "v5.25.0",
     "dsgnr/portchecker.io": "v4.2.0",
     "dual-shock/lidbrainz": "v0.2.1",
     "duartesantos8/opengym": "v1.4.7",
@@ -579,7 +576,7 @@
     "eigenfocus/eigenfocus": "v1.6.0-free",
     "eikek/docspell": "v0.44.0",
     "eikek/sharry": "v1.17.0",
-    "einaeffchen/omoide": "v1.1.1",
+    "einaeffchen/omoide": "v1.1.2",
     "eitchtee/wygiwyh": "0.28.0",
     "elduty/velomate": "v1.10.0",
     "electerious/ackee": "v3.7.2",
@@ -705,7 +702,7 @@
     "garethgeorge/backrest": "v1.15.1",
     "gaseous-project/gaseous-server": "v1.7.14",
     "gauthiernelkinsky/shipshipship": "v1.3.5",
-    "gavndev/codetta": "v0.20.0",
+    "gavndev/codetta": "v0.21.1",
     "gchq/cyberchef": "v11.7.0",
     "gcstr/dockform": "v0.10.0",
     "geekdojo/rasputin-control-plane": "v2026.11.3",
@@ -732,13 +729,13 @@
     "ghostfolio/ghostfolio": "3.106.0",
     "ghostwriters/dockstarter": "v1.20261217.1",
     "gilbertchen/duplicacy": "v3.3.1",
-    "gillberg1111/linearr": "v3.10.0",
+    "gillberg1111/linearr": "v3.11.0",
     "gimanh/taskview-community": "v1.58.2",
     "giorobert88/financial-dashboard": "v0.3.0",
     "gisiahq/gisia": "v1.5.2",
     "gitea.baerentsen.space/frederikbaerentsen/bricktracker": "v1.4.3",
     "gitea.baerentsen.space/frederikbaerentsen/comicopds": "v1.1",
-    "gitlab.com/comentario/comentario": "v3.20.1",
+    "gitlab.com/comentario/comentario": "v3.21.0",
     "gitlab.com/crafty-controller/crafty-4": "v4.11.2",
     "gitlab.com/glitchtip/glitchtip-backend": "v7.0.1",
     "gitlab.com/imn1/richy": "1.1.0",
@@ -820,7 +817,7 @@
     "hashicorp/nomad": "v2.1.1",
     "hashicorp/vault": "v2.2.2",
     "hatchet-dev/hatchet": "py/2.1.1",
-    "haveagitgat/tdarr": "3.13.00",
+    "haveagitgat/tdarr": "3.14.00",
     "hawkinslabdev/mealie-planner": "v0.9.0",
     "hawkinslabdev/motomate": "v0.8.1",
     "headendarr/headendarr": "v2.0.1",
@@ -1159,7 +1156,7 @@
     "linuxserver/docker-swag": "5.12.1-ls509",
     "linuxserver/docker-webtop": "dce0b051-ls335",
     "linuxserver/heimdall": "v2.8.5",
-    "liquidguru/docker-updater": "v2.4.0",
+    "liquidguru/docker-updater": "v2.5.1",
     "lissy93/dashy": "4.10.0",
     "lissy93/domain-locker": "v0.3.0",
     "lissy93/networking-toolbox": "v1.6.0",
@@ -1804,7 +1801,7 @@
     "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.4",
     "signoz/signoz": "v0.156.0",
     "sigoden/dufs": "v0.47.0",
-    "sikamikanikobg/homelab-monitor": "v0.40.5",
+    "sikamikanikobg/homelab-monitor": "v0.40.6",
     "sikamikanikobg/patzer": "v7.32.0",
     "silent-suite/silentsuite": "v0.5.26-beta",
     "silexlabs/silex": "v3.10.1",
@@ -1987,7 +1984,7 @@
     "thelegendtubaguy/arrqueuecleaner": "v1.6.2",
     "thelounge/thelounge": "v4.5.2",
     "themartz90/jellydash": "v2.5.0",
-    "themightytrex/starboard": "v0.46.2",
+    "themightytrex/starboard": "v0.46.3",
     "thenickoftime/handbrake-web": "v0.8.1",
     "theofabien/trailkeepr": "v1.0.0",
     "theomeunier/uptime-kotlin": "v1.6.5",
@@ -2030,7 +2027,7 @@
     "tomaszmek/cpm": "v3.8.1",
     "tombursch/kitchenowl": "v0.9.1",
     "tomfriart/untube": "v1.5.8",
-    "tooljet/tooljet": "v4.0.15-lts",
+    "tooljet/tooljet": "v4.0.16-lts",
     "topvennie/sortifyr": "v0.2.0",
     "torqvoice/torqvoice": "v1.2.80",
     "torsher-app/torsher": "v1.11.0",
@@ -2139,7 +2136,7 @@
     "whiteh4cker-tr/grammar-llm": "1.4.0",
     "wildlifechorus/condenseit": "v3.3.0",
     "will-be-done/will-be-done": "v0.17.0",
-    "windmill-labs/windmill": "v1.913.0",
+    "windmill-labs/windmill": "v1.913.1",
     "windshiftapp/core": "v1.0.0-rc3",
     "wiredoor/wiredoor": "v1.8.3",
     "wizarrrr/wizarr": "v2026.12.0",
@@ -2239,13 +2236,13 @@
       "retry_after": "2026-12-18T10:51:38.178181+00:00"
     },
     "sh4den/montscan": {
-      "failures": 2,
+      "failures": 3,
       "reason": "upstream_http_404",
-      "retry_after": "2026-12-18T07:16:40.624212+00:00"
+      "retry_after": "2026-12-19T00:43:55.835049+00:00"
     }
   },
   "polling": {
-    "next": "we-promise/sure",
+    "next": "whiteh4cker-tr/grammar-llm",
     "pending": true
   },
   "tracking": {
@@ -17256,7 +17253,8 @@
         "483895254",
         "485303313",
         "486335360",
-        "487033128"
+        "487033128",
+        "487551029"
       ]
     },
     "blinkospace/blinko": {
@@ -30202,7 +30200,8 @@
         "14497271",
         "14586236",
         "14586254",
-        "14586260"
+        "14586260",
+        "14588372"
       ]
     },
     "codeberg.org/shroff/phylum": {
@@ -43991,7 +43990,8 @@
         "242561637",
         "242464780",
         "465523186",
-        "471217174"
+        "471217174",
+        "487541907"
       ]
     },
     "dsgnr/portchecker.io": {
@@ -44810,7 +44810,8 @@
         "482690854",
         "482863922",
         "484327136",
-        "484629042"
+        "484629042",
+        "487331138"
       ]
     },
     "eitchtee/wygiwyh": {
@@ -62282,7 +62283,9 @@
         "481100809",
         "482097997",
         "483252428",
-        "485312990"
+        "485312990",
+        "487291502",
+        "487314830"
       ]
     },
     "gchq/cyberchef": {
@@ -65232,7 +65235,8 @@
     },
     "gillberg1111/linearr": {
       "seen": [
-        "485736626"
+        "485736626",
+        "487420709"
       ]
     },
     "gilmeyuhas/yt2radarr": {
@@ -65348,7 +65352,8 @@
         "v2.2.1",
         "v2.2.0",
         "v2.1.0",
-        "v2.0.1"
+        "v2.0.1",
+        "v3.21.0"
       ]
     },
     "gitlab.com/crafty-controller/crafty-4": {
@@ -74557,7 +74562,8 @@
         "454817590",
         "465985301",
         "475383077",
-        "481329712"
+        "481329712",
+        "487438444"
       ]
     },
     "hawkinslabdev/mealie-planner": {
@@ -109719,7 +109725,9 @@
         "479862724",
         "480338611",
         "482258243",
-        "487106908"
+        "487106908",
+        "487458280",
+        "487584179"
       ]
     },
     "lissy93/dashy": {
@@ -163212,7 +163220,8 @@
         "329636313",
         "329627677",
         "328860331",
-        "482691681"
+        "482691681",
+        "487399922"
       ]
     },
     "sikamikanikobg/patzer": {
@@ -176547,7 +176556,8 @@
         "482465228",
         "485428328",
         "485646786",
-        "486128638"
+        "486128638",
+        "487211893"
       ]
     },
     "thenickoftime/handbrake-web": {
@@ -179244,7 +179254,8 @@
         "479218529",
         "481898833",
         "482645504",
-        "484982896"
+        "484982896",
+        "487579693"
       ]
     },
     "topswagcode/help-motivate-me": {
@@ -190941,7 +190952,8 @@
         "484456017",
         "485371832",
         "486807306",
-        "486829313"
+        "486829313",
+        "487273378"
       ]
     },
     "windshiftapp/core": {
