@@ -1,5 +1,8 @@
 {
-  "group_repair": {},
+  "group_repair": {
+    "next_page": 3,
+    "page_id": "4e768e2100a7ec49450c245d61f748819daf4c90df8f13387563022e6f4317d3"
+  },
   "last": {
     "0pandadev/ziit": "v1.3.5",
     "0x101-cyber-security/netlock-rmm": "3.3.0.12",
@@ -281,8 +284,8 @@
     "calagopus/panel": "release-1.2.11",
     "calcom/cal.diy": "v6.2.0",
     "calibrain/shelfmark": "v1.8.0",
-    "canner/wrenai": "wren-semantic-core-v0.9.0",
-    "capcom6/android-sms-gateway": "v1.80.0",
+    "canner/wrenai": "wren-v0.19.0",
+    "capcom6/android-sms-gateway": "v1.80.1",
     "caprover/caprover": "v1.17.0",
     "capsoftware/cap": "cap-v0.7.1",
     "carlnewton/habitat": "1.8.0",
@@ -394,7 +397,7 @@
     "convoypanel/panel": "v5.0.2",
     "cooklang/cookcli": "v0.43.0",
     "coollabsio/coolify": "v4.7.12",
-    "copilotkit/openbot": "v1.2.24",
+    "copilotkit/openbot": "v1.2.25",
     "coralproject/talk": "v10.0.2",
     "cordlesswool/shrtn": "v2.10.3",
     "corenting/eddrit": "v0.20.0",
@@ -406,7 +409,7 @@
     "cpvalente/ontime": "v4.16.1",
     "crazy-max/diun": "v4.34.0",
     "crazy-max/ftpgrab": "v7.14.0",
-    "cristianadrielbraun/gofer": "v0.27.0",
+    "cristianadrielbraun/gofer": "v0.28.0",
     "crocodilestick/calibre-web-automated": "v4.0.8",
     "crocofied/portnote": "v1.2.0",
     "croffasia/itsaplan": "v2.0.0",
@@ -447,7 +450,7 @@
     "darthnorse/dockmon": "v2.5.0",
     "databasus/databasus": "v3.81.0",
     "dataease/dataease": "v2.10.29",
-    "dataelement/bisheng": "v3.1.0",
+    "dataelement/bisheng": "v3.1.1",
     "datarhei/restreamer": "v2.12.0",
     "davefatkin/einvault": "v1.18.0",
     "davefx/clipboardwire": "v0.5.7",
@@ -605,7 +608,7 @@
     "event-catalog/eventcatalog": "@eventcatalog/core@5.24.2",
     "eventschedule/eventschedule": "v1.0.156",
     "ever-co/gauzy": "v111.332.2",
-    "evergreen-it-dev/folio": "v0.4.10",
+    "evergreen-it-dev/folio": "v0.4.11",
     "evershopcommerce/evershop": "v2.4.0",
     "evert/h4w": "v0.2.0",
     "every-app/open-seo": "v0.1.36",
@@ -642,7 +645,7 @@
     "flaggz/mainplate": "1.2",
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v1.8.23.1",
-    "fleetbase/fleetbase": "v0.9.10",
+    "fleetbase/fleetbase": "v0.9.11",
     "flixorui/flixor": "macos-v1.9.6",
     "flo0806/dm-hero": "v1.7.0",
     "floatpane/matcha": "v1.8.1",
@@ -677,7 +680,7 @@
     "framagit.org/kaihuri/mobilizon": "5.3.0",
     "framagit.org/les/gancio": "v2.0.0-beta.9",
     "framagit.org/pollaris/pollaris": "1.2.3",
-    "frameleaf/frameleaf-app": "frameleaf-v1.3.18",
+    "frameleaf/frameleaf-app": "frameleaf-v1.3.19",
     "frappe/erpnext": "v15.129.3",
     "frappe/helpdesk": "v16.3.0",
     "frappe/hrms": "v15.64.13",
@@ -802,7 +805,7 @@
     "haiwen/seafile": "v9.0.5",
     "hakopod/hakopod": "v0.1.0-alpha.91",
     "halcyon-video/halcyon-video": "v0.30.5",
-    "halo-dev/halo": "v2.27.4",
+    "halo-dev/halo": "v2.28.0",
     "hamzamix/loandash": "v1.2.0",
     "hamzasaleem2/silentsheet": "v0.2.1",
     "hankscafe/omnibus": "v1.4.11",
@@ -1137,7 +1140,7 @@
     "lessify/localess": "v4.1.0",
     "letsrevel/revel-backend": "v3.21.0",
     "libredb/libredb-studio": "libredb-studio-0.1.133",
-    "librepaper/librepaper": "v0.0.102",
+    "librepaper/librepaper": "v0.0.103",
     "librephotos/librephotos": "1.9.0",
     "librespeed/speedtest": "v6.3.3",
     "libretranslate/libretranslate": "v1.11.0",
@@ -1145,7 +1148,7 @@
     "lichess-org/lila": "v1.1.0",
     "lidarr/lidarr": "v3.1.6.5079",
     "lightdash/lightdash": "3.553.9",
-    "lightpanda-io/browser": "1.0.9",
+    "lightpanda-io/browser": "1.0.10",
     "liketrek/trek": "v5.3.0",
     "lin-snow/ech0": "v6.0.0",
     "linagora/twake-drive": "1.114.0",
@@ -1291,7 +1294,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.154.0",
+    "melgarafael/deskcommcrm": "v1.156.0",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -1356,7 +1359,7 @@
     "mudler/localai": "v5.2.0",
     "muety/anchr": "3.7.3",
     "muety/wakapi": "2.19.1",
-    "multica-ai/multica": "v0.16.1",
+    "multica-ai/multica": "v0.17.0",
     "mumble-voip/mumble": "v1.5.939",
     "murtaza-nasir/maestro": "v0.1.10-alpha",
     "murtaza-nasir/speakr": "v0.12.6",
@@ -1904,7 +1907,7 @@
     "supernova3339/changerawr": "v1.0.7.4",
     "superplanehq/superplane": "runner/v0.6.0",
     "superstreamerapp/superstreamer": "v1.2.0",
-    "supertokens/supertokens-core": "v12.5.2",
+    "supertokens/supertokens-core": "v12.5.3",
     "supporterino/photo-organizer": "2.0.0",
     "surajverma/homehub": "v0.7.0",
     "surveyjs/survey-library": "v3.3.1",
@@ -1926,7 +1929,7 @@
     "sysadminsmedia/homebox": "v0.27.1",
     "szabodanika/microbin": "v2.1.0",
     "tabbyml/tabby": "v0.32.0",
-    "tahahydra/compdesk": "v0.8.2",
+    "tahahydra/compdesk": "v0.8.3",
     "tailscale/tailscale": "v1.106.7",
     "tale/headplane": "v0.8.3",
     "tandoorrecipes/recipes": "2.7.9",
@@ -2043,7 +2046,7 @@
     "travelonium/arcadeia": "1.2.0",
     "trc-loop/crondns": "v1.3.0.3",
     "trentferguson/homescreen-hero": "0.6.0",
-    "triggerdotdev/trigger.dev": "helm-v4.9.9",
+    "triggerdotdev/trigger.dev": "helm-v4.9.10",
     "triliumnext/trilium": "v0.108.1",
     "tropical-algae/tablog": "v3.1.0",
     "trugamr/wol": "v0.3.0",
@@ -2113,7 +2116,7 @@
     "volmarg/personal-management-system": "v3.0.0",
     "vrtmrz/obsidian-livesync": "1.0.56",
     "vsein/neohabit": "v1.1.1",
-    "vttc08/demucs-karaoke-app": "v1.1.2",
+    "vttc08/demucs-karaoke-app": "v1.2.0",
     "vuetorrent/vuetorrent": "v2.39.0",
     "vuilabsai/luna-translator": "v0.3.4",
     "vuiodev/vuio": "v0.0.54",
@@ -2231,9 +2234,9 @@
       "retry_after": "2026-12-18T15:16:20.392934+00:00"
     },
     "guconstantino/handheld-hub": {
-      "failures": 3,
+      "failures": 4,
       "reason": "upstream_http_404",
-      "retry_after": "2026-12-18T10:51:38.178181+00:00"
+      "retry_after": "2026-12-19T11:53:11.362577+00:00"
     },
     "sh4den/montscan": {
       "failures": 3,
@@ -2242,8 +2245,7 @@
     }
   },
   "polling": {
-    "next": "whiteh4cker-tr/grammar-llm",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -21832,7 +21834,8 @@
         "485900130",
         "485900146",
         "485900156",
-        "485900169"
+        "485900169",
+        "487374045"
       ]
     },
     "capcom6/android-sms-gateway": {
@@ -21977,7 +21980,8 @@
         "124639470",
         "117871241",
         "82344442",
-        "482560253"
+        "482560253",
+        "484306456"
       ]
     },
     "caprover/caprover": {
@@ -33698,7 +33702,8 @@
         "375006212",
         "371499291",
         "483942964",
-        "485327141"
+        "485327141",
+        "487346618"
       ]
     },
     "coralproject/talk": {
@@ -35006,7 +35011,8 @@
         "407429787",
         "407409199",
         "403340854",
-        "480058619"
+        "480058619",
+        "487415116"
       ]
     },
     "crocodilestick/calibre-web-automated": {
@@ -37620,7 +37626,8 @@
         "126525371",
         "125381152",
         "121728899",
-        "120787739"
+        "120787739",
+        "487655862"
       ]
     },
     "datarhei/restreamer": {
@@ -49694,7 +49701,8 @@
         "412294061",
         "400985804",
         "480240892",
-        "485899447"
+        "485899447",
+        "487770160"
       ]
     },
     "evershopcommerce/evershop": {
@@ -52643,7 +52651,8 @@
         "105336759",
         "105202354",
         "485745237",
-        "486242682"
+        "486242682",
+        "487348488"
       ]
     },
     "flixorui/flixor": {
@@ -58170,7 +58179,8 @@
         "486344420",
         "486858099",
         "486894005",
-        "487202475"
+        "487202475",
+        "487520892"
       ]
     },
     "frappe/erpnext": {
@@ -72961,7 +72971,8 @@
         "11215970",
         "10975915",
         "10870521",
-        "10800164"
+        "10800164",
+        "487581965"
       ]
     },
     "hamodywe/telegram-scraper-telegraphite": {
@@ -97936,7 +97947,8 @@
         "482115181",
         "482703740",
         "482851929",
-        "484113899"
+        "484113899",
+        "487533734"
       ]
     },
     "librephotos/librephotos": {
@@ -107914,7 +107926,8 @@
         "275068166",
         "274937229",
         "165618769",
-        "481401259"
+        "481401259",
+        "487736833"
       ]
     },
     "liketrek/trek": {
@@ -119154,7 +119167,9 @@
         "483337699",
         "484245260",
         "485178784",
-        "486747857"
+        "486747857",
+        "487340336",
+        "487612377"
       ]
     },
     "melosso/beacon": {
@@ -124269,7 +124284,8 @@
         "277328173",
         "277311028",
         "277289555",
-        "484593708"
+        "484593708",
+        "487670111"
       ]
     },
     "mumble-voip/mumble": {
@@ -172458,7 +172474,8 @@
         "72925813",
         "72925846",
         "72925885",
-        "72925938"
+        "72925938",
+        "487775962"
       ]
     },
     "supporterino/photo-organizer": {
@@ -173811,7 +173828,8 @@
         "481818287",
         "485596159",
         "487055836",
-        "487105334"
+        "487105334",
+        "487764146"
       ]
     },
     "tailscale/tailscale": {
@@ -180810,7 +180828,9 @@
         "118901527",
         "118629856",
         "485080565",
-        "485206861"
+        "485206861",
+        "487753435",
+        "487771312"
       ]
     },
     "triliumnext/trilium": {
@@ -187225,7 +187245,8 @@
     "vttc08/demucs-karaoke-app": {
       "seen": [
         "477523732",
-        "462809889"
+        "462809889",
+        "485855600"
       ]
     },
     "vuetorrent/vuetorrent": {
