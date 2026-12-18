@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 12,
-    "page_id": "001a5f1be5e80cab20512d31b23ac0a64a914884196b0a94bd17cd7d2e8eeae2"
+    "next_page": 15,
+    "page_id": "8347e8b5c3cad8ecc4949541c1ce87a31aec66cb14e78cbd713cd194d9e6c4e1"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -79,7 +79,7 @@
     "alangrainger/immich-public-proxy": "v4.3.0",
     "albertasaftei/plumio": "v2.13.1",
     "alchemillahq/sylve": "v0.3.1",
-    "aldinokemal/go-whatsapp-web-multidevice": "v10.6.1",
+    "aldinokemal/go-whatsapp-web-multidevice": "v9.12.4",
     "aleksilassila/reiverr": "v3.0.0-beta.1",
     "aletech-solutions/open-atlas-node": "0.1.2",
     "alex289/marp-collab": "marp-collab@0.9.0",
@@ -404,7 +404,7 @@
     "corentinth/enclosed": "v1.16.1",
     "corentinth/it-tools": "v2024.10.22-7ca5933",
     "corgicorner/bisibility": "v0.56.0",
-    "coroot/coroot": "v1.30.2",
+    "coroot/coroot": "v1.30.3",
     "countly/countly-server": "25.03.61",
     "cpvalente/ontime": "v4.16.1",
     "crazy-max/diun": "v4.34.0",
@@ -522,7 +522,7 @@
     "docusealco/docuseal": "3.4.3",
     "dodelidoo-labs/sonobarr": "0.13.0",
     "doen1el/calibre-web-companion": "v2.3.15",
-    "doezer/questarr": "v1.7.1",
+    "doezer/questarr": "v1.7.2",
     "dohsimpson/habittrove": "v0.2.31",
     "dohsimpson/tasktrove": "v0.12.4",
     "dokku/dokku": "v0.38.34",
@@ -585,7 +585,7 @@
     "electerious/ackee": "v3.7.2",
     "element-hq/synapse": "v1.167.1",
     "eljojo/rememory": "v0.0.25",
-    "ellite/candlr": "v2.7.1",
+    "ellite/candlr": "v2.8.0",
     "ellite/scrob": "v2.43.0",
     "ellite/wallos": "v6.2.0",
     "emlopezr/trackwatch": "2.1.2",
@@ -680,7 +680,7 @@
     "framagit.org/kaihuri/mobilizon": "5.3.0",
     "framagit.org/les/gancio": "v2.0.0-beta.9",
     "framagit.org/pollaris/pollaris": "1.2.3",
-    "frameleaf/frameleaf-app": "frameleaf-v1.3.19",
+    "frameleaf/frameleaf-app": "frameleaf-v1.3.20",
     "frappe/erpnext": "v15.129.3",
     "frappe/helpdesk": "v16.3.0",
     "frappe/hrms": "v15.64.13",
@@ -873,12 +873,12 @@
     "hyvor/relay": "1.0.7",
     "hywax/mafl": "v0.15.4",
     "iamspido/github-release-monitor": "v2.6.2",
-    "iamtelescope/telescope": "v1.0.2",
+    "iamtelescope/telescope": "v1.0.3",
     "ianuaidp/ianua": "v0.1.1",
     "icbestca/giftmanager": "v2.10.1",
     "icereed/paperless-gpt": "v0.31.0",
     "icewhaletech/casaos": "v0.4.15",
-    "icoretech/airbroke": "v1.4.13",
+    "icoretech/airbroke": "v1.4.14",
     "icoretech/wootty": "wootty-v0.3.5",
     "idhamsy/openshortlink": "v0.11.2",
     "ignisda/ryot": "v10.6.0",
@@ -967,7 +967,7 @@
     "jhuckaby/cronicle": "v0.9.149",
     "jitsi/jitsi-meet": "stable/jitsi-meet_11509",
     "jittering/traefik-kop": "v0.22.0",
-    "jjdenhertog/spotify-to-plex": "v1.0.115",
+    "jjdenhertog/spotify-to-plex": "v1.0.116",
     "jkerdreux-imt/homepage-lite": "v0.4.3",
     "jl94x4/clearlogo-updater": "ClearLogo-1.20",
     "jma1ice/newsletterr": "v2026.4.5",
@@ -1140,7 +1140,7 @@
     "lessify/localess": "v4.1.0",
     "letsrevel/revel-backend": "v3.22.0",
     "libredb/libredb-studio": "libredb-studio-0.1.133",
-    "librepaper/librepaper": "v0.0.103",
+    "librepaper/librepaper": "v0.0.104",
     "librephotos/librephotos": "1.9.0",
     "librespeed/speedtest": "v6.3.3",
     "libretranslate/libretranslate": "v1.11.0",
@@ -1220,7 +1220,7 @@
     "m3ue/m3u-editor": "v0.14.10",
     "maathimself/mailflow": "v4.7.0",
     "macarooni-man/auto-mcs": "v2.4.1",
-    "maciekzygmunt/excaliself": "v0.18.0",
+    "maciekzygmunt/excaliself": "v0.19.0",
     "madeofpendletonwool/pinepods": "0.9.3",
     "madh93/prxy": "v0.1.0",
     "maelgangloff/domain-watchdog": "v1.4.7",
@@ -1294,7 +1294,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.156.0",
+    "melgarafael/deskcommcrm": "v1.158.0",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -1304,10 +1304,10 @@
     "mertjsx/folderhost": "v26.11.0",
     "meta/docusaurus": "v3.10.2",
     "metabase/metabase": "v0.66.1",
-    "metalogico/issued": "v0.2.3",
+    "metalogico/issued": "v0.3.0",
     "mfat/ports-info": "v1.0",
     "mfydev/ghost-mcp": "v0.2.0",
-    "mholzi/beatify": "v5.1.2",
+    "mholzi/beatify": "v5.1.3",
     "miantiao-me/broadcastchannel": "v0.3.1",
     "miantiao-me/sink": "v0.3.8",
     "michaelstaake/prologue": "v1.0.1",
@@ -1370,7 +1370,7 @@
     "mvfc/backvault": "v3.0.3",
     "mxpv/podsync": "v2.8.0",
     "mylarcomics/mylar3": "v0.11.0",
-    "n0rdy/pooml": "v0.6.1",
+    "n0rdy/pooml": "v0.6.2",
     "n8n-io/n8n#n8n@": "n8n@3.6.8",
     "nandyalu/trailarr": "v0.15.0",
     "nanocoai/nanoclaw": "v2026.11.0",
@@ -1485,7 +1485,7 @@
     "openlabs-so/openanalytics": "v0.8.0",
     "openlistteam/openlist": "v4.2.10",
     "openremote/core": "1.36.0",
-    "openreplay/openreplay": "v1.28.0",
+    "openreplay/openreplay": "v2.0.0",
     "opensignlabs/opensign": "v3.3.2",
     "openvpn/openvpn": "v2.6.24",
     "operacle/checkcle": "v1.6.0",
@@ -1527,7 +1527,7 @@
     "panonim/renamed": "a.2",
     "pansalut/koffan": "v2.21.0",
     "pantanet96/accessflow": "v1.8.3",
-    "pantelx/bettershift": "v3.4.0",
+    "pantelx/bettershift": "v3.4.1",
     "paperless-ngx/paperless-ngx": "v3.6.2",
     "papermark/papermark": "v0.22.0",
     "papermerge/papermerge-core": "3.5.3",
@@ -1644,7 +1644,7 @@
     "qnophq/qnop": "v1.3.0",
     "quenary/tugtainer": "v2.1.1",
     "quickwit-oss/quickwit": "v0.9.3",
-    "quintixlabs/voux": "v2.4.0",
+    "quintixlabs/voux": "v3.0.0",
     "quixomatic/airwave": "v0.17.0",
     "r-smith/deceptifeed": "v0.69.0",
     "ra341/dockman": "v3.3.1",
@@ -1780,7 +1780,7 @@
     "semaphore-chat/semaphore-chat": "v0.13.4",
     "semaphoreio/semaphore": "v1.6.0",
     "semaphoreui/semaphore": "v2.20.26",
-    "sendrec/sendrec": "v1.100.1",
+    "sendrec/sendrec": "v1.100.3",
     "sentriz/wrtag": "v0.34.0",
     "seoes/proval": "0.5.0",
     "sergi0g/cup": "v3.6.0",
@@ -1820,7 +1820,7 @@
     "simplephotogallery/core": "v2.5.0",
     "simplex-chat/simplex-chat": "v7.1.7",
     "simplifaisoul/osiris": "v5.0.0",
-    "simstudioai/sim": "v0.9.83",
+    "simstudioai/sim": "v0.9.85",
     "sinamics/ztnet": "v0.8.8",
     "sintan1729/chhoto-url": "7.11.14",
     "sirclappington/enq": "v0.2.0",
@@ -1858,7 +1858,7 @@
     "spikey1965/library-doctor": "v0.4.13",
     "spillebulle/tally": "v0.7.2",
     "spliit-app/spliit": "1.30.0",
-    "sportarr/sportarr": "v4.1.14.1124",
+    "sportarr/sportarr": "v4.1.15.1125",
     "spr-networks/super": "v1.3.8",
     "srv1n/kurpod": "v0.1.6",
     "stabldev/torrra": "v2.6.1",
@@ -1905,9 +1905,9 @@
     "supabase/supabase": "v1.26.08",
     "super-productivity/super-productivity": "v20.4.0",
     "supernova3339/changerawr": "v1.0.7.4",
-    "superplanehq/superplane": "runner/v0.6.0",
+    "superplanehq/superplane": "runner/v0.7.1",
     "superstreamerapp/superstreamer": "v1.2.0",
-    "supertokens/supertokens-core": "v12.5.3",
+    "supertokens/supertokens-core": "v12.6.0",
     "supporterino/photo-organizer": "2.0.0",
     "surajverma/homehub": "v0.7.0",
     "surveyjs/survey-library": "v3.4.0",
@@ -2012,7 +2012,7 @@
     "tiehfood/xpferd": "v1.3.1",
     "tiko-run/tiko": "v2026.12.1",
     "timelinize/timelinize": "v0.0.28",
-    "timmoth/rackpeek": "RackPeek-2.3.0",
+    "timmoth/rackpeek": "RackPeek-2.4.0",
     "timothepoznanski/poznote": "7.5.0",
     "timotme/simplytweeted": "v0.2",
     "timwitzdam/gitsave": "1.4.0",
@@ -2245,8 +2245,7 @@
     }
   },
   "polling": {
-    "next": "mateuszbaranczyk/smart-home-api",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -6728,7 +6727,8 @@
         "59236949",
         "484378548",
         "486197458",
-        "486524040"
+        "486524040",
+        "487935878"
       ]
     },
     "aleksilassila/reiverr": {
@@ -34483,7 +34483,8 @@
         "77124508",
         "76402470",
         "76377011",
-        "481990179"
+        "481990179",
+        "488354303"
       ]
     },
     "countly/countly-server": {
@@ -41713,7 +41714,8 @@
         "290922407",
         "290923511",
         "480651323",
-        "480816809"
+        "480816809",
+        "484397079"
       ]
     },
     "dohsimpson/habittrove": {
@@ -45173,7 +45175,8 @@
         "391387656",
         "391316984",
         "391117290",
-        "391086195"
+        "391086195",
+        "488564872"
       ]
     },
     "ellite/scrob": {
@@ -58218,7 +58221,8 @@
         "486858099",
         "486894005",
         "487202475",
-        "487520892"
+        "487520892",
+        "487993063"
       ]
     },
     "frappe/erpnext": {
@@ -77980,7 +77984,8 @@
         "204760922",
         "204664182",
         "483516248",
-        "484437044"
+        "484437044",
+        "488419600"
       ]
     },
     "ianuaidp/ianua": {
@@ -78279,7 +78284,8 @@
         "103694048",
         "103633300",
         "103629942",
-        "103537715"
+        "103537715",
+        "487699604"
       ]
     },
     "icoretech/wootty": {
@@ -86238,7 +86244,8 @@
         "370528926",
         "299904678",
         "299876223",
-        "275751327"
+        "275751327",
+        "488516378"
       ]
     },
     "jkerdreux-imt/homepage-lite": {
@@ -98018,7 +98025,8 @@
         "482703740",
         "482851929",
         "484113899",
-        "487533734"
+        "487533734",
+        "488015608"
       ]
     },
     "librephotos/librephotos": {
@@ -112786,7 +112794,8 @@
         "480643783",
         "481874932",
         "482049948",
-        "485247771"
+        "485247771",
+        "487688932"
       ]
     },
     "madeofpendletonwool/pinepods": {
@@ -119246,7 +119255,9 @@
         "485178784",
         "486747857",
         "487340336",
-        "487612377"
+        "487612377",
+        "488106997",
+        "488430600"
       ]
     },
     "melosso/beacon": {
@@ -120396,7 +120407,8 @@
         "315665625",
         "300134574",
         "287270198",
-        "284011336"
+        "284011336",
+        "487768381"
       ]
     },
     "mfat/ports-info": {
@@ -120482,7 +120494,8 @@
         "277341208",
         "276845056",
         "276156375",
-        "477911581"
+        "477911581",
+        "487803577"
       ]
     },
     "miantiao-me/broadcastchannel": {
@@ -124934,7 +124947,8 @@
         "482189833",
         "485618634",
         "487153595",
-        "487186143"
+        "487186143",
+        "488263059"
       ]
     },
     "n7olkachev/db-ui": {
@@ -137302,7 +137316,8 @@
         "47364111",
         "46263373",
         "44508232",
-        "43399553"
+        "43399553",
+        "488217341"
       ]
     },
     "opensignlabs/opensign": {
@@ -138985,7 +139000,8 @@
         "267223381",
         "267169398",
         "267156329",
-        "484991049"
+        "484991049",
+        "488352713"
       ]
     },
     "paperless-ngx/paperless-ngx": {
@@ -153596,7 +153612,8 @@
         "264564296",
         "263101911",
         "262673721",
-        "262666366"
+        "262666366",
+        "488134349"
       ]
     },
     "quixomatic/airwave": {
@@ -161840,7 +161857,9 @@
         "482895909",
         "482933060",
         "484216070",
-        "484255131"
+        "484255131",
+        "487903494",
+        "487926901"
       ]
     },
     "sendwithses/drag-and-drop-email-designer": {
@@ -164815,7 +164834,10 @@
         "485912297",
         "485925108",
         "486871167",
-        "486888362"
+        "486888362",
+        "488259145",
+        "488275560",
+        "488536865"
       ]
     },
     "sinamics/ztnet": {
@@ -168225,7 +168247,8 @@
         "254206669",
         "254204071",
         "254203676",
-        "483609081"
+        "483609081",
+        "488402271"
       ]
     },
     "spr-networks/super": {
@@ -172384,7 +172407,10 @@
         "272049424",
         "272049123",
         "485468151",
-        "486875906"
+        "486875906",
+        "488363056",
+        "488368887",
+        "488580654"
       ]
     },
     "superstreamerapp/superstreamer": {
@@ -172584,7 +172610,8 @@
         "72925846",
         "72925885",
         "72925938",
-        "487775962"
+        "487775962",
+        "488446168"
       ]
     },
     "supporterino/photo-organizer": {
@@ -177929,7 +177956,8 @@
         "294438983",
         "293676473",
         "291668811",
-        "290778616"
+        "290778616",
+        "488181806"
       ]
     },
     "timothepoznanski/poznote": {
