@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 24,
-    "page_id": "f2b1ac75fa7a99f6eb198828395027702285c05c67a2734925b96799771895bd"
+    "next_page": 27,
+    "page_id": "cd42cef6a4746210a6154144fc7e4d810bb24d5db1be949060fa0ed333d3c41c"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -79,7 +79,7 @@
     "alangrainger/immich-public-proxy": "v4.3.0",
     "albertasaftei/plumio": "v2.13.1",
     "alchemillahq/sylve": "v0.3.1",
-    "aldinokemal/go-whatsapp-web-multidevice": "v9.12.4",
+    "aldinokemal/go-whatsapp-web-multidevice": "v10.7.0",
     "aleksilassila/reiverr": "v3.0.0-beta.1",
     "aletech-solutions/open-atlas-node": "0.1.2",
     "alex289/marp-collab": "marp-collab@0.9.0",
@@ -397,7 +397,7 @@
     "convoypanel/panel": "v5.0.2",
     "cooklang/cookcli": "v0.43.0",
     "coollabsio/coolify": "v4.7.12",
-    "copilotkit/openbot": "v1.2.25",
+    "copilotkit/openbot": "v1.3.0",
     "coralproject/talk": "v10.0.2",
     "cordlesswool/shrtn": "v2.10.3",
     "corenting/eddrit": "v0.20.0",
@@ -1294,7 +1294,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.158.0",
+    "melgarafael/deskcommcrm": "v1.160.1",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -2245,8 +2245,7 @@
     }
   },
   "polling": {
-    "next": "borgmatic-collective/borgmatic",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -6729,7 +6728,8 @@
         "484378548",
         "486197458",
         "486524040",
-        "487935878"
+        "487935878",
+        "488689601"
       ]
     },
     "aleksilassila/reiverr": {
@@ -33726,7 +33726,8 @@
         "371499291",
         "483942964",
         "485327141",
-        "487346618"
+        "487346618",
+        "488847618"
       ]
     },
     "coralproject/talk": {
@@ -119304,7 +119305,10 @@
         "487340336",
         "487612377",
         "488106997",
-        "488430600"
+        "488430600",
+        "488703517",
+        "488881975",
+        "489004848"
       ]
     },
     "melosso/beacon": {
