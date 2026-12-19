@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 36,
-    "page_id": "b7d154db68220029b38d0ca393f733d79009e16dea70bc31126648ae028350b2"
+    "next_page": 39,
+    "page_id": "7a6cce60dd9302762438d0f1c5f36d5797b4ca90c5497865eabe79b102e1d4d5"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -185,7 +185,7 @@
     "backuppc/backuppc": "4.4.0",
     "badraxas/plexdl": "v0.1.0",
     "bagisto/bagisto": "v2.5.2",
-    "bagofwords1/bagofwords": "v0.0.656",
+    "bagofwords1/bagofwords": "v0.0.657",
     "bakito/adguardhome-sync": "v0.10.3",
     "baldissaramatheus/tasks.md": "3.3.0",
     "balzack/databag": "v1.1.1021",
@@ -586,7 +586,7 @@
     "electerious/ackee": "v3.7.3",
     "element-hq/synapse": "v1.167.1",
     "eljojo/rememory": "v0.0.25",
-    "ellite/candlr": "v2.8.1",
+    "ellite/candlr": "v2.9.0",
     "ellite/scrob": "v2.43.0",
     "ellite/wallos": "v6.2.0",
     "emlopezr/trackwatch": "2.1.2",
@@ -619,7 +619,7 @@
     "experientiallabs/experiential": "exp-code-v0.1.17",
     "explodingcamera/liwan": "liwan-v1.9.0",
     "eyebrowkang/garage-admin-console": "v2.3.0",
-    "eyupio/zoomies": "v1.4.7",
+    "eyupio/zoomies": "v1.4.8",
     "eznix86/docker-registry-ui": "v1.8.0",
     "fabriziosalmi/caddy-waf": "v0.4.19",
     "fabriziosalmi/certmate": "v2.64.2",
@@ -681,7 +681,7 @@
     "framagit.org/kaihuri/mobilizon": "5.3.0",
     "framagit.org/les/gancio": "v2.0.0-beta.9",
     "framagit.org/pollaris/pollaris": "1.2.3",
-    "frameleaf/frameleaf-app": "frameleaf-v1.3.21",
+    "frameleaf/frameleaf-app": "frameleaf-v1.3.23",
     "frappe/erpnext": "v15.129.3",
     "frappe/helpdesk": "v16.3.0",
     "frappe/hrms": "v15.64.13",
@@ -977,7 +977,7 @@
     "jmberesford/retrom": "v0.8.4",
     "jms1717/8mb.local": "v143",
     "jnunez2301/jellyfin-wireless-remote": "v1.1.2",
-    "jo-duchan/tapflow": "v0.35.0",
+    "jo-duchan/tapflow": "v0.36.0",
     "jo-m/podfather": "v0.1.6",
     "joachimdalen/kopia-alternate-ui": "v0.12.0",
     "jocxfin/pwgen": "v1.93.0",
@@ -1295,7 +1295,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.160.1",
+    "melgarafael/deskcommcrm": "v1.161.0",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -1575,7 +1575,7 @@
     "picccassso/ariami": "v5.5.0",
     "pickles4evaaaa/mybibliotheca": "v3.0.4",
     "pietheinstrengholt/rssmonster": "v2.3.0",
-    "pigontech/inkvoice": "v0.6.1",
+    "pigontech/inkvoice": "v0.7.1",
     "pikoci/pikoci": "v0.8.0",
     "piku/piku": "v1.0.0",
     "pineappledr/vigil": "v3.9.4",
@@ -1661,7 +1661,7 @@
     "ralsina/kv": "v0.12.1",
     "ralsina/tocry": "v0.26.1",
     "ralve-org/rabbitscout": "v2.0.0",
-    "randomphrase/harmonist": "v1.36.1",
+    "randomphrase/harmonist": "v1.37.0",
     "rapidforge-io/rapidforge": "v0.17.0",
     "rare-magma/sommelierr": "latest",
     "rargames/4gaboards": "v3.3.17",
@@ -1991,7 +1991,7 @@
     "themightytrex/starboard": "v0.46.3",
     "thenickoftime/handbrake-web": "v0.8.1",
     "theofabien/trailkeepr": "v1.0.0",
-    "theomeunier/uptime-kotlin": "v1.6.5",
+    "theomeunier/uptime-kotlin": "v1.7.0",
     "theonedev/onedev": "v17.2.12",
     "thepersonalaicompany/amurex": "v1.0.27",
     "thequantumphysicist/frigate-snap-sync": "v0.3.1",
@@ -2033,7 +2033,7 @@
     "tomfriart/untube": "v1.5.8",
     "tooljet/tooljet": "v4.0.16-lts",
     "topvennie/sortifyr": "v0.2.0",
-    "torqvoice/torqvoice": "v1.2.80",
+    "torqvoice/torqvoice": "v1.2.81",
     "torsher-app/torsher": "v1.11.0",
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.1",
@@ -2235,9 +2235,9 @@
       "retry_after": "2026-12-19T21:37:29.711262+00:00"
     },
     "guconstantino/handheld-hub": {
-      "failures": 4,
+      "failures": 5,
       "reason": "upstream_http_404",
-      "retry_after": "2026-12-19T11:53:11.362577+00:00"
+      "retry_after": "2026-12-20T20:47:17.032095+00:00"
     },
     "sh4den/montscan": {
       "failures": 4,
@@ -2246,8 +2246,7 @@
     }
   },
   "polling": {
-    "next": "stupside/moley",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -13200,7 +13199,8 @@
         "253888852",
         "482367355",
         "484322692",
-        "485476264"
+        "485476264",
+        "489129838"
       ]
     },
     "bakito/adguardhome-sync": {
@@ -45216,7 +45216,8 @@
         "391117290",
         "391086195",
         "488564872",
-        "488589137"
+        "488589137",
+        "489365738"
       ]
     },
     "ellite/scrob": {
@@ -50250,7 +50251,8 @@
         "392976192",
         "391632982",
         "389384704",
-        "388006931"
+        "388006931",
+        "489371105"
       ]
     },
     "eznix86/docker-registry-ui": {
@@ -58294,7 +58296,11 @@
         "487520892",
         "487993063",
         "488773487",
-        "488789487"
+        "488789487",
+        "489134670",
+        "489133660",
+        "489379072",
+        "489377001"
       ]
     },
     "frappe/erpnext": {
@@ -87042,7 +87048,8 @@
         "325702167",
         "325559522",
         "326151422",
-        "484849161"
+        "484849161",
+        "489191688"
       ]
     },
     "jo-m/podfather": {
@@ -119372,7 +119379,8 @@
         "488430600",
         "488703517",
         "488881975",
-        "489004848"
+        "489004848",
+        "489151082"
       ]
     },
     "melosso/beacon": {
@@ -143323,7 +143331,9 @@
         "386099184",
         "376311878",
         "343164443",
-        "479822390"
+        "479822390",
+        "489139618",
+        "489201613"
       ]
     },
     "pikoci/pikoci": {
@@ -154304,7 +154314,8 @@
         "363934401",
         "363059681",
         "361456429",
-        "352139162"
+        "352139162",
+        "489086130"
       ]
     },
     "rapidforge-io/rapidforge": {
@@ -176921,7 +176932,8 @@
         "347334295",
         "337105002",
         "318901268",
-        "288287547"
+        "288287547",
+        "488943576"
       ]
     },
     "theonedev/onedev": {
@@ -179674,7 +179686,8 @@
         "289560561",
         "288989143",
         "288852402",
-        "288813125"
+        "288813125",
+        "485093193"
       ]
     },
     "torsher-app/torsher": {
