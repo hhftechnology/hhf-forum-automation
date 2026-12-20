@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 63,
-    "page_id": "d0540f554c3b203a2ccef159744c4cd9f5e56ad20ee5c3ff08c5eef747ba3696"
+    "next_page": 66,
+    "page_id": "3fa7a6a7f939b8d6050d09ceac6c980cdb78fe072b8c30c8edc380d770040579"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -806,7 +806,7 @@
     "haiwen/seafile": "v9.0.5",
     "hakopod/hakopod": "v0.1.0-alpha.91",
     "halcyon-video/halcyon-video": "v0.30.5",
-    "halo-dev/halo": "v2.28.0",
+    "halo-dev/halo": "v2.28.1",
     "hamzamix/loandash": "v1.2.0",
     "hamzasaleem2/silentsheet": "v0.2.1",
     "hankscafe/omnibus": "v1.4.11",
@@ -841,7 +841,7 @@
     "hhftechnology/middleware-manager": "v5.2.0",
     "hhftechnology/traefik-log-dashboard": "v3.1.1",
     "hiddify/hiddify-manager": "v14.2.0",
-    "hieunc229/mailflare": "v0.6.2",
+    "hieunc229/mailflare": "v0.6.4",
     "hieventsdev/hi.events": "v2.2.0",
     "higangssh/homebutler": "v1.14.0",
     "hledgerorg/hledger": "2.0",
@@ -1295,7 +1295,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.162.1",
+    "melgarafael/deskcommcrm": "v1.163.1",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -2246,8 +2246,7 @@
     }
   },
   "polling": {
-    "next": "linagora/twake-drive",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -73232,7 +73231,8 @@
         "10975915",
         "10870521",
         "10800164",
-        "487581965"
+        "487581965",
+        "490163085"
       ]
     },
     "hamodywe/telegram-scraper-telegraphite": {
@@ -75865,7 +75865,9 @@
         "477833307",
         "477833286",
         "477833269",
-        "486552830"
+        "486552830",
+        "490280819",
+        "490287162"
       ]
     },
     "hieventsdev/hi.events": {
@@ -119537,7 +119539,9 @@
         "489004848",
         "489151082",
         "489448509",
-        "489548020"
+        "489548020",
+        "490047962",
+        "490167615"
       ]
     },
     "melosso/beacon": {
