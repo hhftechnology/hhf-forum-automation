@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 42,
-    "page_id": "ac1c76eed792653d899146eced2181484d9f705fbe0964589e79d2935edf1f86"
+    "next_page": 45,
+    "page_id": "6bebe4850ae6c0efec9a2503c5b56d5af1c270958405c919d8c2b3343f74c8cc"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -465,7 +465,7 @@
     "dbgate/dbgate": "v7.4.0",
     "dcodesdev/letterspace": "v0.10.5",
     "ddclient/ddclient": "v4.0.0",
-    "dedicatedcode/reitti": "v5.14.1",
+    "dedicatedcode/reitti": "v5.14.2",
     "deemkeen/stegodon": "v1.9.1",
     "deep-on/dockprobe": "v1.0.0",
     "deepblue597/sixpath": "v2.1.0",
@@ -505,7 +505,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.34.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.12.19-8896.g1138b1d",
+    "diygod/rsshub": "v2026.12.20-8898.gc87f8c4",
     "diyhue/diyhue": "2022.8",
     "djeex/nvidia-stock-bot": "4.1.7",
     "dkorecko/patchpanda": "v0.11.2",
@@ -1012,7 +1012,7 @@
     "jtdowney/tsbridge": "v0.15.2",
     "juanfont/headscale": "v0.29.8",
     "judochinx/rangarr": "v0.11.0",
-    "julianpoy/recipesage": "v4.1.7",
+    "julianpoy/recipesage": "v4.1.8",
     "julienhmmt/vcv": "1.11.0",
     "juspay/hyperswitch": "v1.131.0",
     "jvdillon/netv": "v0.6.5",
@@ -1139,7 +1139,7 @@
     "leproide/saynomore": "v6.1.1",
     "leshicodes/lrclib-fetcher-ts": "0.0.2",
     "lessify/localess": "v4.1.0",
-    "letsrevel/revel-backend": "v3.25.0",
+    "letsrevel/revel-backend": "v3.26.0",
     "libredb/libredb-studio": "libredb-studio-0.1.134",
     "librepaper/librepaper": "v0.0.105",
     "librephotos/librephotos": "1.9.0",
@@ -1250,7 +1250,7 @@
     "marcpope/borgbackupserver": "v2.102.4",
     "markbeep/audiobookrequest": "v2.0.3",
     "markrai/scrumboy": "v3.48.0",
-    "markusthiel/lumio": "v0.114.0",
+    "markusthiel/lumio": "v0.118.1",
     "marmelab/atomic-crm": "v2.0.0",
     "martynvdijke/sandwitches": "v3.23.0",
     "marvinvr/docktail": "1.9.3",
@@ -1336,7 +1336,7 @@
     "moghtech/komodo": "v2.4.0",
     "mohamedelashri/snipo": "v2.2.8",
     "mohitgauniyal/instbyte": "v1.14.0",
-    "monetr/monetr": "v1.22.5",
+    "monetr/monetr": "v1.23.0",
     "monicahq/monica": "v4.1.2",
     "morgankryze/cairn": "v1.27.4",
     "morpheus65535/bazarr": "v1.6.3",
@@ -1401,7 +1401,7 @@
     "nextcloud/tasks": "v0.18.1",
     "nextgearslab/dashcord": "v1.9.0",
     "nextlevelbuilder/goclaw": "v3.14.0",
-    "nezhahq/nezha": "v2.12.2",
+    "nezhahq/nezha": "v2.12.3",
     "nezreka/soulsync": "3.7.4",
     "nginx-proxy/nginx-proxy": "1.11.9",
     "nguyenjessev/liquor-locker": "v2.1.1",
@@ -1712,7 +1712,7 @@
     "roflcoopter/viseron": "v3.7.0",
     "rohit-purandare/shelfbridge": "v1.23.14",
     "rohitg00/s3-file-share-for-free": "v2.0.1",
-    "rohitkumbhar/surmai": "v0.6.3",
+    "rohitkumbhar/surmai": "v0.6.4",
     "romenkova/doska": "v0.33.0",
     "rommapp/romm": "5.5.2",
     "roobyx/mish": "v1.23.0",
@@ -1723,11 +1723,11 @@
     "rpgeeganage/pii-guard": "v1.1.0",
     "rrbarrero/pass-web": "v0.1.0",
     "rroy676/stationarr": "v1.2.2",
-    "rss-bridge/rss-bridge": "2025-08-05",
+    "rss-bridge/rss-bridge": "2026-12-19",
     "rundeck/rundeck": "v6.4.0",
     "runs-on/runs-on": "v3.8.1",
     "runsten-app/runsten": "v0.53.1",
-    "runtipi/runtipi": "v4.12.0",
+    "runtipi/runtipi": "v4.13.0",
     "runwisp/runwisp": "v1.14.0",
     "rustdesk/rustdesk": "1.5.5",
     "rustfs/rustfs": "1.1.0",
@@ -1958,7 +1958,7 @@
     "tencent/loopforge": "v0.4.5",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "v26.12.1",
-    "terry90/soulbeet": "v1.0.0-beta-2",
+    "terry90/soulbeet": "v1.0.0-beta-3",
     "teslamate-org/teslamate": "v4.5.0",
     "tess1o/geopulse": "v2.6.0",
     "test-zeus-ai/testzeus-hercules": "2.2.0",
@@ -2014,7 +2014,7 @@
     "tiko-run/tiko": "v2026.12.1",
     "timelinize/timelinize": "v0.0.28",
     "timmoth/rackpeek": "RackPeek-2.4.0",
-    "timothepoznanski/poznote": "7.6.1",
+    "timothepoznanski/poznote": "7.6.2",
     "timotme/simplytweeted": "v0.2",
     "timwitzdam/gitsave": "1.4.0",
     "timzaak/notir": "v0.1.10",
@@ -2167,7 +2167,7 @@
     "yatzin/home-center": "3.3.0",
     "yedasavg/stratum": "v0.3.0",
     "ylianst/meshcentral": "1.3.2",
-    "yoloyash/overtchat": "mobile-v1.32.0",
+    "yoloyash/overtchat": "desktop-v0.19.0",
     "yooooomi/your_spotify": "1.20.0",
     "yourls/yourls": "1.10.6",
     "yourselfhosted/slash": "v0.5.3",
@@ -2246,7 +2246,7 @@
     }
   },
   "polling": {
-    "next": "listenarrs/listenarr",
+    "next": "suitux/tagr",
     "pending": true
   },
   "tracking": {
@@ -38482,7 +38482,8 @@
         "466004340",
         "473831214",
         "484662782",
-        "487658626"
+        "487658626",
+        "489451848"
       ]
     },
     "deemkeen/stegodon": {
@@ -40891,7 +40892,9 @@
         "487915541",
         "488055906",
         "488761067",
-        "489088488"
+        "489088488",
+        "489631146",
+        "489710160"
       ]
     },
     "diyhue/diyhue": {
@@ -88892,7 +88895,8 @@
         "15501277",
         "15386753",
         "15232943",
-        "487204355"
+        "487204355",
+        "489722017"
       ]
     },
     "julienhmmt/vcv": {
@@ -97879,7 +97883,8 @@
         "487835300",
         "488441220",
         "488882361",
-        "489294481"
+        "489294481",
+        "489547061"
       ]
     },
     "librechat-ai/librechat": {
@@ -115032,7 +115037,12 @@
         "484328677",
         "484371774",
         "484502356",
-        "484595430"
+        "484595430",
+        "489445003",
+        "489455670",
+        "489475937",
+        "489504620",
+        "489521245"
       ]
     },
     "marmelab/atomic-crm": {
@@ -123183,7 +123193,8 @@
         "51481808",
         "465339687",
         "469618783",
-        "482092270"
+        "482092270",
+        "489375604"
       ]
     },
     "monicahq/monica": {
@@ -131021,7 +131032,8 @@
         "474961195",
         "479450630",
         "480164940",
-        "485734655"
+        "485734655",
+        "489695537"
       ]
     },
     "nezreka/soulsync": {
@@ -158132,7 +158144,8 @@
         "196564442",
         "195765348",
         "193147984",
-        "473151650"
+        "473151650",
+        "489488031"
       ]
     },
     "rolandtreiber/shoptopus": {
@@ -158651,7 +158664,8 @@
         "10033278",
         "7869242",
         "7453406",
-        "7275702"
+        "7275702",
+        "489460330"
       ]
     },
     "rthaines211/mylarmobile": {
@@ -159062,7 +159076,8 @@
         "66999820",
         "66898682",
         "66822484",
-        "66733025"
+        "66733025",
+        "489437432"
       ]
     },
     "runwisp/runwisp": {
@@ -175733,7 +175748,8 @@
         "479084941",
         "480103090",
         "486556058",
-        "489052623"
+        "489052623",
+        "489647674"
       ]
     },
     "teslamate-org/teslamate": {
@@ -178478,7 +178494,8 @@
         "479622441",
         "483871529",
         "489007119",
-        "489287276"
+        "489287276",
+        "489485756"
       ]
     },
     "timotme/simplytweeted": {
@@ -193221,7 +193238,8 @@
         "476509297",
         "488956142",
         "488977470",
-        "488977540"
+        "488977540",
+        "488961394"
       ]
     },
     "yooooomi/your_spotify": {
