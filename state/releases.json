@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 48,
-    "page_id": "722dbf0685cba874efea0ce3aade60005839174b806ae6b66b5f78fa77ae19b4"
+    "next_page": 51,
+    "page_id": "fab285376fc825f6599087bb806abdcc55fb1a2cefba17be918bd7866c46a6de"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -79,7 +79,7 @@
     "alangrainger/immich-public-proxy": "v4.3.0",
     "albertasaftei/plumio": "v2.13.1",
     "alchemillahq/sylve": "v0.3.1",
-    "aldinokemal/go-whatsapp-web-multidevice": "v10.7.0",
+    "aldinokemal/go-whatsapp-web-multidevice": "v10.8.0",
     "aleksilassila/reiverr": "v3.0.0-beta.1",
     "aletech-solutions/open-atlas-node": "0.1.2",
     "alex289/marp-collab": "marp-collab@0.9.0",
@@ -398,7 +398,7 @@
     "convoypanel/panel": "v5.0.2",
     "cooklang/cookcli": "v0.43.1",
     "coollabsio/coolify": "v4.7.13",
-    "copilotkit/openbot": "v1.3.0",
+    "copilotkit/openbot": "v1.3.1",
     "coralproject/talk": "v10.0.2",
     "cordlesswool/shrtn": "v2.10.3",
     "corenting/eddrit": "v0.20.0",
@@ -709,7 +709,7 @@
     "gavndev/codetta": "v0.22.2",
     "gchq/cyberchef": "v11.7.0",
     "gcstr/dockform": "v0.10.0",
-    "geekdojo/rasputin-control-plane": "v2026.11.3",
+    "geekdojo/rasputin-control-plane": "v2026.12.0",
     "gelatinescreams/the-one-file": "V4.2.2-V2.1.2",
     "genebo98/tradetally": "v2.20.0",
     "gerardpollorebozado/social-to-mealie": "v1.8.3",
@@ -912,7 +912,7 @@
     "invoicerr-app/invoicerr": "v1.4.5c",
     "invoiceshelf/invoiceshelf": "2.4.9",
     "iongpt/boxarr": "v2.4.0",
-    "iregados/deckarr": "0.9",
+    "iregados/deckarr": "1.0.0",
     "ironcalc/ironcalc": "v0.9.1",
     "ismaildakrory/immich-memories-notify": "v3.4.1",
     "isolinear-labs/neosynth": "v1.2.5",
@@ -1295,7 +1295,7 @@
     "meeb/tubesync": "v0.19.4",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.161.0",
+    "melgarafael/deskcommcrm": "v1.162.1",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -1471,7 +1471,7 @@
     "onix-systems/fira": "v1.0.8-with-server",
     "onllm-dev/onwatch": "v2.15.0",
     "oopsapps/oopsbudgeter": "v3.0.0",
-    "open-dev-society/openstock": "v2026.11.22",
+    "open-dev-society/openstock": "v2026.12.20",
     "open-noodle/gallery": "v5.12.0",
     "open-uem/openuem-console": "v0.12.0",
     "open-wanderer/wanderer": "v0.21.2",
@@ -1955,7 +1955,7 @@
     "teecodedev/gyroidvault": "v2.5.0",
     "teelur/budget-board": "v3.9.5",
     "teknostom/bouncarr": "1.0.0",
-    "tencent/loopforge": "v0.4.5",
+    "tencent/loopforge": "v0.4.6",
     "terdia/mqttui": "v2.0.2",
     "termix-ssh/termix": "v26.12.1",
     "terry90/soulbeet": "v1.0.0-beta-3",
@@ -2246,8 +2246,7 @@
     }
   },
   "polling": {
-    "next": "techdox/trove",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -6731,7 +6730,8 @@
         "486197458",
         "486524040",
         "487935878",
-        "488689601"
+        "488689601",
+        "489762920"
       ]
     },
     "aleksilassila/reiverr": {
@@ -33757,7 +33757,8 @@
         "483942964",
         "485327141",
         "487346618",
-        "488847618"
+        "488847618",
+        "489631207"
       ]
     },
     "coralproject/talk": {
@@ -63000,7 +63001,8 @@
         "338339625",
         "336910942",
         "336305357",
-        "331099717"
+        "331099717",
+        "489738340"
       ]
     },
     "gelatinescreams/the-one-file": {
@@ -82299,7 +82301,8 @@
         "471670537",
         "470651872",
         "480929994",
-        "483673692"
+        "483673692",
+        "489536726"
       ]
     },
     "ironcalc/ironcalc": {
@@ -119438,7 +119441,9 @@
         "488703517",
         "488881975",
         "489004848",
-        "489151082"
+        "489151082",
+        "489448509",
+        "489548020"
       ]
     },
     "melosso/beacon": {
@@ -136601,7 +136606,8 @@
         "454206598",
         "439467100",
         "423478423",
-        "416192637"
+        "416192637",
+        "489835432"
       ]
     },
     "open-noodle/gallery": {
@@ -175626,7 +175632,8 @@
         "389803890",
         "389795373",
         "389604360",
-        "366635457"
+        "366635457",
+        "489943959"
       ]
     },
     "terdia/mqttui": {
