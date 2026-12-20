@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 51,
-    "page_id": "fab285376fc825f6599087bb806abdcc55fb1a2cefba17be918bd7866c46a6de"
+    "next_page": 54,
+    "page_id": "23823bc921d5d48e77ec08a5ec420a16c9d4f7a20fa1da8833ca8f458cdea7ac"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -49,7 +49,7 @@
     "adanowitz/hassl": "v0.7.0",
     "adembc/lazyssh": "v0.3.0",
     "adiiverma40/tunelog": "v1.0.0",
-    "adinhodovic/compass": "0.14.1",
+    "adinhodovic/compass": "0.17.0",
     "adminsyspro/proxcenter-ui": "v1.6.0",
     "adn8naiagent/f1replaytiming": "v2.5.1",
     "adnanh/webhook": "2.8.3",
@@ -113,7 +113,7 @@
     "anefzaoui/minecraft-server-manager": "v0.15.0",
     "anibridge/anibridge": "v2.2.1",
     "anndrox/brew-web": "v1.4.3",
-    "anonaddy/anonaddy": "v1.7.4",
+    "anonaddy/anonaddy": "v1.7.5",
     "anoniemerd/prunemate": "V2.0.0",
     "ansible/ansible": "v2.22.1",
     "anthonygress/lab-dash": "v2.1.2",
@@ -197,7 +197,7 @@
     "bartei/wiregui": "v1.2.1",
     "bartmoss22/kiroshi": "v0.1.0",
     "bartvantuijn/noton": "v1.0.21",
-    "basecamp/fizzy": "fizzy@5db0bce",
+    "basecamp/fizzy": "fizzy@a56e6f4",
     "basecamp/once-campfire": "v1.10.0",
     "baserow/baserow": "3.0.2",
     "basicmachines-co/basic-memory": "v1.1.0",
@@ -340,7 +340,7 @@
     "clarkemedia/email-signature-generator": "v1.4.1",
     "cleanuparr/cleanuparr": "v2.11.3",
     "clemcer/loggifly": "v2.2.0",
-    "clickhouse/clickhouse": "v26.12.1.2964-stable",
+    "clickhouse/clickhouse": "v26.8.71.3-lts",
     "clickhouse/clickstack": "cli-v0.9.3",
     "clidey/whodb": "0.144.0",
     "cliophate/paper-reader": "v0.1.0",
@@ -425,7 +425,7 @@
     "cypht-org/cypht": "v2.15.0",
     "dacid99/eonvelope": "0.8.1",
     "dadaloop82/evershelf": "v2.3.5",
-    "dagucloud/dagu": "v2.30.1",
+    "dagucloud/dagu": "v2.31.1",
     "dahanitamar/docknest": "v3.0.10",
     "dakheera47/job-ops": "v0.14.0",
     "dakoller/markdown-epub-converter": "v0.1.0",
@@ -449,7 +449,7 @@
     "darkdragon14/volumevault": "v2.0.15",
     "darkrock-studios/hammer-editor": "v4.0.3",
     "darthnorse/dockmon": "v2.5.0",
-    "databasus/databasus": "v3.81.0",
+    "databasus/databasus": "v3.82.0",
     "dataease/dataease": "v2.10.29",
     "dataelement/bisheng": "v3.1.1",
     "datarhei/restreamer": "v2.12.0",
@@ -599,7 +599,7 @@
     "ergochat/ergo": "v2.19.1",
     "ericerkz/kept": "v1.9.11",
     "error311/filerise": "v3.51.0",
-    "erugooss/erugo": "v0.5.0",
+    "erugooss/erugo": "v0.5.1",
     "esphome/esphome": "2026.12.1",
     "espocrm/espocrm": "10.1.7",
     "ethanocurtis/multinotify": "v1.7",
@@ -637,7 +637,7 @@
     "ferronweb/ferron": "2.8.1",
     "figranium/figranium": "v0.24.0",
     "filegator/filegator": "v8.1.7",
-    "finsys/dockhand": "v1.0.61",
+    "finsys/dockhand": "v1.0.62",
     "firefly-iii/firefly-iii": "v6.7.22",
     "fireshare-app/fireshare": "v1.10.2",
     "firezone/firezone": "gui-client-1.5.23",
@@ -653,7 +653,7 @@
     "flohoss/gocron": "v0.15.4",
     "florian-strasser/lokalboards": "v0.44.1",
     "fluent/fluentd": "v1.20.1",
-    "fluxerapp/fluxer": "fluxer-unfurl@2026.1220.30718",
+    "fluxerapp/fluxer": "fluxer-app-proxy@2026.1220.161422",
     "flyinpancake/yoink": "v0.1.7",
     "foks-proj/go-foks": "v0.1.9",
     "foldergram/foldergram": "v1.4.2",
@@ -714,7 +714,7 @@
     "genebo98/tradetally": "v2.20.0",
     "gerardpollorebozado/social-to-mealie": "v1.8.3",
     "gerbera/gerbera": "v3.3.0",
-    "getarcaneapp/arcane": "v3.4.1",
+    "getarcaneapp/arcane": "v3.4.2",
     "getfider/fider": "v0.42.0",
     "gethomepage/homepage": "v2.10.0",
     "getlago/lago": "v1.58.0",
@@ -788,7 +788,7 @@
     "gregluffy/homelabinfo": "v1.0.0.22",
     "grimmory-tools/grimmory": "v3.6.0",
     "gristlabs/grist-core": "v1.7.23",
-    "grocy/grocy": "v4.8.0",
+    "grocy/grocy": "v4.8.1",
     "grokability/snipe-it": "v8.8.6",
     "growchief/growchief": "v0.3.0",
     "gryt-chat/gryt": "v1.16.9",
@@ -843,11 +843,11 @@
     "hiddify/hiddify-manager": "v14.2.0",
     "hieunc229/mailflare": "v0.6.2",
     "hieventsdev/hi.events": "v2.2.0",
-    "higangssh/homebutler": "v1.13.0",
+    "higangssh/homebutler": "v1.14.0",
     "hledgerorg/hledger": "2.0",
     "hollowpnt92/docker-port-viewer": "v.01",
     "hollowpnt92/notice-screen": "v0.1",
-    "holyarrs/holyarrs": "1.4.10",
+    "holyarrs/holyarrs": "1.4.11",
     "homarr-labs/homarr": "v2.17.1",
     "home-assistant/core": "2026.12.3",
     "homer-dashboard/homer": "v26.12.2",
@@ -871,7 +871,7 @@
     "hymns/hostiqo": "v1.11.4",
     "hyperion-project/hyperion.ng": "2.2.1",
     "hyscaler/hycanvas": "v0.4.1",
-    "hyvor/relay": "1.0.7",
+    "hyvor/relay": "1.0.8",
     "hywax/mafl": "v0.15.4",
     "iamspido/github-release-monitor": "v2.6.2",
     "iamtelescope/telescope": "v1.0.3",
@@ -928,7 +928,7 @@
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.45.0",
     "jaapjan14/darkroom-log": "v1.5.101",
-    "jackett/jackett": "v0.25.221",
+    "jackett/jackett": "v0.25.225",
     "jackysi/pawtunes": "v2.0.0",
     "jacoknapp/eternalvows": "v1.1.5",
     "jacoknapp/ptbot": "v1.3.3",
@@ -1571,7 +1571,7 @@
     "photoview/photoview": "v2.4.0",
     "php/frankenphp": "v1.14.2",
     "phpmyadmin/phpmyadmin": "RELEASE_5_2_3",
-    "pi-hole/pi-hole": "v6.6",
+    "pi-hole/pi-hole": "v6.7",
     "picccassso/ariami": "v5.5.0",
     "pickles4evaaaa/mybibliotheca": "v3.0.4",
     "pietheinstrengholt/rssmonster": "v2.3.0",
@@ -2246,7 +2246,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "fccview/jotty",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -4586,7 +4587,11 @@
         "320183549",
         "320159001",
         "320130530",
-        "460399207"
+        "460399207",
+        "489944542",
+        "489959370",
+        "489993066",
+        "490028930"
       ]
     },
     "adminsyspro/proxcenter-ui": {
@@ -8942,7 +8947,8 @@
         "127311534",
         "127075641",
         "126384065",
-        "126217241"
+        "126217241",
+        "490080339"
       ]
     },
     "anoniemerd/prunemate": {
@@ -14951,7 +14957,9 @@
         "464668803",
         "469368770",
         "481209935",
-        "481851359"
+        "481851359",
+        "489792720",
+        "489821019"
       ]
     },
     "basecamp/once-campfire": {
@@ -28476,7 +28484,11 @@
         "489139150",
         "489174146",
         "489219384",
-        "489479681"
+        "489479681",
+        "490029645",
+        "490066122",
+        "490106689",
+        "490154133"
       ]
     },
     "clickhouse/clickstack": {
@@ -36234,7 +36246,9 @@
         "482222186",
         "482935381",
         "483202189",
-        "484985006"
+        "484985006",
+        "490013728",
+        "490090567"
       ]
     },
     "dahanitamar/docknest": {
@@ -37490,7 +37504,8 @@
         "471601800",
         "475025800",
         "479892190",
-        "483886082"
+        "483886082",
+        "490179000"
       ]
     },
     "dataease/dataease": {
@@ -46762,7 +46777,10 @@
         "468496197",
         "480286383",
         "480286678",
-        "480346607"
+        "480346607",
+        "489899728",
+        "489899485",
+        "489900685"
       ]
     },
     "eseifert/altero": {
@@ -51482,7 +51500,8 @@
         "284132904",
         "284010796",
         "461376791",
-        "476690888"
+        "476690888",
+        "489824659"
       ]
     },
     "firefly-iii/firefly-iii": {
@@ -56769,7 +56788,26 @@
         "489651279",
         "489661580",
         "489664606",
-        "489664773"
+        "489664773",
+        "489665399",
+        "489684715",
+        "489714178",
+        "489734867",
+        "489746999",
+        "489770414",
+        "489796789",
+        "489803975",
+        "489828568",
+        "490119306",
+        "490119782",
+        "490124035",
+        "490125292",
+        "490139570",
+        "490139760",
+        "490140043",
+        "490140355",
+        "490158394",
+        "490198834"
       ]
     },
     "flyinpancake/yoink": {
@@ -63339,7 +63377,8 @@
         "475963035",
         "477624763",
         "487558342",
-        "488898212"
+        "488898212",
+        "490162031"
       ]
     },
     "getfider/fider": {
@@ -70938,7 +70977,8 @@
         "6151658",
         "6140972",
         "6137283",
-        "488194726"
+        "488194726",
+        "490024843"
       ]
     },
     "grokability/snipe-it": {
@@ -75918,7 +75958,8 @@
         "469934139",
         "471350789",
         "478456244",
-        "489592070"
+        "489592070",
+        "490137381"
       ]
     },
     "hkclark/pocket2linkding": {
@@ -76067,7 +76108,8 @@
         "488758408",
         "489028084",
         "489354647",
-        "489530549"
+        "489530549",
+        "490173380"
       ]
     },
     "homarr-labs/homarr": {
@@ -78029,7 +78071,8 @@
         "481567884",
         "484319909",
         "487348948",
-        "487726367"
+        "487726367",
+        "489831120"
       ]
     },
     "hywax/mafl": {
@@ -83661,7 +83704,8 @@
         "484350897",
         "485892201",
         "487383922",
-        "488815082"
+        "488815082",
+        "489724908"
       ]
     },
     "jackysi/pawtunes": {
@@ -143328,7 +143372,8 @@
         "2494943",
         "2468733",
         "2363946",
-        "2198558"
+        "2198558",
+        "490139350"
       ]
     },
     "picccassso/ariami": {
