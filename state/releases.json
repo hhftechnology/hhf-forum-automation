@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 15,
-    "page_id": "8347e8b5c3cad8ecc4949541c1ce87a31aec66cb14e78cbd713cd194d9e6c4e1"
+    "next_page": 18,
+    "page_id": "6f85106027466bc36e6e1476c66f0677463d9af56e27a1352ba0b7d0d6c504e4"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -163,9 +163,9 @@
     "aunefyren/poenskelisten": "v2.8.0",
     "aureuserp/aureuserp": "v1.8.0",
     "authelia/authelia": "v4.39.28",
-    "authgear/authgear-server": "2026-12-03.0",
+    "authgear/authgear-server": "2026-12-16.0",
     "auto3t/auto3t": "v0.2.2",
-    "autobrr/autobrr": "v1.93.0",
+    "autobrr/autobrr": "v1.94.0",
     "autobrr/dashbrr": "v0.9.0",
     "autobrr/mkbrr": "v1.30.0",
     "autobrr/netronome": "v0.17.0",
@@ -653,7 +653,7 @@
     "flohoss/gocron": "v0.15.4",
     "florian-strasser/lokalboards": "v0.45.0",
     "fluent/fluentd": "v1.20.1",
-    "fluxerapp/fluxer": "fluxer-release@2026.1221.224243",
+    "fluxerapp/fluxer": "fluxer-app-proxy@2026.1222.21744",
     "flyinpancake/yoink": "v0.1.7",
     "foks-proj/go-foks": "v0.1.9",
     "foldergram/foldergram": "v1.4.2",
@@ -1372,7 +1372,7 @@
     "mxpv/podsync": "v2.8.0",
     "mylarcomics/mylar3": "v0.11.0",
     "n0rdy/pooml": "v0.6.2",
-    "n8n-io/n8n#n8n@": "n8n@2.50.17",
+    "n8n-io/n8n#n8n@": "n8n@2.50.18",
     "nandyalu/trailarr": "v0.15.1",
     "nanocoai/nanoclaw": "v2026.11.0",
     "nasogaa/immich-drop": "v0.5.0-beta",
@@ -1383,7 +1383,7 @@
     "neodb-social/neodb": "0.22.0",
     "neohuncho/vikunja-voice-assistant": "v2.0.3",
     "neptunehub/audiomuse-ai": "v3.8.3",
-    "nesaku/biblioreads": "v4.8.0",
+    "nesaku/biblioreads": "v4.8.1",
     "nesquena/hermes-webui": "v0.52.797",
     "netalertx/netalertx": "v26.12.0",
     "netbirdio/netbird": "v0.85.2",
@@ -1682,7 +1682,7 @@
     "redpangilinan/crikket": "v0.1.3",
     "redwoodstory/litkeeper": "v3.5.3",
     "relaticle/relaticle": "v3.21.0",
-    "release-argus/argus": "0.43.6",
+    "release-argus/argus": "0.43.7",
     "replane-dev/replane": "v1.2.2",
     "requarks/wiki": "3.11.0",
     "requestly/requestly": "changelog-2026.03.23",
@@ -1804,7 +1804,7 @@
     "shynewt/kostos": "v3.7.0",
     "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.6",
     "signoz/signoz": "v0.156.0",
-    "sigoden/dufs": "v0.47.0",
+    "sigoden/dufs": "v0.48.0",
     "sikamikanikobg/homelab-monitor": "v0.40.7",
     "sikamikanikobg/patzer": "v7.35.0",
     "silent-suite/silentsuite": "v0.5.27-beta",
@@ -2006,7 +2006,7 @@
     "thomas-philippot/removarr": "4.0.0",
     "thomiceli/opengist": "v1.16.0",
     "thunderbottom/umami-alerts": "v0.2.0",
-    "tiagozip/cap": "capd@4.1.5",
+    "tiagozip/cap": "gate@0.1.1",
     "tiagura/gotigram": "1.2.0",
     "tiddlywiki/tiddlywiki5": "v5.4.1",
     "tiehfood/thrifty": "v1.12.1",
@@ -2246,7 +2246,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "gogs/gogs",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -11906,7 +11907,8 @@
         "48726787",
         "47946788",
         "47946832",
-        "467400593"
+        "467400593",
+        "484761522"
       ]
     },
     "authula/authula": {
@@ -12088,7 +12090,8 @@
         "47850727",
         "47674704",
         "468360295",
-        "484789217"
+        "484789217",
+        "492038381"
       ]
     },
     "autobrr/dashbrr": {
@@ -56953,7 +56956,8 @@
         "491934592",
         "491966470",
         "491993013",
-        "491996635"
+        "491996635",
+        "492163830"
       ]
     },
     "flyinpancake/yoink": {
@@ -126081,7 +126085,9 @@
         "487585930",
         "487605963",
         "487704878",
-        "490891992"
+        "490891992",
+        "487708582",
+        "492470121"
       ]
     },
     "nafey/minimalytics": {
@@ -126766,7 +126772,8 @@
         "458962925",
         "446229866",
         "470810344",
-        "492010685"
+        "492010685",
+        "492070772"
       ]
     },
     "nesquena/hermes-webui": {
@@ -156287,7 +156294,8 @@
         "483964164",
         "485318435",
         "487326901",
-        "491118057"
+        "491118057",
+        "492334388"
       ]
     },
     "relloyd/tubetimeout": {
@@ -163935,7 +163943,8 @@
         "68085748",
         "68072838",
         "68069791",
-        "67919783"
+        "67919783",
+        "492089165"
       ]
     },
     "sikamikanikobg/homelab-monitor": {
@@ -178522,7 +178531,8 @@
         "488057515",
         "488057545",
         "489006061",
-        "490361984"
+        "490361984",
+        "492596260"
       ]
     },
     "tiagura/gotigram": {
