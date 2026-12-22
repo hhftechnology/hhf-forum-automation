@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 12,
-    "page_id": "001a5f1be5e80cab20512d31b23ac0a64a914884196b0a94bd17cd7d2e8eeae2"
+    "next_page": 15,
+    "page_id": "8347e8b5c3cad8ecc4949541c1ce87a31aec66cb14e78cbd713cd194d9e6c4e1"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -608,7 +608,7 @@
     "evcc-io/evcc": "0.321.1",
     "event-catalog/eventcatalog": "@eventcatalog/core@5.25.0",
     "eventschedule/eventschedule": "v1.0.157",
-    "ever-co/gauzy": "v111.332.2",
+    "ever-co/gauzy": "v111.348.2",
     "evergreen-it-dev/folio": "v0.4.14",
     "evershopcommerce/evershop": "v2.4.0",
     "evert/h4w": "v0.2.0",
@@ -819,8 +819,8 @@
     "harung1993/dollardollar": "v4.4",
     "hashicorp/consul": "v2.1.1",
     "hashicorp/nomad": "v2.1.1",
-    "hashicorp/vault": "v2.2.2",
-    "hatchet-dev/hatchet": "py/2.1.1",
+    "hashicorp/vault": "v2.2.3",
+    "hatchet-dev/hatchet": "py/2.1.2",
     "haveagitgat/tdarr": "3.14.00",
     "hawkinslabdev/mealie-planner": "v0.9.0",
     "hawkinslabdev/motomate": "v0.9.0",
@@ -1148,7 +1148,7 @@
     "librum-reader/librum": "v.0.12.2",
     "lichess-org/lila": "v1.1.0",
     "lidarr/lidarr": "v3.1.6.5079",
-    "lightdash/lightdash": "3.553.9",
+    "lightdash/lightdash": "3.554.0",
     "lightpanda-io/browser": "1.0.10",
     "liketrek/trek": "v5.3.0",
     "lin-snow/ech0": "ech0-6.0.1",
@@ -1295,7 +1295,7 @@
     "meeb/tubesync": "v0.20.0",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.166.0",
+    "melgarafael/deskcommcrm": "v1.169.0",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.0",
     "meme-search/meme-search": "v2.3.2",
@@ -1466,7 +1466,7 @@
     "olivetin/olivetin": "3000.24.3",
     "olivierlambert/calrs": "v2.0.0",
     "ombi-app/ombi": "v4.53.10",
-    "omnara-ai/omnara": "cluster-v0.2.42",
+    "omnara-ai/omnara": "cluster-v0.2.43",
     "oneuptime/oneuptime": "18.7.6",
     "onix-systems/fira": "v1.0.8-with-server",
     "onllm-dev/onwatch": "v2.15.0",
@@ -1802,7 +1802,7 @@
     "shlinkio/shlink": "v5.2.1",
     "shrikshel/server-tools": "v1.3.0",
     "shynewt/kostos": "v3.7.0",
-    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.4",
+    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.6",
     "signoz/signoz": "v0.156.0",
     "sigoden/dufs": "v0.47.0",
     "sikamikanikobg/homelab-monitor": "v0.40.7",
@@ -1821,7 +1821,7 @@
     "simplephotogallery/core": "v2.5.0",
     "simplex-chat/simplex-chat": "v7.1.10",
     "simplifaisoul/osiris": "v5.0.0",
-    "simstudioai/sim": "v0.9.87",
+    "simstudioai/sim": "v0.9.88",
     "sinamics/ztnet": "v0.8.8",
     "sintan1729/chhoto-url": "7.11.16",
     "sirclappington/enq": "v0.2.0",
@@ -1906,7 +1906,7 @@
     "supabase/supabase": "v1.26.08",
     "super-productivity/super-productivity": "v20.4.0",
     "supernova3339/changerawr": "v1.0.7.4",
-    "superplanehq/superplane": "cli/v1.2.1",
+    "superplanehq/superplane": "runner/v0.8.1",
     "superstreamerapp/superstreamer": "v1.2.0",
     "supertokens/supertokens-core": "v12.6.0",
     "supporterino/photo-organizer": "2.0.0",
@@ -2246,8 +2246,7 @@
     }
   },
   "polling": {
-    "next": "langgenius/dify",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -49893,7 +49892,8 @@
         "42872986",
         "42873083",
         "42831887",
-        "42958711"
+        "42958711",
+        "491495087"
       ]
     },
     "evergreen-it-dev/folio": {
@@ -74476,7 +74476,8 @@
         "37098290",
         "35361654",
         "35360759",
-        "33808282"
+        "33808282",
+        "491859174"
       ]
     },
     "hasmeni/quadparts": {
@@ -74963,7 +74964,8 @@
         "135592905",
         "135580767",
         "135550505",
-        "135217558"
+        "135217558",
+        "491847231"
       ]
     },
     "haveagitgat/tdarr": {
@@ -108412,7 +108414,8 @@
         "43975627",
         "43296971",
         "43208411",
-        "43144305"
+        "43144305",
+        "492650752"
       ]
     },
     "lightpanda-io/browser": {
@@ -119750,7 +119753,13 @@
         "490456737",
         "490668345",
         "490875334",
-        "491145251"
+        "491145251",
+        "491389127",
+        "491665244",
+        "491839224",
+        "491999840",
+        "492101828",
+        "492512784"
       ]
     },
     "melosso/beacon": {
@@ -135481,7 +135490,9 @@
         "484557198",
         "484560187",
         "486920632",
-        "486924346"
+        "486924346",
+        "492031929",
+        "492035360"
       ]
     },
     "onemana-soft/onecamp-fe": {
@@ -163586,7 +163597,9 @@
         "99614654",
         "99576735",
         "99439280",
-        "485088106"
+        "485088106",
+        "491462233",
+        "491630273"
       ]
     },
     "signoz/signoz": {
@@ -165470,7 +165483,8 @@
         "490454972",
         "490461181",
         "490811060",
-        "490818510"
+        "490818510",
+        "492204060"
       ]
     },
     "sinamics/ztnet": {
@@ -173053,7 +173067,9 @@
         "488368887",
         "488580654",
         "490593319",
-        "491129030"
+        "491129030",
+        "491470018",
+        "491696827"
       ]
     },
     "superstreamerapp/superstreamer": {
