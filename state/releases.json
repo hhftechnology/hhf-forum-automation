@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 18,
-    "page_id": "6f85106027466bc36e6e1476c66f0677463d9af56e27a1352ba0b7d0d6c504e4"
+    "next_page": 21,
+    "page_id": "211eba19b1190b65278cb134a688f036813bffb642fb231a33ed290d37c38cc9"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -10,7 +10,7 @@
     "0x2e/fusion": "v1.3.2",
     "0xerr0r/blocky": "v0.38.0",
     "0xfurai/peekaping": "0.2.0",
-    "0xjacky/nginx-ui": "v3.2.0",
+    "0xjacky/nginx-ui": "v3.3.0",
     "100nandoo/shelfdroid": "0.6.4",
     "11notes/docker-cron": "v1.3.1",
     "11notes/docker-socket-proxy": "v2.2.0",
@@ -597,7 +597,7 @@
     "enterpilot/gomodel": "v0.2.14",
     "epoupon/lms": "v3.84.0",
     "ergochat/ergo": "v2.19.1",
-    "ericerkz/kept": "v1.9.11",
+    "ericerkz/kept": "v1.9.12",
     "error311/filerise": "v3.51.0",
     "erugooss/erugo": "v0.5.2",
     "esphome/esphome": "2026.12.2",
@@ -631,7 +631,7 @@
     "fccview/jotty": "1.32.0",
     "fccview/scatola-magica": "0.7.1",
     "featbit/featbit": "6.1.4",
-    "fedify-dev/hollo": "0.9.26",
+    "fedify-dev/hollo": "0.9.27",
     "feeddeck/feeddeck": "v1.4.1",
     "felladrin/minisearch": "2026.12.17",
     "ferronweb/ferron": "2.8.1",
@@ -716,7 +716,7 @@
     "gerbera/gerbera": "v3.3.0",
     "getarcaneapp/arcane": "v3.4.2",
     "getfider/fider": "v0.42.0",
-    "gethomepage/homepage": "v2.10.0",
+    "gethomepage/homepage": "v2.11.0",
     "getlago/lago": "v1.59.0",
     "getmaxun/maxun": "v0.1.2",
     "getmydia/mydia": "v0.20.0",
@@ -778,7 +778,7 @@
     "govigilant/vigilant": "2026.4",
     "goweft/heddle": "v0.2.1",
     "gowthamgts/mailrelay": "v1.3.0",
-    "grafana/grafana": "v13.4.0",
+    "grafana/grafana": "v13.3.4",
     "grafana/loki": "v3.6.24",
     "gramps-project/gramps": "v6.0.8",
     "grashjs/cmms": "v1.9.0",
@@ -843,7 +843,7 @@
     "hiddify/hiddify-manager": "v14.2.0",
     "hieunc229/mailflare": "v0.6.5",
     "hieventsdev/hi.events": "v2.2.0",
-    "higangssh/homebutler": "v1.14.1",
+    "higangssh/homebutler": "v1.16.0",
     "hledgerorg/hledger": "2.0",
     "hollowpnt92/docker-port-viewer": "v.01",
     "hollowpnt92/notice-screen": "v0.1",
@@ -871,7 +871,7 @@
     "hymns/hostiqo": "v1.11.4",
     "hyperion-project/hyperion.ng": "2.2.1",
     "hyscaler/hycanvas": "v0.4.1",
-    "hyvor/relay": "1.0.8",
+    "hyvor/relay": "1.0.9",
     "hywax/mafl": "v0.15.4",
     "iamspido/github-release-monitor": "v2.6.2",
     "iamtelescope/telescope": "v1.1.0",
@@ -928,7 +928,7 @@
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.45.0",
     "jaapjan14/darkroom-log": "v1.5.101",
-    "jackett/jackett": "v0.25.232",
+    "jackett/jackett": "v0.25.242",
     "jackysi/pawtunes": "v2.0.0",
     "jacoknapp/eternalvows": "v1.1.5",
     "jacoknapp/ptbot": "v1.3.3",
@@ -1010,7 +1010,7 @@
     "jt196/vanilla-cookbook": "v1.11.0",
     "jtaylortech/journalot": "v5.6.2",
     "jtdowney/tsbridge": "v0.15.2",
-    "juanfont/headscale": "v0.29.8",
+    "juanfont/headscale": "v0.29.9",
     "judochinx/rangarr": "v0.11.0",
     "julianpoy/recipesage": "v4.1.8",
     "julienhmmt/vcv": "1.11.0",
@@ -1045,7 +1045,7 @@
     "kenwetech/my-nudgr": "v1.8.0",
     "kenwetech/restoqit": "v1.6.0",
     "kenwetech/self-hosted-instance-checker": "v2.5.0",
-    "kestra-io/kestra": "v2.1.1",
+    "kestra-io/kestra": "v2.1.2",
     "kewindousse/natel": "v0.8.0",
     "keycloak/keycloak": "26.8.4",
     "kha-kis/dashgate": "v1.5.11",
@@ -1219,7 +1219,7 @@
     "m1k1o/neko": "v3.2.0",
     "m1ndgames/openfishing": "v1.3.0",
     "m3ue/m3u-editor": "v0.14.11",
-    "maathimself/mailflow": "v4.7.0",
+    "maathimself/mailflow": "v4.8.0",
     "macarooni-man/auto-mcs": "v2.4.1",
     "maciekzygmunt/excaliself": "v0.20.0",
     "madeofpendletonwool/pinepods": "0.9.3",
@@ -1250,7 +1250,7 @@
     "marcpope/borgbackupserver": "v2.102.4",
     "markbeep/audiobookrequest": "v2.0.3",
     "markrai/scrumboy": "v3.48.0",
-    "markusthiel/lumio": "v0.120.0",
+    "markusthiel/lumio": "v1.1.0",
     "marmelab/atomic-crm": "v2.0.0",
     "martynvdijke/sandwitches": "v3.23.1",
     "marvinvr/docktail": "1.9.3",
@@ -1331,7 +1331,7 @@
     "mkdocs/mkdocs": "1.6.1",
     "mkucej/i-librarian-free": "5.11.4",
     "mlapaglia/borgitory": "v3.4.2",
-    "mnfst/llm-gateway": "manifest@6.34.1",
+    "mnfst/llm-gateway": "manifest@6.34.2",
     "modom-ofn/auth-portal": "v2.0.7",
     "moghtech/komodo": "v2.4.0",
     "mohamedelashri/snipo": "v2.2.8",
@@ -1502,7 +1502,7 @@
     "orthdron/subatic": "2.7",
     "osmanahmadxai/syncle": "v1.5.0",
     "osticket/osticket": "v1.18.5",
-    "outline/outline": "v1.14.0",
+    "outline/outline": "v1.14.1",
     "outlook84/yet-another-rclone-dashboard": "v0.4.4",
     "ovasendin/markdown_preview_editor": "v1.0.0",
     "ovenmedialabs/ovenmediaengine": "v0.21.3",
@@ -1514,7 +1514,7 @@
     "owlistic-notes/owlistic": "v0.2.0",
     "owncast/owncast": "v0.3.0",
     "owncloud/core": "v7.0.15",
-    "owncloud/ocis": "v8.2.4",
+    "owncloud/ocis": "v9.0.0",
     "owntracks/frontend": "v2.15.3",
     "owntracks/recorder": "1.0.7",
     "oxynote/oxynote": "v0.14.0",
@@ -1874,7 +1874,7 @@
     "statamic/cms": "v6.45.0",
     "statping-ng/statping-ng": "v0.93.0",
     "steam-headless/docker-steam-headless": "0.2.0",
-    "stefanpejcic/openpanel": "2.0.38",
+    "stefanpejcic/openpanel": "2.0.39",
     "stefexec/calyx": "v1.3.0",
     "stepaniah/port-light": "v0.9.4",
     "stephondoestech/unraid-config-guardian": "v1.6.4",
@@ -2246,7 +2246,7 @@
     }
   },
   "polling": {
-    "next": "gogs/gogs",
+    "next": "pelican/panel",
     "pending": true
   },
   "tracking": {
@@ -2662,7 +2662,8 @@
         "460584880",
         "462969538",
         "474561628",
-        "486109681"
+        "486109681",
+        "492755480"
       ]
     },
     "100nandoo/shelfdroid": {
@@ -46635,7 +46636,8 @@
         "321376796",
         "466301499",
         "472076104",
-        "484731770"
+        "484731770",
+        "492234285"
       ]
     },
     "ericknamukolo/pulse": {
@@ -51292,7 +51294,9 @@
         "182130067",
         "181619197",
         "181519472",
-        "181156691"
+        "181156691",
+        "492476541",
+        "492495097"
       ]
     },
     "feedbin/feedbin": {
@@ -63738,7 +63742,8 @@
         "75553319",
         "443366070",
         "466603403",
-        "466595280"
+        "466595280",
+        "477676198"
       ]
     },
     "getlago/lago": {
@@ -69983,7 +69988,12 @@
         "473922744",
         "473928415",
         "473936029",
-        "473940594"
+        "473940594",
+        "492980758",
+        "492989168",
+        "492995090",
+        "492995391",
+        "492995427"
       ]
     },
     "grafana/loki": {
@@ -76145,7 +76155,9 @@
         "478456244",
         "489592070",
         "490137381",
-        "490799197"
+        "490799197",
+        "492424442",
+        "493062679"
       ]
     },
     "hkclark/pocket2linkding": {
@@ -78263,7 +78275,8 @@
         "484319909",
         "487348948",
         "487726367",
-        "489831120"
+        "489831120",
+        "492287274"
       ]
     },
     "hywax/mafl": {
@@ -83906,7 +83919,8 @@
         "487383922",
         "488815082",
         "489724908",
-        "490761333"
+        "490761333",
+        "492325141"
       ]
     },
     "jackysi/pawtunes": {
@@ -88807,7 +88821,8 @@
         "45315442",
         "44744009",
         "44576788",
-        "459642297"
+        "459642297",
+        "492541560"
       ]
     },
     "judochinx/rangarr": {
@@ -91239,7 +91254,10 @@
         "481747849",
         "483466685",
         "483566902",
-        "483646293"
+        "483646293",
+        "492911177",
+        "492931940",
+        "492992046"
       ]
     },
     "kewindousse/natel": {
@@ -113190,7 +113208,8 @@
         "472894937",
         "482094124",
         "482702543",
-        "485482526"
+        "485482526",
+        "492952025"
       ]
     },
     "macarooni-man/auto-mcs": {
@@ -115352,7 +115371,10 @@
         "491290984",
         "491574779",
         "491627010",
-        "491707584"
+        "491707584",
+        "492556023",
+        "492680460",
+        "492999120"
       ]
     },
     "marmelab/atomic-crm": {
@@ -123009,7 +123031,8 @@
         "476974385",
         "483909255",
         "486586100",
-        "488179087"
+        "488179087",
+        "493039003"
       ]
     },
     "modelrift/terrain-to-3d": {
@@ -138781,7 +138804,8 @@
         "10250965",
         "9888247",
         "9868962",
-        "490631244"
+        "490631244",
+        "492298357"
       ]
     },
     "outlook84/yet-another-rclone-dashboard": {
@@ -139212,7 +139236,9 @@
         "38190051",
         "36904650",
         "35428891",
-        "459903306"
+        "459903306",
+        "492883796",
+        "493053435"
       ]
     },
     "owntracks/frontend": {
@@ -170495,7 +170521,8 @@
         "482991202",
         "485564374",
         "486624457",
-        "487987815"
+        "487987815",
+        "492564099"
       ]
     },
     "stefexec/calyx": {
