@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 42,
-    "page_id": "ac1c76eed792653d899146eced2181484d9f705fbe0964589e79d2935edf1f86"
+    "next_page": 45,
+    "page_id": "6bebe4850ae6c0efec9a2503c5b56d5af1c270958405c919d8c2b3343f74c8cc"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -646,7 +646,7 @@
     "flaggz/mainplate": "1.2",
     "flaresolverr/flaresolverr": "v3.5.2",
     "flarum/flarum": "v2.1.0",
-    "fleetbase/fleetbase": "v0.9.13",
+    "fleetbase/fleetbase": "v0.10.0",
     "flixorui/flixor": "macos-v1.9.6",
     "flo0806/dm-hero": "v1.7.0",
     "floatpane/matcha": "v1.8.1",
@@ -683,8 +683,8 @@
     "framagit.org/pollaris/pollaris": "1.2.3",
     "frameleaf/frameleaf-app": "frameleaf-v1.4.5",
     "frappe/erpnext": "v15.129.3",
-    "frappe/helpdesk": "v16.3.0",
-    "frappe/hrms": "v15.64.13",
+    "frappe/helpdesk": "v16.4.0",
+    "frappe/hrms": "v16.62.0",
     "frederikemmer/medialyze": "v0.22.0",
     "fredrikburmester/streamystats": "v2.23.0",
     "freescout-help-desk/freescout": "1.8.256",
@@ -1296,7 +1296,7 @@
     "meeb/tubesync": "v0.20.0",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.172.0",
+    "melgarafael/deskcommcrm": "v1.174.1",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.1",
     "meme-search/meme-search": "v2.3.2",
@@ -1361,7 +1361,7 @@
     "mudler/localai": "v5.3.0",
     "muety/anchr": "3.7.3",
     "muety/wakapi": "2.20.0",
-    "multica-ai/multica": "v0.17.1",
+    "multica-ai/multica": "v0.17.2",
     "mumble-voip/mumble": "v1.5.939",
     "murtaza-nasir/maestro": "v0.1.10-alpha",
     "murtaza-nasir/speakr": "v0.12.14",
@@ -1803,7 +1803,7 @@
     "shlinkio/shlink": "v5.2.1",
     "shrikshel/server-tools": "v1.3.0",
     "shynewt/kostos": "v3.7.0",
-    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.6",
+    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.11",
     "signoz/signoz": "v0.157.0",
     "sigoden/dufs": "v0.48.0",
     "sikamikanikobg/homelab-monitor": "v0.40.8",
@@ -1822,7 +1822,7 @@
     "simplephotogallery/core": "v2.5.0",
     "simplex-chat/simplex-chat": "v7.1.10",
     "simplifaisoul/osiris": "v5.0.0",
-    "simstudioai/sim": "v0.9.88",
+    "simstudioai/sim": "v0.9.90",
     "sinamics/ztnet": "v0.8.8",
     "sintan1729/chhoto-url": "7.11.16",
     "sirclappington/enq": "v0.2.0",
@@ -1885,7 +1885,7 @@
     "stoatchat/stoatchat": "v0.16.6",
     "storybookjs/storybook": "v11.1.0",
     "strandgaard96/mc-gamertime": "v0.4.0",
-    "strapi/strapi": "v5.67.0",
+    "strapi/strapi": "v5.68.0",
     "stryan/materia": "v0.8.3",
     "studio-saelix/sencho": "v0.99.0",
     "stuffanthings/qbit_manage": "v5.0.0",
@@ -1907,7 +1907,7 @@
     "supabase/supabase": "v1.26.08",
     "super-productivity/super-productivity": "v20.4.0",
     "supernova3339/changerawr": "v1.0.7.4",
-    "superplanehq/superplane": "runner/v0.8.1",
+    "superplanehq/superplane": "runner/v0.9.0",
     "superstreamerapp/superstreamer": "v1.2.0",
     "supertokens/supertokens-core": "v12.6.0",
     "supporterino/photo-organizer": "2.0.0",
@@ -2247,8 +2247,7 @@
     }
   },
   "polling": {
-    "next": "lissy93/networking-toolbox",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -52960,7 +52959,8 @@
         "486242682",
         "487348488",
         "490948013",
-        "492748557"
+        "492748557",
+        "494405607"
       ]
     },
     "flixorui/flixor": {
@@ -60497,7 +60497,9 @@
         "81550831",
         "76362585",
         "74091852",
-        "72872414"
+        "72872414",
+        "494281442",
+        "494281594"
       ]
     },
     "frappe/hrms": {
@@ -60860,7 +60862,9 @@
         "90934873",
         "77922061",
         "484640283",
-        "484640464"
+        "484640464",
+        "494222515",
+        "494287444"
       ]
     },
     "frederikemmer/medialyze": {
@@ -119948,7 +119952,10 @@
         "492512784",
         "492912464",
         "493189188",
-        "493520873"
+        "493520873",
+        "493709366",
+        "494126212",
+        "494611998"
       ]
     },
     "melosso/beacon": {
@@ -125091,7 +125098,8 @@
         "277289555",
         "484593708",
         "487670111",
-        "490999894"
+        "490999894",
+        "494386844"
       ]
     },
     "mumble-voip/mumble": {
@@ -163869,7 +163877,12 @@
         "99439280",
         "485088106",
         "491462233",
-        "491630273"
+        "491630273",
+        "493695045",
+        "493916497",
+        "494090161",
+        "494369720",
+        "494730303"
       ]
     },
     "signoz/signoz": {
@@ -165761,7 +165774,10 @@
         "490461181",
         "490811060",
         "490818510",
-        "492204060"
+        "492204060",
+        "493678179",
+        "493710396",
+        "493921303"
       ]
     },
     "sinamics/ztnet": {
@@ -172177,7 +172193,8 @@
         "1897558",
         "1896985",
         "1896671",
-        "484821216"
+        "484821216",
+        "494620256"
       ]
     },
     "streetwriters/notesnook-sync-server": {
@@ -173350,7 +173367,9 @@
         "490593319",
         "491129030",
         "491470018",
-        "491696827"
+        "491696827",
+        "494501333",
+        "494518686"
       ]
     },
     "superstreamerapp/superstreamer": {
