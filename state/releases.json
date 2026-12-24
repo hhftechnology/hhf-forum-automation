@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 72,
-    "page_id": "78abb3420cdf6230ccbc1fe5712439f3dc0e9d147fa2dae1bcf9ea40bb61fdf8"
+    "next_page": 75,
+    "page_id": "7c9da790492aec0c492808d0d60af3f50c85b988116f54275c9d5db860e03af3"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -198,7 +198,7 @@
     "bartmoss22/kiroshi": "v0.1.0",
     "bartvantuijn/noton": "v1.0.21",
     "basecamp/fizzy": "fizzy@fe72929",
-    "basecamp/once-campfire": "v1.10.0",
+    "basecamp/once-campfire": "v1.11.0",
     "baserow/baserow": "3.0.2",
     "basicmachines-co/basic-memory": "v1.1.0",
     "battermanz/flaresync": "v2.2.0",
@@ -822,7 +822,7 @@
     "hashicorp/consul": "v2.1.1",
     "hashicorp/nomad": "v2.1.1",
     "hashicorp/vault": "v2.2.3",
-    "hatchet-dev/hatchet": "py/2.2.0",
+    "hatchet-dev/hatchet": "py/2.3.0",
     "haveagitgat/tdarr": "3.14.00",
     "hawkinslabdev/mealie-planner": "v0.9.0",
     "hawkinslabdev/motomate": "v0.9.1",
@@ -1298,7 +1298,7 @@
     "meeb/tubesync": "v0.20.0",
     "meerkatcrm/meerkat-crm": "v1.8.0",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.175.0",
+    "melgarafael/deskcommcrm": "v1.177.0",
     "melosso/beacon": "v2.0.2",
     "melosso/portway": "v0.15.2",
     "meme-search/meme-search": "v2.3.2",
@@ -1364,7 +1364,7 @@
     "mudler/localai": "v5.3.1",
     "muety/anchr": "3.7.3",
     "muety/wakapi": "2.20.0",
-    "multica-ai/multica": "v0.17.2",
+    "multica-ai/multica": "v0.17.3",
     "mumble-voip/mumble": "v1.5.939",
     "murtaza-nasir/maestro": "v0.1.10-alpha",
     "murtaza-nasir/speakr": "v0.12.16",
@@ -1806,7 +1806,7 @@
     "shlinkio/shlink": "v5.2.1",
     "shrikshel/server-tools": "v1.3.0",
     "shynewt/kostos": "v3.7.0",
-    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.14",
+    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.18",
     "signoz/signoz": "v0.157.2",
     "sigoden/dufs": "v0.48.0",
     "sikamikanikobg/homelab-monitor": "v0.41.0",
@@ -1910,7 +1910,7 @@
     "supabase/supabase": "v1.26.08",
     "super-productivity/super-productivity": "v20.4.0",
     "supernova3339/changerawr": "v1.0.7.4",
-    "superplanehq/superplane": "runner/v0.9.2",
+    "superplanehq/superplane": "runner/v0.9.3",
     "superstreamerapp/superstreamer": "v1.2.0",
     "supertokens/supertokens-core": "v12.6.0",
     "supporterino/photo-organizer": "2.0.0",
@@ -2250,8 +2250,7 @@
     }
   },
   "polling": {
-    "next": "linagora/twake-drive",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -15056,7 +15055,8 @@
         "266676495",
         "266628713",
         "266358431",
-        "484859872"
+        "484859872",
+        "496214415"
       ]
     },
     "baserow/baserow": {
@@ -75273,7 +75273,10 @@
         "493234571",
         "493239393",
         "493284826",
-        "493291241"
+        "493291241",
+        "496313166",
+        "496315721",
+        "496490559"
       ]
     },
     "haveagitgat/tdarr": {
@@ -120211,7 +120214,9 @@
         "493709366",
         "494126212",
         "494611998",
-        "495295092"
+        "495295092",
+        "496126709",
+        "496644789"
       ]
     },
     "melosso/beacon": {
@@ -125368,7 +125373,8 @@
         "484593708",
         "487670111",
         "490999894",
-        "494386844"
+        "494386844",
+        "495924156"
       ]
     },
     "mumble-voip/mumble": {
@@ -164220,7 +164226,11 @@
         "494730303",
         "495061712",
         "495321677",
-        "495526049"
+        "495526049",
+        "496054760",
+        "496262718",
+        "496299856",
+        "496564595"
       ]
     },
     "signoz/signoz": {
@@ -173722,7 +173732,9 @@
         "494501333",
         "494518686",
         "495068023",
-        "495286933"
+        "495286933",
+        "496048586",
+        "496163163"
       ]
     },
     "superstreamerapp/superstreamer": {
