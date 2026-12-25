@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 6,
-    "page_id": "252c025d03f368eca81c4df87161946fbd0c1b82af5a2bb5db7d8b31238af803"
+    "next_page": 9,
+    "page_id": "e89543b0951ab771af2351584129e56734c9228a91df7c09e053daaff4997cbf"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -399,7 +399,7 @@
     "convoypanel/panel": "v5.0.2",
     "cooklang/cookcli": "v0.43.1",
     "coollabsio/coolify": "v4.7.13",
-    "copilotkit/openbot": "v1.3.3",
+    "copilotkit/openbot": "v1.3.4",
     "coralproject/talk": "v10.0.2",
     "cordlesswool/shrtn": "v2.10.3",
     "corenting/eddrit": "v0.20.0",
@@ -613,7 +613,7 @@
     "evergreen-it-dev/folio": "v0.4.16",
     "evershopcommerce/evershop": "v2.4.0",
     "evert/h4w": "v0.2.0",
-    "every-app/open-seo": "v0.1.37",
+    "every-app/open-seo": "v0.1.38",
     "evroon/bracket": "v2.2.5",
     "exaroth/liveboat": "v1.2.0",
     "excalidraw/excalidraw": "v0.18.1",
@@ -682,7 +682,7 @@
     "framagit.org/kaihuri/mobilizon": "5.3.0",
     "framagit.org/les/gancio": "v2.0.0-beta.9",
     "framagit.org/pollaris/pollaris": "1.2.3",
-    "frameleaf/frameleaf-app": "manager-v1.4.7",
+    "frameleaf/frameleaf-app": "frameleaf-v1.4.8",
     "frappe/erpnext": "v15.129.5",
     "frappe/helpdesk": "v16.4.0",
     "frappe/hrms": "v16.62.0",
@@ -812,7 +812,7 @@
     "hamzamix/loandash": "v1.2.0",
     "hamzasaleem2/silentsheet": "v0.2.1",
     "hankscafe/omnibus": "v1.4.11",
-    "happydomain/happydeliver": "v1.3.1",
+    "happydomain/happydeliver": "v1.4.0",
     "harborguard/harborguard": "v0.2b",
     "hargata/lubelog": "v1.7.5",
     "harishdeivanayagam/rowfill": "v0.1.1-alpha",
@@ -1573,7 +1573,7 @@
     "phialsbasement/librecrawl": "v2.72",
     "photoprism/photoprism": "261223-0b3d1d45a",
     "photoview/photoview": "v2.4.0",
-    "php/frankenphp": "v1.14.2",
+    "php/frankenphp": "v1.14.3",
     "phpmyadmin/phpmyadmin": "RELEASE_5_2_3",
     "pi-hole/pi-hole": "v6.7",
     "picccassso/ariami": "v5.5.0",
@@ -1651,7 +1651,7 @@
     "quickwit-oss/quickwit": "v0.9.3",
     "quintixlabs/voux": "v3.1.1",
     "quixomatic/airwave": "v0.17.0",
-    "r-smith/deceptifeed": "v0.69.0",
+    "r-smith/deceptifeed": "v0.70.0",
     "ra341/dockman": "v3.3.1",
     "rackandhost/getmando": "v3.0.1",
     "rackemrack/ampdeck": "v1.1.0",
@@ -1806,7 +1806,7 @@
     "shlinkio/shlink": "v5.2.1",
     "shrikshel/server-tools": "v1.3.0",
     "shynewt/kostos": "v3.7.0",
-    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.18",
+    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.19",
     "signoz/signoz": "v0.157.2",
     "sigoden/dufs": "v0.48.0",
     "sikamikanikobg/homelab-monitor": "v0.41.0",
@@ -1941,7 +1941,7 @@
     "tanq16/backhub": "v0.7.0",
     "tanq16/local-content-share": "v37",
     "tarampampam/webhook-tester": "v2.3.0",
-    "taskosaur/taskosaur": "v0.1.3",
+    "taskosaur/taskosaur": "v0.1.4",
     "tasmoadmin/tasmoadmin": "v5.1.2",
     "tautulli/tautulli": "v2.19.2",
     "taylorwilsdon/git-clone-stats": "v1.2.0",
@@ -2250,8 +2250,7 @@
     }
   },
   "polling": {
-    "next": "shirsakm/nightlio",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -33939,7 +33938,8 @@
         "488847618",
         "489631207",
         "491911434",
-        "495606092"
+        "495606092",
+        "496702934"
       ]
     },
     "coralproject/talk": {
@@ -50254,7 +50254,8 @@
         "297626446",
         "475743827",
         "483655871",
-        "491789006"
+        "491789006",
+        "496650475"
       ]
     },
     "evroon/bracket": {
@@ -58817,7 +58818,8 @@
         "495901469",
         "495935125",
         "496419167",
-        "496471267"
+        "496471267",
+        "496671256"
       ]
     },
     "frappe/erpnext": {
@@ -74039,7 +74041,8 @@
         "279691630",
         "260551853",
         "257308856",
-        "477017572"
+        "477017572",
+        "496683859"
       ]
     },
     "haproxy/haproxy": {
@@ -143870,7 +143873,8 @@
         "129764077",
         "127265793",
         "124440085",
-        "486727371"
+        "486727371",
+        "496391573"
       ]
     },
     "phpmyadmin/phpmyadmin": {
@@ -154922,7 +154926,8 @@
         "206421867",
         "189790163",
         "185855193",
-        "182361296"
+        "182361296",
+        "496767642"
       ]
     },
     "ra341/dockman": {
@@ -164318,7 +164323,8 @@
         "496054760",
         "496262718",
         "496299856",
-        "496564595"
+        "496564595",
+        "496802556"
       ]
     },
     "signoz/signoz": {
@@ -175877,7 +175883,8 @@
       "seen": [
         "464535791",
         "374929761",
-        "353629255"
+        "353629255",
+        "496917669"
       ]
     },
     "tasmoadmin/tasmoadmin": {
