@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 36,
-    "page_id": "b7d154db68220029b38d0ca393f733d79009e16dea70bc31126648ae028350b2"
+    "next_page": 39,
+    "page_id": "7a6cce60dd9302762438d0f1c5f36d5797b4ca90c5497865eabe79b102e1d4d5"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -9,7 +9,7 @@
     "0x2142/frigate-notify": "v0.5.4",
     "0x2e/fusion": "v1.3.2",
     "0xerr0r/blocky": "v0.39.0",
-    "0xfurai/peekaping": "0.2.0",
+    "0xfurai/peekaping": "0.2.1",
     "0xjacky/nginx-ui": "v3.4.0",
     "100nandoo/shelfdroid": "0.6.4",
     "11notes/docker-cron": "v1.3.1",
@@ -466,12 +466,12 @@
     "dbgate/dbgate": "v7.4.0",
     "dcodesdev/letterspace": "v0.10.5",
     "ddclient/ddclient": "v4.0.0",
-    "dedicatedcode/reitti": "v5.14.3",
+    "dedicatedcode/reitti": "v5.14.4",
     "deemkeen/stegodon": "v1.9.1",
     "deep-on/dockprobe": "v1.0.0",
     "deepblue597/sixpath": "v2.1.0",
     "deepspace2/plugnpin": "v1.1.0",
-    "deeztek/hermes-secure-email-gateway": "v261130",
+    "deeztek/hermes-secure-email-gateway": "v261214",
     "defguard/defguard": "v2.2.1",
     "degoog-org/degoog": "1.3.0",
     "denho/faved": "v2.10.2",
@@ -907,7 +907,7 @@
     "insforge/insforge": "v2.3.5",
     "insomniachi/fluentfin": "0.3.8",
     "interaapps/pastefy": "7.2.7",
-    "intri-in/manage-my-damn-life-nextjs": "v0.11.0",
+    "intri-in/manage-my-damn-life-nextjs": "v0.11.1",
     "inventree/inventree": "1.7.8",
     "investbrainapp/investbrain": "v1.4.8",
     "invoiceninja/invoiceninja": "v5.14.1",
@@ -931,7 +931,7 @@
     "iv-org/invidious": "v2.20261114.0",
     "ivan-malinovski/calino": "v0.46.0",
     "jaapjan14/darkroom-log": "v1.5.101",
-    "jackett/jackett": "v0.25.273",
+    "jackett/jackett": "v0.25.282",
     "jackysi/pawtunes": "v2.0.0",
     "jacoknapp/eternalvows": "v1.1.5",
     "jacoknapp/ptbot": "v1.3.3",
@@ -1221,7 +1221,7 @@
     "m00grin/ph-intercept": "v1.7.3",
     "m1k1o/neko": "v3.2.0",
     "m1ndgames/openfishing": "v1.3.0",
-    "m3ue/m3u-editor": "v0.14.13",
+    "m3ue/m3u-editor": "v0.14.14",
     "maathimself/mailflow": "v4.8.0",
     "macarooni-man/auto-mcs": "v2.4.1",
     "maciekzygmunt/excaliself": "v0.23.0",
@@ -1253,7 +1253,7 @@
     "marcpope/borgbackupserver": "v2.102.5",
     "markbeep/audiobookrequest": "v2.0.3",
     "markrai/scrumboy": "v3.49.3",
-    "markusthiel/lumio": "v1.2.0",
+    "markusthiel/lumio": "v1.3.1",
     "marmelab/atomic-crm": "v2.2.0",
     "martynvdijke/sandwitches": "v3.26.2",
     "marvinvr/docktail": "1.9.4",
@@ -1284,7 +1284,7 @@
     "maxlerebourg/outpin": "v0.0.9",
     "mayswind/ezbookkeeping": "v2.2.0",
     "mbinorg/mbin": "v1.11.2",
-    "mbombeck/healthlog": "v1.50.2",
+    "mbombeck/healthlog": "v1.50.3",
     "mcgeezy/relaytv": "v0.16.0",
     "mddanish/vaultos": "v1.24.1",
     "mdiri-ai/soduwork": "v1.14.2",
@@ -1334,7 +1334,7 @@
     "mkdocs/mkdocs": "1.6.1",
     "mkucej/i-librarian-free": "5.11.4",
     "mlapaglia/borgitory": "v3.4.2",
-    "mnfst/llm-gateway": "manifest@6.35.0",
+    "mnfst/llm-gateway": "manifest@6.35.2",
     "modom-ofn/auth-portal": "v2.0.8",
     "moghtech/komodo": "v2.4.0",
     "mohamedelashri/snipo": "v2.2.9",
@@ -1345,7 +1345,7 @@
     "morgankryze/cairn": "v1.29.0",
     "morpheus65535/bazarr": "v1.6.3",
     "moshiur-hridoy/ododash": "v0.59.0",
-    "mostafa-wahied/portracker": "v1.3.19",
+    "mostafa-wahied/portracker": "v1.3.20",
     "movim/movim": "v0.35.5",
     "mozzo1000/booklogr": "v1.12.0",
     "mr-karan/arbok": "v0.2.1",
@@ -1405,7 +1405,7 @@
     "nextcloud/tasks": "v0.18.1",
     "nextgearslab/dashcord": "v1.9.0",
     "nextlevelbuilder/goclaw": "v3.14.0",
-    "nezhahq/nezha": "v2.13.0",
+    "nezhahq/nezha": "v2.14.0",
     "nezreka/soulsync": "3.7.5",
     "nginx-proxy/nginx-proxy": "1.11.9",
     "nguyenjessev/liquor-locker": "v2.1.1",
@@ -1568,7 +1568,7 @@
     "petervdpas/goop2": "v2.4.60",
     "petio-team/petio": "v0.5.5",
     "pglombardo/passwordpusher": "v2.20.4",
-    "pgsty/silo": "RELEASE.2026-12-16T00-00-00Z",
+    "pgsty/silo": "RELEASE.2026-12-26T00-00-00Z",
     "phalcode/gamevault-app": "1.17.5.0",
     "phialsbasement/librecrawl": "v2.72",
     "photoprism/photoprism": "261223-0b3d1d45a",
@@ -2251,7 +2251,7 @@
     }
   },
   "polling": {
-    "next": "thenickoftime/handbrake-web",
+    "next": "diygod/rsshub",
     "pending": true
   },
   "tracking": {
@@ -2487,7 +2487,8 @@
         "222886556",
         "222551171",
         "222545309",
-        "481079013"
+        "481079013",
+        "498021597"
       ]
     },
     "0xjacky/nginx-ui": {
@@ -38761,7 +38762,8 @@
         "484662782",
         "487658626",
         "489451848",
-        "490152352"
+        "490152352",
+        "498438631"
       ]
     },
     "deemkeen/stegodon": {
@@ -38868,7 +38870,8 @@
         "345934095",
         "345934088",
         "345934081",
-        "472410892"
+        "472410892",
+        "498428305"
       ]
     },
     "defguard/defguard": {
@@ -81499,7 +81502,8 @@
         "102757591",
         "102368217",
         "495846613",
-        "497154518"
+        "497154518",
+        "498082522"
       ]
     },
     "inventree/inventree": {
@@ -84455,7 +84459,8 @@
         "494061028",
         "495666050",
         "495701210",
-        "496983054"
+        "496983054",
+        "498061187"
       ]
     },
     "jackysi/pawtunes": {
@@ -113743,7 +113748,8 @@
         "485277750",
         "490252455",
         "493443216",
-        "496515310"
+        "496515310",
+        "498398123"
       ]
     },
     "maathimself/mailflow": {
@@ -116009,7 +116015,9 @@
         "492556023",
         "492680460",
         "492999120",
-        "493228453"
+        "493228453",
+        "498148044",
+        "498166883"
       ]
     },
     "marmelab/atomic-crm": {
@@ -119386,7 +119394,8 @@
         "461474884",
         "469925822",
         "479344245",
-        "488608611"
+        "488608611",
+        "498101808"
       ]
     },
     "mcgeezy/relaytv": {
@@ -123719,7 +123728,9 @@
         "486586100",
         "488179087",
         "493039003",
-        "494796730"
+        "494796730",
+        "498264948",
+        "498358513"
       ]
     },
     "modelrift/terrain-to-3d": {
@@ -124558,7 +124569,8 @@
         "242059410",
         "231910686",
         "231647827",
-        "474413159"
+        "474413159",
+        "498264342"
       ]
     },
     "movim/movim": {
@@ -132134,7 +132146,8 @@
         "485734655",
         "489695537",
         "490195656",
-        "490599957"
+        "490599957",
+        "498248094"
       ]
     },
     "nezreka/soulsync": {
@@ -143796,7 +143809,8 @@
         "286352522",
         "270320328",
         "471677712",
-        "483920630"
+        "483920630",
+        "497577446"
       ]
     },
     "phalcode/gamevault-app": {
