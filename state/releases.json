@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 54,
-    "page_id": "23823bc921d5d48e77ec08a5ec420a16c9d4f7a20fa1da8833ca8f458cdea7ac"
+    "next_page": 57,
+    "page_id": "a291ad62c1b5dd8763e8bcb23ca16ddad0badf06fe2f6708f85157a09496aa1e"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -87,6 +87,7 @@
     "alexbates/tamari": "v1.8.1",
     "alexgustafsson/cupdate": "v0.25.2",
     "alexjustesen/speedtest-tracker": "v1.16.1",
+    "alexkouzel/cinerr": "v2.0.3",
     "alexrosbach/lanlens": "v1.8.0",
     "alexrosbach/replibook": "v1.1.0",
     "alexta69/metube": "2026.12.25",
@@ -185,7 +186,7 @@
     "backuppc/backuppc": "4.4.0",
     "badraxas/plexdl": "v0.1.0",
     "bagisto/bagisto": "v2.5.3",
-    "bagofwords1/bagofwords": "v0.0.662",
+    "bagofwords1/bagofwords": "v0.0.663",
     "bakito/adguardhome-sync": "v0.10.4",
     "baldissaramatheus/tasks.md": "3.3.0",
     "balzack/databag": "v1.1.1021",
@@ -399,7 +400,7 @@
     "convoypanel/panel": "v5.0.2",
     "cooklang/cookcli": "v0.43.1",
     "coollabsio/coolify": "v4.7.13",
-    "copilotkit/openbot": "v1.4.1",
+    "copilotkit/openbot": "v1.4.2",
     "coralproject/talk": "v10.0.2",
     "cordlesswool/shrtn": "v2.10.3",
     "corenting/eddrit": "v0.20.0",
@@ -514,7 +515,7 @@
     "dmjoh/mediqux": "2.1.0",
     "dmunozv04/isponsorblocktv": "v2.11.0",
     "docker-hunterpedia/helpdock": "v1.9.0",
-    "docker-mailserver/docker-mailserver": "v18.1.0",
+    "docker-mailserver/docker-mailserver": "v18.1.1",
     "dockpeek/dockpeek": "v1.7.3",
     "dockur/macos": "v3.12",
     "dockur/windows": "v6.06",
@@ -2252,8 +2253,7 @@
     }
   },
   "polling": {
-    "next": "randomphrase/harmonist",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -7182,7 +7182,12 @@
       ]
     },
     "alexkouzel/cinerr": {
-      "seen": []
+      "seen": [
+        "499029901",
+        "499033852",
+        "499042760",
+        "499046989"
+      ]
     },
     "alexrosbach/lanlens": {
       "seen": [
@@ -13278,7 +13283,8 @@
         "490387800",
         "491963466",
         "494086265",
-        "497040140"
+        "497040140",
+        "498881348"
       ]
     },
     "bakito/adguardhome-sync": {
@@ -33999,7 +34005,8 @@
         "491911434",
         "495606092",
         "496702934",
-        "498664335"
+        "498664335",
+        "498976948"
       ]
     },
     "coralproject/talk": {
@@ -41541,7 +41548,8 @@
         "36987603",
         "496298033",
         "496469651",
-        "497533291"
+        "497533291",
+        "498817301"
       ]
     },
     "dockpeek/dockpeek": {
