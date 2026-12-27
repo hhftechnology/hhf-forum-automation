@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 57,
-    "page_id": "a291ad62c1b5dd8763e8bcb23ca16ddad0badf06fe2f6708f85157a09496aa1e"
+    "next_page": 60,
+    "page_id": "38ec0f65c2c09f145ffbb176277a6f3caea4c9b9384b000e52cb003a6db91cac"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -270,7 +270,7 @@
     "budibase/budibase": "v4.6.0",
     "budtmo/docker-android": "v3.9.1-p3",
     "bugsink/bugsink": "2.7.3",
-    "bulwarkmail/webmail": "1.22.4",
+    "bulwarkmail/webmail": "1.26.0",
     "bunkeriot/bunkerm": "v2.0.0",
     "bunkerity/bunkerweb": "v1.6.20",
     "bureaucatorg/bureaucat": "v0.21.7",
@@ -427,7 +427,7 @@
     "cypht-org/cypht": "v2.15.0",
     "dacid99/eonvelope": "0.8.1",
     "dadaloop82/evershelf": "v2.4.1",
-    "dagucloud/dagu": "v2.32.0",
+    "dagucloud/dagu": "helm-dagu-2.0.14",
     "dahanitamar/docknest": "v3.0.12",
     "dakheera47/job-ops": "v0.15.0",
     "dakoller/markdown-epub-converter": "v0.1.0",
@@ -656,7 +656,7 @@
     "flohoss/gocron": "2026.12.1",
     "florian-strasser/lokalboards": "v0.45.0",
     "fluent/fluentd": "v1.20.1",
-    "fluxerapp/fluxer": "fluxer-voice@2026.1226.184705",
+    "fluxerapp/fluxer": "fluxer-app-proxy@2026.1226.221317",
     "flyinpancake/yoink": "v0.1.7",
     "foks-proj/go-foks": "v0.1.9",
     "foldergram/foldergram": "v1.4.2",
@@ -707,7 +707,7 @@
     "gamosoft/notediscovery": "v0.37.0",
     "gaodes/booksearcher": "v0.3.1",
     "garethgeorge/backrest": "v1.15.1",
-    "gaseous-project/gaseous-server": "v2.0.0",
+    "gaseous-project/gaseous-server": "v2.0.1",
     "gauthiernelkinsky/shipshipship": "v1.3.5",
     "gavndev/codetta": "v0.25.2",
     "gchq/cyberchef": "v11.7.0",
@@ -757,7 +757,7 @@
     "gjessing1/epub-bookprep": "v1.0.7",
     "gladysassistant/gladys": "v5.3.8",
     "glanceapp/glance": "v0.8.9",
-    "glauth/glauth": "GLAuth-v2.5.5",
+    "glauth/glauth": "GLAuth-v2.5.6",
     "glenndehaan/unifi-voucher-site": "8.14.0",
     "glpi-project/glpi": "12.0.3",
     "gmag11/paperless_ngx_uploader": "1.8.5",
@@ -1470,7 +1470,7 @@
     "olimic1000/vinylflow": "v0.2.0-beta19",
     "oliverbravery/printguard": "v3.1.1",
     "olivetin/olivetin": "3000.24.3",
-    "olivierlambert/calrs": "v2.0.0",
+    "olivierlambert/calrs": "v2.0.2",
     "ombi-app/ombi": "v4.53.10",
     "omnara-ai/omnara": "cluster-v0.2.43",
     "oneuptime/oneuptime": "18.7.6",
@@ -1660,7 +1660,7 @@
     "rackulalives/rackula": "v26.12.2",
     "radarr/radarr": "v7.1.2.11103",
     "raffomania/ties": "v0.4.0",
-    "rajnandan1/kener": "v4.3.3",
+    "rajnandan1/kener": "v4.3.5",
     "rajnishone/qbitconnect": "v1.6.6",
     "ralex91/razzia": "4.1.3",
     "ralsina/grafito": "v1.7.0",
@@ -1885,7 +1885,7 @@
     "stepaniah/port-light": "v0.9.4",
     "stephondoestech/unraid-config-guardian": "v1.6.4",
     "stevezau/shortlist": "v1.18.1",
-    "stffnb/edentext": "v0.18.0",
+    "stffnb/edentext": "v0.19.0",
     "stirling-tools/stirling-pdf": "v3.6.3",
     "stoatchat/stoatchat": "v0.16.6",
     "storybookjs/storybook": "v11.1.0",
@@ -1938,7 +1938,7 @@
     "tabbyml/tabby": "v0.32.0",
     "tahahydra/compdesk": "v0.8.4",
     "tailscale/tailscale": "v1.106.7",
-    "tale/headplane": "v0.8.3",
+    "tale/headplane": "v0.8.4",
     "tandoorrecipes/recipes": "2.7.12",
     "tanq16/backhub": "v0.7.0",
     "tanq16/local-content-share": "v37",
@@ -2253,7 +2253,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "maildev/maildev",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -20577,7 +20578,8 @@
         "494813693",
         "496910936",
         "497622127",
-        "497622144"
+        "497622144",
+        "498949823"
       ]
     },
     "bunkeriot/bunkerm": {
@@ -36511,7 +36513,8 @@
         "490013728",
         "490090567",
         "496988162",
-        "498683960"
+        "498683960",
+        "499094283"
       ]
     },
     "dahanitamar/docknest": {
@@ -57402,7 +57405,9 @@
         "498074193",
         "498082226",
         "498722841",
-        "498753753"
+        "498753753",
+        "498922823",
+        "498928570"
       ]
     },
     "flyinpancake/yoink": {
@@ -63048,7 +63053,8 @@
         "112049181",
         "112045166",
         "111785213",
-        "493840810"
+        "493840810",
+        "499030876"
       ]
     },
     "gauthiernelkinsky/shipshipship": {
@@ -67905,7 +67911,8 @@
         "23933294",
         "14694261",
         "12037312",
-        "10963154"
+        "10963154",
+        "498881867"
       ]
     },
     "glenndehaan/unifi-voucher-site": {
@@ -136077,7 +136084,9 @@
         "296453100",
         "295592196",
         "295529787",
-        "295330243"
+        "295330243",
+        "498962998",
+        "499056237"
       ]
     },
     "ombi-app/ombi": {
@@ -155493,7 +155502,9 @@
         "494027403",
         "494656193",
         "496118574",
-        "496324978"
+        "496324978",
+        "498901178",
+        "499135827"
       ]
     },
     "rajnishone/qbitconnect": {
@@ -171661,7 +171672,8 @@
         "387406323",
         "461562417",
         "478432212",
-        "491989030"
+        "491989030",
+        "498993251"
       ]
     },
     "stirling-tools/stirling-pdf": {
@@ -175906,7 +175918,8 @@
         "253920005",
         "220860888",
         "210561109",
-        "479967218"
+        "479967218",
+        "498958971"
       ]
     },
     "tandoorrecipes/recipes": {
