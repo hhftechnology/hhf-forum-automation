@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 15,
-    "page_id": "8347e8b5c3cad8ecc4949541c1ce87a31aec66cb14e78cbd713cd194d9e6c4e1"
+    "next_page": 18,
+    "page_id": "6f85106027466bc36e6e1476c66f0677463d9af56e27a1352ba0b7d0d6c504e4"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -79,7 +79,7 @@
     "alangrainger/immich-public-proxy": "v4.3.1",
     "albertasaftei/plumio": "v2.13.1",
     "alchemillahq/sylve": "v0.3.1",
-    "aldinokemal/go-whatsapp-web-multidevice": "v10.10.0",
+    "aldinokemal/go-whatsapp-web-multidevice": "v10.11.0",
     "aleksilassila/reiverr": "v3.0.0-beta.1",
     "aletech-solutions/open-atlas-node": "0.1.2",
     "alex289/marp-collab": "marp-collab@0.10.0",
@@ -158,7 +158,7 @@
     "athenanetworks/ssh_commander": "v1.0.33",
     "atheos/atheos": "v601",
     "athou/commafeed": "8.0.0",
-    "attendee-labs/attendee": "v1.115.6",
+    "attendee-labs/attendee": "v1.118.0",
     "atuinsh/atuin": "v18.29.0",
     "auanasgheps/whatsapp-backup-tools": "v0.100",
     "aunefyren/poenskelisten": "v2.8.0",
@@ -186,7 +186,7 @@
     "backuppc/backuppc": "4.4.0",
     "badraxas/plexdl": "v0.1.0",
     "bagisto/bagisto": "v2.5.3",
-    "bagofwords1/bagofwords": "v0.0.667",
+    "bagofwords1/bagofwords": "v0.0.668",
     "bakito/adguardhome-sync": "v0.10.4",
     "baldissaramatheus/tasks.md": "3.3.0",
     "balzack/databag": "v1.1.1021",
@@ -287,7 +287,7 @@
     "calcom/cal.diy": "v6.2.0",
     "calibrain/shelfmark": "v1.9.1",
     "canner/wrenai": "wren-v0.19.0",
-    "capcom6/android-sms-gateway": "v1.80.3",
+    "capcom6/android-sms-gateway": "v1.80.4",
     "caprover/caprover": "v1.17.0",
     "capsoftware/cap": "cap-v0.7.1",
     "carlnewton/habitat": "1.8.1",
@@ -400,7 +400,7 @@
     "convoypanel/panel": "v5.0.2",
     "cooklang/cookcli": "v0.44.0",
     "coollabsio/coolify": "v4.7.13",
-    "copilotkit/openbot": "v1.4.2",
+    "copilotkit/openbot": "v1.4.3",
     "coralproject/talk": "v10.0.2",
     "cordlesswool/shrtn": "v2.10.3",
     "corenting/eddrit": "v0.20.0",
@@ -415,7 +415,7 @@
     "cristianadrielbraun/gofer": "v0.30.0",
     "crocodilestick/calibre-web-automated": "v5.0.0",
     "crocofied/portnote": "v1.2.0",
-    "croffasia/itsaplan": "v2.1.0",
+    "croffasia/itsaplan": "v2.2.0",
     "cronitorio/cronitor-cli": "34.0",
     "crosstalk-solutions/project-nomad": "v1.36.1",
     "crowdsecurity/crowdsec": "v1.8.3",
@@ -824,7 +824,7 @@
     "hashicorp/consul": "v2.1.1",
     "hashicorp/nomad": "v2.1.1",
     "hashicorp/vault": "v2.2.3",
-    "hatchet-dev/hatchet": "py/2.3.0",
+    "hatchet-dev/hatchet": "py/2.3.1",
     "haveagitgat/tdarr": "3.14.00",
     "hawkinslabdev/mealie-planner": "v0.9.0",
     "hawkinslabdev/motomate": "v0.9.1",
@@ -906,7 +906,7 @@
     "influxdata/telegraf": "v1.41.0",
     "infobyte/faraday": "v5.26.1",
     "inovector/mixpost": "3.0.2",
-    "insforge/insforge": "v2.3.5",
+    "insforge/insforge": "v2.3.6",
     "insomniachi/fluentfin": "0.3.8",
     "interaapps/pastefy": "7.2.7",
     "intri-in/manage-my-damn-life-nextjs": "v0.11.1",
@@ -1300,7 +1300,7 @@
     "meeb/tubesync": "v0.20.2",
     "meerkatcrm/meerkat-crm": "v2.0.1",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.177.0",
+    "melgarafael/deskcommcrm": "v1.178.0",
     "melosso/beacon": "v2.2.0",
     "melosso/portway": "v0.15.3",
     "meme-search/meme-search": "v2.3.2",
@@ -1366,7 +1366,7 @@
     "mudler/localai": "v5.3.1",
     "muety/anchr": "3.7.3",
     "muety/wakapi": "2.20.1",
-    "multica-ai/multica": "v0.17.4",
+    "multica-ai/multica": "v0.18.0",
     "mumble-voip/mumble": "v1.5.939",
     "murtaza-nasir/maestro": "v0.1.10-alpha",
     "murtaza-nasir/speakr": "v0.12.18",
@@ -1828,7 +1828,7 @@
     "simplephotogallery/core": "v2.5.0",
     "simplex-chat/simplex-chat": "v7.1.10",
     "simplifaisoul/osiris": "v5.0.0",
-    "simstudioai/sim": "v0.9.91",
+    "simstudioai/sim": "v0.9.92",
     "sinamics/ztnet": "v0.8.11",
     "sintan1729/chhoto-url": "7.11.17",
     "sirclappington/enq": "v0.2.0",
@@ -2254,8 +2254,7 @@
     }
   },
   "polling": {
-    "next": "billionmail/billionmail",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -6774,7 +6773,8 @@
         "488689601",
         "489762920",
         "495576718",
-        "499309579"
+        "499309579",
+        "501028092"
       ]
     },
     "aleksilassila/reiverr": {
@@ -11586,7 +11586,10 @@
         "486877616",
         "495633701",
         "495649608",
-        "495654404"
+        "495654404",
+        "501383979",
+        "501474539",
+        "501530147"
       ]
     },
     "atuinsh/atuin": {
@@ -13313,7 +13316,8 @@
         "499231180",
         "499819096",
         "499991476",
-        "500045383"
+        "500045383",
+        "501356961"
       ]
     },
     "bakito/adguardhome-sync": {
@@ -22215,7 +22219,8 @@
         "482560253",
         "484306456",
         "487309604",
-        "492064928"
+        "492064928",
+        "493847513"
       ]
     },
     "caprover/caprover": {
@@ -34070,7 +34075,8 @@
         "495606092",
         "496702934",
         "498664335",
-        "498976948"
+        "498976948",
+        "500489958"
       ]
     },
     "coralproject/talk": {
@@ -35474,7 +35480,8 @@
         "358614169",
         "358036973",
         "487159847",
-        "491839848"
+        "491839848",
+        "501608215"
       ]
     },
     "cronitorio/cronitor-cli": {
@@ -75705,7 +75712,8 @@
         "493291241",
         "496313166",
         "496315721",
-        "496490559"
+        "496490559",
+        "501553062"
       ]
     },
     "haveagitgat/tdarr": {
@@ -81609,7 +81617,8 @@
         "253794902",
         "250939054",
         "250639357",
-        "250380388"
+        "250380388",
+        "501579775"
       ]
     },
     "insomniachi/fluentfin": {
@@ -120798,7 +120807,8 @@
         "494611998",
         "495295092",
         "496126709",
-        "496644789"
+        "496644789",
+        "501080862"
       ]
     },
     "melosso/beacon": {
@@ -125983,7 +125993,8 @@
         "490999894",
         "494386844",
         "495924156",
-        "497177017"
+        "497177017",
+        "500657164"
       ]
     },
     "mumble-voip/mumble": {
@@ -166894,7 +166905,8 @@
         "493678179",
         "493710396",
         "493921303",
-        "495186168"
+        "495186168",
+        "500767859"
       ]
     },
     "sinamics/ztnet": {
