@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 18,
-    "page_id": "6f85106027466bc36e6e1476c66f0677463d9af56e27a1352ba0b7d0d6c504e4"
+    "next_page": 21,
+    "page_id": "211eba19b1190b65278cb134a688f036813bffb642fb231a33ed290d37c38cc9"
   },
   "last": {
     "0pandadev/ziit": "v1.3.5",
@@ -162,7 +162,7 @@
     "atuinsh/atuin": "v18.29.0",
     "auanasgheps/whatsapp-backup-tools": "v0.100",
     "aunefyren/poenskelisten": "v2.8.0",
-    "aureuserp/aureuserp": "v1.8.0",
+    "aureuserp/aureuserp": "v1.8.1",
     "authelia/authelia": "v4.39.28",
     "authgear/authgear-server": "2026-12-24.0",
     "auto3t/auto3t": "v0.2.2",
@@ -198,7 +198,7 @@
     "bartei/wiregui": "v1.2.1",
     "bartmoss22/kiroshi": "v0.1.0",
     "bartvantuijn/noton": "v1.0.21",
-    "basecamp/fizzy": "fizzy@76610ac",
+    "basecamp/fizzy": "fizzy@98ac31f",
     "basecamp/once-campfire": "v1.11.0",
     "baserow/baserow": "3.0.2",
     "basicmachines-co/basic-memory": "v1.1.0",
@@ -221,7 +221,7 @@
     "biersoeckli/quickstack": "1.0.1",
     "bifrost0x/webssh": "v3.6.4",
     "bigbluebutton/bigbluebutton": "v4.0.8",
-    "bigcapitalhq/bigcapital": "v0.25.60",
+    "bigcapitalhq/bigcapital": "v0.25.61",
     "bijomaru78/eccm": "1.0.6",
     "bilde2910/hauk": "v1.7.1",
     "billionmail/billionmail": "v4.9",
@@ -258,7 +258,7 @@
     "bpatrik/pigallery2": "4.0.0",
     "bradgroux/veritas-kanban": "v6.4.0",
     "brandawg93/peanut": "v6.4.0",
-    "bretzel-app/crumbs": "v0.38.0",
+    "bretzel-app/crumbs": "v0.39.0",
     "brramble/homie": "V1.4.2",
     "brufdev/many-notes": "v0.19.1",
     "bryanmanio/ballast": "v1.3.2",
@@ -270,7 +270,7 @@
     "budibase/budibase": "v4.6.0",
     "budtmo/docker-android": "v3.9.1-p3",
     "bugsink/bugsink": "2.7.4",
-    "bulwarkmail/webmail": "1.22.5",
+    "bulwarkmail/webmail": "1.22.8",
     "bunkeriot/bunkerm": "v2.0.0",
     "bunkerity/bunkerweb": "v1.6.20",
     "bureaucatorg/bureaucat": "v0.21.7",
@@ -312,10 +312,10 @@
     "chartbrew/chartbrew": "v6.0.2",
     "chartdb/chartdb": "v1.21.0",
     "chase-roohms/dumpsterr": "v1.6.0",
-    "chattocorp/chatto": "v0.6.2",
+    "chattocorp/chatto": "v0.6.3",
     "chatwoot/chatwoot": "v4.21.0",
     "cheatsnake/airstation": "1.4.1",
-    "chevereto/chevereto": "5.0.3",
+    "chevereto/chevereto": "5.0.4",
     "chibisafe/chibisafe": "v7.2.0",
     "chimedeck/chimedeck": "v2.0.0",
     "chivo-systems/shinar": "1.0.0",
@@ -342,7 +342,7 @@
     "clarkemedia/email-signature-generator": "v1.4.1",
     "cleanuparr/cleanuparr": "v2.11.5",
     "clemcer/loggifly": "v2.2.0",
-    "clickhouse/clickhouse": "v26.8.79.8-lts",
+    "clickhouse/clickhouse": "v26.8.80.15-lts",
     "clickhouse/clickstack": "cli-v0.9.3",
     "clidey/whodb": "0.145.0",
     "cliophate/paper-reader": "v0.1.0",
@@ -374,7 +374,7 @@
     "codebude/librislog": "v1.14.0",
     "coder/code-server": "v4.151.0",
     "coder/coder": "v2.39.9",
-    "coderaiser/cloudcmd": "v20.0.3",
+    "coderaiser/cloudcmd": "v20.0.4",
     "coderamp-labs/pad.ws": "v0.1.0",
     "coderluii/holyclaude": "v1.7.1",
     "codeswhat/drydock": "v1.9.0",
@@ -473,7 +473,7 @@
     "deepblue597/sixpath": "v2.1.0",
     "deepspace2/plugnpin": "v1.1.0",
     "deeztek/hermes-secure-email-gateway": "v261214",
-    "defguard/defguard": "v2.2.1",
+    "defguard/defguard": "v2.1.3",
     "degoog-org/degoog": "1.3.0",
     "denho/faved": "v2.10.2",
     "denizsafak/abogen": "v1.3.1",
@@ -522,7 +522,7 @@
     "docmost/docmost": "v0.98.2",
     "doctor-io/homeio": "v2.1.6",
     "documenso/documenso": "v2.23.1",
-    "docusealco/docuseal": "3.4.4",
+    "docusealco/docuseal": "3.4.5",
     "dodelidoo-labs/sonobarr": "0.13.0",
     "doen1el/calibre-web-companion": "v2.3.17",
     "doezer/questarr": "v1.7.3",
@@ -595,15 +595,15 @@
     "emlopezr/trackwatch": "2.1.2",
     "emoncms/emoncms": "12.2.7",
     "enchant97/note-mark": "v1.1.3",
-    "endurain-project/endurain": "v0.22.4",
+    "endurain-project/endurain": "v0.22.5",
     "ente/ente": "photos-v1.3.73",
     "enterpilot/gomodel": "v0.2.15",
     "epoupon/lms": "v3.85.0",
-    "ergochat/ergo": "v2.19.2",
+    "ergochat/ergo": "v2.19.3",
     "ericerkz/kept": "v1.9.12",
     "error311/filerise": "v3.52.0",
     "erugooss/erugo": "v0.5.2",
-    "esphome/esphome": "2026.12.2",
+    "esphome/esphome": "2026.12.3",
     "espocrm/espocrm": "10.1.10",
     "ethanocurtis/multinotify": "v1.7",
     "ether/etherpad": "v3.5.0",
@@ -638,10 +638,10 @@
     "feeddeck/feeddeck": "v1.4.1",
     "felladrin/minisearch": "2026.12.26",
     "ferronweb/ferron": "2.8.1",
-    "figranium/figranium": "v0.24.0",
+    "figranium/figranium": "v1.0.0",
     "filegator/filegator": "v8.2.0",
     "finsys/dockhand": "v1.0.62",
-    "firefly-iii/firefly-iii": "v6.7.24",
+    "firefly-iii/firefly-iii": "v6.7.25",
     "fireshare-app/fireshare": "v2.0.2",
     "firezone/firezone": "gui-client-1.5.23",
     "fisharebest/webtrees": "2.2.8",
@@ -656,7 +656,7 @@
     "flohoss/gocron": "2026.12.1",
     "florian-strasser/lokalboards": "v0.45.0",
     "fluent/fluentd": "v1.20.1",
-    "fluxerapp/fluxer": "fluxer-app-proxy@2026.1228.43303",
+    "fluxerapp/fluxer": "fluxer-unfurl@2026.1229.70602",
     "flyinpancake/yoink": "v0.1.7",
     "foks-proj/go-foks": "v0.1.9",
     "foldergram/foldergram": "v1.4.2",
@@ -664,19 +664,19 @@
     "forgejo.isvery.ninja/xrsh/xrsh": "0.142",
     "formbricks/formbricks": "6.3.2",
     "formsmith746/sketchforge-3d": "v1.0.3",
-    "fosrl/android": "0.12.0",
-    "fosrl/apple#ios-": "ios-0.15.1",
-    "fosrl/apple#mac-": "mac-0.16.2",
+    "fosrl/android": "0.13.0",
+    "fosrl/apple#ios-": "ios-0.16.0",
+    "fosrl/apple#mac-": "mac-0.17.0",
     "fosrl/badger": "v1.8.0",
-    "fosrl/cli": "0.24.3",
+    "fosrl/cli": "0.25.0",
     "fosrl/gerbil": "1.6.1",
     "fosrl/helm-charts": "pangolin-0.4.0",
-    "fosrl/newt": "1.22.2",
-    "fosrl/olm": "1.11.2",
+    "fosrl/newt": "1.23.0",
+    "fosrl/olm": "1.12.0",
     "fosrl/pangolin": "1.29.0",
     "fosrl/pangolin-node": "1.7.0",
-    "fosrl/windows-linux#linux-": "linux-0.4.2",
-    "fosrl/windows-linux#windows-": "windows-0.19.2",
+    "fosrl/windows-linux#linux-": "linux-0.5.0",
+    "fosrl/windows-linux#windows-": "windows-0.20.0",
     "foxxmd/docker-proxy-filter": "0.1.2",
     "foxxmd/multi-scrobbler": "0.21.7",
     "frain-dev/convoy": "v26.11.1",
@@ -691,7 +691,7 @@
     "frederikemmer/medialyze": "v0.22.0",
     "fredrikburmester/streamystats": "v2.23.2",
     "freescout-help-desk/freescout": "1.8.257",
-    "freika/dawarich": "1.26.5",
+    "freika/dawarich": "1.26.6",
     "freshrss/freshrss": "1.31.1",
     "friendica/friendica": "2026.05-1",
     "fscorrupt/posterizarr": "4.0.13",
@@ -718,7 +718,7 @@
     "gerardpollorebozado/social-to-mealie": "v1.8.3",
     "gerbera/gerbera": "v3.3.0",
     "getarcaneapp/arcane": "v3.5.1",
-    "getfider/fider": "v0.42.0",
+    "getfider/fider": "v0.43.0",
     "gethomepage/homepage": "v2.11.0",
     "getlago/lago": "v1.59.0",
     "getmaxun/maxun": "v0.1.2",
@@ -733,7 +733,7 @@
     "ghjj123/brainrotguard": "v1.33.0",
     "ghltshubh/mediashelf": "v0.1.14",
     "ghobs91/mediora": "v1.0.16",
-    "ghostfolio/ghostfolio": "3.110.1",
+    "ghostfolio/ghostfolio": "3.111.0",
     "ghostwriters/dockstarter": "v1.20261228.0",
     "gilbertchen/duplicacy": "v3.3.1",
     "gillberg1111/linearr": "v3.11.4",
@@ -853,12 +853,12 @@
     "hollowpnt92/notice-screen": "v0.1",
     "holyarrs/holyarrs": "1.4.19",
     "homarr-labs/homarr": "v2.17.1",
-    "home-assistant/core": "2026.12.3",
+    "home-assistant/core": "2026.12.4",
     "homer-dashboard/homer": "v26.12.3",
     "honklam/dynos": "v0.1.4",
     "hook0/hook0": "frontend/v1.2.1",
     "hoppscotch/hoppscotch": "2026.11.1",
-    "hoshinosuzumi/chronoframe": "v1.3.1",
+    "hoshinosuzumi/chronoframe": "v1.4.0",
     "hosteroid/domain-monitor": "v1.2.0",
     "hound-media-server/hound": "v0.4.5-beta",
     "hrbingr/bookhaven": "1.8.1",
@@ -1059,7 +1059,7 @@
     "kikootwo/readmeabook": "v1.4.0",
     "kilianjpo/mybangs": "0.2.5",
     "kimai/kimai": "2.78.0",
-    "kimdre/doco-cd": "v0.145.1",
+    "kimdre/doco-cd": "v0.146.0",
     "kingdaniel4747/musicload": "v1.9",
     "kinto/kinto": "26.6.2",
     "kite-org/kite": "v0.22.0",
@@ -1378,7 +1378,7 @@
     "mxpv/podsync": "v2.8.0",
     "mylarcomics/mylar3": "v0.11.0",
     "n0rdy/pooml": "v0.6.3",
-    "n8n-io/n8n#n8n@": "n8n@3.7.6",
+    "n8n-io/n8n#n8n@": "n8n@1.123.113",
     "nandyalu/trailarr": "v0.15.1",
     "nanocoai/nanoclaw": "v2026.11.0",
     "nasogaa/immich-drop": "v0.5.0-beta",
@@ -1673,7 +1673,7 @@
     "rargames/4gaboards": "v3.3.17",
     "raunot/rewindarr": "v5.21.0",
     "rawpair/rawpair": "v0.0.6",
-    "raydak-labs/configarr": "v1.45.0",
+    "raydak-labs/configarr": "v1.45.1",
     "rclone/rclone": "v1.76.1",
     "rcourtman/pulse": "helm-chart-6.11.1",
     "rdeangel/instradaogm": "v2.0.1",
@@ -1960,7 +1960,7 @@
     "tecnativa/docker-socket-proxy": "v0.6.0",
     "tedhinklater/jellyfin-featured-content-bar": "2.6.1",
     "teecodedev/gyroidvault": "v2.6.1",
-    "teelur/budget-board": "v3.9.5",
+    "teelur/budget-board": "v3.9.6",
     "teknostom/bouncarr": "1.0.0",
     "tencent/loopforge": "v0.4.6",
     "terdia/mqttui": "v2.0.2",
@@ -2254,7 +2254,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "go-gitea/gitea",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -11731,7 +11732,8 @@
         "276321070",
         "257844395",
         "251074762",
-        "246778321"
+        "246778321",
+        "501965840"
       ]
     },
     "authelia/authelia": {
@@ -15086,7 +15088,10 @@
         "494217287",
         "494998344",
         "495001720",
-        "496177156"
+        "496177156",
+        "501432079",
+        "501669439",
+        "502508598"
       ]
     },
     "basecamp/once-campfire": {
@@ -16588,7 +16593,8 @@
         "487825820",
         "490291729",
         "498270046",
-        "498839723"
+        "498839723",
+        "501462896"
       ]
     },
     "bijomaru78/eccm": {
@@ -18989,7 +18995,8 @@
         "293804786",
         "293797567",
         "293724175",
-        "293714890"
+        "293714890",
+        "502409196"
       ]
     },
     "brramble/homie": {
@@ -20621,7 +20628,12 @@
         "497622144",
         "498949823",
         "499322830",
-        "499384588"
+        "499384588",
+        "501294764",
+        "501424318",
+        "501546649",
+        "501692708",
+        "501912331"
       ]
     },
     "bunkeriot/bunkerm": {
@@ -26127,7 +26139,8 @@
         "467960304",
         "469293197",
         "494834432",
-        "495082168"
+        "495082168",
+        "502223160"
       ]
     },
     "chatwoot/chatwoot": {
@@ -26347,7 +26360,8 @@
         "486882582",
         "488510167",
         "489464533",
-        "496452986"
+        "496452986",
+        "502348253"
       ]
     },
     "chibisafe/chibisafe": {
@@ -28762,7 +28776,12 @@
         "500506606",
         "500555917",
         "500621912",
-        "500697120"
+        "500697120",
+        "502000454",
+        "502065882",
+        "502121304",
+        "502193976",
+        "502277400"
       ]
     },
     "clickhouse/clickstack": {
@@ -32157,7 +32176,8 @@
         "482023109",
         "482352897",
         "483075509",
-        "500147201"
+        "500147201",
+        "501626137"
       ]
     },
     "coderamp-labs/pad.ws": {
@@ -39048,7 +39068,9 @@
         "99743888",
         "99707350",
         "87766945",
-        "459520246"
+        "459520246",
+        "500970339",
+        "502143142"
       ]
     },
     "degoog-org/degoog": {
@@ -42224,7 +42246,8 @@
         "463386862",
         "472151347",
         "481354293",
-        "491083242"
+        "491083242",
+        "501164158"
       ]
     },
     "dodelidoo-labs/sonobarr": {
@@ -46559,7 +46582,8 @@
         "485299141",
         "485563412",
         "486503668",
-        "494855745"
+        "494855745",
+        "502194763"
       ]
     },
     "ente/ente": {
@@ -47094,7 +47118,8 @@
         "8214611",
         "7927204",
         "7871712",
-        "499310714"
+        "499310714",
+        "501369440"
       ]
     },
     "ericerkz/kept": {
@@ -47705,7 +47730,8 @@
         "477406150",
         "484923981",
         "485546304",
-        "490520009"
+        "490520009",
+        "501687362"
       ]
     },
     "espocrm/espocrm": {
@@ -51981,7 +52007,8 @@
         "273470294",
         "273120001",
         "273117522",
-        "461537715"
+        "461537715",
+        "502469555"
       ]
     },
     "filegator/filegator": {
@@ -52485,7 +52512,8 @@
         "485818150",
         "488813207",
         "490672601",
-        "497383998"
+        "497383998",
+        "502109311"
       ]
     },
     "fireshare-app/fireshare": {
@@ -57545,7 +57573,51 @@
         "500329043",
         "500341730",
         "500368278",
-        "500368903"
+        "500368903",
+        "501073986",
+        "501075138",
+        "501091363",
+        "501125638",
+        "501130298",
+        "501169259",
+        "501220099",
+        "501244220",
+        "501263706",
+        "501301897",
+        "501354583",
+        "501359332",
+        "501381469",
+        "501386194",
+        "501411376",
+        "501416704",
+        "501468980",
+        "501501155",
+        "501502091",
+        "501541052",
+        "501543713",
+        "501549476",
+        "501559618",
+        "501572443",
+        "501575065",
+        "501587462",
+        "501613611",
+        "501647545",
+        "501647192",
+        "501694184",
+        "501696634",
+        "501710380",
+        "501716527",
+        "501776566",
+        "501781159",
+        "501795932",
+        "501857761",
+        "501865785",
+        "501866266",
+        "501869442",
+        "501907397",
+        "501947839",
+        "501994507",
+        "502003539"
       ]
     },
     "flyinpancake/yoink": {
@@ -57906,7 +57978,8 @@
         "452863306",
         "455883338",
         "468453823",
-        "472961047"
+        "472961047",
+        "501119522"
       ]
     },
     "fosrl/apple#ios-": {
@@ -57931,7 +58004,8 @@
         "451607495",
         "468392192",
         "472955848",
-        "476050120"
+        "476050120",
+        "501127333"
       ]
     },
     "fosrl/apple#mac-": {
@@ -57960,7 +58034,8 @@
         "468384754",
         "472952025",
         "476043147",
-        "477269691"
+        "477269691",
+        "501122953"
       ]
     },
     "fosrl/badger": {
@@ -58029,7 +58104,8 @@
         "472924975",
         "474284215",
         "477204274",
-        "478862125"
+        "478862125",
+        "501183311"
       ]
     },
     "fosrl/gerbil": {
@@ -58137,7 +58213,8 @@
         "468351002",
         "472898663",
         "474257629",
-        "478869178"
+        "478869178",
+        "501195782"
       ]
     },
     "fosrl/olm": {
@@ -58170,7 +58247,8 @@
         "236151281",
         "472906141",
         "475583197",
-        "477014222"
+        "477014222",
+        "501169459"
       ]
     },
     "fosrl/pangolin": {
@@ -58285,7 +58363,8 @@
         "473914786",
         "474395751",
         "475488509",
-        "488412611"
+        "488412611",
+        "501229022"
       ]
     },
     "fosrl/pangolin-node": {
@@ -58314,7 +58393,8 @@
         "468374169",
         "472934753",
         "475619439",
-        "477216154"
+        "477216154",
+        "501110266"
       ]
     },
     "fosrl/windows-linux#windows-": {
@@ -58357,7 +58437,8 @@
         "468372702",
         "472932910",
         "475617465",
-        "477214772"
+        "477214772",
+        "501109080"
       ]
     },
     "foundryvtt/foundryvtt": {
@@ -62143,7 +62224,8 @@
         "497278208",
         "497735720",
         "497794778",
-        "499593689"
+        "499593689",
+        "501116383"
       ]
     },
     "freshrss/freshrss": {
@@ -64242,7 +64324,8 @@
         "6920540",
         "6272101",
         "5926598",
-        "466059428"
+        "466059428",
+        "501419149"
       ]
     },
     "gethomepage/homepage": {
@@ -66073,7 +66156,8 @@
         "491728845",
         "497476257",
         "499717002",
-        "499764886"
+        "499764886",
+        "502208400"
       ]
     },
     "ghostwriters/dockstarter": {
@@ -78027,7 +78111,8 @@
         "466741265",
         "472740639",
         "477282628",
-        "489454367"
+        "489454367",
+        "501388916"
       ]
     },
     "homer-dashboard/homer": {
@@ -78305,7 +78390,8 @@
         "249539824",
         "248929376",
         "248878575",
-        "248869578"
+        "248869578",
+        "500635688"
       ]
     },
     "hosteroid/domain-monitor": {
@@ -92813,7 +92899,8 @@
         "490212682",
         "491106215",
         "495912503",
-        "497120025"
+        "497120025",
+        "502095116"
       ]
     },
     "kineticenforcer/markstack": {
@@ -127203,7 +127290,9 @@
         "494329381",
         "494356320",
         "495818003",
-        "495826422"
+        "495826422",
+        "502072266",
+        "502133129"
       ]
     },
     "nafey/minimalytics": {
@@ -156360,7 +156449,8 @@
         "496011379",
         "496666627",
         "498250594",
-        "499817972"
+        "499817972",
+        "502396570"
       ]
     },
     "raygan/mam-audiofinder": {
@@ -177518,7 +177608,8 @@
         "167961182",
         "465771497",
         "470882445",
-        "488562348"
+        "488562348",
+        "501604508"
       ]
     },
     "tegridytate/hassarr": {
