@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 45,
-    "page_id": "6bebe4850ae6c0efec9a2503c5b56d5af1c270958405c919d8c2b3343f74c8cc"
+    "next_page": 48,
+    "page_id": "722dbf0685cba874efea0ce3aade60005839174b806ae6b66b5f78fa77ae19b4"
   },
   "last": {
     "0pandadev/ziit": "v1.3.6",
@@ -810,7 +810,7 @@
     "haiwen/seafile": "v9.0.5",
     "hakopod/hakopod": "v0.1.0-alpha.91",
     "halcyon-video/halcyon-video": "v0.34.0",
-    "halo-dev/halo": "v2.28.1",
+    "halo-dev/halo": "v2.28.2",
     "hamzamix/loandash": "v1.2.0",
     "hamzasaleem2/silentsheet": "v0.2.1",
     "hankscafe/omnibus": "v1.4.11",
@@ -824,7 +824,7 @@
     "hashicorp/consul": "v2.1.1",
     "hashicorp/nomad": "v2.1.1",
     "hashicorp/vault": "v2.2.3",
-    "hatchet-dev/hatchet": "rb/0.15.2",
+    "hatchet-dev/hatchet": "py/2.3.2",
     "haveagitgat/tdarr": "3.14.00",
     "hawkinslabdev/mealie-planner": "v0.9.0",
     "hawkinslabdev/motomate": "v0.9.1",
@@ -904,7 +904,7 @@
     "infisical/infisical": "v0.167.32",
     "influxdata/influxdb": "v3.12.4",
     "influxdata/telegraf": "v1.41.0",
-    "infobyte/faraday": "v5.26.1",
+    "infobyte/faraday": "v5.26.2",
     "inovector/mixpost": "3.0.2",
     "insforge/insforge": "v2.3.6",
     "insomniachi/fluentfin": "0.3.8",
@@ -1153,7 +1153,7 @@
     "librum-reader/librum": "v.0.12.2",
     "lichess-org/lila": "v1.1.0",
     "lidarr/lidarr": "v3.1.6.5079",
-    "lightdash/lightdash": "3.558.0",
+    "lightdash/lightdash": "3.560.0",
     "lightpanda-io/browser": "1.0.11",
     "liketrek/trek": "v5.3.1",
     "lin-snow/ech0": "ech0-6.1.0",
@@ -1289,7 +1289,7 @@
     "mbombeck/healthlog": "v1.50.3",
     "mcgeezy/relaytv": "v0.17.0",
     "mddanish/vaultos": "v1.24.1",
-    "mdiri-ai/soduwork": "v1.15.0",
+    "mdiri-ai/soduwork": "v1.15.1",
     "mealie-recipes/mealie": "v3.33.0",
     "meandrousshark/odograph": "v1.10.0",
     "meceware/wapy.dev": "v2.2.0",
@@ -1300,7 +1300,7 @@
     "meeb/tubesync": "v0.20.2",
     "meerkatcrm/meerkat-crm": "v2.0.1",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.179.0",
+    "melgarafael/deskcommcrm": "v1.180.0",
     "melosso/beacon": "v2.2.0",
     "melosso/portway": "v0.15.3",
     "meme-search/meme-search": "v2.3.2",
@@ -1366,7 +1366,7 @@
     "mudler/localai": "v5.3.1",
     "muety/anchr": "3.7.3",
     "muety/wakapi": "2.20.2",
-    "multica-ai/multica": "v0.19.0",
+    "multica-ai/multica": "v0.19.1",
     "mumble-voip/mumble": "v1.5.939",
     "murtaza-nasir/maestro": "v0.1.10-alpha",
     "murtaza-nasir/speakr": "v0.12.19",
@@ -1759,7 +1759,7 @@
     "samr1/fittrackee": "v1.4.1",
     "samtv12345/podfetch": "v6.1.1",
     "samuelclay/newsblur": "v0.2.2",
-    "samugit83/redamon": "v8.0.0",
+    "samugit83/redamon": "v8.2.1",
     "sandbaseai/sandbase-harness": "v0.3.8",
     "sanjeet990/astroluma": "v1.0.2",
     "sanyam-g/airpipe": "v5.2.0",
@@ -1809,7 +1809,7 @@
     "shlinkio/shlink": "v5.2.1",
     "shrikshel/server-tools": "v1.3.0",
     "shynewt/kostos": "v3.7.0",
-    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.28",
+    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.29",
     "signoz/signoz": "v0.158.0",
     "sigoden/dufs": "v0.49.0",
     "sikamikanikobg/homelab-monitor": "v0.45.3",
@@ -1945,7 +1945,7 @@
     "tanq16/backhub": "v0.7.0",
     "tanq16/local-content-share": "v37",
     "tarampampam/webhook-tester": "v2.3.0",
-    "taskosaur/taskosaur": "v0.1.5",
+    "taskosaur/taskosaur": "v0.1.6",
     "tasmoadmin/tasmoadmin": "v5.1.3",
     "tautulli/tautulli": "v2.19.2",
     "taylorwilsdon/git-clone-stats": "v1.2.0",
@@ -2255,8 +2255,7 @@
     }
   },
   "polling": {
-    "next": "lightdash/lightdash",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -74292,7 +74291,8 @@
         "10870521",
         "10800164",
         "487581965",
-        "490163085"
+        "490163085",
+        "503599807"
       ]
     },
     "hamodywe/telegram-scraper-telegraphite": {
@@ -75897,7 +75897,8 @@
         "496315721",
         "496490559",
         "501553062",
-        "503180504"
+        "503180504",
+        "503249652"
       ]
     },
     "haveagitgat/tdarr": {
@@ -81720,7 +81721,8 @@
         "2314312",
         "1938165",
         "1794972",
-        "1257484"
+        "1257484",
+        "504132229"
       ]
     },
     "inovector/mixpost": {
@@ -109575,7 +109577,9 @@
         "499259884",
         "501986395",
         "501986454",
-        "501986505"
+        "501986505",
+        "503540113",
+        "503540160"
       ]
     },
     "lightpanda-io/browser": {
@@ -120064,7 +120068,8 @@
         "446023670",
         "443660188",
         "440064435",
-        "497581036"
+        "497581036",
+        "501818541"
       ]
     },
     "mealie-recipes/mealie": {
@@ -121058,7 +121063,8 @@
         "496126709",
         "496644789",
         "501080862",
-        "501862988"
+        "501862988",
+        "503382596"
       ]
     },
     "melosso/beacon": {
@@ -126257,7 +126263,8 @@
         "495924156",
         "497177017",
         "500657164",
-        "502207590"
+        "502207590",
+        "503750124"
       ]
     },
     "mumble-voip/mumble": {
@@ -162333,7 +162340,9 @@
         "291506848",
         "288471655",
         "286338777",
-        "284174235"
+        "284174235",
+        "503264468",
+        "503521343"
       ]
     },
     "sandbaseai/sandbase-harness": {
@@ -165280,7 +165289,8 @@
         "498700104",
         "499296993",
         "500338526",
-        "503047540"
+        "503047540",
+        "503474812"
       ]
     },
     "signoz/signoz": {
@@ -176913,7 +176923,8 @@
         "374929761",
         "353629255",
         "496917669",
-        "501934773"
+        "501934773",
+        "504103484"
       ]
     },
     "tasmoadmin/tasmoadmin": {
