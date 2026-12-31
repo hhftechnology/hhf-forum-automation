@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 60,
-    "page_id": "38ec0f65c2c09f145ffbb176277a6f3caea4c9b9384b000e52cb003a6db91cac"
+    "next_page": 63,
+    "page_id": "d0540f554c3b203a2ccef159744c4cd9f5e56ad20ee5c3ff08c5eef747ba3696"
   },
   "last": {
     "0pandadev/ziit": "v1.3.6",
@@ -845,7 +845,7 @@
     "hhftechnology/middleware-manager": "v5.3.0",
     "hhftechnology/traefik-log-dashboard": "v3.1.1",
     "hiddify/hiddify-manager": "v14.2.0",
-    "hieunc229/mailflare": "v0.7.3",
+    "hieunc229/mailflare": "v0.7.4",
     "hieventsdev/hi.events": "v2.2.1",
     "higangssh/homebutler": "v1.21.0",
     "hledgerorg/hledger": "2.0.4",
@@ -2255,8 +2255,7 @@
     }
   },
   "polling": {
-    "next": "hieunc229/mailflare",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -77033,7 +77032,8 @@
         "491233822",
         "501779762",
         "501796139",
-        "502200025"
+        "502200025",
+        "504842968"
       ]
     },
     "hieventsdev/hi.events": {
