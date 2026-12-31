@@ -1,8 +1,5 @@
 {
-  "group_repair": {
-    "next_page": 75,
-    "page_id": "7c9da790492aec0c492808d0d60af3f50c85b988116f54275c9d5db860e03af3"
-  },
+  "group_repair": {},
   "last": {
     "0pandadev/ziit": "v1.3.6",
     "0x101-cyber-security/netlock-rmm": "3.3.0.12",
@@ -542,7 +539,7 @@
     "dougmaitelli/dockdash": "v1.10.1",
     "dovecot/core": "2.4.5",
     "dracarys18/cartero": "v0.7.11",
-    "dragonflydb/dragonfly": "v2.0.9",
+    "dragonflydb/dragonfly": "v2.2.3",
     "drakkan/sftpgo": "v2.8.0",
     "drawdb-io/drawdb": "v1.9.0",
     "dreamhunter2333/cloudflare_temp_email": "v1.15.0",
@@ -824,7 +821,7 @@
     "hashicorp/consul": "v2.1.1",
     "hashicorp/nomad": "v2.1.1",
     "hashicorp/vault": "v2.2.3",
-    "hatchet-dev/hatchet": "py/2.3.2",
+    "hatchet-dev/hatchet": "rb/0.16.0",
     "haveagitgat/tdarr": "3.14.00",
     "hawkinslabdev/mealie-planner": "v0.9.0",
     "hawkinslabdev/motomate": "v0.9.1",
@@ -1154,7 +1151,7 @@
     "librum-reader/librum": "v.0.12.2",
     "lichess-org/lila": "v1.1.0",
     "lidarr/lidarr": "v3.1.6.5079",
-    "lightdash/lightdash": "3.560.0",
+    "lightdash/lightdash": "3.562.0",
     "lightpanda-io/browser": "1.0.11",
     "liketrek/trek": "v5.3.1",
     "lin-snow/ech0": "ech0-6.1.0",
@@ -1301,7 +1298,7 @@
     "meeb/tubesync": "v0.20.2",
     "meerkatcrm/meerkat-crm": "v2.0.1",
     "meilisearch/meilisearch": "v1.60.2",
-    "melgarafael/deskcommcrm": "v1.184.0",
+    "melgarafael/deskcommcrm": "v1.185.0",
     "melosso/beacon": "v2.2.0",
     "melosso/portway": "v0.15.3",
     "meme-search/meme-search": "v2.3.2",
@@ -1367,7 +1364,7 @@
     "mudler/localai": "v5.3.1",
     "muety/anchr": "3.7.3",
     "muety/wakapi": "2.20.2",
-    "multica-ai/multica": "v0.19.1",
+    "multica-ai/multica": "v0.19.2",
     "mumble-voip/mumble": "v1.5.939",
     "murtaza-nasir/maestro": "v0.1.10-alpha",
     "murtaza-nasir/speakr": "v0.12.21",
@@ -1473,7 +1470,7 @@
     "olivetin/olivetin": "3000.24.3",
     "olivierlambert/calrs": "v2.1.0",
     "ombi-app/ombi": "v4.53.10",
-    "omnara-ai/omnara": "cluster-v0.2.43",
+    "omnara-ai/omnara": "cluster-v0.2.44",
     "oneuptime/oneuptime": "19.0.0",
     "onix-systems/fira": "v1.0.8-with-server",
     "onllm-dev/onwatch": "v2.15.0",
@@ -1810,7 +1807,7 @@
     "shlinkio/shlink": "v5.2.1",
     "shrikshel/server-tools": "v1.3.0",
     "shynewt/kostos": "v3.7.0",
-    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.30",
+    "significant-gravitas/autogpt": "autogpt-platform-beta-v0.12.31",
     "signoz/signoz": "v0.158.0",
     "sigoden/dufs": "v0.49.0",
     "sikamikanikobg/homelab-monitor": "v0.45.4",
@@ -2326,8 +2323,7 @@
     }
   },
   "polling": {
-    "next": "lightdash/lightdash",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -43926,7 +43922,8 @@
         "67897972",
         "485148935",
         "485194458",
-        "485424976"
+        "485424976",
+        "505073743"
       ]
     },
     "drakkan/sftpgo": {
@@ -76123,7 +76120,8 @@
         "496490559",
         "501553062",
         "503180504",
-        "503249652"
+        "503249652",
+        "505811215"
       ]
     },
     "haveagitgat/tdarr": {
@@ -109846,7 +109844,9 @@
         "501986454",
         "501986505",
         "503540113",
-        "503540160"
+        "503540160",
+        "505017738",
+        "505017804"
       ]
     },
     "lightpanda-io/browser": {
@@ -121351,7 +121351,8 @@
         "504308533",
         "504469584",
         "504625699",
-        "504795538"
+        "504795538",
+        "505745311"
       ]
     },
     "melosso/beacon": {
@@ -126564,7 +126565,8 @@
         "497177017",
         "500657164",
         "502207590",
-        "503750124"
+        "503750124",
+        "505158679"
       ]
     },
     "mumble-voip/mumble": {
@@ -137258,7 +137260,9 @@
         "486920632",
         "486924346",
         "492031929",
-        "492035360"
+        "492035360",
+        "505018125",
+        "505021837"
       ]
     },
     "onemana-soft/onecamp-fe": {
@@ -165641,7 +165645,8 @@
         "500338526",
         "503047540",
         "503474812",
-        "504903467"
+        "504903467",
+        "505621581"
       ]
     },
     "signoz/signoz": {
