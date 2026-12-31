@@ -1,5 +1,8 @@
 {
-  "group_repair": {},
+  "group_repair": {
+    "next_page": 3,
+    "page_id": "4e768e2100a7ec49450c245d61f748819daf4c90df8f13387563022e6f4317d3"
+  },
   "last": {
     "0pandadev/ziit": "v1.3.6",
     "0x101-cyber-security/netlock-rmm": "3.3.0.12",
@@ -195,7 +198,7 @@
     "bartei/wiregui": "v1.2.1",
     "bartmoss22/kiroshi": "v0.1.0",
     "bartvantuijn/noton": "v1.0.21",
-    "basecamp/fizzy": "fizzy@ad20109",
+    "basecamp/fizzy": "fizzy@1fa2f51",
     "basecamp/once-campfire": "v1.11.0",
     "baserow/baserow": "3.0.3",
     "basicmachines-co/basic-memory": "v1.1.0",
@@ -218,7 +221,7 @@
     "biersoeckli/quickstack": "1.1.0",
     "bifrost0x/webssh": "v3.6.4",
     "bigbluebutton/bigbluebutton": "v4.0.8",
-    "bigcapitalhq/bigcapital": "v0.25.61",
+    "bigcapitalhq/bigcapital": "v0.25.62",
     "bijomaru78/eccm": "1.0.6",
     "bilde2910/hauk": "v1.7.1",
     "billionmail/billionmail": "v4.9",
@@ -298,7 +301,7 @@
     "causefx/organizr": "1.90",
     "cawlumm/lyftr": "v1.0.0",
     "cbenning/fussel": "3.4.0",
-    "cenodude/crosswatch": "v0.17.4",
+    "cenodude/crosswatch": "v0.17.5",
     "centrifugal/centrifugo": "v6.11.0",
     "cerbos/cerbos": "v0.58.0",
     "cfstcyr/docker-switchboard": "v1.2.0",
@@ -605,7 +608,7 @@
     "ethanocurtis/multinotify": "v1.7",
     "ether/etherpad": "v3.5.0",
     "etregin/opnsense_manager": "V1.9.1",
-    "evcc-io/evcc": "0.321.1",
+    "evcc-io/evcc": "0.322.0",
     "event-catalog/eventcatalog": "@eventcatalog/core@5.25.1",
     "eventschedule/eventschedule": "v1.0.164",
     "ever-co/gauzy": "v111.355.8",
@@ -676,7 +679,7 @@
     "fosrl/windows-linux#windows-": "windows-0.20.0",
     "foxxmd/docker-proxy-filter": "0.1.2",
     "foxxmd/multi-scrobbler": "0.21.7",
-    "frain-dev/convoy": "v26.11.1",
+    "frain-dev/convoy": "v26.11.2",
     "framagit.org/hubzilla/core": "12.0",
     "framagit.org/kaihuri/mobilizon": "5.3.0",
     "framagit.org/les/gancio": "v2.0.0-beta.9",
@@ -928,7 +931,7 @@
     "itzcrazykns/vane": "v1.12.2",
     "iuliandita/digarr": "v2.7.0",
     "iv-org/invidious": "v2.20261114.0",
-    "ivan-malinovski/calino": "v0.46.1",
+    "ivan-malinovski/calino": "v0.47.0",
     "jaapjan14/darkroom-log": "v1.5.101",
     "jackett/jackett": "v0.25.388",
     "jackysi/pawtunes": "v2.0.0",
@@ -1056,7 +1059,7 @@
     "kiinami/vfd": "v1.1.0",
     "kikootwo/readmeabook": "v1.4.0",
     "kilianjpo/mybangs": "0.2.5",
-    "kimai/kimai": "2.78.0",
+    "kimai/kimai": "2.79.0",
     "kimdre/doco-cd": "v0.146.0",
     "kingdaniel4747/musicload": "v1.9",
     "kinto/kinto": "26.6.2",
@@ -1164,7 +1167,7 @@
     "linuxserver/docker-webtop": "d88324ef-ls337",
     "linuxserver/heimdall": "v2.8.10",
     "liquidguru/docker-updater": "v2.7.6",
-    "lissy93/dashy": "4.10.0",
+    "lissy93/dashy": "4.11.0",
     "lissy93/domain-locker": "v0.3.0",
     "lissy93/networking-toolbox": "v1.6.0",
     "lissy93/web-check": "2.4.0",
@@ -1221,7 +1224,7 @@
     "m00grin/ph-intercept": "v2.0.1",
     "m1k1o/neko": "v3.2.0",
     "m1ndgames/openfishing": "v1.3.0",
-    "m3ue/m3u-editor": "v0.14.16",
+    "m3ue/m3u-editor": "v0.15.0",
     "maathimself/mailflow": "v4.8.2",
     "macarooni-man/auto-mcs": "v2.4.1",
     "maciekzygmunt/excaliself": "v0.24.0",
@@ -1236,7 +1239,7 @@
     "mail-in-a-box/mailinabox": "v77",
     "mailcow/mailcow-dockerized": "2026-12c",
     "maildev/maildev": "maildev@3.0.1",
-    "mailu/mailu": "2024.06.84",
+    "mailu/mailu": "2024.06.85",
     "maintainerr/maintainerr": "v3.36.0",
     "majorfi/immich-places": "v1.0.23",
     "makeplane/plane": "v1.5.3",
@@ -1334,7 +1337,7 @@
     "mkdocs/mkdocs": "1.6.1",
     "mkucej/i-librarian-free": "5.11.4",
     "mlapaglia/borgitory": "v3.4.2",
-    "mnfst/llm-gateway": "manifest@6.38.0",
+    "mnfst/llm-gateway": "manifest@6.38.1",
     "modom-ofn/auth-portal": "v2.0.9",
     "moghtech/komodo": "v2.4.0",
     "mohamedelashri/snipo": "v2.2.10",
@@ -1528,7 +1531,7 @@
     "p2r3/convert": "latest",
     "pablitofernandez/familynido": "v0.1.2",
     "palocay/synology-calendar-sync": "v1.2.0",
-    "panonim/dynacat": "3.0.4",
+    "panonim/dynacat": "3.0.5",
     "panonim/renamed": "a.2",
     "pansalut/koffan": "v2.21.0",
     "pantanet96/accessflow": "v1.9.10",
@@ -1681,7 +1684,7 @@
     "receipt-wrangler/receipt-wrangler": "v7.4.1",
     "recyclarr/recyclarr": "v9.3.0",
     "reddec/sni-proxy": "v1.0.0",
-    "redimp/otterwiki": "v2.28.2",
+    "redimp/otterwiki": "v2.29.0",
     "redlib-org/redlib": "v0.40.0",
     "redpangilinan/crikket": "v0.1.3",
     "redwoodstory/litkeeper": "v3.5.3",
@@ -2012,7 +2015,7 @@
     "thomas-philippot/removarr": "4.0.0",
     "thomiceli/opengist": "v1.16.0",
     "thunderbottom/umami-alerts": "v0.2.0",
-    "tiagozip/cap": "capjs-core@0.1.30",
+    "tiagozip/cap": "capd@4.3.1",
     "tiagura/gotigram": "1.2.0",
     "tiddlywiki/tiddlywiki5": "v5.4.1",
     "tiehfood/thrifty": "v1.12.1",
@@ -2323,7 +2326,8 @@
     }
   },
   "polling": {
-    "pending": false
+    "next": "manualdousuario/marreta",
+    "pending": true
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -15190,7 +15194,8 @@
         "503124501",
         "503324299",
         "504104166",
-        "504241571"
+        "504241571",
+        "505648927"
       ]
     },
     "basecamp/once-campfire": {
@@ -16699,7 +16704,8 @@
         "490291729",
         "498270046",
         "498839723",
-        "501462896"
+        "501462896",
+        "505672442"
       ]
     },
     "bijomaru78/eccm": {
@@ -25062,7 +25068,8 @@
         "493728527",
         "496826252",
         "498430258",
-        "500809564"
+        "500809564",
+        "505571904"
       ]
     },
     "centrifugal/centrifugo": {
@@ -48797,7 +48804,8 @@
         "25127905",
         "461510911",
         "479773210",
-        "488041857"
+        "488041857",
+        "505583689"
       ]
     },
     "event-catalog/eventcatalog": {
@@ -59049,7 +59057,8 @@
         "49145335",
         "49131278",
         "474189344",
-        "494418790"
+        "494418790",
+        "505621289"
       ]
     },
     "framagit.org/hubzilla/core": {
@@ -84608,7 +84617,8 @@
         "481521392",
         "489041572",
         "496274200",
-        "499815218"
+        "499815218",
+        "505878919"
       ]
     },
     "ivanskv2000/evsy": {
@@ -93057,7 +93067,8 @@
         "480537509",
         "487129557",
         "489471518",
-        "491750424"
+        "491750424",
+        "501352526"
       ]
     },
     "kimdre/doco-cd": {
@@ -111758,7 +111769,8 @@
         "47877775",
         "47114781",
         "46380312",
-        "45255029"
+        "45255029",
+        "505726975"
       ]
     },
     "lissy93/domain-locker": {
@@ -114577,7 +114589,8 @@
         "496515310",
         "498398123",
         "499938333",
-        "502885820"
+        "502885820",
+        "505722564"
       ]
     },
     "maathimself/mailflow": {
@@ -115397,7 +115410,8 @@
         "490002908",
         "490482690",
         "501185953",
-        "501596976"
+        "501596976",
+        "505546107"
       ]
     },
     "maintainerr/maintainerr": {
@@ -124646,7 +124660,8 @@
         "503786010",
         "503990296",
         "505205271",
-        "505483371"
+        "505483371",
+        "505542531"
       ]
     },
     "modelrift/terrain-to-3d": {
@@ -141185,7 +141200,8 @@
         "300860959",
         "289038755",
         "284986046",
-        "283524593"
+        "283524593",
+        "505617492"
       ]
     },
     "panonim/renamed": {
@@ -157911,7 +157927,8 @@
         "132581908",
         "462268110",
         "483956337",
-        "495405352"
+        "495405352",
+        "505425114"
       ]
     },
     "redlib-org/redlib": {
@@ -180755,7 +180772,10 @@
         "500822061",
         "503032360",
         "503035171",
-        "503058150"
+        "503058150",
+        "505649610",
+        "505649622",
+        "505649635"
       ]
     },
     "tiagura/gotigram": {
