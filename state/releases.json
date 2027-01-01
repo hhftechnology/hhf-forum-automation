@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 15,
-    "page_id": "8347e8b5c3cad8ecc4949541c1ce87a31aec66cb14e78cbd713cd194d9e6c4e1"
+    "next_page": 18,
+    "page_id": "6f85106027466bc36e6e1476c66f0677463d9af56e27a1352ba0b7d0d6c504e4"
   },
   "last": {
     "0pandadev/ziit": "v1.3.6",
@@ -18,7 +18,7 @@
     "19-84/redd-archiver": "v1.1.0",
     "1panel-dev/1panel": "v2.6.2",
     "24eme/signaturepdf": "v1.11.0",
-    "291-group/lan-orangutan": "v4.0.2",
+    "291-group/lan-orangutan": "v4.1.0",
     "2boom-ua/watchdigest": "1.0.4",
     "3xpyth0n/ideon": "v1.2.3",
     "5rahim/seanime": "v3.10.6",
@@ -96,7 +96,7 @@
     "aliasvault/aliasvault": "0.33.1",
     "allaboutduncan/clu-comics": "v7.7",
     "almarklein/timetagger": "v26.1.3",
-    "alohasocial/social": "v1.0.0",
+    "alohasocial/social": "v1.0.1",
     "alpyxn/aeterna": "v1.5.5",
     "amerkurev/doku": "v1.3.0",
     "aminnausin/mediaserver": "0.16.2",
@@ -507,7 +507,7 @@
     "diskoverdata/diskover-community": "v2.3.5",
     "dispatcharr/dispatcharr": "v0.35.1",
     "dittofeed/dittofeed": "v0.23.0",
-    "diygod/rsshub": "v2026.12.31-9052.g609e719",
+    "diygod/rsshub": "v2027.1.1-9060.gee175cc",
     "diyhue/diyhue": "2022.8",
     "djeex/nvidia-stock-bot": "4.1.7",
     "dkorecko/patchpanda": "v0.11.2",
@@ -751,7 +751,7 @@
     "gitlab.com/rtraceio/web/flink": "2.6.0-rc02",
     "gitlab.com/shinobi-systems/shinobi": "lastv2build",
     "gitlab.com/storyteller-platform/storyteller": "clients-v3.0.0-beta.1",
-    "gitroomhq/postiz-app": "v2.31.0",
+    "gitroomhq/postiz-app": "v2.33.0",
     "giuliopanda/milk-admin": "0.9.8",
     "giuseppe99barchetta/suggestarr": "v3.10.0",
     "gjessing1/epub-bookprep": "v1.0.7",
@@ -1040,7 +1040,7 @@
     "kasmtech/kasmvnc": "v1.5.2",
     "kasteckis/tempfastmail": "1.0.0",
     "katanemo/plano": "0.4.40",
-    "kaybi-gh/k7": "v1.21.1",
+    "kaybi-gh/k7": "v1.22.0",
     "kdlbs/kandev": "pluginsdk/v0.12.0",
     "keepassxreboot/keepassxc": "2.8.0",
     "kekepower/museweb": "v1.1.3",
@@ -1106,7 +1106,7 @@
     "kumarvivek1752/themeclipper": "v1.0.1",
     "kungze/wovenet": "v1.0.1",
     "kurohiko-id/kitab-link-self-hosted": "v0.10.3",
-    "kuvasz-uptime/kuvasz": "4.12.0",
+    "kuvasz-uptime/kuvasz": "4.12.1",
     "kuzzleio/kuzzle": "v2.63.2",
     "kweglinski/omnipoly": "v0.16.0",
     "kyantech/palmr": "v3.3.2-beta",
@@ -1145,7 +1145,7 @@
     "leproide/saynomore": "v6.1.1",
     "leshicodes/lrclib-fetcher-ts": "0.0.2",
     "lessify/localess": "v4.1.0",
-    "letsrevel/revel-backend": "v3.41.0",
+    "letsrevel/revel-backend": "v3.42.1",
     "libredb/libredb-studio": "libredb-studio-0.1.152",
     "librepaper/librepaper": "v0.0.107",
     "librephotos/librephotos": "1.9.0",
@@ -1256,7 +1256,7 @@
     "marcpope/borgbackupserver": "v2.102.5",
     "markbeep/audiobookrequest": "v2.0.4",
     "markrai/scrumboy": "v3.49.4",
-    "markusthiel/lumio": "v1.3.4",
+    "markusthiel/lumio": "v1.8.2",
     "marmelab/atomic-crm": "v2.2.0",
     "martynvdijke/sandwitches": "v3.28.2",
     "marvinvr/docktail": "1.9.5",
@@ -1426,7 +1426,7 @@
     "njic/medassist": "v0.16.2",
     "nkanaev/yarr": "v3.0",
     "nlnetlabs/unbound": "release-1.26.3",
-    "nocobase/nocobase": "v2.2.67",
+    "nocobase/nocobase": "v2.2.68",
     "nocodb/nocodb": "2026.12.0",
     "node-red/node-red": "4.1.20",
     "nodebb/nodebb": "v4.17.4",
@@ -1444,7 +1444,7 @@
     "notifiarr/dockwatch": "v0.6.625",
     "notifiarr/notifiarr": "v0.12.0",
     "notificohq/notifico": "v0.5.0",
-    "notifuse/notifuse": "v46.0",
+    "notifuse/notifuse": "v46.1",
     "novik133/novaradio": "v2.0.5",
     "novuhq/novu": "v3.23.0",
     "nrcom/unwatched": "v1.1.0",
@@ -1474,7 +1474,7 @@
     "olivierlambert/calrs": "v2.1.0",
     "ombi-app/ombi": "v4.53.10",
     "omnara-ai/omnara": "cluster-v0.2.44",
-    "oneuptime/oneuptime": "19.0.0",
+    "oneuptime/oneuptime": "19.1.0",
     "onix-systems/fira": "v1.0.8-with-server",
     "onllm-dev/onwatch": "v2.15.0",
     "oopsapps/oopsbudgeter": "v3.0.0",
@@ -1485,7 +1485,7 @@
     "open-web-analytics/open-web-analytics": "2.1.1",
     "open-webui/open-webui": "v0.14.3",
     "openbao/openbao": "v2.7.4",
-    "openclaw/openclaw": "v2026.11.36",
+    "openclaw/openclaw": "v2026.12.27",
     "opencloud-eu/opencloud": "v9.1.2",
     "openconstruct/peersuite": "1.0",
     "opencut-app/opencut": "v0.3.0",
@@ -1682,7 +1682,7 @@
     "reactive-resume/reactive-resume": "android-632",
     "reaparr/reaparr": "v1.0.0",
     "receipt-wrangler/receipt-wrangler": "v7.4.1",
-    "recyclarr/recyclarr": "v9.3.0",
+    "recyclarr/recyclarr": "v9.4.0",
     "reddec/sni-proxy": "v1.0.0",
     "redimp/otterwiki": "v2.29.0",
     "redlib-org/redlib": "v0.40.0",
@@ -1700,7 +1700,7 @@
     "rfwatson/octoplex": "v0.0.17",
     "rhee876527/chiyogami": "1.5.7",
     "rhizomatics/updates2mqtt": "v1.23.1",
-    "richardr1126/openreader": "v5.8.1",
+    "richardr1126/openreader": "v5.8.2",
     "ridafkih/keeper.sh": "v2.34.18",
     "ripplefcl/bws-cache": "server-v3.2.2",
     "ripplefcl/meshmon": "v4.0.0-beta.8",
@@ -1780,7 +1780,7 @@
     "screentinker/screentinker": "v3.6.1",
     "sean-on-git/mealie-extension": "v1.0.1",
     "seanmorley15/adventurelog": "v0.14.0",
-    "seaweedfs/seaweedfs": "seaweed-block/v1.3.1",
+    "seaweedfs/seaweedfs": "seaweed-block/v1.3.2",
     "sebadob/rauthy": "v0.38.5",
     "secforce/droidground": "v1.1.4",
     "secrover/secrover": "0.13.0",
@@ -1883,7 +1883,7 @@
     "statamic/cms": "v6.45.0",
     "statping-ng/statping-ng": "v0.93.0",
     "steam-headless/docker-steam-headless": "0.2.0",
-    "stefanpejcic/openpanel": "2.1.3",
+    "stefanpejcic/openpanel": "2.2.0",
     "stefexec/calyx": "v1.3.0",
     "stepaniah/port-light": "v0.9.4",
     "stephondoestech/unraid-config-guardian": "v1.6.4",
@@ -2001,7 +2001,7 @@
     "thenickoftime/handbrake-web": "v0.8.1",
     "theofabien/trailkeepr": "v1.0.0",
     "theomeunier/uptime-kotlin": "v1.7.1",
-    "theonedev/onedev": "v17.2.13",
+    "theonedev/onedev": "v18.0.0",
     "thepersonalaicompany/amurex": "v1.0.27",
     "thequantumphysicist/frigate-snap-sync": "v0.3.1",
     "thespaghettidetective/obico-server": "2026.12.28",
@@ -2047,7 +2047,7 @@
     "towfiqi/serpbear": "v3.1.2",
     "traccar/traccar": "v6.18.1",
     "traceapps/cooktrace": "v1.4.1",
-    "traceapps/nutritrace": "v1.5.0",
+    "traceapps/nutritrace": "v1.5.1",
     "tracewayapp/traceway": "cli/v2.2.2",
     "traefik/traefik": "v3.8.3",
     "traggo/server": "v0.8.3",
@@ -2326,7 +2326,7 @@
     }
   },
   "polling": {
-    "next": "fccview/jotty",
+    "next": "notclickable-jordan/starbase-80",
     "pending": true
   },
   "tracking": {
@@ -3002,7 +3002,8 @@
         "354672217",
         "273833238",
         "500030784",
-        "500988456"
+        "500988456",
+        "506724315"
       ]
     },
     "2boom-ua/watchdigest": {
@@ -7754,7 +7755,8 @@
         "14801727",
         "14665531",
         "493178849",
-        "494354495"
+        "494354495",
+        "506178931"
       ]
     },
     "alpyxn/aeterna": {
@@ -41664,7 +41666,15 @@
         "505000276",
         "505033885",
         "505368449",
-        "505531949"
+        "505531949",
+        "506123270",
+        "506540011",
+        "506564003",
+        "506621590",
+        "506621842",
+        "506640714",
+        "506664252",
+        "506672426"
       ]
     },
     "diyhue/diyhue": {
@@ -68123,7 +68133,9 @@
         "486000625",
         "487315856",
         "492885496",
-        "494084006"
+        "494084006",
+        "506309289",
+        "506342198"
       ]
     },
     "giuliopanda/milk-admin": {
@@ -91768,7 +91780,8 @@
         "465452897",
         "466700029",
         "480806390",
-        "489264836"
+        "489264836",
+        "491363542"
       ]
     },
     "kdlbs/kandev": {
@@ -95742,7 +95755,8 @@
         "486012039",
         "489374266",
         "493310565",
-        "505372282"
+        "505372282",
+        "506563054"
       ]
     },
     "kuzzleio/kuzzle": {
@@ -99613,7 +99627,9 @@
         "503668633",
         "503732172",
         "505217256",
-        "505801890"
+        "505801890",
+        "506351179",
+        "506698949"
       ]
     },
     "librechat-ai/librechat": {
@@ -116922,7 +116938,14 @@
         "498166883",
         "499182384",
         "499186344",
-        "499198151"
+        "499198151",
+        "506242662",
+        "506278575",
+        "506320740",
+        "506364399",
+        "506529198",
+        "506639029",
+        "506674862"
       ]
     },
     "marmelab/atomic-crm": {
@@ -134593,7 +134616,8 @@
         "493969704",
         "496071768",
         "499239460",
-        "501975842"
+        "501975842",
+        "506368205"
       ]
     },
     "nocodb/nocodb": {
@@ -135908,7 +135932,8 @@
         "242302497",
         "461003308",
         "471919668",
-        "499698591"
+        "499698591",
+        "506346467"
       ]
     },
     "novik133/novaradio": {
@@ -138612,7 +138637,8 @@
         "487626753",
         "487862247",
         "487892055",
-        "505339865"
+        "505339865",
+        "506717296"
       ]
     },
     "onix-systems/fira": {
@@ -139421,7 +139447,9 @@
         "501891999",
         "503357961",
         "505303610",
-        "505330832"
+        "505330832",
+        "506151011",
+        "506585710"
       ]
     },
     "opencloud-eu/opencloud": {
@@ -157882,7 +157910,8 @@
         "461150602",
         "479672417",
         "488792986",
-        "499113492"
+        "499113492",
+        "506174146"
       ]
     },
     "red-panda-one/asset": {
@@ -158893,7 +158922,8 @@
         "487131906",
         "488870436",
         "496719812",
-        "498653992"
+        "498653992",
+        "506094009"
       ]
     },
     "ricoloic/plexy": {
@@ -163791,7 +163821,8 @@
         "504863294",
         "505819403",
         "505899314",
-        "505901502"
+        "505901502",
+        "506187513"
       ]
     },
     "sebadob/rauthy": {
@@ -172694,7 +172725,8 @@
         "497552930",
         "499098335",
         "501333724",
-        "504479719"
+        "504479719",
+        "506456165"
       ]
     },
     "stefexec/calyx": {
@@ -180326,7 +180358,8 @@
         "473364797",
         "473920306",
         "484569158",
-        "491217070"
+        "491217070",
+        "506399391"
       ]
     },
     "thepersonalaicompany/amurex": {
@@ -182796,7 +182829,8 @@
         "317556340",
         "317424567",
         "316866143",
-        "503941395"
+        "503941395",
+        "506536663"
       ]
     },
     "tracewayapp/traceway": {
