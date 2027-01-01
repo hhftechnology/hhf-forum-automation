@@ -1,7 +1,7 @@
 {
   "group_repair": {
-    "next_page": 9,
-    "page_id": "e89543b0951ab771af2351584129e56734c9228a91df7c09e053daaff4997cbf"
+    "next_page": 12,
+    "page_id": "001a5f1be5e80cab20512d31b23ac0a64a914884196b0a94bd17cd7d2e8eeae2"
   },
   "last": {
     "0pandadev/ziit": "v1.3.6",
@@ -292,7 +292,7 @@
     "capsoftware/cap": "cap-v0.7.1",
     "carlnewton/habitat": "1.8.1",
     "caronc/apprise": "v2.5.0",
-    "carverauto/serviceradar": "v1.16.8",
+    "carverauto/serviceradar": "v1.16.10",
     "casantosmu/audiodeck": "v1.2.0",
     "casdoor/casdoor": "v4.38.0",
     "cassandra/home-information": "v1.2.3",
@@ -1232,7 +1232,7 @@
     "madh93/prxy": "v0.1.0",
     "maelgangloff/domain-watchdog": "v1.5.0",
     "mag37/dockcheck": "v0.8.4",
-    "magicmirrororg/magicmirror": "v2.38.0",
+    "magicmirrororg/magicmirror": "v2.39.0",
     "magweter/spacepad": "v2.0.0",
     "maikboarder/playerr": "v0.4.8",
     "mail-0/zero": "v0.1",
@@ -1830,7 +1830,7 @@
     "simplephotogallery/core": "v2.5.0",
     "simplex-chat/simplex-chat": "v7.1.10",
     "simplifaisoul/osiris": "v5.0.0",
-    "simstudioai/sim": "v0.9.92",
+    "simstudioai/sim": "v0.9.93",
     "sinamics/ztnet": "v0.8.11",
     "sintan1729/chhoto-url": "7.12.2",
     "sirclappington/enq": "v0.2.0",
@@ -2326,8 +2326,7 @@
     }
   },
   "polling": {
-    "next": "autobrr/qui",
-    "pending": true
+    "pending": false
   },
   "tracking": {
     "0pandadev/ziit": {
@@ -22684,7 +22683,9 @@
         "504240145",
         "504411428",
         "504844369",
-        "505706152"
+        "505706152",
+        "505907293",
+        "506042199"
       ]
     },
     "casantosmu/audiodeck": {
@@ -114999,7 +115000,8 @@
         "3638718",
         "3375661",
         "3249485",
-        "3210324"
+        "3210324",
+        "506006113"
       ]
     },
     "magweter/spacepad": {
@@ -167646,7 +167648,8 @@
         "493710396",
         "493921303",
         "495186168",
-        "500767859"
+        "500767859",
+        "505954377"
       ]
     },
     "sinamics/ztnet": {
